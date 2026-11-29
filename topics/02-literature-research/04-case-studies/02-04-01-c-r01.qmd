@@ -1,0 +1,128 @@
+---
+title: "Sintesis lima paper yang terverifikasi"
+id: "C-R01"
+index_code: "02.04.01"
+type: "cases"
+theme: "research"
+owner: "Tim 03+04"
+priority: P2
+status: draft
+ai_usage: "Draf studi kasus berbasis PUDAL, matriks perbandingan 5 paper ber-DOI terverifikasi (Kasneci dkk. 2023; UNESCO 2023; Walters & Wilder 2023; Yan dkk. 2024; Bastani dkk. 2025), perumusan research gap, matriks keputusan, dan protokol uji pengguna disusun dengan bantuan AI; verifikasi mendalam isi teks penuh ke-5 PDF asli dan data empiris uji pengguna luar tim (U01, U02) wajib dilengkapi oleh Tim 03+04 sebelum diubah menjadi reviewed."
+---
+
+## Masalah nyata dan siapa pengguna
+
+- **Konteks masalah (*Perceive*):** Mahasiswa sarjana sering kesulitan menyusun tinjauan pustaka ringkas (5 paper) untuk makalah, proposal riset, atau tugas proyek. Dua kegagalan yang paling sering terjadi adalah: (1) menulis ringkasan berderet satu per satu (*author-centric*) tanpa menemukan benang merah maupun *research gap*, dan (2) memakai AI untuk meminta daftar referensi atau ringkasan instan sehingga muncul **sitasi fiktif (*hallucinated citations*)** atau klaim yang meleset dari teks asli.
+- **Pengguna sasaran:** Mahasiswa sarjana (pemula–menengah dalam riset literatur) yang membutuhkan alur kerja terverifikasi untuk menelaah, membandingkan, dan menyintesis **5 sumber ilmiah sahih** secara transparan dan dapat dipertanggungjawabkan.
+- **Persetujuan dan privasi pengguna:** Uji coba pilot dilakukan sukarela bersama minimal **2 penguji di luar Tim 03+04** memakai kode anonim (`U01`, `U02`) tanpa memublikasikan identitas pribadi atau data sensitif.
+- **Observasi kebutuhan awal:** *(Catatan untuk Tim 03+04: lengkapi ringkasan ini dengan temuan aktual wawancara ≥3 calon pengguna per tim pada Hari 1–3).*
+
+## Target dan ukuran keberhasilan
+
+### Kondisi Awal ($A$) → Sasaran Terukur ($B$)
+- **Kondisi awal ($A$):** Pengguna belum memiliki alur baku memverifikasi DOI, kerap meringkas paper per judul secara terpisah, dan belum dapat menunjukkan *research gap* yang tertaut ke bukti lintas paper.
+- **Sasaran terukur ($B$):** Pengguna menghasilkan satu paket **Sintesis 5 Paper Terverifikasi** tentang topik *AI Generatif dalam Pendidikan & Riset Mahasiswa* (atau topik pilihan penguji) yang memenuhi 4 indikator:
+  1. **Zero Fabrication (100% DOI/URL valid):** Seluruh 5 sumber terbuka di halaman penerbit resmi dan metadata (penulis, tahun, judul, venue) cocok 100%.
+  2. **Ketertelusuran Klaim:** Setiap klaim utama pada matriks literatur tertaut ke bagian/halaman sumber asli dan memisahkan *bukti artikel* vs. *interpretasi penelaah*.
+  3. **Sintesis *Concept-Centric*:** Minimal 3 dimensi perbandingan seragam, 1 konsensus, 1 perbedaan metodologis, dan ≥2 *research gap* spesifik yang diturunkan dari matriks.
+  4. **Pemahaman Mandiri ($O_L$):** Penguji mampu menjelaskan secara lisan tanpa layar AI mengapa 5 paper itu dipilih, apa perbedaan temuan utamanya, dan apa *gap* yang ditemukan.
+
+## Artefak yang digunakan
+
+Kasus ini mengintegrasikan seluruh 6 artefak Tema 02 dalam siklus **PUDAL**:
+
+| Tahap PUDAL | Artefak yang Dipakai | Peran dalam Kasus `C-R01` |
+|---|---|---|
+| **Perceive** | [K-R02 — Strategi penelusuran & validasi sumber](../01-knowledge/02-01-02-k-r02.qmd) | Menyusun kueri Boolean, kriteria inklusi/eksklusi PRISMA, dan menjalankan *Zero-Fabrication Gate* |
+| **Understand** | [K-R01 — Struktur paper & pembacaan kritis](../01-knowledge/02-01-01-k-r01.qmd) | Menerapkan *Three-Pass Approach* (5C) dan membedakan bukti artikel vs. interpretasi penelaah |
+| **Decide** | [Learning Path 02 — Literature Research](../../../learning-paths/02-literature-research.qmd) | Memilih alur *Mixed Engine* terverifikasi dibanding membaca manual penuh tanpa alat atau memakai ringkasan AI polos |
+| **Act (Baca)** | [S-R01](../02-skills/02-02-01-s-r01.qmd) + [P-R01 — Critical Paper Reader](../03-ai-prompts/02-03-01-p-r01.qmd) | Menyusun 5 *Structured Paper Cards* berpenanda subbab/lokasi teks |
+| **Act (Sintesis)** | [S-R02](../02-skills/02-02-02-s-r02.qmd) + [P-R02 — Literature Comparison & Synthesis](../03-ai-prompts/02-03-02-p-r02.qmd) | Membangun matriks konsep lintas 5 paper, memetakan konsensus/kontras, dan merumuskan *research gap* |
+| **Learn** | `templates/user-test.md` + Forum GitHub Discussions | Menguji keterpakaian paket pada `U01`–`U02`, mencatat koreksi kesalahan AI, dan merevisi instruksi |
+
+## Alternatif dan keputusan
+
+Perbandingan 3 alternatif metode penyusunan tinjauan 5 paper (*Decide*):
+
+| Alternatif Pendekatan | Engine Utama | Keunggulan | Risiko / Biaya | Keputusan |
+|---|---|---|---|---|
+| **Opsi A:** Membaca penuh & menyintesis 5 paper secara manual tanpa AI | *Natural Engine* saja | Pemahaman mendalam; nol risiko halusinasi AI | Waktu baca & penyusunan tabel awal relatif lama untuk pemula dengan tenggat ketat | Dipakai sebagai **standar verifikasi akhir**, bukan satu-satunya mesin |
+| **Opsi B:** Meminta chatbot mencari 5 paper & langsung menuliskan tinjauan pustaka | *Vehicular/Instrumental* tanpa pagar | Sangat cepat (menit) | Risiko tinggi fabrikasi sitasi (Walters & Wilder, 2023), klaim meleset, & nol pemahaman mandiri ($O_L$) | **Ditolak** |
+| **Opsi C:** Penelusuran di basis data ilmiah nyata + *Zero-Fabrication Gate* + `P-R01` (baca per paper) + `P-R02` (*closed-world synthesis*) + audit PDF manual | *Mixed Engine* berpagar | Cepat menyusun struktur & perbandingan lintas konsep sambil menjaga 100% validitas DOI & kepemilikan argumen manusia | Membutuhkan disiplin cek silang PDF dan disiplin *closed-world* prompt | **Dipilih** |
+
+## Proses pengujian dan data
+
+### 1. Daftar 5 Sumber Terverifikasi (*Zero-Fabrication Gate* — Topik: AI Generatif dalam Pendidikan & Riset)
+
+Seluruh 5 sumber berikut telah diverifikasi metadata dan DOI resminya (periode 2023–2025; kriteria inklusi: artikel *peer-reviewed* bereputasi atau panduan lembaga internasional resmi, membahas langsung LLM dalam pembelajaran/riset):
+
+1. **Kasneci, E., dkk. (2023).** *ChatGPT for good? On opportunities and challenges of large language models for education.* *Learning and Individual Differences*, 103, 102274. DOI: [https://doi.org/10.1016/j.lindif.2023.102274](https://doi.org/10.1016/j.lindif.2023.102274)
+2. **UNESCO. (2023).** *Guidance for generative AI in education and research.* Paris: UNESCO. ISBN 978-92-3-100612-8. DOI: [https://doi.org/10.54675/EWZM9535](https://doi.org/10.54675/EWZM9535)
+3. **Walters, W. H., & Wilder, E. I. (2023).** *Fabrication and errors in the bibliographic citations generated by ChatGPT.* *Scientific Reports*, 13, 14045. DOI: [https://doi.org/10.1038/s41598-023-41032-5](https://doi.org/10.1038/s41598-023-41032-5)
+4. **Yan, L., dkk. (2024).** *Practical and ethical challenges of large language models in education: A systematic scoping review.* *British Journal of Educational Technology*, 55(1), 90–112. DOI: [https://doi.org/10.1111/bjet.13370](https://doi.org/10.1111/bjet.13370)
+5. **Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025).** *Generative AI without guardrails can harm learning: Evidence from high school mathematics.* *Proceedings of the National Academy of Sciences (PNAS)*, 122(26), e2422633122. DOI: [https://doi.org/10.1073/pnas.2422633122](https://doi.org/10.1073/pnas.2422633122)
+
+### 2. Matriks Sintesis 5 Paper (*Concept-Centric* & 5 Lapisan SoTA)
+
+| Paper | Jenis Studi & Metode | Konteks (L5) | Peluang / Kontribusi Utama (L3–L2) | Risiko / Tantangan yang Diungkap | Keterbatasan Utama |
+|---|---|---|---|---|---|
+| **Kasneci dkk. (2023)** | *Position paper* konseptual | Pendidikan lintas jenjang (siswa & pengajar) | Personalisasi tutor, umpan balik cepat, bantuan penyusunan materi ajar | Halusinasi, bias, penurunan berpikir kritis, ancaman integritas asesmen | Belum menyajikan eksperimen lapangan empiris langsung |
+| **UNESCO (2023)** | Panduan kebijakan global | Pendidikan & riset internasional | Prinsip pendekatan berpusat manusia, privasi data, transparansi, & validasi akademik | Kesenjangan regulasi institusi, etika data, ketergantungan pada model komersial | Bersifat kerangka kebijakan makro; butuh operasionalisasi teknis di tingkat kelas |
+| **Walters & Wilder (2023)** | Evaluasi empiris bibliografi | Tinjauan literatur akademik (GPT-3.5 & GPT-4) | Mengukur secara kuantitatif laju fabrikasi & kesalahan metadata sitasi | Tingginya referensi fiktif & salah DOI/penulis/halaman pada keluaran LLM polos | Menguji model 2023 tanpa perangkat penelusuran web/RAG; tidak mengukur pemahaman belajar |
+| **Yan dkk. (2024)** | *Systematic scoping review* | Riset LLM di ekosistem pendidikan | Memetakan lanskap aplikasi LLM pendidikan serta celah praktis & etis lintas studi | Transparansi model rendah, privasi data siswa, minimnya studi berdampak jangka panjang di kelas nyata | Cakupan bergantung pada literatur terbit hingga periode skrining *scoping review* |
+| **Bastani dkk. (2025)** | Eksperimen lapangan terkontrol acak | Pembelajaran matematika SMA | Membuktikan secara kausal bahwa tutor AI berpagar mencegah penurunan skor ujian mandiri | LLM tanpa pagar menurunkan performa saat ujian mandiri tanpa AI (*crutch effect*) | Konteks matematika SMA di lokasi tertentu; belum menguji tugas literatur/riset mahasiswa |
+
+### 3. Sintesis Berbasis Konsep & 3 *Research Gap* Teridentifikasi
+
+- **Konsensus lintas paper:** Kelima sumber sepakat bahwa larangan total tidak memadai, tetapi pemakaian LLM **tanpa pagar pedagogis dan verifikasi manusia** menimbulkan risiko serius pada kualitas belajar dan integritas akademik (`Kasneci dkk., 2023`; `UNESCO, 2023`; `Walters & Wilder, 2023`; `Yan dkk., 2024`; `Bastani dkk., 2025`).
+- **Ketegangan / Perbedaan metodologis:** Sebagian besar literatur awal bersifat konseptual/kebijakan (`Kasneci dkk.`, `UNESCO`) atau pemetaan risiko (`Yan dkk.`, `Walters & Wilder`), sementara bukti kausal eksperimental (`Bastani dkk.`) masih terpusat pada domain matematika SMA.
+- **Tiga *Research Gap* (spesifik terhadap 5 paper yang ditelaah):**
+  1. ***Context Gap* (Integrasi ke Perguruan Tinggi Non-Matematika):** Belum ada uji eksperimen terkontrol yang meniru desain pagar tutor `Bastani dkk. (2025)` pada tugas **membaca & menyintesis literatur mahasiswa sarjana**.
+  2. ***Integration Gap* (Pedagogi + Anti-Fabrikasi):** Pengendalian risiko pembelajaran (`Bastani dkk.`) dan pengendalian fabrikasi sitasi (`Walters & Wilder`) masih diteliti terpisah; dibutuhkan alur kerja terpadu di tingkat kelas yang menggabungkan keduanya (seperti paket `Research Agent` Tema 02).
+  3. ***Longitudinal Assessment Gap* ($O_L$ Jangka Panjang):** Seperti disorot `Yan dkk. (2024)`, evaluasi dampak jangka panjang terhadap kemampuan mandiri mahasiswa setelah bantuan AI dikurangi (*fading assistance*) masih sangat terbatas.
+
+### 4. Tabel Uji Pengguna Paket Tema 02 *(Wajib Diisi Hanya Setelah Uji Dilaksanakan)*
+
+> **Aturan integritas data:** Jangan mengisi hasil sebelum pengujian dilakukan. Minta minimal 2 penguji luar Tim 03+04 (`U01`, `U02`) memakai alur `K-R01`–`P-R02` untuk memeriksa 2–5 paper, lalu catat hasil observasi aktual di bawah ini.
+
+| Kode Penguji | Asal Tim | Model AI & Tanggal Uji | % DOI/Metadata Lulus Cek | Jumlah Kesalahan AI yang Berhasil Ditangkap Penguji | Kualitas Matriks & Gap (Lulus/Revisi) | Kendala Terbesar Penguji |
+|---|---|---|---:|---:|---|---|
+| `U01` | [ISI tim luar] | [ISI model, YYYY-MM-DD] | [ISI] | [ISI] | [ISI] | [ISI] |
+| `U02` | [ISI tim luar] | [ISI model, YYYY-MM-DD] | [ISI] | [ISI] | [ISI] | [ISI] |
+
+### 5. Keterbatasan Kasus
+- Lima paper hanyalah **sampel terkurasi pilot** untuk melatih metode pembacaan kritis dan sintesis, **bukan** tinjauan sistematis menyeluruh (*full systematic review*) atas seluruh literatur AI pendidikan.
+- Tim 03+04 wajib memverifikasi langsung halaman/tabel pada PDF teks penuh kelima paper sebelum memfinalisasi status `reviewed`.
+
+## TAIDA, nilai, dan dampak
+
+| Tahap TAIDA | Penerapan pada Kasus `C-R01` | Bukti yang Didokumentasikan |
+|---|---|---|
+| **T — Target** | Mahasiswa mampu menyintesis 5 paper terverifikasi dengan 0% sitasi fiktif dan ≥2 *research gap* berbasis matriks. | Kriteria sukses 4 poin & rubrik `S-R02`. |
+| **A — Attention** | Menunjukkan fakta empiris Walters & Wilder (2023) bahwa sitasi buatan chatbot polos sering fiktif atau salah DOI. | Temuan awal / respons penguji saat melihat demo cek DOI. |
+| **I — Interest** | Memperlihatkan bagaimana 1 matriks konsep langsung memperlihatkan celah riset yang tidak tampak dari ringkasan terpisah. | Perbandingan ringkasan biasa vs. matriks 5 paper di atas. |
+| **D — Desire** | Pengguna merasa lebih percaya diri mempertahankan argumen tinjauan pustakanya di depan dosen/reviewer karena setiap klaim tertaut sumber asli. | Umpan balik manfaat dari `U01` & `U02`. |
+| **A — Action** | Pengguna mempraktikkan *Zero-Fabrication Gate* + `P-R01` + `P-R02` pada topiknya sendiri dan mencatat revisi melalui `templates/user-test.md`. | Hasil uji empiris & PR perbaikan paket. |
+
+## Evaluasi dan tindak lanjut
+
+- **Status saat ini:** Ke-5 referensi ber-DOI, matriks 5 paper, konsensus/kontras, dan 3 *research gap* telah tersusun; **verifikasi teks penuh PDF oleh Tim 03+04 dan uji pengguna luar tim (`U01`, `U02`) masih menunggu pelaksanaan**.
+- **Langkah berikutnya (*Learn*):**
+  1. Tim 03+04 membuka PDF asli kelima sumber dan menambahkan penanda nomor halaman/tabel spesifik pada matriks.
+  2. Jalankan uji lapangan dengan minimal 2 penguji dari tema berbeda (mis. Tim 01–02 atau Tim 05–12) pada Hari 15–17.
+  3. Perbaiki bagian instruksi yang membingungkan sebelum *Showcase* Minggu 3 (Hari 20).
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun struktur studi kasus PUDAL, merangkum metadata 5 paper yang telah diverifikasi DOI-nya melalui penelusuran, menyusun draf matriks perbandingan dan 3 *research gap*, serta menyiapkan protokol evaluasi TAIDA.
+- **Pemeriksaan manusia yang diperlukan:** Tim 03+04 wajib membuka teks penuh kelima artikel untuk mengecek detail angka/halaman, menjalankan `P-R01` dan `P-R02` secara nyata, serta melaksanakan uji pengguna tanpa merekayasa data `U01`/`U02`.
+- **Privasi & hak cipta:** Hanya tautan DOI resmi dan sintesis orisinal yang disimpan di repositori; tidak ada PDF berhak cipta atau data pribadi responden yang diunggah.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(anjuran pedoman: pilih reviewer dari tema berbeda di luar Tim 03+04 agar pemeriksaan independen)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(isi tabel `U01`–`U02` dan tautkan catatan `templates/user-test.md`)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Rancangan kasus dan matriks 5 paper ber-DOI telah tersusun, namun **belum dilengkapi verifikasi teks penuh oleh Tim 03+04, data uji pengguna nyata, dan peer review lintas tim**.

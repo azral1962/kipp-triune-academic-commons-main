@@ -1,0 +1,116 @@
+---
+title: "Solusi untuk masalah nyata kehidupan akademik"
+id: "C-P01"
+index_code: "06.04.01"
+type: "cases"
+theme: "problem-solving"
+owner: "Tim 11+12"
+priority: P2
+status: draft
+ai_usage: "Draf studi kasus PUDAL pemecahan masalah antrean layanan administrasi akademik kampus, pohon 5 Whys, Weighted Decision Matrix + uji sensitivitas terverifikasi Python, Project Premortem, analisis TAIDA, dan protokol validasi pemangku kepentingan disusun dengan bantuan AI; data wawancara lapangan nyata dan hasil uji pengguna luar tim (U01, U02) sengaja dibiarkan kosong untuk diisi hanya setelah Tim 11+12 melaksanakan validasi lapangan."
+---
+
+## Masalah nyata dan siapa pengguna
+
+- **Konteks masalah (*Perceive*):** Menjelang masa perwalian, KRS, dan pengajuan surat akademik, loket layanan administrasi prodi kerap mengalami antrean panjang dan tingkat pengajuan dikembalikan akibat berkas tidak lengkap. Masalah ini menurunkan waktu belajar mahasiswa sekaligus meningkatkan beban repetitif staf tata usaha.
+- **Pengguna & pemangku kepentingan:** (1) Mahasiswa sarjana sebagai pemohon layanan, (2) staf tata usaha/admin prodi sebagai pelaksana layanan, dan (3) pengelola prodi sebagai penentu kebijakan operasional.
+- **Persetujuan dan privasi pengguna:** Wawancara kebutuhan dan uji prototipe solusi bersama minimal **2 penguji di luar Tim 11+12** dicatat dengan kode anonim (`U01`, `U02`) tanpa menyebut nama individu staf/mahasiswa atau memublikasikan data internal institusi.
+- **Observasi awal kebutuhan:** *(Catatan untuk Tim 11+12: lengkapi bagian ini dengan temuan faktual wawancara ≥3 calon pengguna per tim pada Hari 1–3, dipisahkan antara Fakta vs. Pendapat vs. Asumsi).*
+
+## Target dan ukuran keberhasilan
+
+### Kondisi Awal ($A$) → Sasaran Terukur ($B$)
+- **Kondisi awal ($A$):** Informasi syarat dokumen tersebar di beberapa kanal lama dan seluruh permohonan menumpuk tanpa penjadwalan, memicu waktu tunggu panjang dan pengajuan bolak-balik.
+- **Sasaran terukur ($B$):** Merancang dan memvalidasi satu **paket rekomendasi solusi berbasis bukti & risiko** (siap uji pilot 1–2 minggu tanpa backend rumit) dengan 4 kriteria keberhasilan:
+  1. **Bebas bias solusi (*Problem Framing*):** *Problem statement* netral teknologi, memisahkan fakta wawancara dari hipotesis, dan mencakup ≥2 pemangku kepentingan.
+  2. **Keputusan *robust* & terverifikasi:** Minimal 3 alternatif sejati dibandingkan pada *Weighted Decision Matrix* berbobot `100%` yang lolos **uji sensitivitas bobot** (terverifikasi Python/spreadsheet).
+  3. **Kesiapan risiko (*Premortem*):** Tersedia minimal 3 skenario kegagalan realistis beserta mitigasi operasional dan indikator peringatan dini.
+  4. **Validasi nilai oleh pengguna luar ($O_L$ & manfaat):** Minimal 2 penguji di luar Tim 11+12 menilai rekomendasi realistis diterapkan dan mampu menjelaskan *trade-off* utamanya.
+
+## Artefak yang digunakan
+
+Kasus integratif ini menggabungkan seluruh 6 artefak Tema 06 dalam satu siklus **PUDAL**:
+
+| Tahap PUDAL | Artefak yang Dipakai | Peran dalam Kasus `C-P01` |
+|---|---|---|
+| **Perceive** | [K-P01 — Problem framing & identifikasi kebutuhan](../01-knowledge/06-01-01-k-p01.qmd) | Memisahkan gejala, akar masalah, fakta wawancara, pendapat, dan asumsi |
+| **Understand** | [S-P01](../02-skills/06-02-01-s-p01.qmd) + [P-P01 — Problem Framing & Root Cause Analyst](../03-ai-prompts/06-03-01-p-p01.qmd) | Membangun *5 Whys*, *Fishbone* 4 kategori, dan 2 sudut *reframing* netral teknologi |
+| **Decide** | [K-P02 — Alternatif solusi, keputusan, & evaluasi nilai](../01-knowledge/06-01-02-k-p02.qmd) + [Learning Path 06](../../../learning-paths/06-academic-problem-solving.qmd) | Menetapkan kriteria nilai PrOACT & membandingkan 3 alternatif sejati |
+| **Act (Keputusan & Risiko)** | [S-P02](../02-skills/06-02-02-s-p02.qmd) + [P-P02 — Solution Critic & Decision Support](../03-ai-prompts/06-03-02-p-p02.qmd) | Menghitung *Decision Matrix*, simulasi sensitivitas bobot, dan *Project Premortem* |
+| **Learn** | `templates/user-test.md` + Forum GitHub Discussions | Menguji kelayakan paket rekomendasi pada `U01`–`U02`, menerima sanggahan, & merevisi |
+
+## Alternatif dan keputusan
+
+Perbandingan 3 alternatif solusi nyata untuk mengurangi antrean & penolakan berkas layanan akademik (*Decide*):
+
+| Kriteria Nilai | Bobot Dasar | Opsi 1: Tambah Loket & Staf Fisik | Opsi 2: *Slot Booking* Terjadwal + *Checklist* Prasyarat Digital | Opsi 3: Chatbot AI Otonom Terintegrasi SIAKAD |
+|---|---:|---:|---:|---:|
+| C1. Penurunan waktu tunggu & berkas ditolak | 35% | 4 | 4 | 5 |
+| C2. Kelayakan biaya & sumber daya kampus | 25% | 1 | 5 | 2 |
+| C3. Kecepatan implementasi pilot (≤1 semester) | 20% | 2 | 5 | 1 |
+| C4. Kemudahan adopsi & rendahnya risiko privasi | 20% | 4 | 4 | 2 |
+| **Total Skor (Skenario Dasar)** | **100%** | **2,85** | **4,45** | **2,85** |
+| **Total Skor (Sensitivitas: `C1=60%, C2=15%, C3=10%, C4=15%`)** | **100%** | **3,35** | **4,25** | **3,70** |
+
+**Keputusan terpilih:** **Opsi 2 (*Slot Booking* Terjadwal + *Checklist* Prasyarat Digital 1 Halaman)**.
+- **Alasan utama:** Mengatasi kedua akar masalah (berkas kurang & kedatangan menumpuk) dengan biaya sangat rendah, dapat diuji pilot dalam 1–2 minggu memakai formulir/jadwal sederhana yang sudah tersedia di kampus, aman privasi (tidak mengakses database SIAKAD sensitif), dan tetap menjadi pemenang pada uji sensitivitas bobot (`4,25` vs. `3,70`).
+- ***Trade-off* yang diterima secara jujur:** Opsi 2 tidak otomatis menjawab pertanyaan kasus khusus di luar *checklist* secepat Opsi 3, sehingga staf tetap menangani pengecualian secara terfokus—justru dengan beban antrean dasar yang jauh lebih ringan.
+
+## Proses pengujian dan data
+
+### 1. Rencana Uji Prototipe & Indikator Pilot
+Untuk memvalidasi Opsi 2 secara realistis dalam skala proyek 3 minggu (tanpa membangun aplikasi backend penuh):
+1. **Prototipe minimal yang disiapkan Tim 11+12:** (a) 1 halaman *Checklist* Prasyarat Berkas & alur pengajuan yang ringkas (lulus uji 5 detik Tema 05), dan (b) 1 simulasi alur pemesanan slot jadwal (mis. formulir slot 15 menit + aturan kuota darurat 20% *walk-in*).
+2. **Skenario uji pengguna (`U01`, `U02`):** Berikan 1 skenario permohonan surat/layanan akademik kepada penguji luar tim; amati apakah mereka dapat melengkapi seluruh prasyarat pada *checklist* tanpa salah dan memilih slot dalam <3 menit, lalu minta mereka mengkritisi **Matriks Keputusan & *Premortem***.
+
+### 2. Tabel Data Uji Kelayakan & Kritik oleh Penguji Luar Tim *(Wajib Diisi Hanya Setelah Uji Dilaksanakan)*
+
+> **Aturan integritas data:** Jangan mengisi tabel sebelum pengujian nyata dijalankan bersama minimal 2 penguji di luar Tim 11+12 (`U01`, `U02`).
+
+| Kode Penguji | Asal Tim | Tanggal Uji | Waktu Selesai Cek Prasyarat & Slot | Jumlah Bagian Membingungkan pada *Checklist* | Apakah Penguji Setuju Opsi 2 Paling Layak? | 1 Risiko Baru / Saran Revisi Utama |
+|---|---|---|---:|---:|---|---|
+| `U01` | [ISI tim luar] | [ISI YYYY-MM-DD] | [ISI] | [ISI] | [ISI Ya/Tidak + alasan] | [ISI] |
+| `U02` | [ISI tim luar] | [ISI YYYY-MM-DD] | [ISI] | [ISI] | [ISI Ya/Tidak + alasan] | [ISI] |
+
+### 3. Keterbatasan Kasus
+- Skor awal pada *Decision Matrix* adalah estimasi rancangan yang wajib dikalibrasi ulang dengan wawancara nyata mahasiswa & (bila memungkinkan) konfirmasi prosedur dengan pihak administrasi prodi.
+- Pilot proyek KIPP berdurasi 3 minggu hanya memvalidasi desain alur, prototipe *checklist*/slot, dan ketahanan keputusan—implementasi kebijakan resmi tetap berada pada wewenang pimpinan prodi/institusi.
+
+## TAIDA, nilai, dan dampak
+
+| Tahap TAIDA | Penerapan pada Kasus `C-P01` | Bukti Komunikasi yang Dicatat |
+|---|---|---|
+| **T — Target** | Mengurangi antrean dan pengajuan tertolak pada layanan akademik tanpa menambah beban staf atau risiko privasi. | *Problem statement* ($A \to B$) & kriteria nilai 4 dimensi. |
+| **A — Attention** | Mengangkat pengalaman nyata mahasiswa bolak-balik loket karena syarat dokumen tidak seragam. | Temuan fakta wawancara anonim (`R01`–`R03`). |
+| **I — Interest** | Memperlihatkan bahwa solusi non-AI/digital ringan (`4,45`) justru mengungguli chatbot AI mahal (`2,85`) pada biaya, kecepatan, dan privasi. | *Weighted Decision Matrix* + uji sensitivitas. |
+| **D — Desire** | Menunjukkan rencana *Premortem* (kuota *walk-in* 20%, rilis otomatis *no-show*, penanggung jawab versi *checklist*) yang realistis untuk semua pemangku kepentingan. | Tabel *Premortem* & umpan balik `U01`–`U02`. |
+| **A — Action** | Mengajak penguji mencoba prototipe *checklist* + slot dan mengusulkan perbaikan melalui `templates/user-test.md` atau forum. | Hasil uji empiris & rekomendasi pilot prodi. |
+
+## Evaluasi dan tindak lanjut
+
+- **Status saat ini:** *Problem framing*, *5 Whys*, *Weighted Decision Matrix* + simulasi sensitivitas terverifikasi Python, dan *Project Premortem* telah lengkap; **wawancara lapangan, prototipe *checklist* konkret, serta uji pengguna luar tim (`U01`, `U02`) belum dilaksanakan**.
+- **Rencana tindak lanjut (*Learn*):**
+  1. Tim 11+12 memverifikasi alur layanan nyata melalui wawancara anonim (Hari 1–3) dan menyesuaikan bobot/skor bila ada temuan baru (dicatat pada `governance/decision-log.md`).
+  2. Uji prototipe *checklist* + simulasi slot bersama minimal 2 penguji dari tema berbeda pada Hari 15–17.
+  3. Gunakan bukti revisi dan *trade-off* jujur untuk *Showcase* Minggu 3 (Hari 20).
+
+### Referensi Pendukung Kasus
+- **Dorst, K. (2011).** *The core of 'design thinking' and its application.* *Design Studies*, 32(6), 521–532. DOI: [https://doi.org/10.1016/j.destud.2011.07.006](https://doi.org/10.1016/j.destud.2011.07.006)
+- **Hammond, J. S., Keeney, R. L., & Raiffa, H. (1998).** *Smart Choices: A Practical Guide to Making Better Decisions.* Harvard Business School Press. ISBN 978-0-87584-857-0.
+- **Keeney, R. L. (1992).** *Value-Focused Thinking.* Harvard University Press. ISBN 978-0-674-93198-5.
+- **Klein, G. (2007).** *Performing a Project Premortem.* *Harvard Business Review*, 85(9), 18–19.
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun struktur kasus PUDAL, *Decision Matrix* 3 alternatif, tabel *Premortem*, dan analisis TAIDA; seluruh perkalian dan uji sensitivitas matriks telah diverifikasi langsung dengan Python.
+- **Pemeriksaan manusia yang diperlukan:** Tim 11+12 wajib mengganti asumsi rancangan dengan fakta wawancara anonim aktual, menguji prototipe pada `U01`–`U02`, dan menjaga etika KIPP (kritik proses/sistem, bukan menyalahkan staf/individu).
+- **Privasi:** Tidak memuat nama individu maupun data internal sensitif institusi.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(anjuran pedoman: pilih reviewer dari tema berbeda di luar Tim 11+12 agar kritik keputusan benar-benar independen)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(isi tabel `U01`–`U02` dan tautkan catatan `templates/user-test.md`)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Desain kasus, matriks keputusan terverifikasi matematis, dan *Premortem* telah tersusun, namun **belum dilengkapi data wawancara lapangan nyata, uji prototipe oleh penguji luar tim, dan peer review lintas tim**.

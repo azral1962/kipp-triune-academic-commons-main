@@ -1,0 +1,126 @@
+---
+title: "Belajar satu konsep sulit dengan bantuan AI"
+id: "S-L01"
+index_code: "01.02.01"
+type: "skills"
+theme: "learning"
+owner: "Tim 01"
+priority: P1
+status: draft
+ai_usage: "Draf prosedur praktikum disusun dengan bantuan AI mengacu pada K-L01, P-L01, dan siklus PUDAL; seluruh langkah, contoh interaksi, dan kriteria keberhasilan wajib dipraktikkan ulang oleh mahasiswa Tim 01 serta diuji oleh penguji luar tim sebelum diubah menjadi reviewed."
+---
+
+## Kompetensi yang dihasilkan
+
+Setelah menyelesaikan tutorial ini, pengguna mampu **mempelajari satu konsep kuliah yang sulit secara terstruktur menggunakan AI dalam 45–60 menit** tanpa jatuh ke pola salin-tempel jawaban, dengan keluaran terukur berupa:
+1. Catatan pemetaan konsep buatan sendiri (*self-explanation*),
+2. Rekaman dialog tutor Sokratik yang meluruskan minimal satu miskonsepsi,
+3. Hasil uji transfer mandiri **tanpa bantuan AI** yang lolos verifikasi terhadap sumber kuliah resmi.
+
+## Prasyarat dan alat
+
+- **Prasyarat konsep:** Telah membaca [K-L01 — Prinsip belajar efektif menggunakan AI](../01-knowledge/01-01-01-k-l01.qmd) dan menyiapkan [P-L01 — Socratic AI Tutor](../03-ai-prompts/01-03-01-p-l01.qmd).
+- **Alat gratis yang dibutuhkan:**
+  - Satu layanan LLM/chatbot berbasis teks (mis. ChatGPT, Gemini, Claude, atau LLM lokal—catat nama model dan tanggal uji pada lembar kerja).
+  - Editor catatan atau kertas + pulpen untuk menulis usaha awal dan uji mandiri *tanpa* layar AI.
+  - Satu **sumber primer resmi** konsep yang dipelajari (bab buku teks, catatan/slide dosen, atau dokumentasi resmi).
+- **Aturan data aman:** Jangan mengunggah berkas soal ujian tertutup, slide berhak cipta tanpa izin distribusi, atau data pribadi mahasiswa/dosen. Ketik ringkasan konsep dengan bahasa sendiri sebagai konteks prompt.
+
+## Prosedur praktikum
+
+Ikuti **6 langkah siklus PUDAL** berikut secara berurutan (estimasi total 45–60 menit):
+
+1. **Langkah 1 — Pilih Konsep & Tulis Kondisi Awal $A$ (5–8 menit | *Perceive*):**
+   - Pilih **satu** konsep sempit yang paling sering membuat Anda bingung (contoh: *Teorema Bayes*, *Overfitting vs. Underfitting*, *Rekursi*, atau *Deadlock pada Sistem Operasi*).
+   - Sebelum membuka AI, tulis di kertas/catatan dalam 3–5 kalimat: *(a) apa yang sudah saya kira saya pahami*, *(b) di titik mana saya mulai bingung*, dan *(c) satu contoh dugaan pribadi*.
+2. **Langkah 2 — Siapkan Prompt Pagar Sokratik (5 menit | *Decide*):**
+   - Buka templat [P-L01 — Socratic AI Tutor](../03-ai-prompts/01-03-01-p-l01.qmd).
+   - Isi bagian konteks dengan **dugaan awal Anda dari Langkah 1** (bukan menempelkan soal mentah untuk langsung dijawab).
+   - Pastikan aturan pagar aktif: *"Jangan beri jawaban akhir atau penurunan lengkap dulu; ajukan 1 pertanyaan kecil per giliran untuk menguji logika saya."*
+3. **Langkah 3 — Jalankan Dialog Eksplorasi Terpandu (15 menit | *Understand*):**
+   - Jawab setiap pertanyaan AI dengan penalaran Anda sendiri (usahakan minimal 2–3 kalimat per giliran).
+   - Jika AI memberi analogi, tanyakan balik: *"Di mana batas analogi ini tidak berlaku lagi secara formal?"*
+   - Berhenti di putaran ke-4 atau ke-5 ketika Anda merasa inti konsep sudah jelas.
+4. **Langkah 4 — Konstruksi Ulang Tanpa Melihat Layar AI (10 menit | *Act*):**
+   - Tutup atau perkecil jendela AI.
+   - Tulis ulang definisi konsep, syarat berlaku, langkah pengerjaan/rumus, dan satu contoh penerapan dengan **bahasa Anda sendiri**.
+5. **Langkah 5 — Verifikasi ke Sumber Primer (5–10 menit | *Verify*):**
+   - Bandingkan catatan mandiri Anda (dan penjelasan AI sebelumnya) dengan **buku teks atau slide kuliah resmi**.
+   - Tandai setiap perbedaan notasi, syarat asumsi yang terlewat, atau kekeliruan penjelasan AI.
+6. **Langkah 6 — Fading Assistance: Uji Transfer Mandiri Tanpa AI (10 menit | *Learn*):**
+   - Ambil satu soal baru dari buku teks (atau minta AI hanya membuatkan **1 soal konteks baru tanpa kunci jawaban**, lalu tutup AI).
+   - Kerjakan soal tersebut sepenuhnya **tanpa bantuan AI**, baru setelah selesai periksa langkah dan hasilnya terhadap kunci/sumber resmi.
+
+## Contoh masukan dan hasil
+
+Berikut ilustrasi alur masukan–keluaran untuk konsep **Teorema Bayes pada Tes Medis Penyakit Langka** (contoh ini dirancang untuk diuji ulang secara nyata oleh penguji Tim 01 & penguji luar tim; catat tanggal serta model aktual saat praktikum):
+
+- **Masukan Langkah 1 (Usaha Awal Mahasiswa):**
+  > *"Saya tahu Teorema Bayes memakai peluang bersyarat. Dugaan saya: jika suatu tes punya akurasi 99% dan hasil tes saya positif, maka peluang saya benar-benar sakit adalah 99%. Saya bingung kenapa di kelas hasilnya jauh lebih kecil."*
+- **Masukan Langkah 2 (Cuplikan Prompt memakai `P-L01`):**
+  > *"Bertindaklah sebagai Socratic AI Tutor. Konsep: Teorema Bayes. Dugaan awal saya: akurasi tes 99% berarti hasil positif = 99% pasti sakit. Jangan langsung memberi rumus Bayes. Gunakan ilustrasi populasi 10.000 orang dengan prevalensi penyakit 1% (sensitivitas 99%, spesifisitas 95%) dan pandu saya menghitung langkah demi langkah lewat 1 pertanyaan per giliran."*
+- **Keluaran yang Diharapkan pada Dialog Langkah 3:**
+  - *Giliran 1 (AI):* Meminta mahasiswa membagi 10.000 orang menjadi kelompok **sakit** (100 orang) dan **sehat** (9.900 orang).
+  - *Giliran 2 (Mahasiswa → AI):* Mahasiswa menghitung `99` positif benar (*true positive*) dari 100 orang sakit, dan `495` positif palsu (*false positive*, yaitu 5% dari 9.900 orang sehat).
+  - *Giliran 3 (Mahasiswa):* Menyimpulkan sendiri $P(\text{Sakit} \mid \text{Positif}) = \frac{99}{99 + 495} = \frac{99}{594} \approx 16{,}67\%$, jauh dari 99% karena jumlah orang sehat jauh mendominasi (*base-rate fallacy*).
+- **Bukti Keluaran Langkah 4–6:**
+  - Catatan ringkas buatan sendiri yang membedakan $P(\text{Positif} \mid \text{Sakit})$ vs. $P(\text{Sakit} \mid \text{Positif})$,
+  - Cek notasi formal $P(A \mid B) = \frac{P(B \mid A)P(A)}{P(B)}$ terhadap buku teks probabilitas,
+  - Pengerjaan mandiri 1 soal transfer (mis. deteksi email spam) tanpa AI.
+
+> **Catatan uji aktual:** Saat praktikum kelas berlangsung, lampirkan tangkapan layar/transkrip teranonimkan (maksimal 1 halaman ringkas) beserta nama model dan tanggal pengujian nyata di PR.
+
+## Troubleshooting dan verifikasi
+
+### Indikator Langkah Berhasil
+- Mahasiswa mampu menjelaskan konsep dengan kata-kata sendiri dalam 2–3 menit **tanpa melihat layar AI**.
+- Minimal **satu miskonsepsi awal** teridentifikasi dan tercatat koreksinya.
+- Soal transfer baru pada Langkah 6 selesai dikerjakan mandiri dengan langkah logis yang dapat dipertanggungjawabkan.
+
+### Masalah Umum dan Cara Mengatasinya
+| Gejala / Hambatan | Penyebab Umum | Solusi Cepat |
+|---|---|---|
+| AI langsung menumpahkan jawaban panjang dan rumus lengkap di balasan pertama. | Aturan pagar kurang tegas atau prompt terlalu terbuka. | Balas segera: *"Berhenti memberi penjelasan panjang. Hapus dulu langkah selanjutnya dan ajukan HANYA satu pertanyaan singkat untuk menguji pemahaman saya."* |
+| Penjelasan AI terasa cocok, tetapi berbeda istilah/notasi dengan materi dosen. | AI memakai konvensi buku/bidang lain. | Berikan definisi singkat dari buku teks resmi (1–2 kalimat) sebagai acuan, lalu minta AI mengikuti notasi tersebut. |
+| Mahasiswa buntu total di tengah dialog Sokratik (>3 menit). | Lompatan pertanyaan AI terlalu besar. | Minta AI menurunkan skala: *"Pecah pertanyaan tadi menjadi langkah yang lebih kecil dengan contoh angka sederhana."* |
+| Mahasiswa masih belum bisa mengerjakan soal baru di Langkah 6 tanpa AI. | Terlalu cepat mengakhiri dialog atau hanya mengikuti petunjuk AI tanpa memahami alasannya. | Kembali ke Langkah 4: identifikasi langkah persis tempat buntu, minta AI hanya menguji bagian sempit itu, lalu ulangi soal baru lain. |
+
+## Latihan mandiri
+
+**Tugas praktikum individu (durasi 45–60 menit):**
+1. Pilih **satu konsep sulit** dari mata kuliah Anda semester ini (selain Teorema Bayes).
+2. Jalankan Langkah 1 sampai Langkah 6 di atas dan dokumentasikan bukti berikut dalam 1 halaman ringkas:
+   - Teks usaha awal sebelum memakai AI (Langkah 1),
+   - Minimal 3 giliran dialog Sokratik (Langkah 3),
+   - Penjelasan ulang buatan sendiri tanpa layar AI + 1 catatan koreksi hasil cek sumber primer (Langkah 4–5),
+   - Solusi 1 soal transfer baru yang dikerjakan tanpa AI (Langkah 6).
+
+**Rubrik pemeriksaan mandiri / rekan sejawat (Skor 0–2 per aspek, lulus minimal 7/10):**
+| Aspek | 0 (Belum) | 1 (Cukup) | 2 (Baik) |
+|---|---|---|---|
+| Usaha awal sebelum AI | Tidak ada | Ada tapi terlalu umum | Spesifik menyebut dugaan & titik kebingungan |
+| Kepatuhan pagar Sokratik | AI langsung memberi jawaban | Sebagian berdialog | Dialog interaktif; mahasiswa aktif menalar |
+| Konstruksi mandiri (*self-explanation*) | Menyalin teks AI | Parafrase sebagian | Bahasa sendiri, runtut, menyebut syarat berlaku |
+| Verifikasi sumber primer | Tidak dicek | Dicek umum tanpa rincian | Merujuk buku/slide resmi spesifik & mencatat beda/validasi |
+| Uji transfer tanpa AI | Dikerjakan dengan AI | Selesai dengan banyak celah | Benar, logis, dan dapat dijelaskan lisan |
+
+## Sumber dan izin penggunaan
+
+- Berlandaskan konsep pada [K-L01 — Prinsip belajar efektif menggunakan AI](../01-knowledge/01-01-01-k-l01.qmd) dan [K-L02 — Metakognisi, belajar aktif, dan uji pemahaman](../01-knowledge/01-01-02-k-l02.qmd).
+- Rujukan ilmiah utama: Bastani dkk. (2025, DOI: `10.1073/pnas.2422633122`), Chi & Wylie (2014, DOI: `10.1080/00461520.2014.965823`), dan Dunlosky dkk. (2013, DOI: `10.1177/1529100612453266`).
+- Izin data/contoh: Ilustrasi angka Teorema Bayes bersifat sintetis dan bebas digunakan untuk latihan kelas.
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun draf langkah praktikum 6 tahap, tabel *troubleshooting*, dan rubrik penilaian mandiri berdasarkan prinsip KIPP dan PUDAL.
+- **Pemeriksaan manusia yang diperlukan:** Tim 01 wajib mencoba menjalankan seluruh langkah secara nyata pada minimal satu konsep kuliah, merekam bukti input–output aktual (model + tanggal), dan mengujinya ke penguji di luar tim.
+- **Privasi:** Jangan memasukkan nama mahasiswa, nilai ujian, atau dokumen berhak cipta tanpa izin ke layanan AI publik saat menjalankan tutorial ini.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan uji coba langkah demi langkah oleh reviewer luar Tim 01)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar tim mengikuti prosedur ini pada konsep pilihan mereka tanpa pendampingan berlebih)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Prosedur awal telah disusun sesuai templat, namun **belum melalui pengujian langsung oleh penguji luar tim dan peer review lintas tim**.

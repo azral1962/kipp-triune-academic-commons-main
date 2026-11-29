@@ -1,0 +1,62 @@
+---
+title: "Alur Belajar — AI for Academic Writing"
+---
+
+# AI for Academic Writing
+
+**Durasi:** 120–150 menit (disarankan dalam 2 sesi: 60 menit fondasi argumen, etika, & outline + 60–90 menit penulisan draf, revisi kritis, & *Revision Log*) · **Tingkat:** Dasar–Menengah · **Status:** DRAFT (menunggu uji pengguna luar tim)
+
+## Sasaran kompetensi
+
+Setelah menyelesaikan alur belajar ini, mahasiswa mampu merumuskan **Argumentative Outline** dari satu pertanyaan penelitian dan sumber terverifikasi, menulis draf awal secara mandiri, melakukan revisi bertingkat menggunakan **Critical Writing Reviewer (`P-W02`)** disertai **Jejak Perbaikan (*Revision Log*)** yang mencatat keputusan manusia (Terima/Modifikasi/Tolak), serta menuliskan **pernyataan atribusi AI 4 unsur** yang mematuhi standar integritas akademik.
+
+## Prasyarat
+
+- Telah menyiapkan 1 pertanyaan penelitian sempit dan minimal 3–5 sumber ilmiah yang sudah lulus verifikasi DOI (lihat [Alur Belajar Tema 02](02-literature-research.qmd)).
+- Memiliki editor teks (Google Docs, Word, atau VS Code/Markdown) serta satu layanan LLM berbasis teks.
+- Berkomitmen menulis sendiri draf awal (`v0.1`) dan draf final (`v1.0`) tanpa menggunakan AI sebagai *ghostwriter*.
+
+## TAIDA sebagai perjalanan pengguna
+
+1. **Target** — Mahasiswa mampu mengubah pertanyaan penelitian & sumber terverifikasi menjadi naskah ilmiah koheren dengan jejak revisi `v0.1 → v0.2 → v1.0` dan 100% sitasi sahih.
+2. **Attention** — Draf buatan AI polos sering tampak lancar tetapi miskin bukti, penuh *overclaiming*, rawan sitasi fiktif, dan berisiko melanggar integritas akademik.
+3. **Interest** — Memakai AI sebagai pelatih outline (`P-W01`) dan peninjau kritis (`P-W02`) mempercepat penemuan celah logika tanpa merampas suara penulis maupun proses belajar ($O_L$).
+4. **Desire** — Mahasiswa memperoleh naskah berkualitas tinggi yang setiap klaim, sitasi, dan keputusan revisinya dapat dipertanggungjawabkan secara lisan di depan dosen dan reviewer.
+5. **Action** — Ikuti urutan 7 artefak di bawah, simpan baseline `v0.1`, lakukan triase kritik `P-W02`, tulis sendiri `v1.0` + *Revision Log*, dan kirim umpan balik di forum/Issue.
+
+## Urutan artefak dan siklus PUDAL
+
+| Tahap | Artefak | Aktivitas Pengguna (PUDAL) | Kriteria Pindah Tahap |
+|---|---|---|---|
+| **1. Struktur & Argumen** | [K-W01 — Struktur karya ilmiah dan argumentasi](../topics/03-academic-writing/01-knowledge/03-01-01-k-w01.qmd) | *Perceive:* Pahami 5 unsur argumen (Booth/Toulmin), CARS, & aliran *given-before-new* | Lulus Latihan 1–2 di `K-W01` |
+| **2. Etika & Atribusi AI** | [K-W02 — Integritas akademik, sitasi, dan atribusi AI](../topics/03-academic-writing/01-knowledge/03-01-02-k-w02.qmd) | *Understand:* Pahami posisi COPE (2023), Zona Hijau–Merah, & atribusi 4 unsur | Mampu membedakan parafrase sejati vs. *patchwriting* |
+| **3. Perancangan Outline** | [S-W01 — Membuat outline dari pertanyaan penelitian](../topics/03-academic-writing/02-skills/03-02-01-s-w01.qmd) + [P-W01 — Academic Outline Coach](../topics/03-academic-writing/03-ai-prompts/03-03-01-p-w01.qmd) | *Decide & Act:* Pilih opsi struktur, petakan bukti, & lakukan *Reverse Logic Check* | Outline lulus *Reverse Logic Check* & ada bagian sanggahan |
+| **4. Revisi Kritis & Log** | [S-W02 — Revisi paragraf, koherensi, dan argumentasi](../topics/03-academic-writing/02-skills/03-02-02-s-w02.qmd) + [P-W02 — Critical Writing Reviewer](../topics/03-academic-writing/03-ai-prompts/03-03-02-p-w02.qmd) | *Act & Verify:* Tulis `v0.1`, audit 4 dimensi dengan `P-W02`, triase, lalu revisi ke `v1.0` | Tersedia *Revision Log* dengan keputusan Terima/Modifikasi/Tolak |
+| **5. Kasus Jejak Perbaikan** | [C-W01 — Revisi draf dengan jejak perbaikan](../topics/03-academic-writing/04-case-studies/03-04-01-c-w01.qmd) | *Learn:* Pelajari contoh evolusi `v0.1 → v0.2 → v1.0` & uji kepemilikan lisan ($O_L$) | Penulis dapat menjelaskan argumen & alasan revisinya tanpa AI |
+
+## Asesmen dan umpan balik
+
+### Tugas Integratif Individu (Penutup Alur)
+Susun 1 esai ilmiah pendek (800–1.200 kata) atau 1 bagian pembahasan makalah Anda, lalu kumpulkan 4 bukti ringkas:
+1. **Argumentative Outline (`S-W01`):** tabel kerangka + kalimat topik rencana + pemetaan minimal 3–5 sumber terverifikasi.
+2. **Baseline `v0.1` vs. Final `v1.0` (`S-W02`):** minimal 3 paragraf yang memperlihatkan evolusi nyata struktur, bukti, dan koherensi.
+3. ***Revision Log*:** minimal 4 temuan kritik `P-W02` beserta keputusan manusia (wajib ada minimal 1 keputusan *Modifikasi* atau *Tolak*) dan alasan perubahannya.
+4. **Pernyataan Atribusi AI 4 Unsur (`K-W02`)** + daftar pustaka ber-DOI valid.
+
+### Rubrik Penilaian Ringkas (Lulus minimal 7/10)
+| Kriteria | Bobot | Indikator Lulus |
+|---|---:|---|
+| Ketajaman RQ, tesis, & 5 unsur argumen | 2 | Klaim spesifik, bukti relevan, ada *warrant* dan *Acknowledgment & Response* |
+| Koherensi & kejelasan paragraf | 2 | Lulus *Reverse Logic Check* dan aliran *given-before-new* terasa mulus |
+| Mutu jejak revisi & kendali manusia | 2 | *Revision Log* konkret, tidak menyalin buta, suara penulis tetap autentik |
+| Integritas sitasi & atribusi AI | 2 | 100% sitasi terverifikasi (nol fabrikasi) & atribusi AI lengkap 4 unsur |
+| Kemampuan menjelaskan karya tanpa AI ($O_L$) | 2 | Mampu mempertahankan tesis, bukti, dan alasan revisi secara lisan |
+
+Bagikan pengalaman revisi atau usulkan perbaikan prompt melalui [Forum](../forum/index.qmd) (GitHub Discussions) atau GitHub Issues.
+
+## Bukti penggunaan
+
+- **Status uji pengguna:** Belum dilaksanakan *(menunggu uji lapangan oleh minimal 2 penguji di luar Tim 05+06 pada Hari 15–17 menggunakan `templates/user-test.md`)*.
+- **Penguji anonim:** `U01`, `U02` *(belum diisi)*.
+- **Temuan utama & revisi:** Belum ada.
+- **Batasan yang diketahui:** Efektivitas paket mensyaratkan pengguna benar-benar menulis sendiri `v0.1` dan menolak fitur *full rewrite* otomatis agar suara penulisan dan penguasaan mandiri tetap terjaga.

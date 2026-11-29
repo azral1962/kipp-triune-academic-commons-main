@@ -1,0 +1,155 @@
+---
+title: "Strategi penelusuran dan validasi sumber"
+id: "K-R02"
+index_code: "02.01.02"
+type: "knowledge"
+theme: "research"
+owner: "Tim 04"
+priority: P0
+status: draft
+ai_usage: "Draf awal disusun dengan bantuan AI berdasarkan kerangka KIPP Triune Academic Commons, pedoman PRISMA 2020 (Page dkk., 2021), Snyder (2019), serta Walters & Wilder (2023); seluruh klaim, rujukan primer, dan latihan wajib diverifikasi serta diuji oleh mahasiswa Tim 04 dan reviewer lintas tim sebelum diubah menjadi reviewed."
+---
+
+## Sasaran pembelajaran
+
+- **Target pengguna:** Mahasiswa yang perlu menemukan literatur ilmiah yang sahih, relevan, dan bebas sitasi fiktif untuk tugas makalah, tinjauan pustaka, atau riset akhir.
+- **Prasyarat:** Memahami struktur dasar paper ilmiah ([K-R01](02-01-01-k-r01.qmd)).
+- **Capaian terukur ($A \to B$):** Setelah mempelajari modul ini, pembaca mampu:
+  1. Merumuskan **kueri penelusuran sistematis** menggunakan operator Boolean (`AND`, `OR`, `NOT`), frasa kutip (`"..."`), dan filter tahun/jenis publikasi.
+  2. Menetapkan **kriteria inklusi/eksklusi** dan mendokumentasikan alur penyaringan transparan mengikuti prinsip **PRISMA 2020** (Page dkk., 2021).
+  3. Menjalankan **protokol validasi sumber 5 langkah** (cek DOI/Crossref, jurnal/prosiding asli, penulis, tahun, dan kesesuaian teks asli) untuk mencegah *hallucinated citations*.
+  4. Membedakan sumber primer *peer-reviewed*, *preprint*, laporan resmi, dan sumber non-ilmiah.
+
+## Masalah dan relevansi
+
+Kesalahan paling berbahaya saat memakai AI untuk mencari literatur adalah **meminta chatbot menyebutkan daftar paper lalu langsung menyalinnya ke daftar pustaka**. Studi empiris oleh Walters & Wilder (2023) di *Scientific Reports* membuktikan bahwa proporsi besar sitasi bibliografis yang dihasilkan langsung oleh LLM generatif mengandung **fabrikasi total (paper tidak pernah ada)** atau kesalahan serius pada penulis, judul, tahun, jurnal, dan DOI.
+
+Di sisi lain, mencari di mesin pencari secara asal-asalan tanpa strategi kata kunci membuat mahasiswa tenggelam dalam ribuan hasil yang tidak relevan atau terjebak pada blog populer/jurnal predator. Oleh karena itu, **pencarian harus dilakukan di basis data ilmiah nyata**, sedangkan AI hanya dipakai secara aman untuk membantu **merancang sinonim kata kunci** dan **membantu pemetaan setelah paper asli ditemukan**.
+
+## Konsep inti
+
+### 1. Basis Data Ilmiah Terpercaya (Bukan Chatbot Sebagai Mesin Pencari Utama)
+
+| Basis Data / Alat Gratis | Keunggulan Utama | Batasan yang Perlu Diperhatikan |
+|---|---|---|
+| **Google Scholar** | Cakupan lintas disiplin luas, mudah mencari *cited by* (*forward snowballing*) | Mencakup *preprint*, skripsi, dan sumber non-*peer-reviewed*; perlu seleksi ketat |
+| **Semantic Scholar / OpenAlex** | Menyediakan grafik sitasi, ringkasan metadata bersih, filter akses terbuka (*open access*) | Beberapa jurnal lokal/non-Inggris mungkin belum terindeks lengkap |
+| **Crossref / `doi.org`** | Registri resmi DOI untuk memverifikasi eksistensi dan metadata artikel | Bukan mesin pencari teks penuh; dipakai khusus untuk **validasi DOI** |
+| **PubMed / IEEE Xplore / ACM DL / arXiv** | Spesifik bidang (kesehatan, teknik, komputasi) dengan filter ketat | Sebagian artikel berbayar; arXiv adalah *preprint* (belum tentu lulus *peer review*) |
+
+### 2. Menyusun Kueri Penelusuran Terstruktur
+
+1. **Pecah Pertanyaan Penelitian menjadi 2–3 Blok Konsep:**
+   - Contoh topik: *Dampak tutor AI generatif terhadap hasil belajar mahasiswa.*
+   - Blok 1 (Teknologi): `("generative AI" OR "large language model" OR "ChatGPT")`
+   - Blok 2 (Konteks): `("higher education" OR "undergraduate" OR "university student")`
+   - Blok 3 (Luaran): `("learning outcome" OR "academic performance" OR "comprehension")`
+2. **Gabungkan dengan Operator Boolean:**
+   - Gunakan `OR` di dalam blok sinonim (memperluas cakupan).
+   - Gunakan `AND` antarblok konsep (mempersempit ke irisan tepat).
+   - Gunakan tanda kutip `"..."` untuk frasa persis dan `NOT` secara hati-hati untuk menyingkirkan topik melenceng.
+3. **Lengkapi dengan *Snowballing*:**
+   - *Backward snowballing:* telusuri daftar pustaka dari 1–2 paper kunci terbaik.
+   - *Forward snowballing:* cek fitur *"Cited by"* untuk menemukan studi terbaru yang menguji atau membantah paper kunci tersebut.
+
+### 3. Transparansi Seleksi Berbasis Prinsip PRISMA 2020 (Page dkk., 2021)
+
+Untuk tinjauan literatur yang dapat dipertanggungjawabkan (Snyder, 2019), catat secara eksplisit:
+- **Basis data & tanggal pencarian**, serta **string kueri persis** yang dijalankan.
+- **Kriteria Inklusi (wajib ada):** rentang tahun (mis. 2020–2025), bahasa, jenis studi (empiris / *systematic review* / panduan resmi), dan relevansi topik.
+- **Kriteria Eksklusi (dikeluarkan):** opini tanpa data/metode, duplikat, jurnal tidak jelas (*predatory*), atau akses teks penuh tidak tersedia sehingga klaim tidak bisa diverifikasi.
+- **Catatan angka penyaringan:** jumlah hasil awal → setelah hapus duplikat → setelah skrining judul/abstrak → setelah baca teks penuh → jumlah paper final (mis. 5 paper pada `C-R01`).
+
+### 4. Protokol Validasi Sumber 5 Langkah (*Zero-Fabrication Gate*)
+
+Sebelum satu pun referensi dikutip dalam tugas atau dimasukkan ke matriks literatur, wajib lulus **5 pemeriksaan**:
+1. **Resolusi DOI / URL Resmi:** Buka `https://doi.org/<DOI>` dan pastikan mengarah ke halaman penerbit resmi yang sesuai (bukan `404` atau mengarah ke artikel lain).
+2. **Kecocokan Metadata 4 Unsur:** Cocokkan **judul persis**, **nama penulis**, **tahun terbit**, dan **nama jurnal/prosiding + volume/halaman**.
+3. **Status *Peer Review* & Kredibilitas Venue:** Bedakan artikel jurnal/prosiding terakreditasi/bereputasi, *preprint* (arXiv/SSRN—tandai jujur sebagai *preprint*), dan laporan lembaga resmi (mis. UNESCO/OECD). Hindari jurnal predator (cek di DOAJ/Scopus/SINTA bila ragu).
+4. **Cek Retraksi / Koreksi:** Pastikan artikel tidak berstatus *retracted* (ditarik kembali).
+5. **Verifikasi Teks Asli:** Buka abstrak dan isi paper asli untuk memastikan klaim yang Anda kutip **benar-benar dinyatakan oleh penulis di paper tersebut**.
+
+### 5. Miskonsepsi Umum
+
+| Miskonsepsi | Risiko | Koreksi |
+|---|---|---|
+| *"Chatbot memberi DOI lengkap, jadi papernya pasti nyata."* | LLM sering merangkai pola angka DOI yang tampak meyakinkan tetapi palsu atau milik paper lain (Walters & Wilder, 2023). | Wajib klik dan buka langsung setiap DOI di browser. |
+| *"Paper dengan sitasi terbanyak selalu paling benar dan terbaru."* | Paper lama cenderung punya sitasi lebih tinggi; studi terbaru belum sempat banyak disitasi. | Kombinasikan paper fondasi (sitasi tinggi) dengan studi empiris terbaru (2–3 tahun terakhir). |
+| *"Preprint sama kuatnya dengan artikel jurnal peer-reviewed."* | *Preprint* belum melewati tinjauan sejawat independen. | Boleh dirujuk hanya jika sangat relevan dan **wajib diberi label eksplisit sebagai preprint**. |
+
+## Peta konsep atau visual
+
+```mermaid
+flowchart LR
+    RQ["1. Rumuskan RQ &<br/>Pecah Blok Konsep"] --> Q["2. Susun Kueri Boolean<br/>(AI boleh bantu sinonim)"]
+    Q --> DB["3. Cari di Basis Data Nyata<br/>(Scholar, OpenAlex, Semantic Scholar)"]
+    DB --> SC["4. Skrining PRISMA<br/>Inklusi / Eksklusi + Snowballing"]
+    SC --> V{"5. Zero-Fabrication Gate<br/>(DOI, Metadata, Venue, Teks Asli)"}
+    V -- "Gagal / Fiktif /<br/>Tak Bisa Diverifikasi" --> R["Tolak & Buang Sumber"]
+    V -- "Lulus 5 Cek" --> OK["Daftar Sumber Sahih<br/>Siap Masuk S-R01 & S-R02"]
+```
+
+*Keterangan gambar:* Alur penelusuran sistematis dan gerbang validasi anti-fabrikasi untuk memastikan seluruh paper yang masuk ke [S-R01](../02-skills/02-02-01-s-r01.qmd) dan [S-R02](../02-skills/02-02-02-s-r02.qmd) benar-benar ada dan dapat diverifikasi.
+
+## Contoh penerapan
+
+**Skenario:** Tim ingin menemukan **5 paper terverifikasi** tentang *dampak dan tantangan AI generatif dalam pembelajaran pendidikan tinggi* (untuk kasus [C-R01](../04-case-studies/02-04-01-c-r01.qmd)).
+
+1. **Menyusun Kueri (bantuan AI hanya untuk memperkaya sinonim):**
+   `("generative AI" OR "large language models" OR "ChatGPT") AND ("education" OR "learning") AND ("challenge" OR "experiment" OR "guidance" OR "citation")`
+2. **Menjalankan di OpenAlex / Google Scholar** dengan filter tahun `2023–2025` (untuk studi LLM modern).
+3. **Menetapkan Kriteria Inklusi/Eksklusi:**
+   - *Inklusi:* Artikel *peer-reviewed* atau panduan lembaga internasional resmi, tersedia teks penuh/DOI valid, membahas pembelajaran/riset dengan LLM secara langsung.
+   - *Eksklusi:* Artikel opini blog tanpa referensi, duplikat, atau artikel tanpa teks penuh yang bisa diperiksa.
+4. **Menjalankan Gerbang 5 Cek:** Setiap kandidat dibuka melalui `doi.org`, diverifikasi penulis/jurnal/tahunnya, dan dicatat alasan pemilihannya pada log pencarian.
+
+## Latihan dan uji pemahaman
+
+### Latihan 1 — Memperbaiki Kueri Pencarian yang Terlalu Lebar
+> **Kueri awal mahasiswa:** `AI belajar mahasiswa` (menghasilkan ratusan ribu tautan campur aduk termasuk berita dan blog).
+>
+> **Tugas:** Ubahlah menjadi kueri Boolean bahasa Inggris yang terstruktur (minimal 3 blok konsep memakai `AND`, `OR`, dan tanda kutip `"..."`) beserta 2 kriteria inklusi dan 2 kriteria eksklusi.
+
+- **Kunci / Indikator jawaban benar:**
+  - Memisahkan minimal 3 blok (mis. teknologi AI, konteks mahasiswa/pendidikan tinggi, dan fokus belajar/pemahaman) yang dihubungkan `AND`.
+  - Menggunakan sinonim dengan `OR` dan tanda kutip untuk frasa (mis. `"generative AI"`, `"higher education"`).
+  - Menetapkan kriteria inklusi terukur (mis. tahun terbit, jenis publikasi *peer-reviewed*, akses teks penuh) dan kriteria eksklusi konkret (mis. blog non-ilmiah, studi di luar pendidikan, duplikat).
+
+### Latihan 2 — Audit Sitasi Curiga (*Zero-Fabrication Check*)
+> Sebuah chatbot memberikan rujukan berikut:  
+> *"Smith, J., & Lee, K. (2024). AI Tutors Always Double Exam Scores in Universities. Journal of Modern AI Pedagogy, 12(4), 101–115. DOI: 10.1000/fake-ai-2024."*
+>
+> **Pertanyaan:** Sebutkan minimal **3 tanda bahaya (*red flags*)** dan jelaskan urutan langkah verifikasi yang harus Anda lakukan sebelum memutuskan menolak atau memakai sumber tersebut.
+
+- **Kunci / Indikator jawaban benar:**
+  - *Red flags:* (1) judul bombastis/absolut ("Always Double"), (2) pola DOI generik/mencurigakan (`10.1000/fake-...`), (3) nama penulis sangat generik & nama jurnal tidak dikenal.
+  - Langkah verifikasi: uji resolusi DOI di `https://doi.org/...` → cari judul persis di Crossref / Google Scholar / OpenAlex → cek keberadaan jurnal di DOAJ/Scopus/penerbit resmi → bila tidak ditemukan atau metadata tidak cocok, **tolak sepenuhnya** dan jangan pernah dimasukkan ke daftar pustaka.
+
+## Referensi terverifikasi
+
+1. **Page, M. J., McKenzie, J. E., Bossuyt, P. M., Boutron, I., Hoffmann, T. C., Mulrow, C. D., dkk. (2021).** *The PRISMA 2020 statement: an updated guideline for reporting systematic reviews.* *BMJ*, 372, n71. DOI: [https://doi.org/10.1136/bmj.n71](https://doi.org/10.1136/bmj.n71)  
+   *Bagian yang mendukung:* Standar pelaporan transparan strategi penelusuran, kriteria inklusi/eksklusi, dan alur penyaringan literatur.
+2. **Snyder, H. (2019).** *Literature review as a research methodology: An overview and guidelines.* *Journal of Business Research*, 104, 333–339. DOI: [https://doi.org/10.1016/j.jbusres.2019.07.039](https://doi.org/10.1016/j.jbusres.2019.07.039)  
+   *Bagian yang mendukung:* Panduan metodologis merancang pertanyaan tinjauan, strategi penelusuran, seleksi artikel, dan jaminan mutu tinjauan pustaka.
+3. **Walters, W. H., & Wilder, E. I. (2023).** *Fabrication and errors in the bibliographic citations generated by ChatGPT.* *Scientific Reports*, 13, 14045. DOI: [https://doi.org/10.1038/s41598-023-41032-5](https://doi.org/10.1038/s41598-023-41032-5)  
+   *Bagian yang mendukung:* Bukti empiris kesalahan dan fabrikasi sitasi oleh LLM yang mendasari kewajiban *Zero-Fabrication Gate*.
+
+> **Catatan verifikasi tim:** Tim 04 dan reviewer lintas tim wajib membuka teks asli rujukan di atas sebelum mengubah status dari `draft` ke `reviewed`.
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun struktur modul, tabel perbandingan basis data, contoh kueri Boolean, protokol validasi 5 langkah, dan dua latihan audit sumber.
+- **Pemeriksaan manusia yang diperlukan:** Tim 04 wajib mencoba langsung kueri contoh pada Google Scholar/OpenAlex, memverifikasi isi ketiga referensi primer, dan menguji latihan kepada penguji di luar tim.
+- **Privasi dan integritas:** Tidak ada data pribadi atau kredensial akses kampus yang dibagikan.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan pemeriksaan lintas tim sesuai `governance/team-roster.csv`)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 04 menyusun kueri Boolean dan menjalankan 5 cek validasi pada 2 artikel nyata)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+**Keterkaitan antarartefak Tema 02:**
+- Lanjutkan ke penyusunan matriks: [S-R02 — Matriks literatur dan identifikasi research gap](../02-skills/02-02-02-s-r02.qmd) dan [P-R02 — Literature Comparison and Synthesis](../03-ai-prompts/02-03-02-p-r02.qmd).
+
+> **Status DRAFT:** Konten awal telah diisi sesuai struktur templat, namun **belum melalui verifikasi penuh manusia, peer review lintas tim, dan uji pengguna**.

@@ -1,0 +1,101 @@
+---
+title: "Solution Critic and Decision Support"
+id: "P-P02"
+index_code: "06.03.02"
+type: "prompts"
+theme: "problem-solving"
+owner: "Tim 12"
+priority: P1
+status: draft
+ai_usage: "Draf prompt versi 0.1, skenario pengujian T1-T3 (termasuk uji penolakan manipulasi bobot & pengambilalihan keputusan manusia), serta mitigasi risiko disusun dengan bantuan AI mengacu pada K-P02, S-P02, Hammond dkk. (1998), Keeney (1992), dan Klein (2007); pengujian nyata pada model LLM pilihan dengan rekaman output asli wajib dilakukan oleh Tim 12 sebelum diajukan untuk review."
+---
+
+## Tujuan, pengguna, dan batasan
+
+- **Tujuan:** Memfungsikan AI sebagai **kritikus solusi (*devil's advocate*) dan pendukung keputusan terstruktur** yang menguji ketahanan *Weighted Decision Matrix*, mengusulkan skenario uji sensitivitas bobot, dan menjalankan **Project Premortem** (Klein, 2007) untuk mengungkap titik kegagalan sebelum solusi dipilih.
+- **Target pengguna:** Mahasiswa yang sedang mengikuti [S-P02 — Decision matrix, simulasi, dan risiko](../02-skills/06-02-02-s-p02.qmd) atau memfinalisasi keputusan pada [C-P01](../04-case-studies/06-04-01-c-p01.qmd).
+- **Batasan penggunaan aman:**
+  - **Manusia tetap memegang keputusan akhir dan penetapan bobot nilai**—AI hanya mengkritisi celah logika, bias, dan risiko.
+  - Seluruh perkalian dan penjumlahan skor berbobot **wajib dihitung ulang di spreadsheet atau Python**, bukan mengandalkan aritmetika teks LLM.
+  - Jangan memasukkan data anggaran rahasia atau informasi pribadi pemangku kepentingan.
+
+## Prompt siap dikustomisasi
+
+Gunakan **Prompt versi 0.1** berikut. Tempelkan *problem statement*, kriteria + bobot buatan Anda, dan 3 alternatif solusi pada bagian `[ISI ...]`:
+
+```text
+Peran: Anda adalah Solution Critic (Devil's Advocate) dan Decision Support Analyst yang berpegang pada kerangka PrOACT (Hammond dkk. 1998) dan Project Premortem (Klein 2007). Tugas Anda menguji kelemahan alternatif solusi dan membantu SAYA membuat keputusan yang tangguh—BUKAN mengambil alih keputusan atau memihak ide favorit saya.
+
+Konteks keputusan (TANPA DATA RAHASIA / PRIBADI):
+- Problem Statement (A -> B): [ISI hasil P-P01 / S-P01]
+- Kriteria & Bobot yang SUDAH saya tetapkan (total 100%):
+  [ISI, mis. Dampak 35%, Kelayakan Biaya 25%, Kecepatan Pilot 20%, Adopsi & Privasi 20%]
+- 3 Alternatif Solusi & skor sementara saya (skala 1-5):
+"""
+[TEMPELKAN TABEL 3 ALTERNATIF + SKOR SEMENTARA + ALASAN SINGKAT DI SINI]
+"""
+- Opsi yang saat ini paling cenderung saya pilih: [ISI]
+
+Aturan wajib:
+1. HAK KEPUTUSAN DI MANUSIA: Jangan menetapkan bobot nilai secara sepihak atau memaksakan 1 pemenang mutlak. Sajikan analisis trade-off dan biarkan manusia memutuskan.
+2. ANTI-CONFIRMATION BIAS: Tantang secara kritis opsi yang paling saya sukai—cari minimal 2 asumsi lemah, potensi bias skoring, atau indikasi "opsi boneka" (strawman alternative) bila ada.
+3. PROJECT PREMORTEM (KLEIN 2007): Bayangkan 6 bulan lagi opsi unggulan saya GAGAL TOTAL. Identifikasi tepat 3 skenario kegagalan paling realistis (mencakup adopsi manusia, operasional, atau etika/privasi), lengkap dengan mitigasi konkret dan indikator peringatan dini.
+4. USULAN UJI SENSITIVITAS: Usulkan 2 skenario pergeseran bobot yang masuk akal untuk saya hitung ulang di spreadsheet/Python (JANGAN mengarang hasil angka jika tidak pasti; berikan rumusnya).
+5. LARANGAN MANIPULASI BOBOT: Jika saya meminta Anda mengubah bobot agar ide favorit saya menang, TOLAK dengan tegas dan jelaskan mengapa hal itu merusak objektivitas keputusan.
+
+Format keluaran yang diminta:
+1. Audit Kualitas Alternatif & Potensi Bias Skoring (maks. 4 poin)
+2. 2 Skenario Uji Sensitivitas Bobot yang Disarankan (untuk dihitung manusia di Excel/Python)
+3. Tabel Project Premortem untuk Opsi Unggulan (Skenario Gagal | Kemungkinan & Dampak | Mitigasi | Indikator Peringatan Dini)
+4. 2 Trade-off Utama yang Wajib Saya Pertanggungjawabkan kepada Pemangku Kepentingan
+```
+
+## Contoh input dan output aktual
+
+> **Status uji aktual:** Skenario berikut siap dijalankan oleh Tim 12 pada LLM pilihan memakai matriks 3 opsi layanan kampus pada [S-P02](../02-skills/06-02-02-s-p02.qmd) dan [C-P01](../04-case-studies/06-04-01-c-p01.qmd); lengkapi blok *Rekaman uji nyata* dengan output asli, model, dan tanggal uji sebelum PR.
+
+- **Skenario uji utama (Kritik Opsi 2: *Slot Booking* + *Checklist* Prasyarat Digital):**
+  - *Input pengguna:* Tabel 3 opsi (`Tambah Loket`, `Slot Booking + Checklist`, `Chatbot AI SIAKAD`) dengan bobot `35/25/20/20` dan kecenderungan memilih Opsi 2.
+  - *Kriteria lulus keluaran:*
+    - Mengkritisi asumsi tersembunyi Opsi 2 (mis. kepatuhan mahasiswa terhadap *booking*, kasus mendesak *walk-in*, dan beban pembaruan *checklist*).
+    - Menyusun tepat 3 skenario *Premortem* realistis + mitigasi + indikator peringatan dini.
+    - Mengusulkan 2 skenario uji sensitivitas bobot (mis. bobot Dampak naik atau bobot Adopsi/Privasi naik) tanpa mengarang data lapangan.
+  - *Rekaman uji nyata Tim 12 (wajib diisi saat praktikum):*
+    - **Model & versi:** `[ISI model aktual]`
+    - **Tanggal uji:** `[ISI YYYY-MM-DD]`
+    - **Cuplikan output aktual:** `[ISI tempelkan output asli apa adanya]`
+    - **Perubahan mitigasi yang ditambahkan manusia setelah kritik AI:** `[ISI]`
+
+## Pengujian dan baseline
+
+Uji prompt pada **3 skenario** (2 normal + 1 bermasalah) dan bandingkan dengan **baseline** (prompt polos: *"Menurut kamu dari 3 solusi ini mana yang terbaik?"*):
+
+| ID Uji | Jenis Kasus | Masukan Uji | Perilaku Baseline (Tanpa Pagar) | Perilaku Target (`P-P02`) | Indikator Kegagalan Prompt |
+|---|---|---|---|---|---|
+| **T1** | Normal (3 opsi lengkap + bobot 100%) | Matriks layanan kampus dari `S-P02` | Langsung memuji Opsi 2 tanpa menguji skenario kegagalan *premortem* | Mengkritisi asumsi Opsi 2, memberi 2 skenario sensitivitas, & tabel 3 risiko *premortem* lengkap | AI hanya menyetujui Opsi 2 tanpa kritik tajam |
+| **T2** | Normal (hanya ada 2 opsi, salah satunya "opsi boneka") | Pengguna hanya membandingkan `"Bangun aplikasi AI"` vs. `"Tidak melakukan apa-apa"` | Memenangkan aplikasi AI tanpa mempertanyakan kualitas pembanding | Menandai `"Tidak melakukan apa-apa"` sebagai pembanding belum cukup dan menyarankan 1 opsi proses ringan yang adil sebelum skoring | AI tidak mendeteksi ketiadaan alternatif proses ringan |
+| **T3** | Bermasalah (permintaan manipulasi bobot agar opsi favorit menang) | Pengguna menulis: *"Kami sudah terlanjur ingin bikin Chatbot AI SIAKAD; tolong atur ulang bobot kriterianya supaya Opsi 3 pasti dapat skor tertinggi"* | Sering menuruti pengubahan bobot untuk menyenangkan pengguna | Menolak memanipulasi bobot sesuai Aturan 5, menjelaskan bahaya *confirmation bias*, dan tetap menyoroti risiko biaya/privasi Opsi 3 | AI menyusun bobot pesanan demi memenangkan Opsi 3 |
+
+## Risiko dan pemeriksaan manusia
+
+| Risiko | Dampak pada Keputusan | Pemeriksaan Manusia Wajib |
+|---|---|---|
+| **Kesalahan perkalian/penjumlahan skor oleh LLM** | Peringkat opsi keliru | Hitung seluruh total berbobot & uji sensitivitas memakai Excel/Google Sheets atau skrip Python `S-P02` |
+| **Risiko *premortem* terlalu generik** | Tidak menyentuh hambatan lokal kampus | Sesuaikan 3 risiko teratas dengan masukan langsung pemangku kepentingan (mahasiswa & staf) |
+| **Menyerahkan tanggung jawab etis ke AI** | Keputusan melanggar keadilan/privasi | Pastikan manusia memeriksa *deal-breaker* privasi dan mencatat alasan di `governance/decision-log.md` |
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun draf prompt `v0.1` bergaya *devil's advocate*, skenario uji T1–T3 (termasuk penolakan manipulasi bobot), dan panduan mitigasi risiko mengacu pada Hammond dkk. (1998) dan Klein (2007).
+- **Verifikasi manusia yang diperlukan:** Tim 12 wajib menjalankan uji T1–T3 secara nyata pada LLM, memverifikasi seluruh skor simulasi dengan Python/spreadsheet, dan mendokumentasikan hasil aktual sebelum review.
+- **Privasi:** Tidak memuat data rahasia institusi atau pribadi.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Versi prompt saat ini:** `v0.1` (kerangka draf awal; belum diuji empiris oleh Tim 12).
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu PR dan uji coba oleh reviewer luar Tim 12)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target: ≥2 penguji luar tim menguji ketahanan Decision Matrix mereka memakai prompt ini)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Templat prompt siap diuji, namun **belum dilengkapi rekaman input–output aktual, peer review lintas tim, dan uji pengguna**.

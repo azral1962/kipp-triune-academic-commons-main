@@ -1,0 +1,126 @@
+---
+title: "Membuat latihan, kuis, dan umpan balik formatif"
+id: "S-L02"
+index_code: "01.02.02"
+type: "skills"
+theme: "learning"
+owner: "Tim 02"
+priority: P1
+status: draft
+ai_usage: "Draf tutorial disusun dengan bantuan AI mengacu pada K-L02, P-L02, Dunlosky dkk. (2013), Roediger & Karpicke (2006), serta Hattie & Timperley (2007); seluruh prosedur, contoh kuis, dan rubrik umpan balik wajib dipraktikkan dan diuji oleh Tim 02 serta penguji luar tim sebelum diubah menjadi reviewed."
+---
+
+## Kompetensi yang dihasilkan
+
+Setelah menyelesaikan tutorial ini, pengguna mampu **merancang paket latihan, kuis berjenjang (pemahaman → penerapan → transfer), dan umpan balik formatif berbantuan AI** untuk belajar mandiri maupun belajar kelompok, sekaligus memverifikasi kebenaran soal dan kunci jawabannya sebelum dipakai.
+
+## Prasyarat dan alat
+
+- **Prasyarat konsep:** Telah membaca [K-L02 — Metakognisi, belajar aktif, dan uji pemahaman](../01-knowledge/01-01-02-k-l02.qmd) dan mengenal prompt [P-L02 — Penguji pemahaman dan miskonsepsi](../03-ai-prompts/01-03-02-p-l02.qmd).
+- **Alat gratis yang dibutuhkan:**
+  - Satu layanan LLM/chatbot berbasis teks (catat nama model dan tanggal saat menguji).
+  - Lembar kerja tabel (Markdown, spreadsheet, atau kertas) untuk mencatat skor jawaban, skor keyakinan (1–5), dan log miskonsepsi.
+  - Sumber materi resmi mata kuliah (daftar capaian pembelajaran, definisi inti, dan contoh soal dari buku ajar).
+- **Data aman:** Gunakan ringkasan materi buatan sendiri atau materi terbuka; jangan mengunggah bank soal ujian resmi dosen yang bersifat rahasia.
+
+## Prosedur praktikum
+
+Ikuti **6 langkah berikut** untuk membangun dan menjalankan satu paket latihan formatif (estimasi 30–45 menit):
+
+1. **Langkah 1 — Tentukan Sasaran & Blueprint Soal (5 menit | *Perceive & Decide*):**
+   - Tulis 1 capaian pembelajaran sempit (mis. *"Menghitung probabilitas posterior dengan Teorema Bayes dan menghindari base-rate fallacy"*).
+   - Susun *blueprint* minimal **4 butir soal** dengan tingkat kesulitan bertahap:
+     - **1 soal konsep dasar** (membedakan definisi/syarat berlaku),
+     - **1 soal prosedural** (penerapan langkah standar),
+     - **1 soal diagnosis miskonsepsi** (menemukan letak kesalahan pada jawaban contoh yang keliru),
+     - **1 soal transfer baru** (konteks berbeda dari contoh kuliah).
+2. **Langkah 2 — Bangkitkan Soal Tanpa Kunci Jawaban Terbuka (5–8 menit | *Act*):**
+   - Gunakan prompt terstruktur (selaras [P-L02](../03-ai-prompts/01-03-02-p-l02.qmd)) agar AI membuat 4 soal sesuai *blueprint* di atas dengan aturan: **tampilkan soalnya saja lebih dulu; sembunyikan kunci dan pembahasan sampai saya mengirim jawaban**.
+   - Sertakan pengecoh (*distractor*) yang masuk akal bila membuat soal pilihan ganda, bukan pengecoh yang jelas-jelas konyol.
+3. **Langkah 3 — Audit Kualitas Soal Sebelum Dikerjakan (5 menit | *Verify*):**
+   - Jika kuis dibuat untuk kelompok/teman, baca cepat seluruh soal terhadap sumber kuliah resmi: pastikan tidak ada istilah meleset, data angka cukup untuk diselesaikan, dan soal benar-benar menguji capaian (bukan sekadar hafalan kata).
+4. **Langkah 4 — Kerjakan Soal + Isi Skor Keyakinan Tanpa AI (10–15 menit | *Retrieval Practice*):**
+   - Kerjakan seluruh soal secara mandiri **tanpa bantuan AI**.
+   - Untuk setiap soal, catat: **(a) jawaban + alasan singkat** dan **(b) skor keyakinan 1–5** sebelum memeriksa kunci.
+5. **Langkah 5 — Minta Umpan Balik Formatif Model *Feed Up–Back–Forward* (5–10 menit | *Feedback*):**
+   - Kirimkan jawaban dan alasan Anda ke AI, lalu minta umpan balik yang memuat:
+     - *Feed Up:* kriteria jawaban benar yang dituju,
+     - *Feed Back:* bagian penalaran yang sudah tepat dan celah/miskonsepsi spesifik,
+     - *Feed Forward:* 1 langkah perbaikan dan 1 pertanyaan lanjutan pada bagian yang salah.
+   - **Verifikasi manusia:** Cek ulang hitungan atau definisi pada umpan balik AI menggunakan kalkulator/Python atau buku ajar; jangan langsung percaya jika AI menyalahkan atau membenarkan jawaban Anda tanpa alasan matematis/konseptual yang jelas.
+6. **Langkah 6 — Catat Log Miskonsepsi & Jadwalkan Ulang (*Spaced Practice*) (5 menit | *Learn*):**
+   - Fokus pada soal berstatus **Salah + Keyakinan Tinggi (4–5)** dan **Benar + Keyakinan Rendah (1–2)**.
+   - Jadwalkan 1 kuis ulang singkat (2 soal baru) pada **H+2** dan **H+7** tanpa catatan.
+
+## Contoh masukan dan hasil
+
+Berikut ilustrasi paket kuis formatif untuk topik **Teorema Bayes** (contoh ini bersifat draf acuan yang wajib diuji secara nyata oleh Tim 02):
+
+- **Contoh Prompt Pembangkitan Kuis (Langkah 2):**
+  ```text
+  Peran: Perancang kuis formatif akademik.
+  Topik: Teorema Bayes dan base-rate fallacy (tingkat sarjana dasar).
+  Tugas: Buat 4 soal bertahap: (1) konsep pembeda P(A|B) vs P(B|A), (2) hitungan angka bulat sederhana, (3) temukan kesalahan pada satu argumen keliru, (4) kasus transfer pada filter spam email.
+  Aturan wajib:
+  - Tampilkan HANYA 4 soal dulu tanpa kunci jawaban.
+  - Pastikan semua angka konsisten dan dapat dihitung tanpa kalkulator rumit.
+  - Setelah saya mengirim jawaban dan skor keyakinan (1-5), beri umpan balik formatif (Feed Up, Feed Back, Feed Forward) tanpa sekadar memberi skor akhir.
+  ```
+- **Contoh Tabel Pelacakan Hasil & Kalibrasi (Langkah 4–6):**
+
+| No | Jenis Soal | Jawaban Mahasiswa | Keyakinan (1–5) | Status Cek (Terverifikasi Buku/Hitungan) | Kategori Metakognitif | Tindak Lanjut (*Feed Forward*) |
+|---|---|---|---:|---|---|---|
+| 1 | Konsep | Membedakan sensitivitas vs. peluang sakit | 4 | Benar | Terkalibrasi baik | Pertahankan pada ulangan H+7 |
+| 2 | Prosedural | Menghitung 99/594 = 16,67% | 3 | Benar | Cukup yakin | Latih 1 soal angka baru tanpa rumus tertulis |
+| 3 | Diagnosis | Menyetujui klaim "akurasi 95% = 95% pasti cacat" | 5 | Salah | **Prioritas 1 (Miskonsepsi kuat)** | Bandingkan populasi cacat vs. tidak cacat pada 1.000 produk |
+| 4 | Transfer | Filter spam (keliru menentukan penyebut total) | 2 | Salah | Celah prosedur | Gambar pohon probabilitas / tabel kontingensi 2x2 |
+
+## Troubleshooting dan verifikasi
+
+### Indikator Langkah Berhasil
+- Kuis memuat minimal 3 level kognitif (konsep, prosedur/diagnosis, transfer) dan seluruh angka/definisi lolos pemeriksaan manual.
+- Umpan balik AI menjelaskan **alasan spesifik kesalahan** (*Feed Back*) dan **langkah perbaikan** (*Feed Forward*), bukan sekadar "Benar/Salah".
+- Mahasiswa memiliki daftar konkret soal prioritas untuk diulang pada jadwal *spaced practice* (H+2 / H+7).
+
+### Masalah Umum dan Cara Mengatasinya
+| Masalah | Penyebab | Cara Mengatasi |
+|---|---|---|
+| Soal buatan AI terlalu dangkal (hanya menanya definisi hafalan). | *Blueprint* tidak meminta soal diagnosis atau transfer. | Wajibkan minimal 1 soal "temukan kesalahan argumen" dan 1 soal "konteks baru berbeda". |
+| AI keliru menghitung kunci jawaban matematis atau logika. | LLM bisa salah aritmetika/langkah simbolik. | Selalu verifikasi hitungan dengan kalkulator, tabel 2x2 manual, atau skrip Python singkat sebelum mempercayai koreksi AI. |
+| AI bersikap terlalu mengalah (*sycophancy*)—membenarkan jawaban mahasiswa yang sebenarnya salah saat mahasiswa membantah. | Kecenderungan chatbot menyetujui pengguna. | Instruksikan: *"Pertahankan standar kebenaran buku teks; jangan mengubah penilaian kecuali saya memberikan bukti matematis/referensi yang sah."* |
+| Umpan balik terlalu panjang sehingga tidak terbaca. | Format keluaran tidak dibatasi. | Batasi tiap poin umpan balik maksimal 3 kalimat per soal. |
+
+## Latihan mandiri
+
+**Tugas praktikum individu/pasangan:**
+1. Pilih satu bab/topik mata kuliah yang akan diujikan dalam 1–2 minggu ke depan.
+2. Buat 1 paket kuis 4 soal sesuai *blueprint* Langkah 1–2, lakukan audit kebenaran soal (Langkah 3), lalu tukarkan kuis tersebut dengan 1 teman untuk dikerjakan secara mandiri beserta skor keyakinan 1–5.
+3. Jalankan umpan balik formatif (Langkah 5) dan buat tabel kalibrasi + jadwal ulangan H+2.
+
+**Kriteria evaluasi keberhasilan (minimal 4 dari 5 terpenuhi):**
+- [ ] Keempat soal sesuai tingkat (konsep, prosedur, diagnosis miskonsepsi, transfer).
+- [ ] Seluruh soal dan kunci jawaban telah diverifikasi kebenarannya oleh manusia terhadap sumber kuliah.
+- [ ] Pengerjaan dilakukan tanpa AI dan disertai skor keyakinan 1–5.
+- [ ] Umpan balik memuat unsur *Feed Up*, *Feed Back*, dan *Feed Forward*.
+- [ ] Tersedia catatan miskonsepsi utama dan rencana pengulangan berjeda.
+
+## Sumber dan izin penggunaan
+
+- Berlandaskan [K-L02 — Metakognisi, belajar aktif, dan uji pemahaman](../01-knowledge/01-01-02-k-l02.qmd) dan terhubung dengan [P-L02 — Penguji pemahaman dan miskonsepsi](../03-ai-prompts/01-03-02-p-l02.qmd).
+- Rujukan ilmiah: Dunlosky dkk. (2013, DOI: `10.1177/1529100612453266`), Hattie & Timperley (2007, DOI: `10.3102/003465430298487`), dan Roediger & Karpicke (2006, DOI: `10.1111/j.1467-9280.2006.01693.x`).
+- Contoh tabel kalibrasi bersifat sintetis/ilustratif dan aman dipakai ulang.
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun prosedur 6 langkah, templat prompt kuis formatif, contoh tabel kalibrasi, dan daftar *troubleshooting*.
+- **Pemeriksaan manusia yang diperlukan:** Tim 02 wajib menguji prosedur ini secara nyata (mencatat model AI, tanggal uji, dan bukti koreksi manusia bila AI keliru menghitung kunci soal) serta meminta uji coba oleh pengguna luar tim.
+- **Privasi dan integritas:** Jangan mengunggah soal ujian rahasia dosen atau data nilai asli mahasiswa lain ke layanan AI publik.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan review lintas tim)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 02 membuat dan mengerjakan 1 paket kuis 4 soal lalu memberi umpan balik kejelasan langkah)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Prosedur awal telah disusun sesuai templat, namun **belum melalui pengujian langsung oleh penguji luar tim dan peer review lintas tim**.

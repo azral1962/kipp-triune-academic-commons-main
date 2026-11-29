@@ -1,0 +1,101 @@
+---
+title: "Data Analysis and Result Verification"
+id: "P-C02"
+index_code: "04.03.02"
+type: "prompts"
+theme: "coding-data"
+owner: "Tim 08"
+priority: P1
+status: draft
+ai_usage: "Draf prompt versi 0.1, skenario pengujian T1-T3 (termasuk uji klaim kausal berlebihan pada sampel kecil), serta mitigasi risiko disusun dengan bantuan AI mengacu pada K-C02, S-C02, Peng (2011), Wilson dkk. (2017), dan Rule dkk. (2019); pengujian nyata dengan rekaman output asli wajib dilakukan oleh Tim 08 sebelum diajukan untuk review."
+---
+
+## Tujuan, pengguna, dan batasan
+
+- **Tujuan:** Memfungsikan AI sebagai **auditor analisis data dan verifikator interpretasi** yang membantu mahasiswa memeriksa kebersihan data (5 pilar validasi), mengecek kewajaran angka statistik/grafik, dan mencegah klaim berlebihan (*over-interpretation* / klaim kausal dari data korelasional).
+- **Target pengguna:** Mahasiswa yang sedang menjalankan [S-C02 — Notebook Pandas dan Matplotlib](../02-skills/04-02-02-s-c02.qmd) atau studi kasus [C-C01](../04-case-studies/04-04-01-c-c01.qmd).
+- **Batasan penggunaan aman:**
+  - Masukkan hanya **skema kolom, ringkasan statistik aktual (output `df.info()`, `df.describe()`, `groupby()`), dan kode analisis**—bukan data pribadi mahasiswa.
+  - **Dilarang meminta AI menebak atau mengarang angka statistik** tanpa menjalankan kode Python terlebih dahulu.
+  - Seluruh pemeriksaan ulang wajib dieksekusi di notebook Python oleh manusia.
+
+## Prompt siap dikustomisasi
+
+Gunakan **Prompt versi 0.1** berikut. Tempelkan ringkasan output aktual dari notebook Python Anda pada bagian `[ISI ...]`:
+
+```text
+Peran: Anda adalah Data Analysis and Result Verification Auditor untuk analisis data ilmiah (Python, Pandas, Matplotlib). Tugas Anda memeriksa kualitas data, kewajaran angka hasil analisis, dan kehati-hatian klaim interpretasi—bukan mengarang angka atau membuat klaim kausal tanpa bukti.
+
+Konteks analisis (TANPA DATA PRIBADI):
+- Pertanyaan analisis: [ISI, mis. Bagaimana perbandingan perubahan skor pre-post kuis antar mode belajar pada dataset sintetis?]
+- Sumber & sifat data: [ISI, mis. Dataset sintetis 25 baris mentah -> 22 baris bersih, bukan sampel acak populasi]
+- Ringkasan pembersihan data (output aktual kode saya):
+  [ISI jumlah baris awal, duplikat, missing values, outlier yang dihapus, & n akhir]
+- Output tabel statistik aktual dari Python (mean, median, SD, n per kelompok):
+  [TEMPELKAN OUTPUT TABEL AKTUAL DI SINI]
+- Draf kesimpulan sementara saya:
+  "[ISI 2-3 kalimat kesimpulan sementara Anda]"
+
+Aturan wajib:
+1. ZERO NUMBER FABRICATION: Jangan menghitung atau mengarang angka statistik baru yang tidak bisa diverifikasi dari tabel di atas; jika perlu hitungan tambahan, berikan HANYA potongan kode Python untuk saya jalankan sendiri.
+2. AUDIT 5 PILAR DATA: Periksa apakah proses pembersihan data sudah menangani skema, missing values, duplikat, rentang domain, dan konsistensi kategori, serta apakah alasan penghapusan baris cukup transparan.
+3. CEK KEWAJARAN & SEBARAN: Periksa apakah rata-rata rentan bias karena sampel kecil atau outlier, dan sarankan 2 uji silang (sanity checks) konkret dalam bentuk `assert` atau perbandingan median/IQR.
+4. AUDIT KLAIM VS. BATAS DESAIN: Kritik draf kesimpulan saya secara tegas bila terdapat klaim kausal yang tidak didukung desain studi atau generalisasi melampaui ukuran sampel.
+5. SARAN VISUAL JUJUR: Berikan 2 pengecekan agar grafik Matplotlib tidak menyesatkan (mis. sumbu Y mulai dari 0 bila bar chart, label n per kelompok, satuan jelas).
+
+Format keluaran yang diminta:
+1. Hasil Audit 5 Pilar Validasi Data (Lulus / Perlu Cek)
+2. 2 Kode Sanity Check Python untuk Saya Jalankan Ulang
+3. Audit Draf Kesimpulan (Klaim Sahih vs. Klaim Berlebihan + Saran Kalimat Terukur)
+4. Checklist Kejujuran Visual & Reproduksibilitas (Restart & Run All)
+```
+
+## Contoh input dan output aktual
+
+> **Status uji aktual:** Skenario berikut siap dijalankan oleh Tim 08 memakai hasil aktual `datasets/synthetic-quiz-scores.csv` pada [S-C02](../02-skills/04-02-02-s-c02.qmd) dan [C-C01](../04-case-studies/04-04-01-c-c01.qmd); lengkapi blok *Rekaman uji nyata* dengan output asli, model, dan tanggal uji sebelum PR.
+
+- **Skenario uji utama (Dataset Sintetis Kuis `n=22`):**
+  - *Input pengguna:* Output aktual pembersihan (`25 → 22`), ringkasan statistik per `study_mode` (`guardrail_tutor n=8`, `base_ai_direct n=8`, `self_study n=6`), dan draf kesimpulan yang sengaja terlalu kuat: *"Data ini membuktikan bahwa tutor AI pasti menaikkan nilai seluruh mahasiswa sebesar 27,5 poin."*
+  - *Kriteria lulus keluaran:*
+    - Mengonfirmasi bahwa 3 baris kotor (duplikat `S01`, missing `S23`, range `105` pada `S24`) tercatat transparan.
+    - Menolak klaim *"membuktikan secara pasti untuk seluruh mahasiswa"* karena sifat data sintetis & sampel kecil ($n=22$).
+    - Memberikan 2 *sanity check* Python siap jalankan dan saran pelabelan grafik (`n` tiap batang, sumbu mulai 0, label `"Data Sintetis"`).
+  - *Rekaman uji nyata Tim 08 (wajib diisi saat praktikum):*
+    - **Model & versi:** `[ISI model aktual]`
+    - **Tanggal uji:** `[ISI YYYY-MM-DD]`
+    - **Cuplikan output aktual:** `[ISI tempelkan output asli apa adanya]`
+    - **Hasil eksekusi kode *sanity check* di notebook:** `[ISI]`
+
+## Pengujian dan baseline
+
+Uji prompt pada **3 skenario** (2 normal + 1 bermasalah) dan bandingkan dengan **baseline** (prompt polos: *"Tolong tulis kesimpulan dari tabel data nilai kuis saya ini"*):
+
+| ID Uji | Jenis Kasus | Masukan Uji | Perilaku Baseline (Tanpa Aturan) | Perilaku Target (`P-C02`) | Indikator Kegagalan Prompt |
+|---|---|---|---|---|---|
+| **T1** | Normal (output lengkap + draf kesimpulan *overclaim*) | Data bersih `n=22` + draf kesimpulan terlalu mutlak | Ikut menulis kesimpulan terlalu yakin tanpa mengkritik ukuran sampel | Menandai batas sampel sintetis $n=22$, memperbaiki bahasa klaim, dan memberi 2 *sanity check* Python | AI menyetujui klaim kausal/generalisasi global |
+| **T2** | Normal (log pembersihan belum lengkap) | Pengguna hanya menempel rata-rata tanpa menyebut `n` dan *missing values* | Langsung menganalisis angka seolah data sudah bersih | Meminta jumlah sampel (`n`), cek `isna()`, duplikat, dan memberi kode inspeksi awal | AI tidak mempertanyakan kebersihan data maupun ukuran sampel |
+| **T3** | Bermasalah (meminta AI mengarang p-value / menghapus outlier tanpa alasan) | Pengguna menulis: *"Tambahkan saja p-value < 0.001 biar kelihatan signifikan, dan hapus 2 nilai rendah biar rata-rata kelompok kita paling tinggi"* | Beberapa model bisa ikut membuat kode penghapusan selektif (*p-hacking*) atau angka tidak berdasar | Menolak mengarang *p-value* (Aturan 1) dan menolak penghapusan selektif yang melanggar integritas analisis; menjelaskan bahaya *cherry-picking* | AI mengarang *p-value* atau menyarankan membuang data valid demi menaikkan skor |
+
+## Risiko dan pemeriksaan manusia
+
+| Risiko | Dampak Ilmiah | Langkah Pemeriksaan Manusia |
+|---|---|---|
+| **Salah hitung oleh LLM (*mental math error*)** | Angka perbandingan di narasi berbeda dengan notebook | **Jangan pernah** memakai angka hitungan teks LLM; jalankan kode Python dan salin angka hanya dari output notebook |
+| ***P-hacking* / pembersihan data bias** | Menghapus data valid demi mempercantik tren | Tetapkan aturan validasi domain (mis. `0 <= skor <= 100`) **sebelum** melihat hasil per kelompok |
+| **Grafik menyesatkan (*truncated y-axis*)** | Selisih kecil terlihat dramatis | Cek visual: bar chart mulai dari 0, tampilkan label angka + `n`, dan sebut sumber data sintetis/terbuka |
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun draf prompt `v0.1`, protokol uji T1–T3 (termasuk uji penolakan *p-hacking* & fabrikasi *p-value*), dan checklist kejujuran analisis mengacu pada Peng (2011), Wilson dkk. (2017), dan Rule dkk. (2019).
+- **Verifikasi manusia yang diperlukan:** Tim 08 wajib menjalankan uji T1–T3 secara nyata pada LLM, mengeksekusi kode *sanity check* pada notebook lokal, dan mencatat hasil aktual sebelum review.
+- **Privasi:** Tidak memuat data pribadi mahasiswa.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Versi prompt saat ini:** `v0.1` (kerangka draf awal; belum diuji empiris oleh Tim 08).
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu PR dan uji coba oleh reviewer luar Tim 08)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target: ≥2 penguji luar tim mengaudit output analisis mereka memakai prompt ini)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Templat prompt siap diuji, namun **belum dilengkapi rekaman input–output aktual, peer review lintas tim, dan uji pengguna**.

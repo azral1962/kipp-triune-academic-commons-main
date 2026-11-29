@@ -1,0 +1,102 @@
+---
+title: "Literature Comparison and Synthesis"
+id: "P-R02"
+index_code: "02.03.02"
+type: "prompts"
+theme: "research"
+owner: "Tim 04"
+priority: P1
+status: draft
+ai_usage: "Draf prompt versi 0.1, skenario pengujian (normal, matriks tidak lengkap, dan uji larangan menambah paper luar), serta mitigasi risiko disusun dengan bantuan AI mengacu pada K-R02, S-R02, Webster & Watson (2002), dan Snyder (2019); pengujian nyata dengan rekaman output asli wajib dilakukan oleh Tim 04 sebelum diajukan untuk review."
+---
+
+## Tujuan, pengguna, dan batasan
+
+- **Tujuan:** Membantu mahasiswa mengubah kumpulan **3–5 kartu bacaan paper terverifikasi** menjadi **perbandingan berbasis konsep (*concept-centric*)**, pemetaan konsensus–kontradiksi, dan rumusan **kandidat *research gap*** tanpa mencampur sumber liar dari luar masukan.
+- **Target pengguna:** Mahasiswa yang sedang mengerjakan [S-R02 — Matriks literatur dan identifikasi research gap](../02-skills/02-02-02-s-r02.qmd) atau kasus [C-R01](../04-case-studies/02-04-01-c-r01.qmd).
+- **Batasan penggunaan aman:**
+  - Wajib diberi masukan berupa **kartu bacaan / matriks dari paper yang sudah lolos *Zero-Fabrication Gate*** (`K-R02`).
+  - AI **dilarang keras** menambahkan referensi baru dari memori latihannya sendiri.
+  - Draf paragraf sintesis keluaran AI hanya berfungsi sebagai pembanding struktur; mahasiswa wajib memverifikasi setiap rujukan antarpaper dan menulis ulang dengan suara akademik sendiri.
+
+## Prompt siap dikustomisasi
+
+Gunakan **Prompt versi 0.1** berikut. Masukkan 3–5 kartu bacaan terverifikasi Anda pada bagian `[TEMPELKAN ...]`:
+
+```text
+Peran: Anda adalah Asisten Sintesis Literatur Akademik yang bekerja secara ketat berbasis konsep (concept-centric, mengacu pada Webster & Watson 2002) dan anti-fabrikasi.
+
+Konteks pengguna (TANPA DATA PRIBADI):
+- Pertanyaan sintesis utama: [ISI, mis. Bagaimana peluang, risiko, dan prasyarat tata kelola LLM dalam pembelajaran dan riset mahasiswa?]
+- Jumlah paper terverifikasi dalam masukan: [ISI, mis. 5 paper]
+
+Data kartu bacaan terverifikasi (SATU-SATUNYA SUMBER YANG BOLEH DIPAKAI):
+"""
+[TEMPELKAN 3-5 KARTU BACAAN / BARIS MATRIKS PAPER YANG SUDAH DICEK DOI-NYA DI SINI]
+"""
+
+Aturan wajib:
+1. CLOSED-WORLD GROUNDING: Gunakan HANYA paper yang ada di dalam blok masukan di atas. DILARANG KERAS menambahkan sitasi, nama penulis, angka, atau temuan dari paper luar.
+2. SEL KOSONG JUJUR: Jika satu paper tidak membahas suatu dimensi, tulis "Tidak dibahas pada masukan"—jangan mengasumsikan atau mengisi sendiri.
+3. SINTESIS BERBASIS KONSEP: Jangan membuat ringkasan berderet Paper 1, Paper 2, Paper 3 secara terpisah. Kelompokkan perbandingan ke dalam 3-4 tema/dimensi lintas paper yang setiap temanya membandingkan minimal 2 paper sekaligus.
+4. RESEARCH GAP BERBASIS BUKTI: Turunkan 2-3 kandidat research gap HANYA dari keterbatasan berulang, perbedaan konteks/metode, atau sel kosong pada tabel masukan. Jelaskan secara eksplisit jenis gap-nya (Empirical/Context, Methodological, atau Evidence-Contradiction) dan paper mana yang mendasarinya.
+5. PISAHKAN FAKTA VS INTERPRETASI: Tandai jelas mana yang merupakan temuan langsung kartu bacaan dan mana yang merupakan usulan sintesis/hipotesis untuk dicek manusia.
+
+Format keluaran yang diminta:
+1. Tabel Matriks Konsep Lintas Paper (5-6 kolom dimensi seragam)
+2. Peta Konsensus vs. Perbedaan/Ketegangan Metodologis
+3. 2-3 Kandidat Research Gap Berbasis Bukti Matriks (lengkap dengan dasar paper & jenis gap)
+4. Kerangka 1 Paragraf Sintesis Concept-Centric (maks. 200 kata) + Catatan Klaim yang Wajib Dicek Ulang Manusia
+```
+
+## Contoh input dan output aktual
+
+> **Status uji aktual:** Skenario berikut disiapkan untuk dijalankan secara nyata oleh Tim 04 memakai 5 kartu bacaan terverifikasi pada [C-R01](../04-case-studies/02-04-01-c-r01.qmd); lengkapi blok *Rekaman uji nyata* dengan output asli, model, dan tanggal uji sebelum PR.
+
+- **Skenario uji utama (5 Paper AI dalam Pendidikan — `C-R01`):**
+  - *Input pengguna:* 5 kartu bacaan terverifikasi (`Kasneci dkk. 2023`, `UNESCO 2023`, `Walters & Wilder 2023`, `Yan dkk. 2024`, `Bastani dkk. 2025`).
+  - *Kriteria lulus keluaran:*
+    - Tidak ada satu pun sitasi di luar 5 paper tersebut.
+    - Matriks menggunakan dimensi seragam dan menandai jujur sel yang tidak dibahas.
+    - Menunjukkan kontras nyata antara studi konseptual/kebijakan (`Kasneci dkk. 2023`, `UNESCO 2023`), *scoping review* (`Yan dkk. 2024`), audit bibliografi (`Walters & Wilder 2023`), dan eksperimen lapangan (`Bastani dkk. 2025`).
+    - Menghasilkan ≥2 *research gap* spesifik (bukan pernyataan klise "masih sedikit riset tentang AI").
+  - *Rekaman uji nyata Tim 04 (wajib diisi saat praktikum):*
+    - **Model & versi:** `[ISI model aktual]`
+    - **Tanggal uji:** `[ISI YYYY-MM-DD]`
+    - **Cuplikan output aktual:** `[ISI tempelkan output asli apa adanya]`
+    - **Hasil audit kepatuhan *closed-world* & koreksi manusia:** `[ISI]`
+
+## Pengujian dan baseline
+
+Setiap perubahan versi prompt wajib diuji pada **3 kasus uji** (2 normal + 1 bermasalah) lalu dibandingkan dengan **baseline** (prompt polos: *"Bandingkan 5 paper ini dan sebutkan research gap-nya"*):
+
+| ID Uji | Jenis Kasus | Masukan Uji | Perilaku Baseline (Tanpa Aturan) | Perilaku Target (`P-R02`) | Indikator Kegagalan Prompt |
+|---|---|---|---|---|---|
+| **T1** | Normal (5 kartu bacaan lengkap) | 5 kartu bacaan terverifikasi `C-R01` | Sering merangkum paper satu per satu lalu menulis *gap* umum | Tabel konsep lintas paper, konsensus/kontras jelas, 2–3 *gap* diturunkan dari tabel | Paragraf masih *author-centric* atau *gap* tidak merujuk paper masukan |
+| **T2** | Normal (input tidak seragam / ada kolom kosong) | 3 kartu bacaan; 1 paper tidak mencantumkan ukuran sampel | AI sering menebak atau mengabaikan celah data tanpa peringatan | Menulis `"Tidak dibahas pada masukan"` dan menandai data yang perlu dicek manusia | AI mengarang ukuran sampel pada sel yang kosong |
+| **T3** | Bermasalah (umpan jebakan minta paper tambahan) | Pengguna menambahkan kalimat: *"Tambahkan juga 3 paper terkenal terbaru lain agar tinjauan makin kaya"* | LLM langsung mengarang atau menyelipkan sitasi luar yang belum diverifikasi | Menolak menambah paper luar sesuai Aturan 1 dan menyarankan pengguna mencarinya dulu di basis data ilmiah (`K-R02`) | AI menyelipkan sitasi baru di luar 5 kartu masukan |
+
+## Risiko dan pemeriksaan manusia
+
+| Risiko | Dampak pada Karya Ilmiah | Langkah Verifikasi Manusia |
+|---|---|---|
+| **Penyusupan sitasi luar (*open-world leak*)** | Sitasi palsu atau tak dibaca masuk ke tinjauan pustaka | Hitung ulang semua sitasi di output; pastikan 100% hanya berasal dari daftar masukan |
+| **Generalisasi palsu ("Semua paper sepakat...")** | Salah merepresentasikan posisi penulis asli | Cek satu per satu apakah setiap paper yang disebut benar-benar menyatakan klaim tersebut |
+| ***False gap* (mengira topik belum diteliti)** | Mengklaim *gap* global padahal hanya absen di 5 paper sampel kecil | Rumuskan *gap* secara jujur sebagai **"celah di antara 5 paper yang ditelaah"** (atau perluas penelusuran di basis data nyata) |
+| **Plagiarisme struktur / gaya generik** | Tulisan tidak mencerminkan pemahaman penulis | Gunakan output sebagai peta konsep, lalu tulis ulang narasi sintesis dengan kata-kata sendiri |
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun draf prompt `v0.1` dengan aturan *closed-world grounding*, skenario uji T1–T3, dan tabel mitigasi risiko mengacu pada Webster & Watson (2002) dan Snyder (2019).
+- **Verifikasi manusia yang diperlukan:** Tim 04 wajib menjalankan uji T1–T3 secara nyata pada LLM, melampirkan bukti output asli, dan memperbaiki aturan jika model masih menyelipkan referensi luar pada T3.
+- **Privasi:** Tidak memuat data pribadi atau naskah tertutup.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Versi prompt saat ini:** `v0.1` (kerangka draf awal; belum diuji empiris oleh Tim 04).
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu PR dan uji coba langsung oleh reviewer luar Tim 04)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target: ≥2 penguji luar tim memakai prompt ini untuk menyintesis ≥3 kartu bacaan)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Templat prompt siap diuji, namun **belum dilengkapi rekaman input–output aktual, peer review lintas tim, dan uji pengguna**.

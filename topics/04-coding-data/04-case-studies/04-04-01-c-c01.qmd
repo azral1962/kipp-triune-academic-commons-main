@@ -1,0 +1,124 @@
+---
+title: "Analisis dataset akademik dengan verifikasi"
+id: "C-C01"
+index_code: "04.04.01"
+type: "cases"
+theme: "coding-data"
+owner: "Tim 07+08"
+priority: P2
+status: draft
+ai_usage: "Draf studi kasus berbasis PUDAL, matriks keputusan 3 alur analisis, perbandingan angka terverifikasi sebelum vs. sesudah pembersihan pada datasets/synthetic-quiz-scores.csv, analisis TAIDA, dan protokol uji pengguna disusun dengan bantuan AI dan diverifikasi secara programatis dengan Python; data observasi uji pengguna luar tim (U01, U02) dibiarkan kosong untuk diisi hanya setelah pengujian aktual dilaksanakan."
+---
+
+## Masalah nyata dan siapa pengguna
+
+- **Konteks masalah (*Perceive*):** Mahasiswa yang mengerjakan praktikum atau tugas analisis data kerap langsung meminta AI menulis skrip Pandas/Matplotlib tanpa memeriksa kebersihan data maupun menjalankan uji regresi (`assert`). Akibatnya, baris duplikat, nilai kosong yang diubah diam-diam menjadi nol, dan nilai di luar rentang (mis. skor `105` pada skala 0–100) ikut masuk ke tabel dan grafik—menghasilkan kesimpulan keliru dan notebook yang gagal dijalankan ulang di komputer reviewer.
+- **Pengguna sasaran:** Mahasiswa sarjana (pemula–menengah dalam Python/Pandas) yang perlu menganalisis dataset akademik secara **valid, reproduksibel, bebas *silent bug*, dan jujur pada batas klaim statistik**.
+- **Persetujuan dan privasi pengguna:** Seluruh demonstrasi memakai **dataset sintetis teranonimkan** ([datasets/synthetic-quiz-scores.csv](../../../datasets/synthetic-quiz-scores.csv)) tanpa data pribadi mahasiswa. Penguji luar Tim 07+08 dicatat dengan kode anonim (`U01`, `U02`).
+- **Observasi kebutuhan awal:** *(Catatan untuk Tim 07+08: perbarui ringkasan ini dengan temuan wawancara aktual ≥3 calon pengguna per tim pada Hari 1–3).*
+
+## Target dan ukuran keberhasilan
+
+### Kondisi Awal ($A$) → Sasaran Terukur ($B$)
+- **Kondisi awal ($A$):** Pengguna cenderung menjalankan kode buatan AI apa adanya tanpa *Data Quality Gate*, tanpa `assert`, memakai *absolute path*, dan menerima kesimpulan kausal berlebihan dari chatbot.
+- **Sasaran terukur ($B$):** Melalui satu siklus PUDAL memakai paket Tema 04, pengguna mampu menjalankan analisis ujung-ke-ujung pada `datasets/synthetic-quiz-scores.csv` (atau dataset berizin lain) yang memenuhi 4 indikator:
+  1. **Deteksi 100% anomali data terprogram:** Seluruh 3 baris kotor pada dataset uji (1 duplikat `S01`, 1 `missing` `S23`, 1 `out-of-range = 105` pada `S24`) terdeteksi dan tercatat transparan (`25 → 22`).
+  2. **Lulus pengujian otomatis & reproduksibilitas:** Seluruh `assert` lulus dan notebook lolos **Restart Kernel & Run All Cells** di komputer penguji yang bukan pembuatnya.
+  3. **Konsistensi angka & grafik:** Angka pada tabel, grafik Matplotlib, dan paragraf narasi cocok 100% (0 ketidaksesuaian).
+  4. **Interpretasi terukur ($O_L$):** Penguji mampu menjelaskan batas sampel sintetis ($n=22$), menjelaskan mengapa `SD = 0,00` pada `self_study` perlu disorot, dan menolak klaim kausal mutlak secara lisan tanpa AI.
+
+## Artefak yang digunakan
+
+Kasus integratif ini menggabungkan seluruh 6 artefak Tema 04 dan 1 dataset sintetis dalam siklus **PUDAL**:
+
+| Tahap PUDAL | Artefak yang Dipakai | Peran dalam Kasus `C-C01` |
+|---|---|---|
+| **Perceive** | [K-C02 — Analisis data, validasi, & reproduksibilitas](../01-knowledge/04-01-02-k-c02.qmd) + [synthetic-quiz-scores.csv](../../../datasets/synthetic-quiz-scores.csv) | Menetapkan 5 pilar *Data Quality Gate* dan memeriksa izin/sifat dataset sintetis |
+| **Understand** | [K-C01 — Pemrograman berbantuan AI & debugging](../01-knowledge/04-01-01-k-c01.qmd) | Mengenali risiko *silent logic bugs*, *overconfidence*, dan disiplin `assert` |
+| **Decide** | [Learning Path 04 — Coding & Data](../../../learning-paths/04-coding-data.qmd) | Memilih alur notebook Python teruji & reproduksibel dibanding spreadsheet manual atau skrip AI tanpa validasi |
+| **Act (Kode & Uji)** | [S-C01](../02-skills/04-02-01-s-c01.qmd) + [P-C01 — Coding Tutor & Debugging](../03-ai-prompts/04-03-01-p-c01.qmd) | Membangun fungsi bersih + `assert` dan melakukan debugging sistematis |
+| **Act (Analisis & Audit)** | [S-C02](../02-skills/04-02-02-s-c02.qmd) + [P-C02 — Data Analysis & Verification](../03-ai-prompts/04-03-02-p-c02.qmd) | Menjalankan agregasi Pandas, grafik Matplotlib jujur, dan audit klaim kesimpulan |
+| **Learn** | `templates/user-test.md` + Forum GitHub Discussions | Menguji reproduksibilitas di komputer penguji luar (`U01`, `U02`) dan merevisi panduan |
+
+## Alternatif dan keputusan
+
+Perbandingan 3 alternatif alur analisis dataset akademik (*Decide*):
+
+| Alternatif Alur | Engine Utama | Keunggulan | Risiko / Kelemahan | Keputusan |
+|---|---|---|---|---|
+| **Opsi A:** Pengolahan manual di spreadsheet (hapus baris & hitung langsung) | *Natural + Instrumental* manual | Cepat untuk pemula tanpa instalasi Python | Tidak meninggalkan jejak kode pembersihan; rawan salah klik/ubah data mentah (Wilson dkk., 2017) | Tidak dipilih untuk analisis reproduksibel |
+| **Opsi B:** Unggah CSV ke chatbot AI dan minta langsung tabel + grafik + kesimpulan jadi | *Vehicular* tanpa pagar | Sangat cepat (<2 menit) | Rawan *silent bug*, data mentah bisa bocor bila bukan sintetis, tidak bisa dijalankan ulang lokal (*Restart & Run All*), dan $O_L$ rendah | **Ditolak** |
+| **Opsi C:** Notebook lokal reproduksibel (`S-C01` + `S-C02`) dengan 5 pilar validasi, `assert`, & audit interpretasi (`P-C01`, `P-C02`) | *Mixed Engine* berpagar | 100% transparan, mudah diuji ulang orang lain, *silent bug* tertangkap `assert`, dan aman privasi | Membutuhkan waktu penyiapan lingkungan Python/Colab dan disiplin pengujian | **Dipilih** |
+
+## Proses pengujian dan data
+
+### 1. Bukti Dampak Validasi Data (Sebelum vs. Sesudah *Data Quality Gate*)
+
+Pengujian terprogram pada [datasets/synthetic-quiz-scores.csv](../../../datasets/synthetic-quiz-scores.csv) memperlihatkan secara konkret mengapa validasi 5 pilar wajib dijalankan sebelum agregasi:
+
+- **Jika langsung dihitung tanpa validasi (pola berisiko):**
+  - Baris `S01` terhitung **2 kali** (membobot ganda kelompok `guardrail_tutor`),
+  - Baris `S24` dengan skor mustahil `post_quiz = 105` ikut menaikkan rata-rata kelompok `base_ai_direct` secara keliru (`post_mean` terdistorsi dari `61,25` ke `66,11` dan `delta_mean` melompat dari `4,38` ke `9,44`—lebih dari 2 kali lipat!),
+  - Baris `S23` (`pre_quiz` kosong) dapat memicu error atau bila diisi `0` secara diam-diam langsung merusak rata-rata `guardrail_tutor`.
+- **Setelah melewati 5 pilar validasi (`raw=25 → dedup=24 → nonnull=23 → clean=22`):**
+
+| Mode Belajar (`study_mode`) | `n` | Pre Mean | Post Mean | Delta Mean | Delta Median | Delta SD | Mean *Normalized Gain* |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| `guardrail_tutor` | 8 | 55,00 | 82,50 | 27,50 | 27,50 | 5,98 | 0,616 |
+| `self_study` | 6 | 55,00 | 70,00 | 15,00 | 15,00 | 0,00 | 0,340 |
+| `base_ai_direct` | 8 | 56,88 | 61,25 | 4,38 | 5,00 | 4,17 | 0,090 |
+
+### 2. Interpretasi Terukur (Lolos Audit `P-C02`)
+Pada dataset sintetis terbersihkan ($n = 22$), kelompok `guardrail_tutor` ($n = 8$) mencatat rata-rata kenaikan skor tertinggi (`+27,50`, median `27,50`, SD `5,98`, *normalized gain* `0,616`), diikuti `self_study` (`+15,00`, SD `0,00`, *normalized gain* `0,340`), dan `base_ai_direct` (`+4,38`, median `5,00`, SD `4,17`, *normalized gain* `0,090`). **Keterbatasan mutlak:** angka ini berasal dari **dataset sintetis kecil yang dirancang untuk latihan validasi**, bukan bukti eksperimental empiris dari kelas nyata (lihat `C-L01` untuk protokol uji nyata).
+
+### 3. Tabel Uji Reproduksibilitas oleh Pengguna Luar Tim *(Wajib Diisi Hanya Setelah Uji Dilaksanakan)*
+
+> **Aturan integritas data:** Jangan mengisi tabel sebelum penguji luar Tim 07+08 benar-benar menjalankan ulang notebook di lingkungan mereka sendiri.
+
+| Kode Penguji | Asal Tim | Lingkungan Uji (OS, Python, Pandas) | Lulus *Restart & Run All*? | Seluruh `assert` & Angka Cocok? | Jumlah Kendala Instalasi / Path | Umpan Balik Utama |
+|---|---|---|---|---|---:|---|
+| `U01` | [ISI tim luar] | [ISI] | [ISI Ya/Tidak] | [ISI Ya/Tidak] | [ISI] | [ISI] |
+| `U02` | [ISI tim luar] | [ISI] | [ISI Ya/Tidak] | [ISI Ya/Tidak] | [ISI] | [ISI] |
+
+### 4. Keterbatasan Kasus
+- Dataset sintetis sengaja berukuran kecil ($n=25$ mentah) agar mudah diperiksa manual; dataset riset nyata biasanya memerlukan validasi tambahan (mis. zona waktu, encoding karakter, dan penggabungan banyak tabel).
+- Penguji tanpa Python lokal mungkin memerlukan jalur alternatif **Google Colab** agar tidak terhambat instalasi paket.
+
+## TAIDA, nilai, dan dampak
+
+| Tahap TAIDA | Penerapan dalam Kasus `C-C01` | Bukti Komunikasi yang Dicatat |
+|---|---|---|
+| **T — Target** | Mahasiswa mampu menjalankan analisis data Python yang valid, lolos `assert`, dan reproduksibel di komputer orang lain. | 4 kriteria sukses & tabel uji `U01`–`U02`. |
+| **A — Attention** | Menunjukkan bagaimana 1 angka kotor (`post_quiz = 105`) saja mendistorsi rata-rata kenaikan skor kelompok lebih dari 2× lipat tanpa memunculkan error merah. | Perbandingan angka sebelum vs. sesudah validasi. |
+| **I — Interest** | Memperlihatkan bahwa 10 baris kode 5 pilar + `assert` langsung menangkap seluruh *silent bug* sebelum grafik dibuat. | Kode siap jalankan di `S-C01` dan `S-C02`. |
+| **D — Desire** | Pengguna yakin notebook-nya tidak akan gagal saat dicek dosen/reviewer dan kesimpulannya aman dari klaim berlebihan. | Umpan balik penguji luar tim. |
+| **A — Action** | Penguji menjalankan notebook dari awal sampai akhir (*Restart & Run All*), memeriksa grafik + interpretasi dengan `P-C02`, dan melaporkan temuan lewat `templates/user-test.md`. | Hasil uji empiris & PR perbaikan. |
+
+## Evaluasi dan tindak lanjut
+
+- **Status saat ini:** Dataset sintetis, skrip validasi, angka perbandingan sebelum–sesudah pembersihan, dan protokol uji reproduksibilitas telah lengkap; **uji jalankan ulang di komputer penguji luar (`U01`, `U02`) dan *peer review* lintas tim belum dilaksanakan**.
+- **Rencana tindak lanjut (*Learn*):**
+  1. Tim 07+08 membuat berkas `.ipynb` teruji (diuji lokal + Google Colab) dan memastikan tidak ada masalah *relative path*.
+  2. Minta minimal 2 penguji luar Tim 07+08 menjalankan notebook di komputer mereka pada Hari 15–17.
+  3. Perbaiki bagian *troubleshooting* (mis. beda versi Pandas atau jalur file) sebelum *Showcase* Hari 20.
+
+### Referensi Pendukung Kasus
+- **Peng, R. D. (2011).** *Reproducible Research in Computational Science.* *Science*, 334(6060), 1226–1227. DOI: [https://doi.org/10.1126/science.1213847](https://doi.org/10.1126/science.1213847)
+- **Perry, N., dkk. (2023).** *Do Users Write More Insecure Code with AI Assistants?* *ACM CCS '23*, 2785–2799. DOI: [https://doi.org/10.1145/3576915.3623157](https://doi.org/10.1145/3576915.3623157)
+- **Rule, A., dkk. (2019).** *Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks.* *PLOS Computational Biology*, 15(7), e1007007. DOI: [https://doi.org/10.1371/journal.pcbi.1007007](https://doi.org/10.1371/journal.pcbi.1007007)
+- **Wilson, G., dkk. (2017).** *Good enough practices in scientific computing.* *PLOS Computational Biology*, 13(6), e1005510. DOI: [https://doi.org/10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu merancang dataset sintetis uji, struktur kasus PUDAL, matriks keputusan, dan analisis TAIDA; seluruh angka statistik sebelum/sesudah pembersihan telah dieksekusi dan diverifikasi langsung dengan Python.
+- **Pemeriksaan manusia yang diperlukan:** Tim 07+08 wajib menguji ulang seluruh kode pada Jupyter/Colab, memastikan grafik Matplotlib sesuai standar Tema 05, serta mengisi tabel `U01`–`U02` dari uji reproduksibilitas nyata.
+- **Privasi:** Menggunakan 100% dataset sintetis tanpa identitas pribadi; penguji luar dicatat secara anonim.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(anjuran pedoman: pilih reviewer dari tema berbeda di luar Tim 07+08 agar uji reproduksibilitas benar-benar independen)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(isi tabel `U01`–`U02` dan tautkan catatan `templates/user-test.md`)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Desain studi kasus, dataset sintetis, dan verifikasi angka telah siap, namun **belum dilengkapi uji reproduksibilitas pada komputer penguji luar tim dan peer review lintas tim**.

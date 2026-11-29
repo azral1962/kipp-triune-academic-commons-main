@@ -1,0 +1,62 @@
+---
+title: "Alur Belajar — AI for Academic Problem Solving"
+---
+
+# AI for Academic Problem Solving
+
+**Durasi:** 120–150 menit (disarankan dalam 2 sesi: 60 menit wawancara singkat, *problem framing*, & `S-P01` + 60–90 menit *Decision Matrix*, simulasi sensitivitas, *Premortem* `S-P02`, & evaluasi `C-P01`) · **Tingkat:** Dasar–Menengah · **Status:** DRAFT (menunggu uji pengguna luar tim)
+
+## Sasaran kompetensi
+
+Setelah menyelesaikan alur belajar ini, mahasiswa mampu menganalisis satu masalah nyata kehidupan akademik dari wawancara anonim hingga akar masalah sistemik (*5 Whys* & *Fishbone*), merumuskan *problem statement* netral teknologi ($A \to B$), membandingkan minimal **3 alternatif solusi sejati** pada *Weighted Decision Matrix* beserta **simulasi sensitivitas bobot** (terverifikasi Excel/Python), serta menyusun **3 skenario mitigasi *Project Premortem*** yang dapat dipertahankan secara lisan tanpa AI.
+
+## Prasyarat
+
+- Menyiapkan 1 persoalan nyata kehidupan akademik yang cukup sempit untuk dikaji (dan kesediaan melakukan wawancara singkat anonim terhadap 2–3 narasumber).
+- Memiliki spreadsheet (Google Sheets / Excel) atau Python `3.10+` untuk memverifikasi hitungan matriks keputusan, serta satu layanan LLM.
+- Memahami etika komunikasi KIPP: mengkritisi sistem/proses, melindungi privasi narasumber, dan tidak menyerang individu.
+
+## TAIDA sebagai perjalanan pengguna
+
+1. **Target** — Mahasiswa mampu menghasilkan rekomendasi solusi berbasis akar masalah, *Decision Matrix* yang *robust*, dan rencana mitigasi *Premortem* tanpa terjebak bias solusi dini.
+2. **Attention** — Banyak proyek mahasiswa gagal memberi dampak nyata karena langsung membangun aplikasi/chatbot mahal sebelum memeriksa apakah akar masalahnya sebenarnya cukup diselesaikan dengan perbaikan proses sederhana.
+3. **Interest** — Memadukan *5 Whys* (`P-P01`) dengan *Decision Matrix*, simulasi sensitivitas, dan *devil's advocate Premortem* (`P-P02`) mencegah *confirmation bias* dan membuat argumen solusi jauh lebih meyakinkan.
+4. **Desire** — Mahasiswa mampu mempresentasikan keputusan yang transparan, adil bagi semua pemangku kepentingan, jujur terhadap *trade-off*, dan siap diuji kritik oleh dosen/pengambil keputusan.
+5. **Action** — Ikuti 7 artefak di bawah, kerjakan 1 kasus nyata pilihan Anda, hitung ulang skor di spreadsheet/Python, uji kelayakan ke 1–2 rekan luar tim, dan bagikan umpan balik di forum/Issue.
+
+## Urutan artefak dan siklus PUDAL
+
+| Tahap | Artefak | Aktivitas Pengguna (PUDAL) | Kriteria Pindah Tahap |
+|---|---|---|---|
+| **1. Problem Framing** | [K-P01 — Problem framing dan identifikasi kebutuhan](../topics/06-academic-problem-solving/01-knowledge/06-01-01-k-p01.qmd) | *Perceive:* Pahami beda gejala vs. akar masalah, Fakta/Pendapat/Asumsi, & nilai ($B$) | Lulus Latihan 1–2 di `K-P01` |
+| **2. Keputusan & Risiko** | [K-P02 — Alternatif solusi, keputusan, dan evaluasi nilai](../topics/06-academic-problem-solving/01-knowledge/06-01-02-k-p02.qmd) | *Understand:* Pahami kerangka PrOACT, sensitivitas bobot, & *Project Premortem* | Mampu menghitung & menafsirkan sensitivitas di Latihan 1 |
+| **3. Analisis Akar Masalah** | [S-P01 — Analisis masalah berbantuan AI](../topics/06-academic-problem-solving/02-skills/06-02-01-s-p01.qmd) + [P-P01 — Problem Framing & Root Cause Analyst](../topics/06-academic-problem-solving/03-ai-prompts/06-03-01-p-p01.qmd) | *Perceive & Understand:* Wawancara anonim, *5 Whys*, *reframing*, & *problem statement* | *Problem statement* netral teknologi & dipahami rekan luar |
+| **4. Matriks, Simulasi, & Risiko** | [S-P02 — Decision matrix, simulasi, dan risiko](../topics/06-academic-problem-solving/02-skills/06-02-02-s-p02.qmd) + [P-P02 — Solution Critic & Decision Support](../topics/06-academic-problem-solving/03-ai-prompts/06-03-02-p-p02.qmd) | *Decide & Act:* Bandingkan ≥3 opsi sejati, uji sensitivitas Python/Excel, & *Premortem* | Skor terverifikasi rumus/kode + ≥3 risiko & mitigasi dini |
+| **5. Kasus Kehidupan Akademik** | [C-P01 — Solusi untuk masalah nyata kehidupan akademik](../topics/06-academic-problem-solving/04-case-studies/06-04-01-c-p01.qmd) | *Learn:* Pelajari kasus antrean layanan kampus & uji kelayakan prototipe ke penguji | Mampu mempertahankan *trade-off* keputusan secara lisan ($O_L$) |
+
+## Asesmen dan umpan balik
+
+### Tugas Integratif Individu / Pasangan (Penutup Alur)
+Pilih 1 masalah nyata kehidupan akademik di sekitar Anda, jalankan siklus `K-P01` → `C-P01`, lalu serahkan 4 bukti ringkas:
+1. **Catatan kebutuhan anonim (`S-P01`):** ringkasan ≥2–3 narasumber terpisah antara Fakta, Pendapat, & Asumsi + pohon *5 Whys* + *Problem Statement* netral teknologi ($A \to B$).
+2. ***Weighted Decision Matrix* & Uji Sensitivitas (`S-P02`):** ≥3 alternatif sejati, bobot 100% ditetapkan sebelum skoring, terverifikasi rumus spreadsheet/Python, dan minimal 1 skenario pergeseran bobot.
+3. **Tabel *Project Premortem* (`P-P02`):** ≥3 skenario kegagalan realistis beserta mitigasi konkret dan indikator peringatan dini.
+4. **Rekomendasi Keputusan & Refleksi Nilai (150–250 kata):** memuat *trade-off* jujur, dampak ke seluruh pemangku kepentingan, dan atribusi AI.
+
+### Rubrik Penilaian Ringkas (Lulus minimal 7/10)
+| Kriteria | Bobot | Indikator Lulus |
+|---|---:|---|
+| Kejernihan *problem framing* & bukti wawancara | 2 | Netral teknologi, anonim, memisahkan fakta vs. asumsi, akar masalah sistemik |
+| Kualitas ≥3 alternatif & keadilan pembanding | 2 | ≥3 mekanisme solusi nyata (bukan opsi boneka), menyertakan opsi non-AI/ringan |
+| Ketepatan matriks & uji sensitivitas | 2 | Bobot 100%, hitungan terverifikasi spreadsheet/Python, analisis *robust/sensitive* |
+| Kedalaman *Premortem* & mitigasi risiko | 2 | ≥3 skenario gagal spesifik + mitigasi operasional + indikator peringatan dini |
+| Kejujuran *trade-off* & penguasaan lisan ($O_L$) | 2 | Keputusan di tangan manusia dan dapat dipertanggungjawabkan lisan tanpa AI |
+
+Diskusikan rumusan masalah atau mintalah kritik *devil's advocate* dari tim lain melalui [Forum](../forum/index.qmd) (GitHub Discussions) atau GitHub Issues.
+
+## Bukti penggunaan
+
+- **Status uji pengguna:** Belum dilaksanakan *(menunggu uji kelayakan prototipe & matriks keputusan oleh minimal 2 penguji di luar Tim 11+12 pada Hari 15–17 menggunakan `templates/user-test.md`)*.
+- **Penguji anonim:** `U01`, `U02` *(belum diisi)*.
+- **Temuan utama & revisi:** Belum ada.
+- **Batasan yang diketahui:** Kualitas *Decision Matrix* tetap bergantung pada kejujuran penetapan bobot sebelum skoring dan keterlibatan perspektif semua pemangku kepentingan (tidak hanya mahasiswa).

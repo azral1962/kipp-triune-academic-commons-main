@@ -1,0 +1,62 @@
+---
+title: "Alur Belajar — AI for Coding & Data Analysis"
+---
+
+# AI for Coding & Data Analysis
+
+**Durasi:** 120–150 menit (disarankan dalam 2 sesi: 60 menit prinsip debugging, validasi & `S-C01` + 60–90 menit analisis Pandas/Matplotlib `S-C02` & verifikasi `C-C01`) · **Tingkat:** Dasar–Menengah · **Status:** DRAFT (menunggu uji pengguna luar tim)
+
+## Sasaran kompetensi
+
+Setelah menyelesaikan alur belajar ini, mahasiswa mampu mengubah satu persoalan analisis data menjadi **notebook Python (Pandas & Matplotlib) yang modular, teruji dengan `assert`, lulus 5 pilar *Data Quality Gate*, lulus *Restart Kernel & Run All Cells* di komputer lain**, serta menyusun interpretasi statistik yang jujur terhadap batas ukuran sampel dan desain data.
+
+## Prasyarat
+
+- Memahami dasar Python (variabel, fungsi, tipe data, list/dict) dan memiliki Python `3.10+` (lokal dengan Jupyter/VS Code, atau gratis via Google Colab).
+- Menggunakan dataset terbuka, dataset sintetis bawaan ([datasets/synthetic-quiz-scores.csv](../datasets/synthetic-quiz-scores.csv)), atau data berizin yang telah dianonimkan.
+- Memahami aturan keamanan: tidak memasukkan API key, kata sandi, atau data pribadi mahasiswa ke kode maupun chatbot.
+
+## TAIDA sebagai perjalanan pengguna
+
+1. **Target** — Mahasiswa mampu membangun notebook analisis data reproduksibel yang menangkap 100% anomali data, lulus semua `assert`, dan menghasilkan grafik serta kesimpulan terverifikasi.
+2. **Attention** — Satu angka kotor saja (mis. skor `105` pada skala 0–100) dapat mendistorsi rata-rata kenaikan skor lebih dari 2× lipat **tanpa memunculkan error merah**, dan studi Perry dkk. (2023) menunjukkan kode AI tanpa pemeriksaan kritis cenderung lebih rentan cacat sekaligus memicu *overconfidence*.
+3. **Interest** — Alur 5 pilar validasi + `assert` + prompt tutor (`P-C01`) dan auditor analisis (`P-C02`) membantu menangkap *silent bug* sejak awal tanpa mematikan pemahaman pemrograman mahasiswa.
+4. **Desire** — Mahasiswa memiliki notebook profesional yang jalan mulus saat diperiksa dosen/reviewer dan mampu menjelaskan tiap baris kode serta angkanya secara lisan tanpa AI.
+5. **Action** — Ikuti 7 artefak di bawah, jalankan kode pada `datasets/synthetic-quiz-scores.csv`, uji *Restart & Run All*, audit kesimpulan dengan `P-C02`, dan laporkan temuan di forum/Issue.
+
+## Urutan artefak dan siklus PUDAL
+
+| Tahap | Artefak | Aktivitas Pengguna (PUDAL) | Kriteria Pindah Tahap |
+|---|---|---|---|
+| **1. Kode & Debugging** | [K-C01 — Pemrograman berbantuan AI dan debugging](../topics/04-coding-data/01-knowledge/04-01-01-k-c01.qmd) | *Perceive:* Pahami 3 kelas error (*silent bug*) & 5 langkah debugging | Lulus Latihan 1–2 di `K-C01` |
+| **2. Validasi & Reproduksibilitas** | [K-C02 — Analisis data, validasi, dan reproduksibilitas](../topics/04-coding-data/01-knowledge/04-01-02-k-c02.qmd) | *Understand:* Pahami 5 pilar *Data Quality Gate* & aturan notebook reproduksibel | Mampu mengaudit 4 masalah notebook di Latihan 1 |
+| **3. Notebook Modular & Uji** | [S-C01 — Notebook Python dari masalah ke pengujian](../topics/04-coding-data/02-skills/04-02-01-s-c01.qmd) + [P-C01 — Coding Tutor & Debugging](../topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd) | *Decide & Act:* Bangun fungsi bersih + ≥3 `assert` (normal, batas, invalid) | Seluruh `assert` lulus & bebas *absolute path* |
+| **4. Pandas, Matplotlib, & Audit** | [S-C02 — Notebook Pandas dan Matplotlib](../topics/04-coding-data/02-skills/04-02-02-s-c02.qmd) + [P-C02 — Data Analysis & Verification](../topics/04-coding-data/03-ai-prompts/04-03-02-p-c02.qmd) | *Act & Verify:* Jalankan agregasi (`n`, *mean*, *median*, `SD`), grafik jujur, & audit klaim | Angka & grafik cocok 100%; klaim bebas *overclaim* |
+| **5. Kasus Terpadu & Uji Ulang** | [C-C01 — Analisis dataset akademik dengan verifikasi](../topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd) | *Learn:* Bandingkan dampak sebelum vs. sesudah validasi & uji *Restart & Run All* | Lulus dijalankan ulang & dapat dijelaskan mandiri ($O_L$) |
+
+## Asesmen dan umpan balik
+
+### Tugas Integratif Individu (Penutup Alur)
+Gunakan `datasets/synthetic-quiz-scores.csv` (atau 1 dataset terbuka/berizin lain), lalu serahkan 4 bukti ringkas:
+1. **Notebook reproduksibel:** memuat sel Markdown tujuan & sumber data, versi Python/Pandas, *relative path*, 5 pilar validasi dengan log `n awal → n bersih`, dan lulus **Restart Kernel & Run All Cells**.
+2. **Rangkaian pengujian otomatis:** minimal 3 `assert` (kasus normal, batas/kosong, dan rentang tidak valid).
+3. **Tabel statistik lengkap & 2 grafik Matplotlib:** menampilkan `n`, *mean*, *median*, `SD`, label satuan/sumbu jujur, dan catatan sumber data.
+4. **Paragraf interpretasi terukur (100–150 kata)** + log audit `P-C02` dan pernyataan atribusi AI.
+
+### Rubrik Penilaian Ringkas (Lulus minimal 7/10)
+| Kriteria | Bobot | Indikator Lulus |
+|---|---:|---|
+| Kebersihan data & 5 pilar validasi | 2 | Seluruh duplikat, *missing*, dan *out-of-range* ditangani & dicatat transparan |
+| Modularitas kode & `assert` pengujian | 2 | Fungsi kecil mudah dibaca + ≥3 `assert` lulus |
+| Reproduksibilitas & keamanan data | 2 | *Relative path*, *Restart & Run All* bersih, tanpa data privat/API key |
+| Ketepatan statistik, grafik, & batas klaim | 2 | Angka cocok 100%, grafik jujur, tidak mengklaim kausalitas tanpa dasar |
+| Penguasaan kode & hasil tanpa AI ($O_L$) | 2 | Mampu menjelaskan alur fungsi dan memodifikasi 1 filter secara lisan/mandiri |
+
+Diskusikan kendala lingkungan Python/Colab atau usulkan perbaikan kode melalui [Forum](../forum/index.qmd) (GitHub Discussions) atau GitHub Issues.
+
+## Bukti penggunaan
+
+- **Status uji pengguna:** Belum dilaksanakan *(menunggu uji reproduksibilitas pada komputer minimal 2 penguji di luar Tim 07+08 pada Hari 15–17 menggunakan `templates/user-test.md`)*.
+- **Penguji anonim:** `U01`, `U02` *(belum diisi)*.
+- **Temuan utama & revisi:** Belum ada.
+- **Batasan yang diketahui:** Perbedaan versi lokal Python/Pandas atau *working directory* Jupyter sering memicu `FileNotFoundError` jika pengguna belum memeriksa `Path.cwd()`.

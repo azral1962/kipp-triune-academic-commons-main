@@ -1,0 +1,125 @@
+---
+title: "Revisi draf dengan jejak perbaikan"
+id: "C-W01"
+index_code: "03.04.01"
+type: "cases"
+theme: "writing"
+owner: "Tim 05+06"
+priority: P2
+status: draft
+ai_usage: "Draf studi kasus PUDAL, contoh evolusi draf esai etika AI (v0.1 -> v0.2 -> v1.0), matriks keputusan, tabel jejak revisi, dan protokol uji pengguna disusun dengan bantuan AI mengacu pada K-W01, K-W02, S-W01, S-W02, P-W01, P-W02, serta referensi terverifikasi (Booth dkk. 2016; COPE 2023; Bastani dkk. 2025; Walters & Wilder 2023; UNESCO 2023); data hasil uji lapangan dari penguji luar tim (U01, U02) dibiarkan kosong untuk diisi hanya setelah pengujian aktual dilaksanakan."
+---
+
+## Masalah nyata dan siapa pengguna
+
+- **Konteks masalah (*Perceive*):** Mahasiswa sering mengumpulkan naskah esai atau makalah yang hanya melewati satu kali penulisan (*single-pass draft*)—baik ditulis terburu-buru dengan argumen melompat maupun ditulis ulang penuh oleh AI sehingga kehilangan suara penulis, memunculkan *overclaiming*, dan rawan kesalahan sitasi. Tanpa **jejak perbaikan (*revision trail*)**, sulit membuktikan mana kontribusi pemikiran asli mahasiswa dan mana peran AI.
+- **Pengguna sasaran:** Mahasiswa sarjana yang sedang menyusun esai ilmiah (800–1.500 kata) dan ingin meningkatkan kualitas argumentasi serta koherensi secara transparan menggunakan AI sebagai pelatih outline dan peninjau kritis.
+- **Persetujuan dan privasi pengguna:** Uji coba pilot dilakukan secara sukarela bersama minimal **2 penguji di luar Tim 05+06** memakai kode anonim (`U01`, `U02`). Draf pribadi penguji tidak dipublikasikan tanpa izin eksplisit.
+- **Observasi kebutuhan awal:** *(Catatan untuk Tim 05+06: lengkapi ringkasan ini dengan temuan wawancara aktual ≥3 calon pengguna per tim pada Hari 1–3).*
+
+## Target dan ukuran keberhasilan
+
+### Kondisi Awal ($A$) → Sasaran Terukur ($B$)
+- **Kondisi awal ($A$):** Draf awal `v0.1` masih memiliki klaim terlalu umum/mutlak, kurang bukti terverifikasi, transisi antarparagraf patah, belum memiliki bagian sanggahan (*Acknowledgment & Response*), dan belum menyertakan pernyataan atribusi AI yang auditable.
+- **Sasaran terukur ($B$):** Melalui satu siklus PUDAL menggunakan paket Tema 03, pengguna menghasilkan draf revisi akhir `v1.0` disertai **Jejak Perbaikan (`v0.1 → v0.2 → v1.0`)** yang memenuhi 4 kriteria:
+  1. **Peningkatan skor rubrik argumentasi & koherensi:** Seluruh 5 unsur argumen (Booth dkk., 2016) terpenuhi dan lolos *Reverse Logic Check*.
+  2. **Bukti kendali manusia (*Revision Log*):** Tersedia minimal 4 keputusan revisi tercatat, mencakup minimal **1 komentar AI yang dimodifikasi atau ditolak** beserta alasan rasional penulis.
+  3. **Integritas 100% (*Zero Fabrication*):** Seluruh sitasi terverifikasi terhadap sumber primer dan atribusi AI ditulis lengkap 4 unsur sesuai standar COPE (2023) & `K-W02`.
+  4. **Kepemilikan intelektual ($O_L$):** Penulis mampu menjelaskan secara lisan tanpa layar AI mengapa tesisnya dirumuskan demikian dan mengapa ia menerima/menolak kritik tertentu.
+
+## Artefak yang digunakan
+
+Kasus ini memadukan seluruh 6 artefak Tema 03 dalam siklus **PUDAL**:
+
+| Tahap PUDAL | Artefak yang Dipakai | Peran dalam Kasus `C-W01` |
+|---|---|---|
+| **Perceive** | [K-W01 — Struktur karya ilmiah & argumentasi](../01-knowledge/03-01-01-k-w01.qmd) | Mendiagnosis kelemahan struktur argumen & koherensi pada `v0.1` |
+| **Understand** | [K-W02 — Integritas akademik, sitasi, & atribusi AI](../01-knowledge/03-01-02-k-w02.qmd) | Menetapkan batas Zona Hijau/Kuning/Merah, cek sitasi, dan format atribusi AI 4 unsur |
+| **Decide** | [Learning Path 03 — Academic Writing](../../../learning-paths/03-academic-writing.qmd) | Memilih alur *Diagnostic Review + Human Rewrite* dibanding *AI Full Rewrite* |
+| **Act (Outline)** | [S-W01](../02-skills/03-02-01-s-w01.qmd) + [P-W01 — Academic Outline Coach](../03-ai-prompts/03-03-01-p-w01.qmd) | Menata ulang kerangka argumen & kalimat topik sebelum menulis ulang (`v0.2`) |
+| **Act (Revisi)** | [S-W02](../02-skills/03-02-02-s-w02.qmd) + [P-W02 — Critical Writing Reviewer](../03-ai-prompts/03-03-02-p-w02.qmd) | Mengaudit 4 dimensi, melakukan triase Terima/Modifikasi/Tolak, dan menyusun `v1.0` + *Revision Log* |
+| **Learn** | `templates/user-test.md` + Forum GitHub Discussions | Menguji keterpakaian alur pada `U01`–`U02` dan merevisi templat |
+
+## Alternatif dan keputusan
+
+Perbandingan 3 alternatif proses revisi draf ilmiah (*Decide*):
+
+| Alternatif Revisi | Engine Utama | Keunggulan | Risiko / Kelemahan | Keputusan |
+|---|---|---|---|---|
+| **Opsi A:** Revisi mandiri total tanpa umpan balik luar | *Natural Engine* saja | 100% suara penulis asli | Penulis sering mengalami *blind spot* terhadap lompatan logika sendiri | Kurang optimal bila tanpa *peer review* awal |
+| **Opsi B:** Menempel draf ke chatbot dengan perintah *"Tulis ulang biar rapi dan ilmiah"* | *Vehicular/Instrumental* tanpa pagar | Sangat cepat dan lancar secara permukaan | Menghilangkan suara penulis, berisiko mengubah makna bukti/menyelipkan sitasi liar, melanggar integritas bila tanpa kendali ($O_L$ rendah) | **Ditolak** |
+| **Opsi C:** Baseline `v0.1` → Audit outline (`P-W01`) & kritik diagnostik 4 dimensi (`P-W02`) → Triase manusia (Terima/Modifikasi/Tolak) → Tulis ulang mandiri (`v1.0`) + *Revision Log* + Atribusi COPE | *Mixed Engine* berpagar | Meningkatkan ketajaman argumen & koherensi sambil menjaga 100% kepemilikan intelektual dan bukti audit revisi | Memerlukan waktu 45–60 menit untuk pencatatan log dan cek sumber primer | **Dipilih** |
+
+## Proses pengujian dan data
+
+### 1. Demonstrasi Jejak Evolusi Draf (`v0.1 → v0.2 → v1.0`) — Topik: *Etika Penggunaan AI dalam Pekerjaan Akademik*
+
+Contoh ringkas berikut mendemonstrasikan bagaimana satu blok argumen esai berevolusi melalui 3 versi yang dapat diaudit:
+
+| Versi | Cuplikan Kondisi Naskah | Fokus Perbaikan / Peran Triune |
+|---|---|---|
+| **`v0.1` (Draf Awal Mandiri)** | *"AI sekarang dipakai hampir semua mahasiswa. Banyak penelitian bilang AI bisa membantu, tapi juga bisa bikin malas dan salah kutipan. Jadi dosen harus membuat aturan tegas agar tidak ada kecurangan."* | *Natural Engine awal:* gagasan inti sudah ada, tetapi pembuka klise, tanpa sitasi spesifik, klaim terlalu kabur (`"aturan tegas"`), dan tanpa sanggahan. |
+| **`v0.2` (Pasca `P-W01` & `P-W02`)** | Outline ditata ulang (CARS → Risiko tanpa pagar → Desain pagar & verifikasi → Atribusi COPE → Sanggahan). `P-W02` menandai 3 masalah: (1) `"banyak penelitian"` tanpa bukti, (2) belum membedakan AI polos vs. AI berpagar, (3) belum ada tanggapan terhadap keberatan beban kerja verifikasi. | *Instrumental Critic (AI):* memetakan celah struktur, bukti, dan *overclaiming* **tanpa menulis ulang penuh**. |
+| **`v1.0` (Final oleh Personal Intelligence)** | *"Tantangan utama pemanfaatan AI generatif di perguruan tinggi bukanlah melarang teknologinya, melainkan merancang pagar pedagogis dan verifikasi sumber yang dapat diaudit. Studi eksperimental Bastani dkk. (2025) membuktikan bahwa LLM tanpa pagar menurunkan skor ujian mandiri, sementara Walters & Wilder (2023) menunjukkan tingginya fabrikasi sitasi pada keluaran chatbot polos. Oleh sebab itu, sejalan dengan posisi COPE (2023) dan UNESCO (2023), kebijakan mata kuliah perlu mewajibkan verifikasi referensi primer, atribusi penggunaan AI yang spesifik, serta asesmen mandiri tanpa AI. Meski protokol ini menambah waktu pemeriksaan di awal, beban tersebut dapat dikelola melalui templat rubrik bersama dan tinjauan sejawat lintas tim."* | *Natural Engine final (PI):* penulis membuka sumber primer, memilih sitasi terverifikasi, memasukkan *Acknowledgment & Response*, menolak saran AI yang terlalu luas, dan menulis ulang dengan suara akademik sendiri. |
+
+### 2. Contoh *Revision Log* Kasus `C-W01`
+
+| No | Temuan (`P-W02`) | Keputusan Manusia | Tindakan & Bukti Verifikasi |
+|---|---|---|---|
+| 1 | Klaim `"banyak penelitian"` kosong tanpa sumber | **Terima** | Mengganti dengan 2 studi empiris terverifikasi DOI (`Bastani dkk., 2025`; `Walters & Wilder, 2023`). |
+| 2 | Solusi `"aturan tegas"` terlalu normatif | **Modifikasi** | Merinci menjadi 3 pagar operasional: verifikasi sumber primer, atribusi COPE (2023), dan asesmen mandiri tanpa AI. |
+| 3 | Tidak ada *Acknowledgment & Response* | **Terima** | Menambahkan kalimat akhir mengakui tambahan waktu pemeriksaan beserta mitigasinya. |
+| 4 | Saran AI memperluas rekomendasi ke "seluruh jenjang SD–SMA" | **Tolak** | Di luar ruang lingkup pertanyaan penelitian mahasiswa sarjana. |
+
+### 3. Tabel Data Uji Pengguna Paket Tema 03 *(Wajib Diisi Hanya Setelah Uji Dilaksanakan)*
+
+> **Aturan integritas data:** Jangan mengisi tabel sebelum pengujian nyata dijalankan. Minta minimal 2 penguji di luar Tim 05+06 (`U01`, `U02`) membawa 2–3 paragraf draf asli mereka sendiri dan menjalankan alur `S-W01`/`S-W02` + `P-W01`/`P-W02`, lalu catat hasilnya apa adanya.
+
+| Kode Penguji | Asal Tim | Model AI & Tanggal Uji | Skor Rubrik `v0.1` → `v1.0` (0–10) | Jumlah Keputusan Modifikasi/Tolak di Log | % Sitasi Terverifikasi | Kendala Utama yang Diamati |
+|---|---|---|---:|---:|---:|---|
+| `U01` | [ISI tim luar] | [ISI model, YYYY-MM-DD] | [ISI] | [ISI] | [ISI] | [ISI] |
+| `U02` | [ISI tim luar] | [ISI model, YYYY-MM-DD] | [ISI] | [ISI] | [ISI] | [ISI] |
+
+### 4. Keterbatasan Kasus
+- Contoh demonstrasi `v0.1 → v1.0` di atas adalah cuplikan satu blok argumen ilustratif; pada praktikum penuh, Tim 05+06 wajib menguji seluruh alur pada satu draf utuh (800–1.500 kata) milik tim/penguji.
+- Penilaian kualitas tulisan tetap memerlukan bacaan manusia (reviewer lintas tim), bukan semata penilaian otomatis.
+
+## TAIDA, nilai, dan dampak
+
+| Tahap TAIDA | Penerapan dalam Kasus `C-W01` | Bukti Komunikasi yang Dicatat |
+|---|---|---|
+| **T — Target** | Mahasiswa mampu merevisi draf esai ilmiahnya dengan jejak perbaikan auditable, 100% sitasi valid, dan atribusi AI jujur. | Rubrik 5 aspek & syarat *Revision Log*. |
+| **A — Attention** | Memperlihatkan perbedaan mencolok antara draf generik/kabur (`v0.1`) vs. paragraf argumentatif berbasis bukti (`v1.0`). | Perbandingan tabel `v0.1 → v0.2 → v1.0`. |
+| **I — Interest** | Menunjukkan bahwa AI dipakai sebagai *reviewer* kritis (bukan *ghostwriter*) sehingga suara penulis tetap utuh dan aman secara etika. | Format triase Terima/Modifikasi/Tolak. |
+| **D — Desire** | Penulis merasa lebih percaya diri menghadapi presentasi/tanya-jawab dosen karena seluruh keputusan revisi dan sumber dapat dipertanggungjawabkan. | Umpan balik penguji `U01` & `U02`. |
+| **A — Action** | Penguji menjalankan `P-W02` pada drafnya sendiri, menyusun *Revision Log*, menulis atribusi COPE 4 unsur, dan mengirim umpan balik lewat `templates/user-test.md`. | Hasil uji empiris & PR perbaikan paket. |
+
+## Evaluasi dan tindak lanjut
+
+- **Status saat ini:** Rancangan kasus PUDAL, demonstrasi evolusi `v0.1 → v0.2 → v1.0`, *Revision Log*, dan protokol uji pengguna telah lengkap; **uji coba lapangan pada `U01`–`U02` dan *peer review* lintas tim belum dilaksanakan**.
+- **Rencana tindak lanjut (*Learn*):**
+  1. Tim 05+06 menguji paket ini pada 1 esai utuh (800–1.200 kata) dan melampirkan jejak `git diff` / *Revision Log* nyata.
+  2. Libatkan minimal 2 penguji di luar Tim 05+06 (mis. dari tema berbeda) pada Hari 15–17.
+  3. Perbarui `P-W01` dan `P-W02` berdasarkan temuan uji sebelum *Showcase* Hari 20.
+
+### Referensi Pendukung Kasus
+- **Bastani, H., dkk. (2025).** *Generative AI without guardrails can harm learning.* *PNAS*, 122(26), e2422633122. DOI: [https://doi.org/10.1073/pnas.2422633122](https://doi.org/10.1073/pnas.2422633122)
+- **Booth, W. C., dkk. (2016).** *The Craft of Research* (4th ed.). University of Chicago Press. ISBN 978-0-226-23973-6.
+- **COPE. (2023).** *Authorship and AI tools: COPE position statement.* DOI: [https://doi.org/10.24318/cCVRZBms](https://doi.org/10.24318/cCVRZBms)
+- **UNESCO. (2023).** *Guidance for generative AI in education and research.* DOI: [https://doi.org/10.54675/EWZM9535](https://doi.org/10.54675/EWZM9535)
+- **Walters, W. H., & Wilder, E. I. (2023).** *Fabrication and errors in the bibliographic citations generated by ChatGPT.* *Scientific Reports*, 13, 14045. DOI: [https://doi.org/10.1038/s41598-023-41032-5](https://doi.org/10.1038/s41598-023-41032-5)
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun rancangan studi kasus PUDAL, contoh evolusi blok paragraf `v0.1 → v0.2 → v1.0`, matriks keputusan 3 opsi revisi, dan protokol uji lapangan.
+- **Pemeriksaan manusia yang diperlukan:** Tim 05+06 wajib memverifikasi seluruh rujukan primer, menjalankan uji nyata dengan `U01`–`U02`, dan mengisi tabel data empiris berdasarkan hasil uji aktual tanpa rekayasa.
+- **Privasi:** Penguji dicatat hanya dengan kode anonim (`U01`, `U02`) dengan izin terdokumentasi pada `templates/user-test.md`.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(anjuran pedoman: pilih reviewer dari tema berbeda di luar Tim 05+06 agar pemeriksaan independen)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(isi tabel `U01`–`U02` dan tautkan catatan `templates/user-test.md`)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Desain studi kasus dan contoh jejak revisi sudah tersusun, namun **belum dilengkapi data hasil uji pengguna nyata dan peer review lintas tim**.

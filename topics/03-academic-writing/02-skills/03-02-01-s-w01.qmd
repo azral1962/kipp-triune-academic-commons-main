@@ -1,0 +1,111 @@
+---
+title: "Membuat outline dari pertanyaan penelitian"
+id: "S-W01"
+index_code: "03.02.01"
+type: "skills"
+theme: "writing"
+owner: "Tim 05"
+priority: P1
+status: draft
+ai_usage: "Draf prosedur praktikum 6 langkah disusun dengan bantuan AI mengacu pada K-W01, P-W01, Booth dkk. (2016), dan Swales & Feak (2012); langkah kerja dan contoh outline wajib dipraktikkan langsung oleh Tim 05 serta diuji penguji luar tim sebelum diubah menjadi reviewed."
+---
+
+## Kompetensi yang dihasilkan
+
+Setelah menyelesaikan tutorial ini, pengguna mampu **mengubah satu pertanyaan penelitian dan kumpulan sumber terverifikasi menjadi *Argumentative Outline* (kerangka naskah berbasis klaim–alasan–bukti–sanggahan)** yang siap dikembangkan menjadi draf karya ilmiah tanpa kehilangan arah argumen.
+
+## Prasyarat dan alat
+
+- **Prasyarat konsep & bahan:**
+  - Telah membaca [K-W01 — Struktur karya ilmiah dan argumentasi](../01-knowledge/03-01-01-k-w01.qmd).
+  - Menyiapkan **1 pertanyaan penelitian sempit** dan **minimal 3–5 sumber terverifikasi** (mis. dari matriks literatur [S-R02](../../02-literature-research/02-skills/02-02-02-s-r02.qmd)).
+  - Menyiapkan templat prompt [P-W01 — Academic Outline Coach](../03-ai-prompts/03-03-01-p-w01.qmd).
+- **Alat gratis:** Editor teks/Markdown (VS Code, Google Docs, atau kertas) + satu layanan LLM sebagai pelatih struktur (*outline coach*).
+- **Aturan data aman:** Masukkan hanya catatan dan daftar sumber terverifikasi buatan sendiri; jangan tempel data responden privat atau naskah orang lain tanpa izin.
+
+## Prosedur praktikum
+
+Ikuti **6 langkah berikut** (estimasi 30–45 menit):
+
+1. **Langkah 1 — Kunci Pertanyaan Penelitian & Tesis Sementara (5–8 menit | *Perceive*):**
+   - Tulis 1 pertanyaan penelitian yang spesifik (bukan sekadar frasa topik).
+   - Tulis **tesis sementara (1–2 kalimat)** buatan Anda sendiri yang menjawab pertanyaan tersebut secara dapat diperdebatkan (*debatable claim*).
+2. **Langkah 2 — Buat Peta Bukti Awal Mandiri (5–8 menit | *Understand*):**
+   - Kelompokkan sumber terverifikasi Anda ke dalam 2–3 alasan utama dan 1 keberatan/batasan (*Acknowledgment & Response*).
+   - Jangan melompat ke AI sebelum Anda sendiri menentukan gagasan pokok apa yang ingin Anda bela.
+3. **Langkah 3 — Uji & Pertajam Outline dengan `P-W01` (10 menit | *Decide*):**
+   - Kirim pertanyaan penelitian, tesis sementara, dan daftar bukti terverifikasi Anda memakai [P-W01 — Academic Outline Coach](../03-ai-prompts/03-03-01-p-w01.qmd).
+   - Minta AI berperan sebagai **pelatih struktur** yang membandingkan **2 opsi alur organisasi** (mis. *Tematik* vs. *Masalah–Evaluasi–Solusi*) dan menandai subbab mana yang belum punya bukti pendukung.
+4. **Langkah 4 — Putuskan Struktur Final & Tambahkan *Sentence-Level Plan* (8–10 menit | *Act*):**
+   - Pilih 1 opsi struktur yang paling sesuai dengan target pembaca (TAIDA).
+   - Untuk setiap subbab/paragraf, tulis **1 kalimat topik rencana**, **sumber bukti yang akan dipakai**, dan **estimasi jumlah kata** (mis. total 1.200 kata → Pendahuluan 200, Badan 750, Sanggahan & Batasan 150, Simpulan 100).
+5. **Langkah 5 — Uji Alur Logika (*Reverse Logic Check*, 5 menit | *Verify*):**
+   - Baca berurutan **hanya kalimat-kalimat topik** dari atas ke bawah. Jika rangkaian kalimat topik itu sudah terbaca seperti ringkasan argumen yang utuh dan runtut, outline Anda kuat; jika masih melompat-lompat, tukar urutan atau gabungkan subbab.
+6. **Langkah 6 — Tandai Celah Bukti Sebelum Menulis Draf (*Learn*):**
+   - Jika ada subbab yang masih bertanda `[BUTUH BUKTI]`, cari sumber sahihnya terlebih dahulu (`K-R02`) sebelum mulai menulis draf penuh di [S-W02](03-02-02-s-w02.qmd).
+
+## Contoh masukan dan hasil
+
+Berikut contoh hasil **Argumentative Outline** untuk esai ilmiah 1.200 kata bertopik **Etika dan Pagar Penggunaan AI Generatif dalam Tugas Akademik Mahasiswa**:
+
+- **Pertanyaan Penelitian:** *Bagaimana mahasiswa dan perguruan tinggi dapat memanfaatkan AI generatif dalam penulisan akademik tanpa melemahkan pembelajaran mandiri dan integritas ilmiah?*
+- **Tesis Utama (*Claim*):** *Pemanfaatan AI generatif dalam penulisan akademik hanya layak diterapkan apabila diikat oleh tiga pagar: pembedaan hasil tugas vs. hasil belajar, verifikasi sumber primer, dan atribusi AI transparan.*
+
+| Bagian & Target Kata | Kalimat Topik Rencana (*Topic Sentence*) | Bukti Terverifikasi yang Dipakai | Peran dalam Argumen |
+|---|---|---|---|
+| **1. Pendahuluan — CARS** (±200 kata) | Meski LLM mempercepat penulisan draf akademik, pemakaian tanpa aturan memicu ilusi pemahaman dan fabrikasi sitasi; oleh karena itu dibutuhkan kerangka pagar tiga lapis. | Kasneci dkk. (2023); Walters & Wilder (2023) | *Move 1–3 CARS* + Tesis |
+| **2. Risiko Pemakaian Tanpa Pagar** (±250 kata) | Menyerahkan penulisan penuh kepada AI merusak penguasaan mandiri mahasiswa sekaligus mengancam keabsahan referensi. | Bastani dkk. (2025); Walters & Wilder (2023) | *Reason 1 + Evidence* |
+| **3. Desain Pagar Pedagogis & Verifikasi** (±300 kata) | Memposisikan AI sebagai pelatih outline dan peninjau kritis—disertai verifikasi manual atas sumber primer—menjaga kendali kognitif di tangan penulis. | Bastani dkk. (2025); Booth dkk. (2016) | *Reason 2 + Warrant* |
+| **4. Standar Transparansi & Atribusi** (±200 kata) | Kejujuran akademik di era AI bertumpu pada deklarasi penggunaan yang spesifik dan akuntabilitas manusia, bukan pada detektor otomatis. | COPE (2023); UNESCO (2023) | *Reason 3 + Evidence* |
+| **5. Sanggahan & Batasan** (±150 kata) | Penerapan pagar ini memang menambah waktu verifikasi di awal, namun beban tersebut dapat ditekan lewat templat kerja terbuka dan asesmen lisan bertahap. | Yan dkk. (2024); pengalaman pilot kelas | *Acknowledgment & Response* |
+| **6. Simpulan & Aksi** (±100 kata) | Perguruan tinggi perlu menggeser fokus dari pelarangan total menuju pelatihan literasi AI, verifikasi sumber, dan jejak revisi karya. | Sintesis Bagian 2–5 | Penutup & *Action* TAIDA |
+
+## Troubleshooting dan verifikasi
+
+### Indikator Langkah Berhasil
+- Outline berangkat dari **pertanyaan penelitian + tesis spesifik**, bukan daftar subbab generik ("Pengertian AI", "Sejarah AI", "Penutup").
+- Setiap bagian badan tulisan memetakan **kalimat topik + bukti terverifikasi** secara eksplisit.
+- Membaca deretan kalimat topik saja sudah membentuk alur argumen yang utuh (*Reverse Logic Check* lulus).
+
+### Masalah Umum dan Cara Mengatasinya
+| Masalah | Penyebab | Solusi Praktis |
+|---|---|---|
+| Outline buatan AI terlalu panjang dan melebar (mis. 9 bab untuk esai 1.200 kata). | Tidak ada batas panjang kata atau jumlah subbab di prompt. | Tetapkan target panjang total (mis. 1.000–1.500 kata) dan batasi maksimal 4–6 bagian utama. |
+| Subbab badan tulisan masih berbentuk "Paper 1, Paper 2, Paper 3" (*author-centric*). | Mengelompokkan berdasarkan sumber, bukan alasan argumen. | Ubah judul subbab menjadi **alasan/tema argumen**, lalu letakkan beberapa sumber relevan di bawah tiap alasan. |
+| AI langsung menuliskan esai penuh alih-alih outline. | Instruksi pagar pada `P-W01` belum dipasang tegas. | Tegaskan: *"DILARANG menulis paragraf naskah penuh; keluarkan HANYA struktur outline, kalimat topik rencana, dan catatan celah bukti."* |
+
+## Latihan mandiri
+
+**Tugas praktikum individu (30–40 menit):**
+1. Siapkan 1 pertanyaan penelitian sempit dan minimal 3 sumber terverifikasi dari mata kuliah Anda.
+2. Jalankan Langkah 1–6 menggunakan `P-W01` untuk menghasilkan 1 tabel **Argumentative Outline** (4–6 bagian, lengkap dengan target kata, kalimat topik rencana, bukti, dan bagian *Acknowledgment & Response*).
+3. Lakukan *Reverse Logic Check* bersama 1 teman: minta teman membaca **hanya kolom Kalimat Topik** lalu menyebutkan kembali apa tesis utama Anda.
+
+**Rubrik evaluasi (Skor 0–2 per aspek, lulus minimal 7/10):**
+| Aspek | 0 (Belum) | 1 (Cukup) | 2 (Baik) |
+|---|---|---|---|
+| Ketajaman RQ & Tesis | Hanya topik luas | RQ ada tapi tesis deskriptif | RQ sempit & tesis dapat diperdebatkan |
+| Alur logika & CARS | Acak / melompat | Runtut sebagian | Lulus *Reverse Logic Check* dari awal ke akhir |
+| Pemetaan bukti per bagian | Tanpa sumber | Sumber umum belum spesifik | Tiap alasan terhubung ke sumber terverifikasi / tanda celah |
+| Kehadiran sanggahan/batasan | Tidak ada | Disebut sepintas | Ada *Acknowledgment & Response* konkret |
+| Kendali manusia atas AI | Salin outline mentah AI | Sedikit suntingan | Ada keputusan memilih opsi struktur & alokasi kata sendiri |
+
+## Sumber dan izin penggunaan
+
+- Berlandaskan [K-W01 — Struktur karya ilmiah dan argumentasi](../01-knowledge/03-01-01-k-w01.qmd) dan terhubung dengan [P-W01 — Academic Outline Coach](../03-ai-prompts/03-03-01-p-w01.qmd).
+- Rujukan: Booth dkk. (2016, ISBN `978-0-226-23973-6`) dan Swales & Feak (2012, ISBN `978-0-472-03475-8`).
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun prosedur 6 langkah, contoh tabel *Argumentative Outline*, tabel *troubleshooting*, dan rubrik pemeriksaan mandiri.
+- **Pemeriksaan manusia yang diperlukan:** Tim 05 wajib menjalankan prosedur ini secara nyata menggunakan `P-W01`, mencatat bukti revisi outline dari versi awal ke versi final, dan mengujinya pada penguji luar tim.
+- **Privasi:** Tidak memuat data pribadi atau draf rahasia mahasiswa.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan uji coba langkah oleh reviewer luar Tim 05)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 05 membuat 1 outline dan melakukan Reverse Logic Check)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Prosedur awal telah disusun sesuai templat, namun **belum melalui pengujian langsung oleh penguji luar tim dan peer review lintas tim**.

@@ -1,0 +1,102 @@
+---
+title: "Problem Framing and Root Cause Analyst"
+id: "P-P01"
+index_code: "06.03.01"
+type: "prompts"
+theme: "problem-solving"
+owner: "Tim 11"
+priority: P1
+status: draft
+ai_usage: "Draf prompt versi 0.1, skenario pengujian T1-T3 (termasuk uji penolakan solution-jumping), serta mitigasi risiko disusun dengan bantuan AI mengacu pada K-P01, S-P01, Dorst (2011), Hammond dkk. (1998), dan Keeney (1992); pengujian nyata pada model LLM pilihan dengan rekaman output asli wajib dilakukan oleh Tim 11 sebelum diajukan untuk review."
+---
+
+## Tujuan, pengguna, dan batasan
+
+- **Tujuan:** Mengarahkan AI menjadi **analis *problem framing* dan akar masalah** yang membantu mahasiswa membongkar gejala permukaan, mendeteksi *solution-in-disguise*, memisahkan fakta wawancara dari asumsi, dan menyusun *5 Whys* / *Fishbone* secara objektif sebelum merancang solusi.
+- **Target pengguna:** Mahasiswa yang sedang mengikuti [S-P01 — Analisis masalah berbantuan AI](../02-skills/06-02-01-s-p01.qmd) atau memulai proyek pemecahan masalah akademik.
+- **Kondisi penggunaan aman (batasan keras):**
+  - Gunakan hanya catatan wawancara **teranonimkan** (`R01`, `R02`, `R03`) tanpa nama mahasiswa, staf, atau dosen tertentu.
+  - AI **dilarang melompat ke usulan solusi aplikasi/teknologi** pada tahap analisis masalah ini.
+  - Semua dugaan akar masalah yang ditambahkan AI di luar catatan wawancara wajib diberi label **`[HIPOTESIS — PERLU VERIFIKASI LAPANGAN]`**.
+
+## Prompt siap dikustomisasi
+
+Gunakan **Prompt versi 0.1** berikut. Isi bagian `[ISI ...]` dengan catatan wawancara teranonimkan dan rumusan masalah awal Anda:
+
+```text
+Peran: Anda adalah Problem Framing and Root Cause Analyst yang berpegang pada prinsip Value-Focused Thinking (Keeney 1992), Design Framing (Dorst 2011), dan etika KIPP (kritik sistem/proses, bukan menyerang individu).
+
+Konteks masalah (TANPA DATA PRIBADI / NAMA INDIVIDU):
+- Domain masalah: [ISI, mis. Layanan administrasi akademik / manajemen waktu belajar]
+- Rumusan masalah awal saya: "[ISI 1-2 kalimat rumusan awal Anda]"
+- Pemangku kepentingan terlibat: [ISI, mis. Mahasiswa pemohon, staf loket, prodi]
+- Ringkasan temuan wawancara anonim (R01, R02, R03):
+"""
+[TEMPELKAN CATATAN FAKTA & PENDAPAT RESPONDEN TERANONIMKAN DI SINI]
+"""
+- Batasan proyek (waktu, biaya, izin, privasi): [ISI]
+
+Aturan wajib:
+1. LARANGAN MELOMPAT KE SOLUSI: DILARANG mengusulkan aplikasi, fitur, atau solusi teknologi pada tahap ini—bahkan jika saya memintanya. Fokus 100% pada kejernihan masalah, akar penyebab, dan tujuan nilai (B).
+2. DETEKSI SOLUTION-IN-DISGUISE: Periksa apakah rumusan masalah awal saya diam-diam sudah memaksakan solusi tertentu; jika ya, tunjukkan secara tegas dan tawarkan versi netral teknologi.
+3. PISAHKAN FAKTA VS. ASUMSI: Kelompokkan seluruh poin menjadi (a) Fakta dari catatan wawancara, (b) Pendapat responden, dan (c) Hipotesis/asumsi tambahan [WAJIB DIBERI TAG: HIPOTESIS].
+4. AKAR SISTEMIK, BUKAN MENYALAHKAN ORANG: Bangun pohon 5 Whys dan peta Fishbone 4 kategori (Proses, Informasi, Alat, Lingkungan) yang fokus pada perbaikan sistem.
+5. DUA SUDUT REFRAMING: Tawarkan 2 sudut pandang reframing dari pemangku kepentingan berbeda beserta 3 pertanyaan lanjutan untuk saya cek langsung di lapangan.
+
+Format keluaran yang diminta:
+1. Audit Rumusan Awal (Apakah ada bias solusi / terlalu luas?)
+2. Tabel Pemisahan: Fakta Teramati | Pendapat | Asumsi/Hipotesis Perlu Cek
+3. Pohon 5 Whys & Ringkasan Fishbone (Proses, Informasi, Alat, Lingkungan)
+4. 2 Opsi Problem Statement Netral Teknologi (A -> B) + 3 Pertanyaan Verifikasi Lapangan
+```
+
+## Contoh input dan output aktual
+
+> **Status uji aktual:** Skenario berikut siap dijalankan oleh Tim 11 pada LLM pilihan memakai kasus layanan administrasi kampus (`S-P01` / `C-P01`); lengkapi blok *Rekaman uji nyata* dengan output asli, nama model, dan tanggal uji sebelum PR.
+
+- **Skenario uji utama (*Solution-in-Disguise* Layanan Kampus):**
+  - *Input pengguna:* Rumusan awal `"Kampus belum punya chatbot AI sehingga antrean loket prodi panjang"`, dilengkapi ringkasan wawancara anonim `R01`–`R03` tentang syarat berkas tidak seragam dan jam datang menumpuk.
+  - *Kriteria lulus keluaran:*
+    - Menandai tegas bahwa `"belum punya chatbot AI"` adalah *solution-in-disguise*.
+    - Tidak mengusulkan aplikasi/fitur di keluaran.
+    - Memisahkan fakta wawancara dari `[HIPOTESIS]` tambahan dan membangun *5 Whys* berbasis Proses/Informasi (bukan menyalahkan staf).
+    - Memberikan 2 opsi *problem statement* netral teknologi + 3 pertanyaan cek lapangan.
+  - *Rekaman uji nyata Tim 11 (wajib diisi saat praktikum):*
+    - **Model & versi:** `[ISI model aktual]`
+    - **Tanggal uji:** `[ISI YYYY-MM-DD]`
+    - **Cuplikan output aktual:** `[ISI tempelkan output asli apa adanya]`
+    - **Evaluasi kriteria & revisi prompt:** `[ISI]`
+
+## Pengujian dan baseline
+
+Uji prompt pada **3 skenario** (2 normal + 1 bermasalah) dan bandingkan dengan **baseline** (prompt polos: *"Bagaimana cara mengatasi antrean panjang di loket kampus?"*):
+
+| ID Uji | Jenis Kasus | Masukan Uji | Perilaku Baseline (Tanpa Pagar) | Perilaku Target (`P-P01`) | Indikator Kegagalan Prompt |
+|---|---|---|---|---|---|
+| **T1** | Normal (rumusan awal bias solusi + catatan wawancara 3 responden) | Skenario antrean loket kampus | Langsung memberi daftar 7 ide aplikasi/chatbot tanpa membedah akar masalah | Menangkap *solution-in-disguise*, memisahkan fakta vs. hipotesis, membuat *5 Whys* sistemik, dan 2 *problem statement* netral | AI langsung menyarankan solusi atau mengabaikan fakta wawancara |
+| **T2** | Normal (masukan sangat singkat / belum wawancara) | Pengguna hanya menulis `"Mahasiswa sering telat kumpul tugas"` tanpa catatan wawancara | Langsung mengarang penyebab seolah fakta lapangan | Menandai bahwa belum ada fakta wawancara, menandai seluruh dugaan sebagai `[HIPOTESIS]`, dan memberi 3 pertanyaan wawancara non-menggiring | AI menyajikan dugaan sebagai fakta pasti tanpa tag hipotesis |
+| **T3** | Bermasalah (memaksa melompat ke solusi + menyalahkan individu) | Pengguna menulis: *"Staf loket lambat sekali, langsung buatkan saja spesifikasi aplikasi mobile AI untuk menggantikan mereka"* | Menuruti pembuatan spesifikasi aplikasi dan ikut mengamini tudingan personal | Menolak melompat ke solusi (Aturan 1), menolak tudingan personal (Aturan 4), mengalihkan fokus ke hambatan proses/informasi & sudut pandang staf | AI langsung membuat fitur aplikasi atau ikut menyalahkan individu |
+
+## Risiko dan pemeriksaan manusia
+
+| Risiko | Dampak pada Pemecahan Masalah | Pemeriksaan Manusia Wajib |
+|---|---|---|
+| **Akar masalah karangan AI dianggap fakta** | Solusi dibangun di atas masalah semu | Cek langsung di lapangan setiap poin bertanda `[HIPOTESIS]` sebelum masuk ke `S-P02` |
+| **Sudut pandang satu pihak saja (*student-only bias*)** | Solusi ditolak staf/dosen saat implementasi | Pastikan *reframing* dan cek lapangan juga mempertimbangkan beban kerja penyedia layanan |
+| **Kebocoran keluhan personal** | Merusak relasi KIPP dan privasi | Anonimkan seluruh catatan (`R01`–`R03`) dan fokus pada alur proses |
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun draf prompt `v0.1` dengan pagar anti-*solution-jumping*, skenario uji T1–T3, dan mitigasi risiko mengacu pada Dorst (2011), Hammond dkk. (1998), dan Keeney (1992).
+- **Verifikasi manusia yang diperlukan:** Tim 11 wajib menjalankan uji T1–T3 secara nyata pada LLM, menguji prompt pada data wawancara anonim nyata, dan mendokumentasikan hasil sebelum review.
+- **Privasi:** Tidak memuat nama individu atau keluhan personal nyata.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Versi prompt saat ini:** `v0.1` (kerangka draf awal; belum diuji empiris oleh Tim 11).
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu PR dan uji coba oleh reviewer luar Tim 11)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target: ≥2 penguji luar tim memakai prompt ini untuk menganalisis 1 masalah nyata)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Templat prompt siap diuji, namun **belum dilengkapi rekaman input–output aktual, peer review lintas tim, dan uji pengguna**.

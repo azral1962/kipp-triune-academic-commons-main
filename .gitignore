@@ -1,0 +1,16 @@
+_site/
+.quarto/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+.DS_Store
+_public/
+
+personal/
+/.quarto/
+**/*.quarto_ipynb

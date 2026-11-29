@@ -1,0 +1,62 @@
+---
+title: "Alur Belajar — AI for Learning"
+---
+
+# AI for Learning
+
+**Durasi:** 90–120 menit (dapat dibagi menjadi 2 sesi: 45 menit pemahaman konsep + 45–60 menit praktikum & uji mandiri) · **Tingkat:** Dasar–Menengah · **Status:** DRAFT (menunggu uji pengguna luar tim)
+
+## Sasaran kompetensi
+
+Setelah menyelesaikan alur belajar ini, mahasiswa mampu memilih satu konsep kuliah yang sulit, mempelajarinya secara aktif menggunakan **AI Tutor berpagar (`P-L01`)** dan **Penguji Miskonsepsi (`P-L02`)**, memverifikasi kebenarannya terhadap sumber kuliah resmi, serta membuktikan peningkatan pemahaman melalui **uji transfer mandiri tanpa bantuan AI** (*normalized gain* dan perbaikan kalibrasi keyakinan).
+
+## Prasyarat
+
+- Memiliki akses ke satu layanan LLM/chatbot gratis (atau LLM lokal) dan buku teks/slide kuliah resmi untuk 1 konsep yang ingin dipelajari.
+- Bersedia menulis pemahaman awal dan mengerjakan tahap evaluasi akhir **tanpa bantuan AI**.
+- Memahami aturan dasar privasi: tidak memasukkan data pribadi atau soal ujian rahasia ke chatbot.
+
+## TAIDA sebagai perjalanan pengguna
+
+1. **Target** — Mahasiswa mampu menjelaskan satu konsep sulit dengan bahasa sendiri, memperbaiki minimal satu miskonsepsi, dan menyelesaikan soal transfer baru **tanpa bantuan AI**.
+2. **Attention** — Studi *PNAS* (Bastani dkk., 2025) membuktikan AI tanpa pagar dapat membuat skor latihan terlihat tinggi namun justru menurunkan nilai ujian mandiri (*crutch effect* & *illusion of competence*).
+3. **Interest** — Alur ini tidak melarang penggunaan AI, tetapi mengubah AI menjadi **tutor Sokratik** dan **penguji formatif** yang menghemat waktu tanpa mematikan kemampuan berpikir kritis.
+4. **Desire** — Dalam 1 sesi terpandu, mahasiswa memperoleh catatan konsep yang benar-benar dikuasai, tahu persis letak miskonsepsinya, dan lebih siap menghadapi ujian lisan maupun tertulis tanpa AI.
+5. **Action** — Ikuti urutan 7 artefak di bawah ini, jalankan praktikum pada 1 konsep nyata Anda, kerjakan asesmen mandiri tanpa AI, dan bagikan umpan balik perbaikan di forum/Issue.
+
+## Urutan artefak dan siklus PUDAL
+
+| Tahap | Artefak | Aktivitas Pengguna (PUDAL) | Kriteria Pindah Tahap |
+|---|---|---|---|
+| **1. Fondasi Prinsip** | [K-L01 — Prinsip belajar efektif menggunakan AI](../topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd) | *Perceive:* Pahami perbedaan $O_T$ vs. $O_L$ dan 6 prinsip belajar efektif | Lulus Latihan 1–2 di `K-L01` |
+| **2. Metakognisi & Uji** | [K-L02 — Metakognisi, belajar aktif, dan uji pemahaman](../topics/01-ai-learning/01-knowledge/01-01-02-k-l02.qmd) | *Understand:* Pahami siklus metakognisi, ICAP, dan kalibrasi keyakinan | Mampu membaca matriks kalibrasi & *Feed Up–Back–Forward* |
+| **3. Praktik Konsep Sulit** | [S-L01 — Belajar satu konsep sulit dengan bantuan AI](../topics/01-ai-learning/02-skills/01-02-01-s-l01.qmd) + [P-L01 — Socratic AI Tutor](../topics/01-ai-learning/03-ai-prompts/01-03-01-p-l01.qmd) | *Decide & Act:* Jalankan 6 langkah praktikum dengan pagar Sokratik dan cek buku ajar | Tersedia catatan *self-explanation* buatan sendiri tanpa layar AI |
+| **4. Kuis & Deteksi Miskonsepsi** | [S-L02 — Membuat latihan, kuis, dan umpan balik formatif](../topics/01-ai-learning/02-skills/01-02-02-s-l02.qmd) + [P-L02 — Penguji pemahaman dan miskonsepsi](../topics/01-ai-learning/03-ai-prompts/01-03-02-p-l02.qmd) | *Act & Verify:* Kerjakan 4 soal bertahap + skor keyakinan 1–5; audit umpan balik AI | Miskonsepsi berkeyakinan tinggi teridentifikasi & diperbaiki |
+| **5. Kasus Terpadu & Evaluasi** | [C-L01 — Mengukur peningkatan pemahaman satu konsep](../topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd) | *Learn:* Lihat model pengukuran *pre/post-test* Teorema Bayes & lakukan uji transfer mandiri | Mampu menyelesaikan soal transfer baru tanpa AI |
+
+## Asesmen dan umpan balik
+
+### Tugas Integratif Individu (Penutup Alur)
+Pilih **satu konsep kuliah yang sebelumnya sulit bagi Anda**, jalankan rute `K-L01` → `C-L01`, lalu kumpulkan 4 bukti ringkas:
+1. **Bukti usaha awal ($A$):** 3–5 kalimat dugaan awal sebelum membuka AI.
+2. **Bukti interaksi berpagar & verifikasi:** Cuplikan dialog `P-L01` / `P-L02` beserta 1 catatan verifikasi terhadap buku ajar/slide resmi.
+3. **Bukti hasil belajar mandiri ($O_L$):** Penjelasan ulang konsep buatan sendiri + pengerjaan 1 soal transfer baru **tanpa bantuan AI**.
+4. **Refleksi metakognitif singkat:** 1 miskonsepsi yang berhasil diluruskan dan jadwal pengulangan H+2 / H+7.
+
+### Rubrik Penilaian Ringkas (Lulus minimal 7/10)
+| Kriteria | Bobot | Indikator Lulus |
+|---|---:|---|
+| Pemisahan $O_T$ vs. $O_L$ & usaha awal | 2 | Ada usaha awal jujur sebelum prompt; tidak sekadar menyalin AI |
+| Pemanfaatan pagar Sokratik & uji miskonsepsi | 2 | Menggunakan `P-L01` dan `P-L02` sesuai aturan pagar |
+| Verifikasi sumber primer | 2 | Mencocokkan definisi/rumus dengan buku teks/slide kuliah |
+| Kemampuan transfer mandiri tanpa AI | 3 | Soal transfer baru selesai benar dan dapat dijelaskan lisan |
+| Refleksi & rencana *spaced retrieval* | 1 | Mencatat miskonsepsi spesifik dan rencana ulangan berjeda |
+
+Diskusikan kendala atau usulkan perbaikan alur ini melalui [Forum](../forum/index.qmd) (GitHub Discussions) atau GitHub Issues.
+
+## Bukti penggunaan
+
+- **Status uji pengguna:** Belum dilaksanakan *(menunggu uji lapangan oleh minimal 2 penguji di luar Tim 01+02 pada Hari 15–17 menggunakan `templates/user-test.md`)*.
+- **Penguji anonim:** `U01`, `U02` *(belum diisi)*.
+- **Temuan utama & revisi:** Belum ada.
+- **Batasan yang diketahui:** Efektivitas paket sangat bergantung pada kejujuran pengguna untuk benar-benar menutup AI pada tahap *fading assistance* dan memverifikasi hitungan secara manual.

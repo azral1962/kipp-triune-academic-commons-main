@@ -1,0 +1,43 @@
+---
+title: "AI for Literature Research"
+---
+
+# AI for Literature Research
+
+**Penanggung jawab:** Tim 03–04.  
+**Status:** draf lengkap (menunggu verifikasi PDF teks penuh, uji pengguna luar tim, dan peer review lintas tim).
+
+## Target pengguna
+
+Mahasiswa sarjana yang sedang menyusun tinjauan pustaka, makalah ilmiah, atau proposal riset dan membutuhkan alur kerja **pencarian sumber sahih, pembacaan kritis (*Three-Pass*), matriks berbasis konsep (*concept-centric*), serta identifikasi *research gap*** dengan bantuan AI secara bertanggung jawab dan **bebas sitasi fiktif**.
+
+> **Catatan wawancara lapangan:** Tim 03–04 tetap perlu memperbarui paragraf ini dengan ringkasan kebutuhan nyata dari minimal 3 calon pengguna per tim (tanpa identitas sensitif) pada Hari 1–3.
+
+## Daftar artefak berdasarkan prioritas
+
+- [K-R01 — Struktur paper dan pembacaan kritis](01-knowledge/02-01-01-k-r01.qmd) · `02.01.01` · P0 · Tim 03
+- [K-R02 — Strategi penelusuran dan validasi sumber](01-knowledge/02-01-02-k-r02.qmd) · `02.01.02` · P0 · Tim 04
+- [S-R01 — Membaca dan meringkas paper berbantuan AI](02-skills/02-02-01-s-r01.qmd) · `02.02.01` · P1 · Tim 03
+- [S-R02 — Matriks literatur dan identifikasi research gap](02-skills/02-02-02-s-r02.qmd) · `02.02.02` · P1 · Tim 04
+- [P-R01 — Critical Paper Reader](03-ai-prompts/02-03-01-p-r01.qmd) · `02.03.01` · P1 · Tim 03
+- [P-R02 — Literature Comparison and Synthesis](03-ai-prompts/02-03-02-p-r02.qmd) · `02.03.02` · P1 · Tim 04
+- [C-R01 — Sintesis lima paper yang terverifikasi](04-case-studies/02-04-01-c-r01.qmd) · `02.04.01` · P2 · Tim 03+04
+
+Lihat [alur belajar tema ini](../../learning-paths/02-literature-research.qmd).
+
+## Spesifikasi Minimum Research Agent Package (Tema 02)
+
+Mengikuti pedoman *Triune Academic Commons*, seluruh artefak Tema 02 diikat menjadi satu **Research Agent Package** berbasis prototipe prompt dan prosedur terpandu (tanpa mewajibkan backend atau layanan berbayar):
+
+| Komponen Paket | Spesifikasi Operasional |
+|---|---|
+| **Misi** | Membantu mahasiswa menemukan, memvalidasi, membaca kritis, membandingkan, dan menyintesis 5 paper ilmiah terverifikasi hingga menghasilkan *research gap* berbasis bukti. |
+| **Pengguna** | Mahasiswa sarjana yang menyusun tinjauan pustaka makalah, proyek, atau tugas akhir. |
+| **Masukan** | (1) Pertanyaan riset/tinjauan sempit, (2) kueri Boolean & kriteria inklusi/eksklusi, (3) 3–5 PDF berbasis teks yang sudah lulus cek DOI (*tanpa* naskah rahasia atau data pribadi). |
+| **Batas kewenangan** | AI membantu ekstraksi berpenanda bagian (`P-R01`) dan pemetaan matriks/gap *closed-world* (`P-R02`). AI **dilarang** mencari/mengarang referensi luar tanpa verifikasi basis data ilmiah atau menulis klaim tanpa penanda lokasi teks. |
+| **Pengetahuan dasar** | [K-R01](01-knowledge/02-01-01-k-r01.qmd) (IMRaD, *Three-Pass Approach* Keshav 2007, bukti vs. interpretasi) dan [K-R02](01-knowledge/02-01-02-k-r02.qmd) (kueri Boolean, PRISMA 2020, *Zero-Fabrication Gate*). |
+| **Prosedur (PUDAL)** | *Perceive* (rumuskan RQ & cari di Scholar/OpenAlex + cek 5 langkah DOI) → *Understand* (`S-R01` + `P-R01` + audit PDF) → *Decide* (pilih dimensi matriks) → *Act* (`S-R02` + `P-R02` *closed-world*) → *Learn* (verifikasi klaim sintesis + uji penjelasan mandiri). |
+| **Keputusan & kendali risiko** | Memilih alur *Mixed Engine* berpagar dibanding chatbot polos (`C-R01`); mengantisipasi PDF pindai kosong, pencampuran *Related Work*, *open-world citation leak*, dan *false gap*. |
+| **Keluaran & verifikasi** | 5 *Structured Paper Cards*, 1 matriks konsep lintas paper, ≥2 *research gap* tertaut bukti, dan 1–2 paragraf sintesis *concept-centric* dengan 100% DOI valid. |
+| **Pengujian** | Diuji melalui kasus 5 paper pada [C-R01](04-case-studies/02-04-01-c-r01.qmd) bersama minimal 2 penguji di luar Tim 03+04 (`U01`, `U02`). |
+| **Cara memulai & umpan balik** | Mulai dari [Learning Path 02](../../learning-paths/02-literature-research.qmd); laporkan temuan *bug* prompt atau saran perbaikan melalui GitHub Issues / Discussions. |

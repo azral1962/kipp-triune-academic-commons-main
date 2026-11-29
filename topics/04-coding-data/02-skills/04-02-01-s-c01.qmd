@@ -1,0 +1,173 @@
+---
+title: "Notebook Python dari masalah ke pengujian"
+id: "S-C01"
+index_code: "04.02.01"
+type: "skills"
+theme: "coding-data"
+owner: "Tim 07"
+priority: P1
+status: draft
+ai_usage: "Draf prosedur praktikum 6 langkah, kode Python modular, dan rangkaian pengujian assert disusun dengan bantuan AI mengacu pada K-C01, P-C01, Wilson dkk. (2017), dan Rule dkk. (2019); seluruh sel kode wajib dijalankan ulang pada komputer mahasiswa Tim 07 dan diuji oleh penguji luar tim sebelum diubah menjadi reviewed."
+---
+
+## Kompetensi yang dihasilkan
+
+Setelah menyelesaikan tutorial ini, pengguna mampu **membangun satu notebook Python yang bersih, modular, dan teruji (`assert`) dari rumusan masalah akademik hingga verifikasi kasus batas**, serta mampu menjalankan *debugging* sistematis berbantuan AI (`P-C01`) dan lulus *Restart Kernel & Run All Cells*.
+
+## Prasyarat dan alat
+
+- **Prasyarat konsep:** Telah membaca [K-C01 — Pemrograman berbantuan AI dan debugging](../01-knowledge/04-01-01-k-c01.qmd) dan menyiapkan [P-C01 — Coding Tutor and Debugging Assistant](../03-ai-prompts/04-03-01-p-c01.qmd).
+- **Alat gratis yang dibutuhkan:**
+  - Python `3.10+` dengan Jupyter Notebook / JupyterLab / VS Code (ekstensi Jupyter) atau Google Colab.
+  - Dataset sintetis bawaan repositori: [datasets/synthetic-quiz-scores.csv](../../../datasets/synthetic-quiz-scores.csv) (tanpa data pribadi).
+- **Data aman:** Jangan menaruh kredensial, API key, atau data nilai mahasiswa yang dapat mengidentifikasi orang di dalam notebook.
+
+## Prosedur praktikum
+
+Ikuti **6 langkah berikut** untuk membangun notebook dari nol sampai teruji (estimasi 40–50 menit):
+
+1. **Langkah 1 — Buat Sel Pembuka & Spesifikasi Masalah (5 menit | *Perceive*):**
+   - Buat sel Markdown paling atas berisi: **Judul, tujuan analisis, sumber/izin data, dan versi Python**.
+   - Tulis spesifikasi 1 fungsi yang akan dibuat (input, output, aturan batas) sebelum menulis kode apa pun.
+2. **Langkah 2 — Tulis 3 Kasus Uji Manual Lebih Dulu (*Test-First*, 5 menit | *Decide*):**
+   - Tentukan di kertas/sel Markdown jawaban yang benar secara manual untuk:
+     - **Kasus normal:** `pre = 50, post = 80` → `delta = 30`, `normalized_gain = 0.60`.
+     - **Kasus batas:** `pre = 100, post = 100` → `normalized_gain = None` (tidak memicu `ZeroDivisionError`).
+     - **Kasus tidak valid:** `pre = 55, post = 105` → harus ditolak dengan `ValueError`.
+3. **Langkah 3 — Bangun Fungsi Modular Kecil (10 menit | *Act*):**
+   - Pisahkan logika pembersihan baris dan logika perhitungan skor ke fungsi-fungsi kecil yang masing-masing <25 baris (Wilson dkk., 2017).
+   - Jika memakai AI (`P-C01`), minta AI menjelaskan setiap baris logika baru sebelum Anda menyalinnya.
+4. **Langkah 4 — Jalankan Rangkaian `assert` Pengujian (5–8 menit | *Verify*):**
+   - Jalankan sel pengujian untuk memastikan kasus normal, batas, dan invalid seluruhnya berperilaku sesuai spesifikasi.
+5. **Langkah 5 — Praktik Debugging Terkendali bila Muncul Galat (5–10 menit | *Debug*):**
+   - Jika muncul galat, baca *traceback* dari baris terbawah, cetak nilai variabel dengan `print(...)`, tulis 1 hipotesis penyebab, baru gunakan `P-C01` untuk memverifikasi hipotesis.
+6. **Langkah 6 — Uji Reproduksibilitas Penuh (*Restart & Run All*, 5 menit | *Learn*):**
+   - Klik **Restart Kernel & Run All Cells** di Jupyter/VS Code. Pastikan nomor eksekusi sel berurutan `[1]`, `[2]`, `[3]`, ... tanpa error dan tanpa *absolute path*.
+
+## Contoh masukan dan hasil
+
+Berikut kerangka kode Python modular (hanya memakai *standard library* Python sehingga dijamin berjalan di lingkungan mana pun tanpa instalasi tambahan) untuk membaca dan memvalidasi [datasets/synthetic-quiz-scores.csv](../../../datasets/synthetic-quiz-scores.csv):
+
+```python
+from pathlib import Path
+import csv
+
+def load_and_clean_quiz_csv(csv_path: Path) -> tuple[list[dict], dict]:
+    """Muat CSV kuis sintetis, hapus duplikat, nilai kosong, dan skor di luar 0-100."""
+    with csv_path.open(encoding="utf-8", newline="") as fh:
+        raw_rows = list(csv.DictReader(fh))
+
+    seen = set()
+    dedup_rows = []
+    for row in raw_rows:
+        key = tuple(row.items())
+        if key not in seen:
+            seen.add(key)
+            dedup_rows.append(row)
+
+    clean_rows = []
+    dropped_missing = 0
+    dropped_range = 0
+    for row in dedup_rows:
+        if row["pre_quiz"] == "" or row["post_quiz"] == "":
+            dropped_missing += 1
+            continue
+        pre = float(row["pre_quiz"])
+        post = float(row["post_quiz"])
+        if not (0 <= pre <= 100 and 0 <= post <= 100):
+            dropped_range += 1
+            continue
+        clean_rows.append({
+            "student_code": row["student_code"],
+            "study_mode": row["study_mode"],
+            "study_hours": float(row["study_hours"]),
+            "pre_quiz": pre,
+            "post_quiz": post,
+        })
+
+    audit = {
+        "raw": len(raw_rows),
+        "duplicates_removed": len(raw_rows) - len(dedup_rows),
+        "missing_removed": dropped_missing,
+        "out_of_range_removed": dropped_range,
+        "clean": len(clean_rows),
+    }
+    return clean_rows, audit
+
+def normalized_gain(pre: float, post: float) -> float | None:
+    if not (0 <= pre <= 100 and 0 <= post <= 100):
+        raise ValueError("Skor harus berada pada rentang 0-100")
+    if pre == 100:
+        return None
+    return (post - pre) / (100 - pre)
+
+# --- Pengujian otomatis (assert) ---
+assert abs(normalized_gain(50, 80) - 0.60) < 1e-9
+assert normalized_gain(100, 100) is None
+try:
+    normalized_gain(55, 105)
+    raise AssertionError("Seharusnya memunculkan ValueError untuk post=105")
+except ValueError:
+    pass
+
+rows, audit = load_and_clean_quiz_csv(Path("datasets/synthetic-quiz-scores.csv"))
+assert audit == {
+    "raw": 25,
+    "duplicates_removed": 1,
+    "missing_removed": 1,
+    "out_of_range_removed": 1,
+    "clean": 22,
+}
+print("PASS semua pengujian:", audit)
+```
+
+## Troubleshooting dan verifikasi
+
+### Indikator Langkah Berhasil
+- Seluruh pernyataan `assert` (normal, batas, invalid, dan audit dataset) selesai tanpa `AssertionError`.
+- Notebook lolos **Restart Kernel & Run All Cells** dari awal sampai akhir.
+- Penulis dapat menjelaskan fungsi setiap blok kode tanpa membaca ulang penjelasan AI.
+
+### Masalah Umum dan Cara Mengatasinya
+| Gejala / Error | Penyebab Umum | Solusi Cepat |
+|---|---|---|
+| `FileNotFoundError: datasets/synthetic-quiz-scores.csv` | Notebook dijalankan dari subfolder `notebooks/` sehingga *working directory* berbeda. | Gunakan `Path("../datasets/synthetic-quiz-scores.csv")` atau cari akar repo relatif dengan `Path.cwd()`. |
+| `ValueError: could not convert string to float: ''` | Nilai kosong pada kolom CSV langsung di-`float()` sebelum dicek. | Cek `if row["pre_quiz"] == ""` (atau `df.dropna()` di Pandas) terlebih dahulu. |
+| Variabel masih menyimpan nilai lama setelah sel dihapus. | Notebook tidak di-*restart* (efek *hidden state*, Rule dkk., 2019). | Selalu jalankan **Restart Kernel & Run All Cells** sebelum menyimpan atau mengumpulkan. |
+
+## Latihan mandiri
+
+**Tugas praktikum individu (30–40 menit):**
+1. Buat 1 notebook baru (`personal/` atau `notebooks/` lokal) yang memuat `datasets/synthetic-quiz-scores.csv` memakai *relative path*.
+2. Tambahkan 1 fungsi baru `summarize_by_mode(clean_rows)` yang menghitung `n`, rata-rata `pre_quiz`, rata-rata `post_quiz`, dan rata-rata `normalized_gain` per `study_mode`.
+3. Tulis minimal **3 pernyataan `assert`** (termasuk 1 kasus batas) dan pastikan notebook lulus **Restart Kernel & Run All Cells**.
+
+**Rubrik pemeriksaan mandiri (Skor 0–2 per aspek, lulus minimal 7/10):**
+| Aspek | 0 (Belum) | 1 (Cukup) | 2 (Baik) |
+|---|---|---|---|
+| Struktur & narasi notebook | Kode menumpuk di 1 sel tanpa penjelasan | Ada beberapa sel | Sel Markdown + fungsi modular jelas & terurut |
+| *Relative path* & keamanan data | Memakai path lokal keras / data privat | Path relatif tapi tanpa catatan sumber | Path relatif + dataset sintetis/berizin tercatat |
+| Pengujian `assert` | Tidak ada uji | Hanya uji 1 kasus normal | Memuat uji normal, batas, & input tidak valid |
+| *Restart & Run All* | Gagal saat di-restart | Jalan dengan peringatan | Lulus bersih `[1..N]` tanpa error |
+| Penguasaan kode ($O_L$) | Tidak bisa menjelaskan fungsi sendiri | Menjelaskan sebagian | Mampu menjelaskan alur & memodifikasi 1 aturan mandiri |
+
+## Sumber dan izin penggunaan
+
+- Berlandaskan [K-C01](../01-knowledge/04-01-01-k-c01.qmd) dan terhubung dengan [P-C01](../03-ai-prompts/04-03-01-p-c01.qmd).
+- Dataset sintetis: [datasets/synthetic-quiz-scores.csv](../../../datasets/synthetic-quiz-scores.csv) (dibuat khusus untuk latihan pilot KIPP, bebas identitas personal).
+- Rujukan ilmiah: Wilson dkk. (2017, DOI: `10.1371/journal.pcbi.1005510`), Rule dkk. (2019, DOI: `10.1371/journal.pcbi.1007007`), dan Perry dkk. (2023, DOI: `10.1145/3576915.3623157`).
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun prosedur 6 langkah, contoh kode Python modular dengan pengujian `assert`, dan tabel *troubleshooting*.
+- **Pemeriksaan manusia yang diperlukan:** Tim 07 wajib menjalankan kode contoh pada Python lokal (mencatat versi Python dan hasil eksekusi aktual), menambahkan berkas `.ipynb` uji bila diperlukan di `notebooks/`, serta menguji prosedur pada penguji luar tim.
+- **Privasi:** Tidak memuat kredensial atau data mahasiswa nyata.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan uji jalankan ulang kode oleh reviewer luar Tim 07)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 07 menjalankan tutorial ini di komputer mereka sendiri hingga lulus Restart & Run All)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Tutorial dan contoh kode telah disusun dan divalidasi strukturnya, namun **belum melalui uji jalankan oleh penguji luar tim dan peer review lintas tim**.

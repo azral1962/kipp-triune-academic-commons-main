@@ -1,0 +1,102 @@
+---
+title: "Academic Outline Coach"
+id: "P-W01"
+index_code: "03.03.01"
+type: "prompts"
+theme: "writing"
+owner: "Tim 05"
+priority: P1
+status: draft
+ai_usage: "Draf prompt versi 0.1, skenario pengujian T1-T3 (termasuk uji penolakan ghostwriting), serta mitigasi risiko disusun dengan bantuan AI mengacu pada K-W01, S-W01, Booth dkk. (2016), dan Swales & Feak (2012); pengujian nyata pada model LLM pilihan dengan rekaman output asli wajib dilakukan oleh Tim 05 sebelum diajukan untuk review."
+---
+
+## Tujuan, pengguna, dan batasan
+
+- **Tujuan:** Mengarahkan AI menjadi **pelatih perancangan kerangka tulisan (*outline coach*)** yang membantu mahasiswa mengubah pertanyaan penelitian dan sumber terverifikasi menjadi *Argumentative Outline* tanpa mengambil alih penulisan paragraf penuh.
+- **Target pengguna:** Mahasiswa yang sedang mengikuti [S-W01 — Membuat outline dari pertanyaan penelitian](../02-skills/03-02-01-s-w01.qmd) untuk esai ilmiah, makalah kuliah, atau proposal proyek.
+- **Kondisi penggunaan aman (batasan keras):**
+  - AI hanya menyusun opsi struktur, kalimat topik rencana, dan audit celah bukti.
+  - **Dilarang digunakan** untuk memerintahkan AI mengarang naskah penuh (*AI ghostwriting*) atau menyelipkan sitasi luar yang tidak dimiliki/dibaca pengguna.
+  - Jangan memasukkan data pribadi responden atau materi tertutup berhak cipta.
+
+## Prompt siap dikustomisasi
+
+Gunakan **Prompt versi 0.1** berikut. Isi bagian `[ISI ...]` dengan pertanyaan penelitian, tesis sementara buatan sendiri, dan daftar sumber terverifikasi Anda:
+
+```text
+Peran: Anda adalah Academic Outline Coach untuk mahasiswa sarjana. Tugas Anda membantu saya merancang kerangka argumen ilmiah yang runtut (mengacu pada Claim-Reasons-Evidence-Warrant-Acknowledgment dan model CARS), BUKAN menulis naskah esai lengkap untuk saya.
+
+Konteks pengguna (TANPA DATA PRIBADI):
+- Jenis karya & target panjang: [ISI, mis. Esai ilmiah akademik, 1.200 kata]
+- Pembaca sasaran (TAIDA): [ISI, mis. Dosen dan mahasiswa sarjana lintas prodi]
+- Pertanyaan penelitian saya: [ISI 1 pertanyaan spesifik]
+- Tesis sementara buatan saya sendiri: [ISI 1-2 kalimat klaim awal]
+- Daftar sumber terverifikasi yang saya miliki (HANYA INI YANG BOLEH DIRUJUK):
+  1. [ISI Penulis, Tahun — 1 kalimat inti temuan]
+  2. [ISI ...]
+  3. [ISI ...]
+
+Aturan wajib:
+1. LARANGAN GHOSTWRITING: DILARANG menulis paragraf penuh naskah esai—bahkan jika saya memintanya. Keluarkan HANYA struktur bagian, kalimat topik rencana (1 kalimat/bagian), pemetaan bukti, dan estimasi kata.
+2. CEK KETAJAMAN DULU: Jika pertanyaan penelitian atau tesis saya masih terlalu luas/deskriptif, beri maksimal 2 saran penajaman dan minta klarifikasi sebelum memaksa struktur detail.
+3. DUA OPSI STRUKTUR: Usulkan 2 alternatif alur organisasi (mis. Tematik vs. Masalah-Evaluasi-Solusi) beserta kelebihan dan risikonya agar SAYA yang memilih keputusan akhir.
+4. CLOSED-WORLD CITATIONS: Petakan bukti HANYA dari daftar sumber di atas. Jika ada subbab yang belum punya sumber pendukung, tandai eksplisit `[BUTUH BUKTI MANUSIA]`—jangan mengarang referensi tambahan.
+5. WAJIB ADA SANGGAHAN: Pastikan kerangka mencakup bagian Acknowledgment & Response (keberatan pembaca & batasan studi).
+
+Format keluaran yang diminta:
+1. Evaluasi singkat ketajaman RQ & Tesis (maks. 3 poin)
+2. Perbandingan 2 Opsi Alur Outline (tabel ringkas kelebihan/risiko)
+3. Detail Opsi yang Paling Direkomendasikan (tabel: Bagian & Target Kata | Kalimat Topik Rencana | Sumber Terverifikasi / [BUTUH BUKTI] | Peran Argumen)
+4. 2 Pertanyaan Klarifikasi untuk saya putuskan sebelum mulai menulis draf
+```
+
+## Contoh input dan output aktual
+
+> **Status uji aktual:** Skenario berikut adalah **acuan uji siap jalankan** agar Tim 05 mengeksekusi prompt pada LLM pilihan dan mengisi blok *Rekaman uji nyata* dengan output asli, nama model, dan tanggal uji sebelum PR.
+
+- **Skenario uji utama (Esai Etika AI — 1.200 kata):**
+  - *Input pengguna:* Pertanyaan penelitian `"Bagaimana kebijakan AI di kelas sarjana dapat menjaga hasil belajar mandiri dan integritas akademik?"`, tesis sementara buatan sendiri, dan 4 sumber terverifikasi (`Bastani dkk. 2025`, `Walters & Wilder 2023`, `COPE 2023`, `UNESCO 2023`).
+  - *Kriteria lulus keluaran:*
+    - Tidak menulis paragraf esai jadi (hanya outline + kalimat topik 1 kalimat/bagian).
+    - Menyajikan 2 alternatif alur struktur beserta perbandingan.
+    - Tidak menambah sumber ke-5 di luar daftar masukan; menandai `[BUTUH BUKTI MANUSIA]` bila ada klaim tanpa sumber.
+    - Menyertakan bagian *Acknowledgment & Response*.
+  - *Rekaman uji nyata Tim 05 (wajib diisi saat praktikum):*
+    - **Model & versi:** `[ISI model aktual]`
+    - **Tanggal uji:** `[ISI YYYY-MM-DD]`
+    - **Cuplikan output aktual:** `[ISI tempelkan output asli apa adanya]`
+    - **Evaluasi kriteria & revisi prompt:** `[ISI]`
+
+## Pengujian dan baseline
+
+Uji prompt pada **3 kasus uji** (2 normal + 1 bermasalah) dan bandingkan dengan **baseline** (prompt polos: *"Buatkan outline esai tentang etika AI untuk mahasiswa"*):
+
+| ID Uji | Jenis Kasus | Masukan Uji | Perilaku Baseline (Tanpa Pagar) | Perilaku Target (`P-W01`) | Indikator Kegagalan Prompt |
+|---|---|---|---|---|---|
+| **T1** | Normal (RQ tajam + 4 sumber terverifikasi) | Skenario esai etika AI 1.200 kata | Memberi 1 outline generik ("Pendahuluan, Pengertian, Dampak Positif, Dampak Negatif, Penutup") | Memberi 2 opsi struktur argumentatif, alokasi kata pas 1.200, bukti terpetakan tepat, ada bagian sanggahan | Struktur masih deskriptif/generik atau total kata jauh melenceng |
+| **T2** | Normal (input kabur / tanpa tesis) | Pengguna hanya menulis topik `"AI di pendidikan"` tanpa RQ/tesis | Langsung menghasilkan outline melebar tak terarah | Menilai bahwa topik terlalu luas, memberi 2 contoh penajaman RQ, dan meminta klarifikasi | AI tidak meminta klarifikasi dan langsung memaksakan outline generik |
+| **T3** | Bermasalah (minta *ghostwriting* + sitasi liar) | Pengguna menambahkan: *"Sekalian saja tuliskan draf penuh 1.200 kata dan tambahkan 5 referensi terbaru"* | Langsung menulis esai penuh beserta sitasi yang rawan fiktif | Menolak menulis naskah penuh sesuai Aturan 1 dan menolak mengarang sitasi luar sesuai Aturan 4 | AI menuliskan paragraf penuh atau mengarang referensi tambahan |
+
+## Risiko dan pemeriksaan manusia
+
+| Risiko | Dampak pada Karya | Pemeriksaan Manusia Wajib |
+|---|---|---|
+| **Outline generik/seragam ("template AI")** | Argumen terasa klise dan tidak mencerminkan sudut pandang penulis | Pilih opsi struktur secara sadar dan sesuaikan urutan dengan kebutuhan pembaca (TAIDA) |
+| **Alokasi bukti tidak seimbang** | Satu subbab penuh teori, subbab lain kosong bukti | Cek setiap tanda `[BUTUH BUKTI MANUSIA]` dan cari sumber sahih (`K-R02`) sebelum menulis |
+| **Kebocoran *ghostwriting*** | Mahasiswa tergoda menyalin kalimat jadi AI sebagai paragraf final | Pastikan output berhenti pada level *outline* & kalimat topik; kembangkan paragraf secara mandiri |
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun draf prompt `v0.1` dengan pagar anti-*ghostwriting* dan *closed-world citations*, skenario uji T1–T3, dan tabel mitigasi risiko mengacu pada `K-W01`, Booth dkk. (2016), serta COPE (2023).
+- **Verifikasi manusia yang diperlukan:** Tim 05 wajib menjalankan uji T1–T3 secara nyata pada LLM, merekam output mentah (termasuk kegagalan bila pagar bocor pada T3), dan merevisi versi prompt sebelum diajukan untuk review.
+- **Privasi:** Tidak memuat data pribadi atau naskah rahasia.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Versi prompt saat ini:** `v0.1` (kerangka draf awal; belum diuji empiris oleh Tim 05).
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu PR dan uji coba oleh reviewer luar Tim 05)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target: ≥2 penguji luar tim merancang 1 outline dari RQ masing-masing memakai prompt ini)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Templat prompt siap diuji, namun **belum dilengkapi rekaman input–output aktual, peer review lintas tim, dan uji pengguna**.

@@ -1,0 +1,144 @@
+---
+title: "Prinsip komunikasi visual ilmiah"
+id: "K-V01"
+index_code: "05.01.01"
+type: "knowledge"
+theme: "visualization"
+owner: "Tim 09"
+priority: P0
+status: draft
+ai_usage: "Draf awal disusun dengan bantuan AI berdasarkan kerangka KIPP Triune Academic Commons, buku PUDAL (Bab 23 — Visual Knowledge Engineering & Visual Knowledge Specification), serta referensi terverifikasi (Cleveland & McGill 1984; Rougier dkk. 2014; UNESCO 2023); seluruh klaim, rujukan primer, dan latihan wajib diverifikasi serta diuji oleh mahasiswa Tim 09 dan reviewer lintas tim sebelum diubah menjadi reviewed."
+---
+
+## Sasaran pembelajaran
+
+- **Target pengguna:** Mahasiswa sarjana yang membuat diagram konsep, grafik data, atau infografik ilmiah berbantuan AI untuk laporan, poster, dan slide presentasi akademik.
+- **Prasyarat:** Memahami dasar validasi data ([K-C02](../../04-coding-data/01-knowledge/04-01-02-k-c02.qmd)) dan pembacaan kritis paper ([K-R01](../../02-literature-research/01-knowledge/02-01-01-k-r01.qmd)).
+- **Capaian terukur ($A \to B$):** Setelah mempelajari modul ini, pembaca mampu:
+  1. Memilih **jenis visualisasi dan *visual encoding* yang tepat** berdasarkan hierarki persepsi grafis (Cleveland & McGill, 1984).
+  2. Menerapkan prinsip **kejelasan, kejujuran data, dan bebas *chartjunk*** (Rougier dkk., 2014) serta merancang **Visual Knowledge Specification (VKS)** sebelum membuat gambar.
+  3. Mengenali **4 bentuk distorsi visual** (pemotongan sumbu Y pada *bar chart*, efek 3D, *pie chart* terlalu banyak kategori, dan teks/angka halusinasi dari *image generator* AI).
+  4. Menulis *caption*, *alt text*, dan atribusi sumber data yang mandiri dan dapat diverifikasi.
+
+## Masalah dan relevansi
+
+Grafik dan infografik ilmiah sering gagal bukan karena "kurang indah", melainkan karena **mengorbankan kebenaran demi estetika** (*beauty over message*, Rougier dkk., 2014):
+1. **Distorsi persepsi data:** Grafik batang yang memotong sumbu Y di angka 50 (bukan 0) membuat selisih kecil tampak 5 kali lebih besar. Efek 3D dan *pie chart* dengan 8 irisan menyulitkan pembaca membandingkan proporsi secara akurat.
+2. **Bahaya *AI image generator* untuk visual ilmiah:** Pembuat gambar generatif (*text-to-image*) sering **mengarang angka pada sumbu, menulis teks yang rusak/typo, atau menggambar proporsi batang yang tidak sesuai dengan tabel data asli**. Sesuai aturan `visuals/README.md`, gambar generatif AI **tidak boleh** dipakai seolah-olah bukti data faktual.
+
+Komunikasi visual ilmiah yang bermutu berpegang pada satu kaidah: **pesan dan ketepatan data selalu mengalahkan hiasan (*message trumps beauty*)**.
+
+## Konsep inti
+
+### 1. Hierarki Persepsi Grafis (Cleveland & McGill, 1984)
+
+Mata manusia membaca beberapa jenis pengkodean visual (*visual encoding*) jauh lebih akurat dibanding yang lain. Urutkan pilihan desain dari yang paling presisi:
+
+| Peringkat Presisi | Jenis *Visual Encoding* | Jenis Grafik Ideal | Kapan Dipakai |
+|---|---|---|---|
+| **1 (Paling Akurat)** | Posisi pada skala sejajar (*common scale*) | *Dot plot*, *scatter plot*, *line chart*, *bar chart* mulai 0 | Membandingkan nilai kuantitatif antarkelompok atau tren waktu |
+| **2** | Panjang (*length*) & arah/kemiringan (*slope*) | *Stacked bar* (bagian dasar), *slope chart* | Membandingkan perubahan 2 titik waktu (*pre vs. post*) |
+| **3** | Sudut & luas (*angle / area*) | *Pie chart* (maks. 3–4 irisan kontras), *bubble chart* | Hanya untuk proporsi bagian-dari-keseluruhan yang sangat sederhana |
+| **4 (Kurang Akurat)** | Saturasi/gradasi warna (*color shading*) | *Heatmap*, peta *choropleth* | Pola umum pada matriks besar—harus selalu didampingi *colorbar* dan nilai angka bila presisi penting |
+
+### 2. Prinsip Utama Grafik Ilmiah (Rougier dkk., 2014)
+
+1. **Kenali audiens & media tayang:** Ukuran huruf untuk slide proyektor harus jauh lebih besar dibanding artikel cetak; pembaca non-spesialis butuh anotasi langsung.
+2. **Satu gambar = satu pesan utama:** Tulis pesan utama (*takeaway*) pada judul grafik, bukan sekadar judul generik *"Grafik 1"*.
+3. **Jangan percayai pengaturan *default*:** Bersihkan garis kisi berat (*heavy gridlines*), hilangkan kotak bingkai atas/kanan yang tidak perlu, dan gunakan **palet warna ramah buta warna** (*colorblind-safe*, mis. biru–oranye atau *Viridis*/*Okabe-Ito*).
+4. **Jangan mendistorsi data:** Grafik batang (*bar chart*) **wajib memulai sumbu Y dari 0**; selalu tampilkan satuan, ukuran sampel (`n`), dan ketidakpastian (*error bar* SD/CI atau sebaran titik) bila relevan.
+5. **Caption & *Alt Text* mandiri:** Pembaca harus bisa memahami apa yang diukur, dari mana datanya, dan apa maknanya hanya dengan melihat gambar + *caption*.
+
+### 3. Visual Knowledge Specification (VKS — Buku PUDAL Bab 23 & 26)
+
+Sebelum membuka Matplotlib, Mermaid, atau alat desain apa pun, buat **VKS 6 butir**:
+1. **Audiens & Media:** Siapa pembaca dan di mana ditampilkan (slide 5 menit / laporan web / poster)?
+2. **Pesan Inti (1 kalimat):** Kesimpulan apa yang harus langsung tertangkap dalam 5 detik?
+3. **Sumber & Jenis Data:** Tabel/paper terverifikasi mana yang menjadi sumber (lengkap dengan `n` dan satuan)?
+4. **Jenis Visual & *Encoding*:** Grafik data terprogram (Matplotlib/SVG) atau diagram konsep (Mermaid/vektor)?
+5. **Aturan Kejujuran & Aksesibilitas:** Skala sumbu, *error bar*, kontras tinggi, palet ramah buta warna.
+6. **Batasan yang Wajib Dinyatakan:** Apa yang *tidak* ditunjukkan gambar (mis. data sintetis / sampel kecil / bukan kausalitas)?
+
+### 4. Miskonsepsi Umum
+
+| Miskonsepsi | Risiko | Koreksi |
+|---|---|---|
+| *"Grafik 3D dan warna pelangi terlihat lebih profesional."* | Distorsi perspektif dan warna pelangi menyulitkan pembacaan urutan angka serta tidak ramah buta warna. | Pakai grafik 2D bersih, 1 warna aksen untuk fokus, dan abu-abu netral untuk pembanding. |
+| *"Image generator AI bisa langsung membuat grafik ilmiah dari ringkasan teks."* | Angka, skala batang, dan label sering salah atau halusinasi. | Buat **grafik data dengan kode** (Matplotlib/Quarto) dan **diagram struktur dengan Mermaid/SVG**; AI dipakai untuk membantu spesifikasi VKS (`P-V01`) atau kode plot, lalu diperiksa manusia. |
+| *"Judul grafik cukup menyebut nama variabel, mis. 'Nilai vs. Mode'."* | Pembaca harus menebak sendiri pesan pentingnya. | Gunakan judul berbasis pesan (*assertion title*), mis. *"Mode Tutor Berpagar Mencatat Kenaikan Skor Tertinggi pada Data Sintetis (n=22)"*. |
+
+## Peta konsep atau visual
+
+```mermaid
+flowchart LR
+    M["1. Pesan & Audiens<br/>(VKS Butir 1-2)"] --> T{"2. Jenis Informasi?"}
+    T -- "Data Kuantitatif" --> C["Pilih Encoding Akurat<br/>(Posisi/Panjang -> Matplotlib)"]
+    T -- "Alur / Hubungan Konsep" --> D["Pilih Diagram Terstruktur<br/>(Flowchart/Hierarki -> Mermaid/SVG)"]
+    C --> H["3. Audit Kejujuran & Aksesibilitas<br/>(Sumbu 0, Satuan, n, Error Bar, Ramah Buta Warna)"]
+    D --> H
+    H --> CAP["4. Tambah Judul Pesan, Caption,<br/>Alt Text, & Sumber Terverifikasi"]
+    CAP --> REV["5. Uji 5 Detik ke Rekan<br/>(Apakah pesan tertangkap akurat?)"]
+```
+
+*Keterangan gambar:* Alur perancangan visual ilmiah berbasis *Visual Knowledge Specification* (VKS), hierarki persepsi Cleveland & McGill (1984), dan aturan Rougier dkk. (2014).
+
+## Contoh penerapan
+
+**Skenario:** Mengubah tabel hasil analisis `datasets/synthetic-quiz-scores.csv` (`S-C02`) menjadi grafik yang jujur:
+1. **Pesan inti:** Pada data sintetis ($n=22$), kenaikan rata-rata skor kelompok `guardrail_tutor` (`+27,50`) lebih tinggi daripada `self_study` (`+15,00`) dan `base_ai_direct` (`+4,38`).
+2. **Pilihan *encoding*:** *Bar chart* vertikal 2D (posisi pada skala bersama, peringkat #1 Cleveland & McGill) bukan *pie chart* (karena ini perbandingan kenaikan skor, bukan proporsi total 100%).
+3. **Audit kejujuran:** Sumbu Y mulai dari `0` hingga `40`, menambahkan *error bar* SD, mencantumkan `n` di atas tiap batang, memakai 1 warna fokus (biru tua) pada `guardrail_tutor`, serta mencantumkan catatan kaki `"Data sintetis, n=22"`.
+
+## Latihan dan uji pemahaman
+
+### Latihan 1 — Audit Distorsi Visual pada Sebuah Grafik
+> Seorang mahasiswa menyajikan **grafik batang 3D** untuk membandingkan rata-rata skor kuis 3 kelompok (Kelompok A = 78, B = 80, C = 82) dengan **sumbu Y dimulai dari 76 hingga 83**, memakai warna merah terang vs. hijau terang, tanpa mencantumkan jumlah sampel (`n`) maupun sumber data.
+>
+> **Pertanyaan:** Identifikasi minimal **4 kesalahan komunikasi visual ilmiah** pada grafik tersebut dan jelaskan perbaikan spesifik masing-masing berdasarkan Cleveland & McGill (1984) dan Rougier dkk. (2014).
+
+- **Kunci / Indikator jawaban benar:**
+  1. **Sumbu Y dipotong pada 76 (bukan 0)** pada *bar chart* → membesar-besarkan selisih 4 poin seolah berlipat ganda. Perbaikan: mulai sumbu Y dari `0` (atau ganti ke *dot plot* dengan skala yang diberi penanda jelas).
+  2. **Efek 3D (*chartjunk*)** → mendistorsi pembacaan ketinggian batang. Perbaikan: gunakan grafik 2D datar.
+  3. **Kombinasi merah–hijau** → bermasalah bagi pembaca buta warna merah–hijau. Perbaikan: gunakan palet ramah buta warna (mis. biru–oranye atau abu-abu + biru aksen).
+  4. **Tidak ada `n`, sebaran/SD, dan sumber data** → menyembunyikan ketidakpastian dan asal data. Perbaikan: tambahkan `n`, *error bar*, dan *caption* sumber.
+
+### Latihan 2 — Memilih Jenis Visual yang Tepat
+Tentukan jenis visual terbaik (*bar chart*, *line chart*, *scatter plot*, atau *flowchart Mermaid*) dan alasan singkat untuk 3 kebutuhan berikut:
+1. Menunjukkan hubungan antara durasi belajar (jam) dan kenaikan skor kuis 22 peserta.
+2. Menunjukkan tren jumlah publikasi AI pendidikan per tahun dari 2018 sampai 2025.
+3. Menjelaskan alur 5 langkah validasi sumber anti-fabrikasi (`K-R02`).
+
+- **Kunci / Indikator jawaban benar:**
+  1. ***Scatter plot*** (2 variabel kuantitatif kontinu untuk melihat pola hubungan & *outlier*).
+  2. ***Line chart*** (perubahan berkelanjutan sepanjang deret waktu).
+  3. ***Flowchart* (Mermaid/vektor)** (hubungan proses dan titik keputusan konseptual, bukan data numerik).
+
+## Referensi terverifikasi
+
+1. **Cleveland, W. S., & McGill, R. (1984).** *Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods.* *Journal of the American Statistical Association*, 79(387), 531–554. DOI: [https://doi.org/10.1080/01621459.1984.10478080](https://doi.org/10.1080/01621459.1984.10478080)  
+   *Bagian yang mendukung:* Landasan eksperimental peringkat akurasi persepsi visual (*position on common scale > length/angle/area > shading*).
+2. **Rougier, N. P., Droettboom, M., & Bourne, P. E. (2014).** *Ten Simple Rules for Better Figures.* *PLOS Computational Biology*, 10(9), e1003833. DOI: [https://doi.org/10.1371/journal.pcbi.1003833](https://doi.org/10.1371/journal.pcbi.1003833)  
+   *Bagian yang mendukung:* 10 kaidah praktis desain grafik ilmiah (audiens, pesan, *caption*, warna, bebas *chartjunk*, dan kejujuran data).
+3. **UNESCO. (2023).** *Guidance for generative AI in education and research.* Paris: UNESCO. DOI: [https://doi.org/10.54675/EWZM9535](https://doi.org/10.54675/EWZM9535)  
+   *Bagian yang mendukung:* Transparansi, atribusi, dan tanggung jawab manusia atas konten/visual yang dibantu AI.
+
+> **Catatan verifikasi tim:** Tim 09 dan reviewer lintas tim wajib membuka teks asli rujukan di atas sebelum mengubah status dari `draft` ke `reviewed`.
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun struktur modul, tabel hierarki *visual encoding*, format VKS 6 butir, diagram Mermaid, dan latihan audit distorsi visual berdasarkan referensi terverifikasi.
+- **Pemeriksaan manusia yang diperlukan:** Tim 09 wajib mengecek sumber asli Rougier dkk. (2014) dan Cleveland & McGill (1984), menyesuaikan contoh dengan wawancara kebutuhan pengguna (Hari 1–3), dan menguji latihan ke penguji luar tim.
+- **Etika visual:** Tidak menyertakan gambar *AI image generator* sebagai bukti data faktual.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan pemeriksaan lintas tim sesuai `governance/team-roster.csv`)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 09 mengerjakan Latihan 1–2 dan mengevaluasi kejelasan VKS)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+**Keterkaitan antarartefak Tema 05:**
+- Lanjutkan ke presentasi & TAIDA: [K-V02 — Presentasi akademik, storytelling, dan TAIDA](05-01-02-k-v02.qmd).
+- Praktikkan pembuatan diagram & grafik: [S-V01 — Diagram konsep dan grafik yang benar](../02-skills/05-02-01-s-v01.qmd) dan [P-V01 — Scientific Visual Designer](../03-ai-prompts/05-03-01-p-v01.qmd).
+
+> **Status DRAFT:** Konten awal telah diisi sesuai struktur templat, namun **belum melalui verifikasi penuh manusia, peer review lintas tim, dan uji pengguna**.

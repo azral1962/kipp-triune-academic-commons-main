@@ -1,0 +1,62 @@
+---
+title: "Alur Belajar — AI for Literature Research"
+---
+
+# AI for Literature Research
+
+**Durasi:** 120–150 menit (disarankan dalam 2 sesi: 60 menit penelusuran, validasi DOI & baca kritis + 60–90 menit matriks konsep & sintesis) · **Tingkat:** Dasar–Menengah · **Status:** DRAFT (menunggu uji pengguna luar tim)
+
+## Sasaran kompetensi
+
+Setelah menyelesaikan alur belajar ini, mahasiswa mampu merumuskan kueri pencarian sistematis di basis data ilmiah, memvalidasi keabsahan 100% referensi melalui *Zero-Fabrication Gate*, membaca paper secara kritis menggunakan `P-R01`, menyusun **Matriks Literatur Berbasis Konsep** dengan `P-R02`, dan merumuskan minimal **2 *research gap* berbasis bukti** yang dapat dipertanggungjawabkan secara lisan tanpa AI.
+
+## Prasyarat
+
+- Memiliki akses ke basis data ilmiah gratis (Google Scholar, OpenAlex, Semantic Scholar, atau Crossref/`doi.org`) serta satu layanan LLM berbasis teks.
+- Menyiapkan 1 pertanyaan riset/topik makalah yang cukup sempit untuk ditelaah dari 3–5 paper.
+- Memahami aturan dasar hak cipta dan privasi: tidak mengunggah PDF berbayar penuh ke repositori publik dan tidak menggunakan sitasi yang belum dibuka sumber aslinya.
+
+## TAIDA sebagai perjalanan pengguna
+
+1. **Target** — Mahasiswa pemula mampu membandingkan klaim, metode, dan keterbatasan 5 paper terverifikasi lalu menyusun sintesis berbasis konsep dengan 0% sitasi fiktif.
+2. **Attention** — Ringkasan dan daftar pustaka dari chatbot polos sering mengandung sitasi palsu atau salah DOI (Walters & Wilder, 2023) yang dapat merusak integritas karya ilmiah.
+3. **Interest** — Matriks literatur berbasis konsep memperlihatkan kesepakatan, kontradiksi metode, dan *research gap* dengan jauh lebih jernih dibanding merangkum paper satu per satu.
+4. **Desire** — Mahasiswa dapat mempertahankan tinjauan pustakanya secara meyakinkan di depan dosen dan reviewer karena setiap klaim tertaut langsung ke subbab dan DOI resmi.
+5. **Action** — Ikuti urutan 7 artefak di bawah, terapkan *Zero-Fabrication Gate*, buka paper asli, isi matriks, periksa minimal 1 klaim langsung ke PDF, lalu bagikan umpan balik di forum/Issue.
+
+## Urutan artefak dan siklus PUDAL
+
+| Tahap | Artefak | Aktivitas Pengguna (PUDAL) | Kriteria Pindah Tahap |
+|---|---|---|---|
+| **1. Anatomi & Baca Kritis** | [K-R01 — Struktur paper dan pembacaan kritis](../topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd) | *Perceive:* Pahami IMRaD, metode 3-Pass (5C), & beda bukti vs. interpretasi | Lulus Latihan 1–2 di `K-R01` |
+| **2. Penelusuran & Validasi** | [K-R02 — Strategi penelusuran dan validasi sumber](../topics/02-literature-research/01-knowledge/02-01-02-k-r02.qmd) | *Perceive & Decide:* Susun kueri Boolean, kriteria PRISMA, & cek 5 langkah DOI | Terkumpul 3–5 PDF teks dengan 100% DOI terverifikasi |
+| **3. Baca & Ringkas Berpagar** | [S-R01 — Membaca dan meringkas paper berbantuan AI](../topics/02-literature-research/02-skills/02-02-01-s-r01.qmd) + [P-R01 — Critical Paper Reader](../topics/02-literature-research/03-ai-prompts/02-03-01-p-r01.qmd) | *Understand & Act:* Buat *Structured Paper Cards* & lakukan *spot-check* PDF asli | Setiap kartu bacaan punya penanda subbab & kritik manusia |
+| **4. Matriks & Research Gap** | [S-R02 — Matriks literatur dan identifikasi research gap](../topics/02-literature-research/02-skills/02-02-02-s-r02.qmd) + [P-R02 — Literature Comparison and Synthesis](../topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd) | *Act & Verify:* Susun matriks konsep *closed-world* & identifikasi *research gap* | Tersedia matriks seragam, konsensus/kontras, & ≥2 *gap* |
+| **5. Kasus Sintesis 5 Paper** | [C-R01 — Sintesis lima paper yang terverifikasi](../topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd) | *Learn:* Pelajari contoh sintesis 5 paper terverifikasi & uji penguasaan mandiri | Mampu menjelaskan argumen sintesis & *gap* tanpa layar AI |
+
+## Asesmen dan umpan balik
+
+### Tugas Integratif Individu (Penutup Alur)
+Pilih 1 pertanyaan riset sempit, cari **minimal 3–5 paper nyata** di basis data ilmiah, lalu serahkan 4 bukti ringkas:
+1. **Log penelusuran & validasi:** string kueri Boolean, kriteria inklusi/eksklusi, dan daftar DOI yang semuanya sudah dicek aktif.
+2. **Kartu bacaan terverifikasi (`S-R01`):** ringkasan IMRaD + penanda lokasi teks + minimal 1 koreksi hasil audit PDF terhadap keluaran AI.
+3. **Matriks konsep & *research gap* (`S-R02`):** tabel perbandingan minimal 5 dimensi seragam + 2 rumusan *research gap* berbasis bukti matriks.
+4. **Paragraf sintesis *concept-centric* (150–250 kata)** buatan sendiri tanpa sitasi luar.
+
+### Rubrik Penilaian Ringkas (Lulus minimal 7/10)
+| Kriteria | Bobot | Indikator Lulus |
+|---|---:|---|
+| Keabsahan sumber (*Zero Fabrication*) | 2 | 100% DOI/URL valid dan metadata cocok dengan penerbit asli |
+| Transparansi pencarian & seleksi | 2 | Kueri Boolean dan kriteria inklusi/eksklusi tercatat jelas |
+| Ketertelusuran bacaan kritis & audit AI | 2 | Bukti paper terpisah dari interpretasi; ada bukti cek PDF asli |
+| Kualitas matriks konsep & *research gap* | 2 | Dimensi seragam, sel kosong jujur, *gap* spesifik diturunkan dari tabel |
+| Paragraf sintesis & pemahaman lisan ($O_L$) | 2 | Sintesis *concept-centric* (bukan per penulis) dan dapat dijelaskan mandiri |
+
+Ajukan pertanyaan, temuan *bug* prompt, atau saran perbaikan melalui [Forum](../forum/index.qmd) (GitHub Discussions) atau GitHub Issues.
+
+## Bukti penggunaan
+
+- **Status uji pengguna:** Belum dilaksanakan *(menunggu uji lapangan oleh minimal 2 penguji di luar Tim 03+04 pada Hari 15–17 menggunakan `templates/user-test.md`)*.
+- **Penguji anonim:** `U01`, `U02` *(belum diisi)*.
+- **Temuan utama & revisi:** Belum ada.
+- **Batasan yang diketahui:** PDF hasil pindai gambar tanpa OCR tidak dapat diekstrak langsung oleh `P-R01`, dan kualitas *research gap* tetap dibatasi oleh cakupan 5 paper yang diseleksi.

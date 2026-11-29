@@ -1,0 +1,165 @@
+---
+title: "Pemrograman berbantuan AI dan debugging"
+id: "K-C01"
+index_code: "04.01.01"
+type: "knowledge"
+theme: "coding-data"
+owner: "Tim 07"
+priority: P0
+status: draft
+ai_usage: "Draf awal disusun dengan bantuan AI berdasarkan kerangka KIPP Triune Academic Commons, buku PUDAL (Bab 22 — Computational and Data Literacy), serta referensi terverifikasi (Perry dkk. 2023; Wilson dkk. 2017; UNESCO 2023); seluruh klaim, rujukan primer, dan latihan wajib diverifikasi serta diuji oleh mahasiswa Tim 07 dan reviewer lintas tim sebelum diubah menjadi reviewed."
+---
+
+## Sasaran pembelajaran
+
+- **Target pengguna:** Mahasiswa pemula hingga menengah yang memakai AI untuk menulis, memahami, dan memperbaiki kode Python pada tugas akademik atau analisis data.
+- **Prasyarat:** Mengenal dasar sintaks Python (variabel, fungsi, daftar/tabel, perulangan) dan memahami pemisahan hasil tugas ($O_T$) vs. hasil belajar ($O_L$) ([K-L01](../../01-ai-learning/01-knowledge/01-01-01-k-l01.qmd)).
+- **Capaian terukur ($A \to B$):** Setelah mempelajari modul ini, pembaca mampu:
+  1. Menjelaskan siklus **pemrograman berbantuan AI yang terkendali** (*Spec → Small Steps → Run → Test Edge Cases → Explain*).
+  2. Menerapkan metode **debugging sistematis** (*Reproduce → Isolate → Hypothesize → Verify → Fix → Regression Test*) tanpa menempel pesan galat secara membabi buta.
+  3. Mengenali risiko **kode tidak aman, bug logika diam-diam (*silent bugs*), dan *overconfidence*** saat menerima kode buatan AI (Perry dkk., 2023).
+  4. Membedakan uji sintaks (*kode berjalan tanpa error*) dari uji kebenaran (*kode menghasilkan jawaban yang tepat secara matematis/logis*).
+
+## Masalah dan relevansi
+
+Mahasiswa sering memakai AI pemrograman dengan pola *copy–paste–pray*: menempel deskripsi tugas, menyalin kode panjang yang tampak rapi, lalu menganggap pekerjaan selesai begitu tidak muncul pesan merah (*traceback*). Pola ini menimbulkan dua risiko besar:
+
+1. **Bug diam-diam (*silent logic bugs*) & keamanan lemah:** Studi eksperimental oleh Perry dkk. (2023) di *ACM CCS* menemukan bahwa peserta yang memiliki akses ke asisten kode AI justru **menulis kode yang secara signifikan lebih tidak aman** dibanding kelompok tanpa AI—sekaligus **lebih percaya diri secara keliru** bahwa kode mereka sudah aman. Dalam analisis data akademik, *silent bug* (seperti salah filter baris, pembagian oleh nol yang diabaikan, atau salah indeks) jauh lebih berbahaya daripada *syntax error* karena menghasilkan angka salah yang terlihat meyakinkan.
+2. **Hilangnya kemampuan debugging mandiri ($O_L$):** Jika setiap galat langsung dilempar balik ke chatbot tanpa dibaca pesan *traceback*-nya, mahasiswa gagal memahami alur data dan tidak mampu memperbaiki kode ketika diuji tanpa AI.
+
+## Konsep inti
+
+### 1. Siklus Pemrograman Berbantuan AI yang Bertanggung Jawab
+
+Mengacu pada prinsip *good enough practices* (Wilson dkk., 2017) dan siklus **PUDAL**:
+
+| Tahap | Yang Dilakukan Manusia | Peran AI yang Aman | Bukti Verifikasi |
+|---|---|---|---|
+| **1. Spesifikasi (*Perceive*)** | Tulis input, tipe data, output yang diharapkan, dan 2–3 contoh kasus uji kecil (termasuk kasus batas) **sebelum** meminta kode | Membantu memeriksa apakah spesifikasi masih ambigu | Tabel *Input → Expected Output* tertulis |
+| **2. Dekomposisi (*Decide*)** | Pecah masalah menjadi fungsi-fungsi kecil bermakna (1 fungsi = 1 tugas jelas) | Mengusulkan kerangka fungsi modular & *docstring* | Fungsi kecil mudah dibaca (<25 baris/fungsi) |
+| **3. Implementasi Bertahap (*Act*)** | Jalankan setiap fungsi satu per satu; baca baris demi baris sebelum dipakai | Membantu menulis draf kode atau alternatif lebih ringkas | Kode berjalan bersih pada data contoh kecil |
+| **4. Pengujian (*Verify*)** | Uji kasus normal, kasus kosong/hilang (`None`/`NaN`), nilai ekstrem, dan duplikat dengan `assert` | Membantu mengusulkan kasus uji tepi (*edge cases*) tambahan | Semua `assert` lulus |
+| **5. Refleksi Mandiri (*Learn*)** | Jelaskan alur fungsi dengan kata-kata sendiri tanpa layar AI | Menguji pemahaman baris kunci (`P-C01`) | Mahasiswa mampu memodifikasi 1 aturan secara mandiri |
+
+### 2. Anatomi Kesalahan & Debugging Sistematis (5 Langkah)
+
+Bedakan 3 kelas kesalahan kode:
+- **Syntax Error:** Salah tata bahasa Python; program berhenti sebelum jalan (paling mudah ditemukan).
+- **Runtime Error (*Exception*):** Program macet saat berjalan (mis. `KeyError`, `ZeroDivisionError`, `FileNotFoundError`).
+- **Logic / Silent Error:** Program **selesai tanpa error**, tetapi hasilnya keliru (mis. memakai rata-rata sebelum menghapus nilai `105` pada skala 0–100, atau menggabungkan tabel dengan kunci salah). **Ini ancaman terbesar pada kode buatan AI.**
+
+Prosedur **debugging ilmiah 5 langkah**:
+1. **Reproduksi minimal (*Minimal Reproducible Example / MRE*):** Perkecil input hingga galat muncul konsisten pada 3–5 baris data.
+2. **Baca *traceback* dari bawah ke atas:** Lihat jenis error (`ValueError`, `KeyError`), pesan tepat, dan nomor baris di kode Anda.
+3. **Buat hipotesis dulu (*Attempt Before Prompt*):** Cetak nilai/tipe variabel perantara (`type(x)`, `len(x)`, `df.shape`) dan tulis 1 dugaan penyebab sebelum bertanya ke AI.
+4. **Uji perbaikan secara terisolasi:** Terapkan 1 perubahan kecil, bukan menulis ulang seluruh skrip sekaligus.
+5. **Tambahkan tes regresi (`assert`):** Pastikan bug yang sama tidak muncul lagi saat kode diubah di masa depan.
+
+### 3. Miskonsepsi Umum
+
+| Miskonsepsi | Risiko | Koreksi |
+|---|---|---|
+| *"Kalau kode jalan tanpa pesan error merah, berarti hasilnya sudah benar."* | *Silent logic bug* tetap lolos dan merusak kesimpulan analisis. | Wajib tulis minimal 3 `assert` (normal, batas, ekstrem) yang dihitung manual terlebih dahulu. |
+| *"Cukup tempel seluruh traceback + 200 baris kode ke AI lalu suruh perbaiki."* | AI sering memodifikasi bagian lain yang tidak bermasalah dan mahasiswa tidak belajar penyebab bug. | Berikan hanya fungsi bermasalah, 5 baris data contoh, pesan error persis, dan **dugaan penyebab awal Anda** (`P-C01`). |
+| *"API key atau data asli mahasiswa boleh ditaruh sementara di kode selama cuma di laptop sendiri."* | Mudah bocor saat di-*commit* ke GitHub atau tersalin ke prompt chatbot. | Simpan kredensial di `.env` (gitignored) dan gunakan selalu data sintetis saat *debugging* di AI. |
+
+## Peta konsep atau visual
+
+```mermaid
+flowchart LR
+    SP["1. Tulis Spesifikasi &<br/>Contoh Uji Manual"] --> FN["2. Bangun Fungsi Modular<br/>(Kecil & Terbaca)"]
+    FN --> RUN["3. Jalankan Kode"]
+    RUN --> ERR{"Ada Error atau<br/>Hasil Ganjil?"}
+    ERR -- "Ya" --> DBG["4. Debug Sistematis:<br/>MRE -> Baca Traceback -> Hipotesis -> P-C01"]
+    DBG --> FN
+    ERR -- "Tidak" --> TST["5. Uji Kasus Normal, Kosong, & Ekstrem<br/>(assert / unit test)"]
+    TST --> OK{"Semua Assert Lulus &<br/>Bisa Dijelaskan Mandiri?"}
+    OK -- "Belum" --> DBG
+    OK -- "Ya" --> DONE["Kode Terverifikasi &<br/>Siap Integrasi (S-C01)"]
+```
+
+*Keterangan gambar:* Siklus pengembangan dan *debugging* terkendali yang menghubungkan modul konsep ini (`K-C01`) dengan praktikum notebook ([S-C01](../02-skills/04-02-01-s-c01.qmd)) dan prompt tutor pemrograman ([P-C01](../03-ai-prompts/04-03-01-p-c01.qmd)).
+
+## Contoh penerapan
+
+**Skenario:** Mahasiswa memakai AI untuk menulis fungsi Python menghitung *Normalized Gain* ($g = \frac{\text{post} - \text{pre}}{100 - \text{pre}}$) pada nilai kuis, lalu menemukan dua *silent bug*:
+
+```python
+# Versi bermasalah (rentan silent bug & ZeroDivisionError)
+def normalized_gain_buggy(pre, post):
+    return (post - pre) / (100 - pre)
+```
+
+1. **Uji kasus batas mengungkap 2 masalah:**
+   - Jika `pre = 100` dan `post = 100` → muncul `ZeroDivisionError`.
+   - Jika ada data kotor `post = 105` (di luar rentang 0–100) → fungsi tetap mengembalikan angka tanpa peringatan (*silent bug*).
+2. **Perbaikan modular + validasi + `assert` regresi:**
+
+```python
+def normalized_gain(pre: float, post: float) -> float | None:
+    """Hitung Hake normalized gain untuk skor pada rentang [0, 100]."""
+    if not (0 <= pre <= 100 and 0 <= post <= 100):
+        raise ValueError(f"Skor harus dalam rentang 0-100: pre={pre}, post={post}")
+    if pre == 100:
+        return None  # Tidak terdefinisi bila skor awal sudah maksimum
+    return (post - pre) / (100 - pre)
+
+# Uji normal, batas, dan validasi
+assert abs(normalized_gain(50, 75) - 0.5) < 1e-9
+assert normalized_gain(100, 100) is None
+```
+
+## Latihan dan uji pemahaman
+
+### Latihan 1 — Menemukan *Silent Logic Bug* pada Kode Buatan AI
+> Perhatikan fungsi Python buatan AI berikut untuk menghitung rata-rata nilai kuis yang valid (rentang 0–100; nilai `None` harus diabaikan):
+> ```python
+> def mean_valid_scores(scores):
+>     cleaned = [s if s is not None else 0 for s in scores]
+>     return sum(cleaned) / len(cleaned)
+> ```
+>
+> **Pertanyaan:**
+> 1. Mengapa kode ini **tidak memunculkan error merah**, tetapi menghasilkan jawaban salah untuk masukan `[80, 90, None, 105]`?
+> 2. Sebutkan **2 perbaikan** yang diperlukan dan tulis **2 pernyataan `assert`** untuk menguji fungsi hasil perbaikan.
+
+- **Kunci / Indikator jawaban benar:**
+  1. Kode mengganti `None` menjadi `0` (sehingga ikut menarik rata-rata turun) dan tidak menyaring nilai di luar rentang `105`; hasilnya `(80+90+0+105)/4 = 68.75`, padahal rata-rata nilai valid `[80, 90]` adalah `85.0`.
+  2. Perbaikan: (a) buang `None` dan nilai di luar `[0, 100]`, (b) tangani kasus daftar kosong agar tidak `ZeroDivisionError`. Contoh `assert`: `assert mean_valid_scores([80, 90, None, 105]) == 85.0` dan `assert mean_valid_scores([None]) is None`.
+
+### Latihan 2 — Menulis Permintaan Debugging yang Baik
+Anda mendapat pesan `KeyError: 'post_quiz'` saat menjalankan `df['post_quiz'].mean()`.
+**Pertanyaan:** Data diagnostik minimal apa yang harus Anda periksa sendiri **sebelum** bertanya ke AI (`P-C01`)?
+
+- **Kunci / Indikator jawaban benar:**
+  - Cetak nama kolom aktual dengan `print(df.columns.tolist())` (sering ada spasi tersembunyi seperti `'post_quiz '` atau beda huruf besar/kecil), cek `df.head(3)`, dan tulis hipotesis awal penyebabnya sebelum meminta bantuan AI.
+
+## Referensi terverifikasi
+
+1. **Perry, N., Srivastava, M., Kumar, D., & Boneh, D. (2023).** *Do Users Write More Insecure Code with AI Assistants?* *Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security (CCS '23)*, 2785–2799. DOI: [https://doi.org/10.1145/3576915.3623157](https://doi.org/10.1145/3576915.3623157)  
+   *Bagian yang mendukung:* Bukti empiris bahwa asisten kode AI dapat meningkatkan kode tidak aman sekaligus *overconfidence* bila pengguna tidak kritis dan tidak menguji ulang kode.
+2. **Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., & Teal, T. K. (2017).** *Good enough practices in scientific computing.* *PLOS Computational Biology*, 13(6), e1005510. DOI: [https://doi.org/10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)  
+   *Bagian yang mendukung:* Prinsip penulisan fungsi modular, penamaan bermakna, perencanaan galat, pengujian komputasi, dan kontrol versi Git.
+3. **UNESCO. (2023).** *Guidance for generative AI in education and research.* Paris: UNESCO. DOI: [https://doi.org/10.54675/EWZM9535](https://doi.org/10.54675/EWZM9535)  
+   *Bagian yang mendukung:* Prinsip tanggung jawab manusia atas keluaran AI serta perlindungan privasi dan keamanan data.
+
+> **Catatan verifikasi tim:** Tim 07 dan reviewer lintas tim wajib membuka teks asli rujukan di atas dan menjalankan contoh kode Python secara langsung sebelum mengubah status dari `draft` ke `reviewed`.
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun struktur modul, tabel siklus pemrograman terkendali, diagram Mermaid, contoh fungsi `normalized_gain`, dan dua latihan debugging berdasarkan referensi terverifikasi.
+- **Pemeriksaan manusia yang diperlukan:** Tim 07 wajib menjalankan contoh kode & latihan secara nyata di Python 3.10+, menyelaraskan contoh dengan wawancara kebutuhan pengguna (Hari 1–3), dan menguji keterpahaman ke penguji luar tim.
+- **Keamanan & privasi:** Tidak ada API key, kredensial, atau data pribadi yang disertakan.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan pemeriksaan lintas tim sesuai `governance/team-roster.csv`)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 07 mengerjakan Latihan 1–2 dan menilai kejelasan contoh debugging)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+**Keterkaitan antarartefak Tema 04:**
+- Lanjutkan ke reproduksibilitas & validasi data: [K-C02 — Analisis data, validasi, dan reproduksibilitas](04-01-02-k-c02.qmd).
+- Praktikkan pada notebook Python: [S-C01 — Notebook Python dari masalah ke pengujian](../02-skills/04-02-01-s-c01.qmd) dan [P-C01 — Coding Tutor and Debugging Assistant](../03-ai-prompts/04-03-01-p-c01.qmd).
+
+> **Status DRAFT:** Konten awal telah diisi sesuai struktur templat, namun **belum melalui verifikasi penuh manusia, peer review lintas tim, dan uji pengguna**.

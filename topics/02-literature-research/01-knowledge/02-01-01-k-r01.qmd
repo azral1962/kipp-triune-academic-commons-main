@@ -1,0 +1,154 @@
+---
+title: "Struktur paper dan pembacaan kritis"
+id: "K-R01"
+index_code: "02.01.01"
+type: "knowledge"
+theme: "research"
+owner: "Tim 03"
+priority: P0
+status: draft
+ai_usage: "Draf awal disusun dengan bantuan AI berdasarkan kerangka KIPP Triune Academic Commons, buku PUDAL (Bab 20 — State of the Art Lima Lapisan), serta referensi terverifikasi (Keshav 2007; Walters & Wilder 2023; UNESCO 2023); seluruh klaim, rujukan primer, dan latihan wajib diverifikasi serta diuji oleh mahasiswa Tim 03 dan reviewer lintas tim sebelum diubah menjadi reviewed."
+---
+
+## Sasaran pembelajaran
+
+- **Target pengguna:** Mahasiswa sarjana yang baru mulai membaca artikel jurnal/prosiding ilmiah dan ingin memanfaatkan AI tanpa kehilangan daya kritis atau tertipu ringkasan superfisial.
+- **Prasyarat:** Memahami prinsip dasar pemisahan hasil tugas ($O_T$) vs. hasil belajar ($O_L$) dan kendali epistemik manusia (lihat [K-L01](../../01-ai-learning/01-knowledge/01-01-01-k-l01.qmd)).
+- **Capaian terukur ($A \to B$):** Setelah mempelajari modul ini, pembaca mampu:
+  1. Memetakan anatomi paper ilmiah (**IMRaD**) dan fungsi tiap bagian dalam membangun argumen.
+  2. Menerapkan metode **Three-Pass Approach** (Keshav, 2007) untuk menyaring, memahami, dan mengkritisi paper secara efisien.
+  3. Membedakan **klaim penulis**, **bukti empiris**, **asumsi/batasan**, dan **interpretasi penelaah** pada teks paper asli.
+  4. Mengenali risiko distorsi saat meringkas paper dengan AI dan menerapkan pemeriksaan silang ke lokasi spesifik dalam naskah.
+
+## Masalah dan relevansi
+
+Mahasiswa sering mengalami dua hambatan ekstrem saat menelaah paper ilmiah:
+1. **Membaca linier dari kata pertama sampai terakhir** tanpa peta, sehingga cepat lelah pada bagian metodologi/matematika sebelum memahami masalah utama atau kontribusi paper.
+2. **Menyerahkan PDF ke AI lalu langsung mempercayai ringkasannya** tanpa memeriksa metode, batas sampel, atau validitas klaim. Padahal, ringkasan otomatis kerap menyamarkan keterbatasan studi, mencampuradukkan *future work* dengan hasil eksperimen, atau mengarang detail sitasi yang tidak ada di paper (Walters & Wilder, 2023).
+
+Pembacaan kritis bertujuan menjawab bukan hanya *"apa yang dikatakan paper ini?"*, melainkan **"seberapa kuat bukti yang menopang klaimnya, dan dalam kondisi apa klaim tersebut berlaku atau gagal?"**
+
+## Konsep inti
+
+### 1. Anatomi Paper Ilmiah (Struktur IMRaD & Peta Bukti)
+
+Sebagian besar artikel riset empiris mengikuti struktur **IMRaD** (*Introduction, Methods, Results, and Discussion*). Setiap bagian menjawab pertanyaan kritis yang berbeda:
+
+| Bagian Paper | Pertanyaan yang Dijawab | Apa yang Wajib Diperiksa Secara Kritis |
+|---|---|---|
+| **Title & Abstract** | Ringkasan masalah, metode, dan temuan utama | Apakah klaim di abstrak sesuai dengan angka dan batasan di bagian *Results/Limitations*? |
+| **Introduction** | Mengapa masalah ini penting dan apa celahnya? | Apakah pertanyaan penelitian (*RQ*) dan kontribusi spesifik jelas, atau terlalu kabur? |
+| **Related Work** | Di mana posisi paper ini terhadap riset terdahulu? | Apakah pembanding (*baseline*) mutakhir dan adil, atau hanya memilih pembanding lemah? |
+| **Methods** | Bagaimana data/eksperimen dirancang dan diukur? | Siapa/apa sampelnya? Adakah kelompok kontrol? Apakah metrik evaluasi cocok dengan masalah? |
+| **Results** | Apa temuan faktualnya (angka, tabel, grafik)? | Apakah hasil ditopang bukti kuantitatif/kualitatif memadai, atau hanya contoh terpilih (*cherry-picking*)? |
+| **Discussion & Limitations** | Apa makna temuan dan batas berlakunya? | Apakah generalisasi penulis melampaui data? Ancaman validitas apa yang diakui atau disembunyikan? |
+
+### 2. Metode Membaca Tiga Tahap (*Three-Pass Approach* — Keshav, 2007)
+
+Alih-alih membaca semua paper secara mendalam sejak awal, Keshav (2007) menyarankan pembacaan bertingkat:
+
+1. **Pass 1 — Pemindaian Cepat (5–10 menit | *Perceive*):** Baca judul, abstrak, pendahuluan, judul subbab (*headings*), kesimpulan, dan sepintas daftar pustaka. Evaluasi **5C**: *Category* (jenis paper), *Context* (kaitan dengan riset lain), *Correctness* (apakah asumsi tampak masuk akal), *Contributions* (apa sumbangan utamanya), dan *Clarity* (apakah penulisannya jelas). Keputusan: lanjut ke Pass 2 atau sisihkan.
+2. **Pass 2 — Pemahaman Inti (hingga 1 jam | *Understand*):** Baca seluruh isi dengan lebih cermat sambil memeriksa gambar, diagram, dan tabel utama; abaikan dulu bukti matematis rinci. Tandai referensi kunci yang belum dibaca. Target: mampu merangkum inti argumen dan bukti pendukung kepada orang lain.
+3. **Pass 3 — Rekonstruksi Kritis (1–5 jam untuk paper kunci | *Decide & Learn*):** Lakukan *virtual re-implementation*—uji setiap asumsi penulis, tanyakan *"jika saya merancang eksperimen ini ulang, keputusan apa yang berbeda?"*, dan catat celah metode maupun ide riset lanjutan.
+
+### 3. Pembedaan Wajib: Bukti Paper vs. Interpretasi Penelaah (Kerangka 5 Lapisan)
+
+Selaras dengan **Bab 20 buku PUDAL (*Research Journey Card*)**, saat mencatat hasil bacaan, pisahkan secara eksplisit:
+- **Bukti Eksplisit Artikel:** kutipan/parafrase faktual yang selalu disertai **lokasi sumber spesifik** (bagian/tabel/halaman).
+- **Interpretasi & Kritik Penelaah:** penilaian Anda sendiri tentang kekuatan metode, bias sampel, atau relevansinya dengan masalah yang sedang dikaji.
+- **Lima Lapisan Analisis (L5–L1):** konteks ekosistem/masalah (*L5*), alur/desain pendekatan (*L4*), arsitektur solusi (*L3*), mekanisme/metode inti (*L2*), dan data/instrumen/sumber daya (*L1*).
+
+### 4. Miskonsepsi Umum dalam Membaca Paper Berbantuan AI
+
+| Miskonsepsi | Risiko Akademik | Praktik Kritis yang Benar |
+|---|---|---|
+| *"Abstrak sudah cukup mewakili seluruh isi paper."* | Abstrak sering menonjolkan hasil terbaik dan menyembunyikan batasan sampel atau syarat berlaku. | Selalu periksa minimal bagian *Methods*, tabel utama di *Results*, dan *Limitations* pada Pass 2. |
+| *"Ringkasan AI dari PDF pasti akurat karena AI membaca langsung teksnya."* | PDF hasil pindai bisa gagal diekstrak; AI juga bisa mencampur isi *Related Work* dengan temuan paper itu sendiri. | Wajib minta AI menyertakan **lokasi bagian/halaman**, lalu buka PDF asli untuk memverifikasi setiap klaim utama. |
+| *"Paper yang terbit di jurnal ternama pasti bebas kelemahan."* | Setiap studi empiris memiliki keterbatasan konteks, ukuran sampel, atau ancaman validitas eksternal. | Cari bagian *Limitations* dan evaluasi apakah konteks studi cocok dengan kasus Anda. |
+
+## Peta konsep atau visual
+
+```mermaid
+flowchart TD
+    P["Paper Kandidat (PDF Teks / DOI Sah)"] --> P1["Pass 1: 5-10 menit<br/>Judul, Abstrak, Subbab, Kesimpulan (Cek 5C)"]
+    P1 --> D1{"Relevan & layak?"}
+    D1 -- "Tidak" --> X["Catat alasan eksklusi<br/>& hentikan bacaan"]
+    D1 -- "Ya" --> P2["Pass 2: Pemahaman Inti<br/>IMRaD, Tabel/Grafik, Batasan (+ Bantu AI P-R01)"]
+    P2 --> V["Verifikasi Manual ke Teks Asli:<br/>Pisahkan Bukti Paper vs Interpretasi Penelaah"]
+    V --> D2{"Paper inti/kunci?"}
+    D2 -- "Cukup konteks" --> M["Masukkan ke Matriks Literatur (S-R02)"]
+    D2 -- "Ya (Paper Utama)" --> P3["Pass 3: Rekonstruksi Kritis<br/>Audit asumsi, metode, & celah riset"]
+    P3 --> M
+```
+
+*Keterangan gambar:* Alur pembacaan kritis 3 tahap (Keshav, 2007) yang dipadukan dengan verifikasi manual sebelum masuk ke matriks literatur (`S-R02`) dan sintesis 5 paper (`C-R01`).
+
+## Contoh penerapan
+
+**Skenario:** Mahasiswa ingin menilai secara kritis paper Bastani dkk. (2025) tentang pengaruh AI generatif pada pembelajaran matematika SMA (*PNAS*, DOI: `10.1073/pnas.2422633122`).
+
+1. **Pass 1 (5C — 7 menit):**
+   - *Category:* Eksperimen lapangan terkontrol acak (*randomized field experiment*).
+   - *Context:* Menilai dampak penggunaan LLM pada pembelajaran siswa SMA.
+   - *Contributions:* Membandingkan tiga kelompok (tanpa AI, *base LLM* tanpa pagar, dan *safeguarded AI tutor*).
+   - *Keputusan:* Sangat relevan untuk tema AI dalam pendidikan → lanjut Pass 2.
+2. **Pass 2 (Peta Bukti & Cek Kritis):**
+   - Memeriksa **Methods**: bagaimana pembagian kelompok, fase latihan berbantuan AI vs. fase ujian tanpa AI.
+   - Memeriksa **Results**: memisahkan performa *saat dibantu AI* vs. performa *saat ujian mandiri tanpa AI*.
+   - Memeriksa **Limitations**: konteksnya matematika tingkat SMA pada lokasi studi tertentu—sehingga saat diterapkan ke mahasiswa perguruan tinggi, perlu dicatat sebagai **hipotesis/ekstrapolasi** yang harus diuji lagi, bukan bukti langsung populasi mahasiswa.
+3. **Catatan Terpisah:**
+   - *Bukti artikel:* *Base LLM* tanpa pagar menaikkan skor latihan tetapi menurunkan skor ujian tanpa AI dibanding kontrol; tutor berpagar mencegah penurunan tersebut.
+   - *Interpretasi penelaah:* Menjadi dasar perancangan pagar Sokratik pada `P-L01`, tetapi efektivitasnya di kelas KIPP tetap perlu diuji secara lokal.
+
+## Latihan dan uji pemahaman
+
+### Latihan 1 — Membedakan Bukti Paper vs. Klaim Berlebihan
+> **Cuplikan ringkasan buatan AI dari sebuah paper (fiktif ilustratif):**  
+> *"Studi pada 45 mahasiswa semester 1 di satu program studi menunjukkan peningkatan skor kuis 12% setelah 2 minggu memakai chatbot latihan. Oleh karena itu, chatbot terbukti meningkatkan hasil belajar seluruh mahasiswa di Indonesia secara permanen."*
+>
+> **Pertanyaan:**
+> 1. Bagian mana yang merupakan **bukti empiris terbatas** dan bagian mana yang merupakan **klaim berlebihan (*overclaiming*)**?
+> 2. Sebutkan **3 pertanyaan kritis** pada bagian *Methods* dan *Limitations* yang harus Anda cek di teks asli paper sebelum mengutipnya.
+
+- **Kunci / Indikator jawaban benar:**
+  1. **Bukti terbatas:** peningkatan skor kuis 12% pada 45 mahasiswa semester 1 di 1 prodi selama 2 minggu. **Klaim berlebihan:** "terbukti meningkatkan hasil belajar *seluruh mahasiswa di Indonesia* secara *permanen*".
+  2. Minimal 3 pertanyaan kritis yang tepat, misalnya: (a) apakah ada kelompok kontrol (*control group*) atau hanya *pre-post* satu kelompok?, (b) apakah kuis akhir dikerjakan *dengan* atau *tanpa* bantuan chatbot?, (c) apakah ada uji retensi jangka panjang (*delayed post-test*) untuk membuktikan "permanen"?, (d) apakah sampel 45 orang diambil secara acak atau sukarela (*selection bias*)?
+
+### Latihan 2 — Memilih Kedalaman Pass (Keshav, 2007)
+Anda menemukan 18 paper kandidat untuk tugas tinjauan literatur 5 paper dalam 3 hari.
+**Pertanyaan:** Bagaimana Anda menerapkan *Three-Pass Approach* agar tidak kehabisan waktu, dan kriteria apa yang menentukan paper masuk ke Pass 1, Pass 2, dan Pass 3?
+
+- **Kunci / Indikator jawaban benar:**
+  - Terapkan **Pass 1 (5–10 menit/paper)** ke seluruh 18 paper (mengecek 5C dan kriteria inklusi) untuk menyaring hingga tersisa ~5–7 paper paling relevan.
+  - Terapkan **Pass 2** ke 5–7 paper terpilih untuk mengekstrak metode, temuan, dan batasan ke dalam matriks literatur (`S-R02`).
+  - Terapkan **Pass 3** secara selektif pada 1–2 paper paling fundamental/kunci yang metodenya atau klaimnya menjadi tulang punggung analisis/kritik utama.
+
+## Referensi terverifikasi
+
+1. **Keshav, S. (2007).** *How to Read a Paper.* *ACM SIGCOMM Computer Communication Review*, 37(3), 83–84. DOI: [https://doi.org/10.1145/1273445.1273458](https://doi.org/10.1145/1273445.1273458)  
+   *Bagian yang mendukung:* Metode pembacaan bertingkat *Three-Pass Approach* dan kriteria evaluasi cepat *5C* (*Category, Context, Correctness, Contributions, Clarity*).
+2. **Walters, W. H., & Wilder, E. I. (2023).** *Fabrication and errors in the bibliographic citations generated by ChatGPT.* *Scientific Reports*, 13, 14045. DOI: [https://doi.org/10.1038/s41598-023-41032-5](https://doi.org/10.1038/s41598-023-41032-5)  
+   *Bagian yang mendukung:* Bukti empiris tingginya tingkat fabrikasi dan kesalahan bibliografis pada sitasi buatan LLM sehingga verifikasi manusia terhadap sumber asli bersifat wajib.
+3. **UNESCO. (2023).** *Guidance for generative AI in education and research.* Paris: UNESCO. ISBN 978-92-3-100612-8. DOI: [https://doi.org/10.54675/EWZM9535](https://doi.org/10.54675/EWZM9535)  
+   *Bagian yang mendukung:* Prinsip integritas riset, verifikasi sumber oleh peneliti manusia, dan larangan menjadikan keluaran AI sebagai otoritas ilmiah mandiri.
+
+> **Catatan verifikasi tim:** Tim 03 dan reviewer lintas tim wajib membuka teks asli rujukan di atas sebelum mengubah status dari `draft` ke `reviewed`.
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun struktur modul, tabel anatomi IMRaD, diagram alur *Three-Pass Approach*, contoh penerapan, dan latihan diagnosis *overclaiming*.
+- **Pemeriksaan manusia yang diperlukan:** Tim 03 wajib memverifikasi isi sumber asli Keshav (2007) dan Walters & Wilder (2023), menyelaraskan contoh dengan wawancara kebutuhan pengguna (Hari 1–3), serta menguji latihan kepada penguji di luar tim.
+- **Privasi dan hak cipta:** Tidak ada berkas PDF berhak cipta penuh atau data pribadi yang diunggah; seluruh rujukan diarahkan melalui DOI resmi.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan pemeriksaan lintas tim sesuai `governance/team-roster.csv`)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 mahasiswa luar Tim 03 mengerjakan Latihan 1–2 dan menerapkan Pass 1 pada 1 paper pilihan)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+**Keterkaitan antarartefak Tema 02:**
+- Lanjutkan ke strategi pencarian & validasi sumber: [K-R02 — Strategi penelusuran dan validasi sumber](02-01-02-k-r02.qmd).
+- Praktikkan pembacaan kritis berbantuan AI: [S-R01 — Membaca dan meringkas paper berbantuan AI](../02-skills/02-02-01-s-r01.qmd) dan [P-R01 — Critical Paper Reader](../03-ai-prompts/02-03-01-p-r01.qmd).
+
+> **Status DRAFT:** Konten awal telah diisi sesuai struktur templat, namun **belum melalui verifikasi penuh manusia, peer review lintas tim, dan uji pengguna**.

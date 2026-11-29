@@ -1,0 +1,118 @@
+---
+title: "Revisi paragraf, koherensi, dan argumentasi"
+id: "S-W02"
+index_code: "03.02.02"
+type: "skills"
+theme: "writing"
+owner: "Tim 06"
+priority: P1
+status: draft
+ai_usage: "Draf tutorial revisi terstruktur 6 langkah disusun dengan bantuan AI mengacu pada K-W01, K-W02, P-W02, Booth dkk. (2016), Swales & Feak (2012), dan COPE (2023); prosedur serta contoh revisi sebelum–sesudah wajib diuji langsung oleh mahasiswa Tim 06 dan penguji luar tim sebelum diubah menjadi reviewed."
+---
+
+## Kompetensi yang dihasilkan
+
+Setelah menyelesaikan tutorial ini, pengguna mampu **merevisi draf paragraf akademik secara sistematis menggunakan umpan balik kritis AI (`P-W02`) tanpa kehilangan suara penulisan sendiri**, dengan keluaran berupa:
+1. Draf paragraf revisi yang lebih tajam argumennya, koheren (*given-before-new*), dan terverifikasi sitasinya, serta
+2. **Jejak perbaikan (*Revision Log*)** yang mendokumentasikan komentar yang diterima, komentar yang ditolak beserta alasannya, dan perubahan nyata antara `v0.1` dan `v1.0`.
+
+## Prasyarat dan alat
+
+- **Prasyarat konsep & bahan:**
+  - Telah membaca [K-W01](../01-knowledge/03-01-01-k-w01.qmd) dan [K-W02](../01-knowledge/03-01-02-k-w02.qmd).
+  - Menyiapkan **1 draf awal buatan sendiri** (minimal 2–4 paragraf, hasil pengembangan outline dari [S-W01](03-02-01-s-w01.qmd)).
+  - Menyiapkan templat prompt [P-W02 — Critical Writing Reviewer](../03-ai-prompts/03-03-02-p-w02.qmd).
+- **Alat gratis:** Editor teks dengan pelacak perubahan (*Track Changes* di Docs/Word, `git diff`, atau tabel perbandingan Markdown) + satu layanan LLM sebagai peninjau kritis.
+- **Aturan integritas:** Gunakan AI untuk **mendiagnosis dan memberi komentar**, bukan tombol "tulis ulang seluruh makalah untuk saya". Seluruh keputusan suntingan akhir dilakukan dan dipahami oleh penulis manusia.
+
+## Prosedur praktikum
+
+Ikuti **6 langkah revisi bertingkat (*Macro → Micro*)** berikut (estimasi 30–45 menit):
+
+1. **Langkah 1 — Bekukan Draf Awal (`v0.1`) sebagai Baseline (3 menit | *Perceive*):**
+   - Simpan salinan draf awal buatan Anda sendiri sebelum disentuh AI (agar perbandingan *before–after* dapat diaudit di [C-W01](../04-case-studies/03-04-01-c-w01.qmd)).
+2. **Langkah 2 — Jalankan Audit Kritis dengan `P-W02` (8–10 menit | *Understand*):**
+   - Kirimkan 2–4 paragraf `v0.1` bersama tesis utama Anda memakai [P-W02 — Critical Writing Reviewer](../03-ai-prompts/03-03-02-p-w02.qmd).
+   - Pastikan AI **hanya memberi komentar diagnostik bernomor** pada 4 dimensi: *(1) ketajaman klaim & bukti, (2) lompatan logika / missing warrant, (3) koherensi & transisi antarparagraf, (4) kejelasan kalimat & potensi overclaiming*—tanpa langsung mengganti seluruh teks.
+3. **Langkah 3 — Triase Komentar Secara Kritis (*Decide*):**
+   - Tinjau tiap komentar AI lalu beri keputusan manusia:
+     - **Terima:** kritik akurat dan meningkatkan ketajaman/koherensi.
+     - **Modifikasi:** masalahnya benar, tetapi solusi penulisan disesuaikan dengan gaya dan bukti Anda sendiri.
+     - **Tolak:** saran AI justru mengubah makna asli, melebih-lebihkan klaim, atau menambah referensi yang tidak ada.
+4. **Langkah 4 — Lakukan Revisi Mandiri Berurutan (10–15 menit | *Act*):**
+   - Perbaiki dulu **level makro** (kalimat topik, kecocokan bukti, penutupan celah logika/*warrant*, penghapusan *overclaiming*).
+   - Baru perbaiki **level mikro** (transisi *given-before-new*, pemotongan kalimat terlalu panjang >30 kata, dan penghilangan frasa klise).
+5. **Langkah 5 — Audit Sitasi & Verifikasi Suara Penulis (5 menit | *Verify*):**
+   - Cek ulang setiap klaim berangka atau bersitasi terhadap sumber asli.
+   - Baca nyaring (*read aloud*) paragraf revisi Anda: apakah alurnya wajar dan apakah Anda dapat menjelaskan setiap kalimatnya secara lisan tanpa ragu?
+6. **Langkah 6 — Catat Jejak Perbaikan & Atribusi AI (5 menit | *Learn*):**
+   - Isi tabel *Revision Log* (lokasi → temuan → keputusan manusia → alasan) dan perbarui pernyataan atribusi AI 4 unsur sesuai `K-W02`.
+
+## Contoh masukan dan hasil
+
+Berikut contoh perbandingan **Sebelum (`v0.1`) → Diagnosis (`P-W02`) → Sesudah (`v1.0`)** untuk 1 paragraf esai etika AI:
+
+- **Draf Awal (`v0.1` — buatan mahasiswa sebelum revisi):**
+  > *"Penggunaan AI dalam belajar pasti berbahaya karena mahasiswa menjadi malas berpikir. Bastani mengatakan AI merusak nilai siswa. Jadi kampus sebaiknya membuat aturan AI yang ketat agar semua mahasiswa belajar dengan baik."*
+- **Temuan Diagnostik (simulasi peran `P-W02`):**
+  1. *Overclaiming:* kata `"pasti berbahaya"` dan `"semua mahasiswa"` terlalu mutlak.
+  2. *Ketidaktepatan bukti:* Bastani dkk. (2025) membedakan **AI tanpa pagar** vs. **AI tutor berpagar**—ringkasan *"AI merusak nilai"* mendistorsi temuan asli.
+  3. *Missing warrant & solusi kabur:* `"aturan ketat"` belum menjelaskan mekanisme konkret yang menjawab temuan Bastani dkk.
+- **Draf Revisi (`v1.0` — ditulis ulang mandiri oleh penulis):**
+  > *"Risiko utama penggunaan AI dalam belajar bukanlah keberadaan teknologinya semata, melainkan absennya pagar pedagogis. Eksperimen lapangan Bastani dkk. (2025) pada pembelajaran matematika SMA menunjukkan bahwa akses ke LLM polos tanpa pagar menurunkan performa siswa saat mengerjakan ujian mandiri tanpa AI, sedangkan tutor AI berpagar mencegah penurunan tersebut. Temuan ini mengisyaratkan bahwa kebijakan kelas perlu berfokus pada perancangan aturan interaksi aktif dan uji mandiri tanpa AI, bukan sekadar pelarangan menyeluruh."*
+- **Cuplikan *Revision Log*:**
+  | No | Aspek Temuan | Keputusan Penulis | Alasan & Perubahan Nyata |
+  |---|---|---|---|
+  | 1 | Klaim mutlak `"pasti berbahaya"` | **Terima** | Dipersempit ke kondisi `"absennya pagar pedagogis"` agar presisi. |
+  | 2 | Distorsi temuan Bastani dkk. (2025) | **Terima & Cek Sumber** | Dibuka ulang abstrak/DOI Bastani dkk. (2025) untuk memisahkan efek *base LLM* vs. *safeguarded tutor* dan menyebut konteks matematika SMA. |
+  | 3 | Usulan AI menambah sitasi lain (mis. contoh hipotetis) | **Tolak** | Tidak dibaca langsung oleh penulis; menjaga aturan *Zero Fabrication*. |
+
+## Troubleshooting dan verifikasi
+
+### Indikator Langkah Berhasil
+- Terlihat peningkatan nyata pada ketepatan bukti, penghapusan *overclaiming*, dan kelancaran transisi antarkalimat.
+- Ada bukti **keputusan aktif manusia** (tidak hanya menerima 100% saran AI, tetapi juga menolak atau memodifikasi saran yang kurang tepat).
+- Seluruh sitasi tetap 100% terverifikasi dan tidak ada referensi asing yang menyusup saat revisi.
+
+### Masalah Umum dan Cara Mengatasinya
+| Masalah | Penyebab | Solusi Praktis |
+|---|---|---|
+| AI langsung menulis ulang seluruh paragraf sehingga gaya bahasa menjadi kaku dan terasa "bukan tulisan saya". | Prompt memakai perintah *"Perbaiki paragraf ini"* alih-alih *"Beri komentar diagnostik"*. | Gunakan `P-W02` yang melarang *full rewrite*; minta hanya poin kritik + lokasi kalimat agar Anda menulis ulang sendiri. |
+| AI memuji terus (*"Paragraf Anda sudah sangat bagus"*) tanpa kritik tajam. | Tidak ada kriteria audit spesifik atau sikap peninjau kurang kritis. | Wajibkan AI menemukan minimal 3 celah (klaim lemah, transisi putus, atau asumsi tak teruji) memakai rubrik 4 dimensi. |
+| Revisi AI justru mengubah makna teknis atau menghilangkan batasan studi (mis. menghapus konteks "matematika SMA"). | AI menyederhanakan kalimat demi "kelancaran bahasa". | Selalu bandingkan kalimat revisi terhadap sumber asli untuk menjaga kualifikasi/batasan (*qualifier*) tetap utuh. |
+
+## Latihan mandiri
+
+**Tugas praktikum individu (30–40 menit):**
+1. Ambil **2 paragraf draf asli buatan Anda sendiri** dari tugas mata kuliah atau outline `S-W01`.
+2. Simpan sebagai `v0.1`, jalankan kritik memakai `P-W02`, buat **tabel *Revision Log*** (minimal 4 komentar dengan minimal 1 keputusan *Modifikasi* atau *Tolak*), lalu tulis sendiri versi `v1.0`.
+3. Lampirkan pernyataan atribusi AI 4 unsur.
+
+**Rubrik pemeriksaan (Skor 0–2 per aspek, lulus minimal 7/10):**
+| Aspek | 0 (Belum) | 1 (Cukup) | 2 (Baik) |
+|---|---|---|---|
+| Keberadaan baseline `v0.1` | Tidak ada perbandingan | Ada draf awal parsial | `v0.1` dan `v1.0` berdampingan jelas |
+| Kedalaman revisi argumen | Hanya ganti tanda baca/ejaan | Perbaikan kalimat tanpa logika | Memperbaiki klaim, bukti, *warrant*, dan *overclaiming* |
+| Koherensi & aliran paragraf | Masih melompat-lompat | Cukup lancar | Kalimat topik jelas & transisi *given-before-new* mulus |
+| Kendali & *Revision Log* manusia | Salin penuh hasil AI | Log terlalu umum | Log spesifik menyebut keputusan Terima/Modifikasi/Tolak + alasan |
+| Integritas sitasi & atribusi AI | Tanpa atribusi / ada sitasi liar | Atribusi terlalu kabur | 100% sitasi terverifikasi + atribusi AI 4 unsur |
+
+## Sumber dan izin penggunaan
+
+- Berlandaskan [K-W01](../01-knowledge/03-01-01-k-w01.qmd), [K-W02](../01-knowledge/03-01-02-k-w02.qmd), dan terhubung dengan [P-W02 — Critical Writing Reviewer](../03-ai-prompts/03-03-02-p-w02.qmd).
+- Rujukan: Booth dkk. (2016, ISBN `978-0-226-23973-6`), Swales & Feak (2012, ISBN `978-0-472-03475-8`), dan COPE (2023, DOI: `10.24318/cCVRZBms`).
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun prosedur revisi 6 langkah, contoh transformasi paragraf `v0.1 → v1.0`, format *Revision Log*, dan rubrik pemeriksaan mandiri.
+- **Pemeriksaan manusia yang diperlukan:** Tim 06 wajib menguji alur revisi ini pada draf asli mahasiswa, melampirkan bukti *diff* dan *Revision Log* nyata, serta meminta uji coba oleh penguji luar tim.
+- **Privasi:** Contoh paragraf bersifat sintetis/ilustratif dan tidak mengambil tugas pribadi mahasiswa tanpa izin.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan review lintas tim)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 06 merevisi 2 paragraf draf mereka sendiri memakai panduan ini)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Prosedur awal telah disusun sesuai templat, namun **belum melalui pengujian langsung oleh penguji luar tim dan peer review lintas tim**.

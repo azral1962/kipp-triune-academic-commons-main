@@ -1,0 +1,136 @@
+---
+title: "Problem framing dan identifikasi kebutuhan"
+id: "K-P01"
+index_code: "06.01.01"
+type: "knowledge"
+theme: "problem-solving"
+owner: "Tim 11"
+priority: P0
+status: draft
+ai_usage: "Draf awal disusun dengan bantuan AI berdasarkan kerangka KIPP Triune Academic Commons, buku PUDAL (Bab 1, 5, & 24), serta referensi terverifikasi (Dorst 2011; Hammond dkk. 1998; Keeney 1992); seluruh klaim, rujukan primer, dan latihan wajib diverifikasi serta diuji oleh mahasiswa Tim 11 dan reviewer lintas tim sebelum diubah menjadi reviewed."
+---
+
+## Sasaran pembelajaran
+
+- **Target pengguna:** Mahasiswa sarjana yang ingin memecahkan masalah nyata kehidupan akademik, organisasi kampus, atau tugas proyek secara sistematis sebelum terburu-buru membangun solusi teknologi/AI.
+- **Prasyarat:** Memahami konsep perjalanan keadaan $A \to B$ dan pemetaan kebutuhan pengguna (TAIDA).
+- **Capaian terukur ($A \to B$):** Setelah mempelajari modul ini, pembaca mampu:
+  1. Membedakan **gejala permukaan (*symptom*)**, **akar masalah (*root cause*)**, dan **solusi terselubung (*solution-in-disguise*)** dalam rumusan masalah.
+  2. Menerapkan konsep **problem framing** (Dorst, 2011) dan **value-focused thinking** (Keeney, 1992) untuk memetakan masalah sebagai perjalanan keadaan $A \to B$ beserta pemangku kepentingan (*stakeholders*) dan batasannya.
+  3. Mengumpulkan kebutuhan pengguna secara etis (wawancara teranonimkan) sambil memisahkan **fakta teramati**, **pendapat responden**, dan **asumsi tim**.
+  4. Menggunakan AI secara kritis untuk menguji ulang bingkai masalah (*reframing*), bukan menerima rumusan pertama apa adanya.
+
+## Masalah dan relevansi
+
+Kegagalan paling umum pada proyek mahasiswa bukan karena kurangnya kemampuan teknis, melainkan **memecahkan masalah yang salah secara sangat rapi (*solving the wrong problem*)** (Hammond dkk., 1998):
+1. **Terjebak pada "solusi menyamar jadi masalah":** Mahasiswa sering merumuskan masalah sebagai *"Kita belum punya aplikasi/chatbot X"*. Ini langsung menutup alternatif yang lebih sederhana, lebih murah, dan lebih tepat sasaran.
+2. **Hanya mengobati gejala:** Misalnya, saat antrean layanan administrasi akademik menumpuk, tim langsung mengusulkan menambah loket tanpa menyelidiki bahwa 60% antrean ternyata disebabkan berkas mahasiswa tidak lengkap karena informasi prasyarat tersebar dan membingungkan.
+3. **Menerima *framing* generik dari AI:** Chatbot cenderung menyetujui rumusan masalah pertama pengguna (*confirmation bias*) jika tidak diinstruksikan secara eksplisit untuk menantang asumsi dan mencari sudut pandang pemangku kepentingan lain (`P-P01`).
+
+## Konsep inti
+
+### 1. Masalah sebagai Perjalanan Keadaan ($A \to B$) dan *Problem Framing*
+
+Dalam kerangka **PUDAL** dan *design thinking* (Dorst, 2011), *problem framing* adalah proses menentukan **cara memandang persoalan** yang menyatukan **keadaan awal ($A$)**, **nilai/tujuan yang dituju ($B$)** (Keeney, 1992), **pemangku kepentingan**, dan **batasan sumber daya**:
+
+| Unsur *Problem Framing* | Pertanyaan Kunci | Contoh pada Layanan Akademik Kampus |
+|---|---|---|
+| **1. Pemangku Kepentingan (*Stakeholders*)** | Siapa yang terdampak langsung, siapa pelaksana, dan siapa pengambil keputusan? | Mahasiswa pemohon, staf tata usaha/prodi, dosen wali, dan pengelola sistem |
+| **2. Keadaan Awal ($A$) Berbasis Fakta** | Apa gejala teramati dan bukti awal (*baseline*) saat ini? | Antrean panjang menjelang tenggat KRS/surat; mahasiswa sering bolak-balik karena berkas kurang |
+| **3. Akar Masalah (*Root Cause*)** | Mengapa gejala itu terus berulang? (*5 Whys* / *Fishbone*) | Prasyarat berkas tidak jelas di 1 tempat + seluruh permohonan menumpuk di jam yang sama tanpa penjadwalan |
+| **4. Nilai & Tujuan ($B$)** | Perubahan terukur apa yang bernilai bagi semua pihak? | Penurunan waktu tunggu & pengurangan pengajuan ditolak karena berkas kurang, tanpa menambah beban staf |
+| **5. Batasan (*Constraints*)** | Apa batas anggaran, waktu, wewenang, dan privasi? | Tidak wajib membangun backend SIAKAD baru; data pribadi mahasiswa wajib terlindungi |
+
+### 2. Memisahkan Fakta, Pendapat, dan Asumsi dalam Identifikasi Kebutuhan
+
+Saat mewawancarai minimal 3 calon pengguna (seperti pada Hari 1–3 proyek KIPP), selalu klasifikasikan catatan Anda ke dalam 3 kolom terpisah:
+- **Fakta teramati (*Observed Fact*):** Peristiwa konkret yang benar-benar terjadi (*"Responden U01 mengantre 45 menit lalu diminta kembali karena kurang fotokopi KRS"*).
+- **Pendapat responden (*Opinion*):** Keluhan atau keinginan subjektif (*"Menurut U01, stafnya kurang banyak"*).
+- **Asumsi tim (*Assumption*):** Dugaan tim yang **belum teruji** (*"Tim menduga semua mahasiswa akan mau mengisi formulir digital sebelum datang"* → wajib diuji!).
+
+### 3. Tiga Jenis Masalah dalam Buku PUDAL
+1. **Masalah Pengetahuan (*Knowledge Problem*):** Peta sebab-akibat belum dipahami (butuh observasi & *root cause analysis*).
+2. **Masalah Keputusan (*Decision Problem*):** Alternatif ada, tetapi *trade-off* antarkriteria belum jernih (dibahas pada `K-P02`).
+3. **Masalah Kapasitas (*Capacity Problem*):** Rute jelas, tetapi sumber daya (waktu, biaya, izin, keterampilan) belum mencukupi.
+
+### 4. Miskonsepsi Umum
+
+| Miskonsepsi | Risiko | Koreksi |
+|---|---|---|
+| *"Rumusan masalah yang bagus langsung menyebut nama aplikasi atau teknologi AI-nya."* | Mengunci solusi terlalu dini (*solution bias*) dan mengabaikan perbaikan proses yang lebih murah. | Rumuskan masalah netral terhadap teknologi; fokus pada pengguna, hambatan, dan nilai yang dituju (Keeney, 1992). |
+| *"Cukup tanyakan ke teman: 'Apakah kamu mau pakai aplikasi AI ini?'"* | Pertanyaan menggiring (*leading question*) memicu jawaban sopan palsu. | Tanyakan pengalaman nyata terakhir: *"Tugas/layanan apa yang paling menyulitkan minggu lalu, langkah apa yang sudah Anda coba, dan di mana macetnya?"* |
+| *"Satu wawancara dengan 1 teman sudah mewakili seluruh kampus."* | Bias sampel sempit. | Libatkan minimal 3 calon pengguna berbeda serta pertimbangkan sudut pandang pihak penyedia layanan (staf/dosen). |
+
+## Peta konsep atau visual
+
+```mermaid
+flowchart TD
+    G["Gejala Teramati (Symptom)<br/>mis. Antrean layanan akademik panjang"] --> W["1. Identifikasi Kebutuhan (Perceive)<br/>Wawancara anonim: Fakta vs Pendapat vs Asumsi"]
+    W --> RC["2. Analisis Akar Masalah (Understand)<br/>5 Whys / Fishbone + Peta Stakeholder"]
+    RC --> FR["3. Reframing Masalah (Dorst, 2011)<br/>Bebas bias solusi (tanpa sebut nama aplikasi dulu)"]
+    FR --> OB["4. Rumusan Nilai & Target B (Keeney, 1992)<br/>Kriteria sukses & batasan sumber daya"]
+    OB --> NEXT["Siap Masuk Perancangan Alternatif<br/>& Decision Matrix (K-P02 & S-P02)"]
+```
+
+*Keterangan gambar:* Alur *problem framing* dari gejala permukaan menuju rumusan masalah berfokus nilai (*value-focused*) yang menjadi prasyarat bagi [K-P02](06-01-02-k-p02.qmd) dan [S-P01](../02-skills/06-02-01-s-p01.qmd).
+
+## Contoh penerapan
+
+**Skenario:** Mengubah keluhan awal mahasiswa menjadi *problem statement* tajam:
+- **Rumusan awal yang lemah (*solution-in-disguise*):** *"Kampus kita butuh chatbot AI untuk layanan tata usaha."*
+- **Proses *Reframing*:**
+  1. Memetakan gejala: antrean menumpuk di loket prodi menjelang batas waktu surat/KRS.
+  2. Menanyakan *5 Whys* berbasis observasi: mengapa antre lama? → banyak berkas dikembalikan & jam kedatangan menumpuk → mengapa berkas tidak lengkap? → prasyarat tersebar di beberapa pengumuman lama dan tidak ada *checklist* mandiri sebelum datang.
+- **Rumusan masalah hasil *framing* (netral teknologi, terukur):** *"Bagaimana menurunkan waktu tunggu layanan administrasi akademik dan angka pengajuan tertolak akibat berkas tidak lengkap bagi mahasiswa sarjana, tanpa menambah jumlah staf loket dan tanpa mengekspos data pribadi mahasiswa?"*
+
+## Latihan dan uji pemahaman
+
+### Latihan 1 — Mendeteksi *Solution-in-Disguise* dan Melakukan *Reframing*
+> **Rumusan masalah awal tim:** *"Mahasiswa kesulitan mengatur jadwal kuliah karena kampus belum membuat aplikasi kalender berbasis AI."*
+>
+> **Pertanyaan:**
+> 1. Mengapa rumusan tersebut melanggar prinsip *problem framing* yang baik (Hammond dkk., 1998; Dorst, 2011)?
+> 2. Tulis ulang menjadi **1 rumusan masalah netral teknologi** yang memuat pengguna sasaran, hambatan nyata, dan nilai yang ingin dicapai, serta tuliskan **2 pertanyaan wawancara terbuka** yang tidak menggiring.
+
+- **Kunci / Indikator jawaban benar:**
+  1. Rumusan sudah memaksakan satu solusi spesifik (*"aplikasi kalender AI"*) sebagai penyebab masalah tanpa membuktikan akar kesulitan mahasiswa dalam mengelola jadwal.
+  2. Rumusan baru bebas menyebut aplikasi/AI dan fokus pada masalah & tujuan (mis. *"Bagaimana membantu mahasiswa tingkat awal mengurangi bentrok tenggat tugas dan keterlambatan pengumpulan..."*). Pertanyaan wawancara menanyakan perilaku nyata masa lalu (*"Ceritakan terakhir kali Anda hampir melewatkan tenggat tugas—apa yang terjadi dan alat apa yang sedang Anda pakai?"*), bukan *"Apakah Anda mau aplikasi AI?"*.
+
+### Latihan 2 — Memisahkan Fakta, Pendapat, dan Asumsi
+Kelompokkan 3 pernyataan berikut ke kategori **Fakta**, **Pendapat**, atau **Asumsi**:
+1. *"Tiga dari empat mahasiswa yang diwawancarai baru mengetahui syarat dokumen setelah tiba di loket."*
+2. *"Sistem layanan kampus kita memang ketinggalan zaman."*
+3. *"Jika kita membuat poster QR checklist di depan pintu, semua mahasiswa pasti akan membacanya sebelum antre."*
+
+- **Kunci / Indikator jawaban benar:**
+  - (1) **Fakta teramati** (berbasis laporan wawancara spesifik), (2) **Pendapat** (penilaian subjektif), (3) **Asumsi tim** (hipotesis yang belum diuji lapangan).
+
+## Referensi terverifikasi
+
+1. **Dorst, K. (2011).** *The core of 'design thinking' and its application.* *Design Studies*, 32(6), 521–532. DOI: [https://doi.org/10.1016/j.destud.2011.07.006](https://doi.org/10.1016/j.destud.2011.07.006)  
+   *Bagian yang mendukung:* Konsep inti *problem framing* sebagai jembatan antara situasi terbuka dan nilai yang ingin dicapai sebelum merancang solusi.
+2. **Hammond, J. S., Keeney, R. L., & Raiffa, H. (1998).** *Smart Choices: A Practical Guide to Making Better Decisions.* Boston: Harvard Business School Press. ISBN 978-0-87584-857-0.  
+   *Bagian yang mendukung:* Langkah pertama kerangka PrOACT (*Problem* dan *Objectives*) serta pencegahan kesalahan merumuskan masalah terlalu sempit atau bias solusi.
+3. **Keeney, R. L. (1992).** *Value-Focused Thinking: A Path to Creative Decisionmaking.* Cambridge, MA: Harvard University Press. ISBN 978-0-674-93198-5.  
+   *Bagian yang mendukung:* Prinsip memulai pemecahan masalah dari nilai dan tujuan (*objectives*) terlebih dahulu sebelum memunculkan alternatif.
+
+> **Catatan verifikasi tim:** Tim 11 dan reviewer lintas tim wajib membuka teks asli rujukan di atas sebelum mengubah status dari `draft` ke `reviewed`.
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun struktur modul, tabel unsur *problem framing*, diagram Mermaid, contoh *reframing* layanan kampus, dan 2 latihan klasifikasi kebutuhan berdasarkan referensi terverifikasi.
+- **Pemeriksaan manusia yang diperlukan:** Tim 11 wajib menyelaraskan contoh dengan hasil wawancara nyata (minimal 3 calon pengguna tanpa identitas sensitif), memeriksa rujukan primer, dan menguji latihan ke penguji luar tim.
+- **Privasi:** Tidak memuat identitas responden wawancara nyata atau data internal institusi yang sensitif.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan pemeriksaan lintas tim sesuai `governance/team-roster.csv`)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 11 mengerjakan Latihan 1–2 dan menilai kejelasan pemisahan fakta/pendapat/asumsi)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+**Keterkaitan antarartefak Tema 06:**
+- Lanjutkan ke pengambilan keputusan & evaluasi nilai: [K-P02 — Alternatif solusi, keputusan, dan evaluasi nilai](06-01-02-k-p02.qmd).
+- Praktikkan analisis masalah berbantuan AI: [S-P01 — Analisis masalah berbantuan AI](../02-skills/06-02-01-s-p01.qmd) dan [P-P01 — Problem Framing and Root Cause Analyst](../03-ai-prompts/06-03-01-p-p01.qmd).
+
+> **Status DRAFT:** Konten awal telah diisi sesuai struktur templat, namun **belum melalui verifikasi penuh manusia, peer review lintas tim, dan uji pengguna**.

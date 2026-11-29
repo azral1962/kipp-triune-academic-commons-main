@@ -1,0 +1,62 @@
+---
+title: "Alur Belajar — AI for Visualization & Presentation"
+---
+
+# AI for Visualization & Presentation
+
+**Durasi:** 120–150 menit (disarankan dalam 2 sesi: 60 menit prinsip visual ilmiah, VKS, & `S-V01` + 60–90 menit storytelling TAIDA, slide 5 menit `S-V02`, & latihan *stopwatch* `C-V01`) · **Tingkat:** Dasar–Menengah · **Status:** DRAFT (menunggu uji pengguna luar tim)
+
+## Sasaran kompetensi
+
+Setelah menyelesaikan alur belajar ini, mahasiswa mampu mengubah satu paper ilmiah atau hasil analisis data terverifikasi menjadi **1 visual ilmiah akurat (diagram Mermaid/SVG atau grafik Matplotlib) yang lolos uji 5 detik** serta **1 dek presentasi 5 menit berbasis TAIDA + *Assertion–Evidence*** yang disampaikan dengan pewaktuan tepat dan kesiapan tanya-jawab mandiri tanpa membaca skrip penuh.
+
+## Prasyarat
+
+- Menyiapkan 1 paper ilmiah terverifikasi (mis. dari [Tema 02](02-literature-research.qmd)) atau 1 tabel hasil analisis bersih (mis. dari [Tema 04](04-coding-data.qmd)).
+- Memiliki akses ke alat gratis pilihan (Mermaid/Quarto, Matplotlib/Python, Google Slides/PowerPoint, dan *stopwatch*) serta satu layanan LLM.
+- Memahami prinsip *zero fabrication* visual: tidak memakai *AI image generator* untuk grafik angka dan selalu mencantumkan sumber data & *alt text*.
+
+## TAIDA sebagai perjalanan pengguna
+
+1. **Target** — Mahasiswa mampu merancang visual ilmiah jujur (lulus uji 5 detik) dan membawakan presentasi 5 menit berbasis *Assertion–Evidence* yang mudah dipahami audiens lintas bidang.
+2. **Attention** — Grafik 3D, sumbu Y yang terpotong, dan slide *wall of text* membuat karya riset yang sebenarnya bagus gagal dipahami atau malah menyesatkan audiens.
+3. **Interest** — Kerangka VKS 6 butir + prompt `P-V01` dan `P-V02` membantu mengubah materi padat menjadi visual jernih dan 5 slide TAIDA terukur tanpa kehilangan ketepatan ilmiah.
+4. **Desire** — Mahasiswa tampil lebih tenang dan meyakinkan pada *Showcase* atau seminar karena visual langsung berbicara, waktu pas 5 menit, dan pertanyaan kritis sudah dilatih sebelumnya.
+5. **Action** — Ikuti 7 artefak di bawah, buat 1 visual + 5 slide TAIDA, lakukan uji 5 detik dan 2 putaran *stopwatch*, lalu bagikan hasil & umpan balik di forum/Issue.
+
+## Urutan artefak dan siklus PUDAL
+
+| Tahap | Artefak | Aktivitas Pengguna (PUDAL) | Kriteria Pindah Tahap |
+|---|---|---|---|
+| **1. Prinsip Visual Ilmiah** | [K-V01 — Prinsip komunikasi visual ilmiah](../topics/05-visualization-presentation/01-knowledge/05-01-01-k-v01.qmd) | *Perceive:* Pahami hierarki Cleveland–McGill, 10 kaidah Rougier, & VKS 6 butir | Lulus Latihan 1–2 di `K-V01` |
+| **2. Storytelling & TAIDA** | [K-V02 — Presentasi akademik, storytelling, dan TAIDA](../topics/05-visualization-presentation/01-knowledge/05-01-02-k-v02.qmd) | *Understand:* Pahami 5 menit TAIDA, *Assertion–Evidence*, & kaidah lisan Bourne | Mampu mengubah 3 judul topik menjadi *assertion heading* |
+| **3. Diagram & Grafik Benar** | [S-V01 — Diagram konsep dan grafik yang benar](../topics/05-visualization-presentation/02-skills/05-02-01-s-v01.qmd) + [P-V01 — Scientific Visual Designer](../topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd) | *Decide & Act:* Buat VKS, hasilkan diagram/grafik terprogram, & audit 6 titik | Visual bebas distorsi, ramah buta warna, & lulus uji 5 detik |
+| **4. Presentasi 5 Menit** | [S-V02 — Presentasi akademik lima menit](../topics/05-visualization-presentation/02-skills/05-02-02-s-v02.qmd) + [P-V02 — Academic Presentation Coach](../topics/05-visualization-presentation/03-ai-prompts/05-03-02-p-v02.qmd) | *Act & Verify:* Susun 5 slide TAIDA (≤40 kata/slide), simulasi Q&A, & *stopwatch* | Selesai 4:15–5:00 menit pada Putaran 2 tanpa membaca teks penuh |
+| **5. Kasus Paper ke Visual** | [C-V01 — Paper menjadi infografik dan presentasi akurat](../topics/05-visualization-presentation/04-case-studies/05-04-01-c-v01.qmd) | *Learn:* Pelajari transformasi paper Bastani dkk. (2025) & lakukan evaluasi rekan | Mampu menjawab ≥2 pertanyaan kritis Q&A secara lisan ($O_L$) |
+
+## Asesmen dan umpan balik
+
+### Tugas Integratif Individu (Penutup Alur)
+Pilih 1 paper ilmiah terverifikasi atau 1 hasil analisis data Anda, lalu serahkan 4 bukti ringkas:
+1. **Visual Knowledge Specification (VKS 6 butir)** dan **1 visual final** (diagram Mermaid/SVG atau grafik Matplotlib) lengkap dengan *assertion title*, *caption*, *alt text*, dan atribusi sumber.
+2. **Catatan Uji 5 Detik:** tafsir 1 rekan luar tim + 1 revisi visual yang Anda lakukan.
+3. **Dek 5 Slide TAIDA (*Assertion–Evidence*, ≤40 kata/slide) + 1 *backup slide*** (bisa berupa Quarto RevealJS atau slide PDF).
+4. **Catatan Latihan *Stopwatch* (2 putaran)** + ringkasan jawaban mandiri atas 2 pertanyaan Q&A kritis dan pernyataan atribusi AI.
+
+### Rubrik Penilaian Ringkas (Lulus minimal 7/10)
+| Kriteria | Bobot | Indikator Lulus |
+|---|---:|---|
+| Kejujuran visual & akurasi sumber | 2 | Nol angka fiktif, sumbu jujur, palet ramah buta warna, *caption* & *alt text* lengkap |
+| Kejelasan pesan (Uji 5 Detik) | 2 | Pesan inti tertangkap rekan tanpa penjelasan lisan; ada revisi berbasis umpan balik |
+| Struktur TAIDA & *Assertion–Evidence* | 2 | 5 slide runtut, judul kesimpulan, ≤40 kata/slide, 1 visual fokus per slide |
+| Disiplin waktu & penguasaan lisan ($O_L$) | 2 | Selesai 4:15–5:00 menit, komunikatif tanpa membaca penuh, siap menjawab Q&A |
+| Integritas, keterbatasan jujur, & atribusi AI | 2 | Keterbatasan studi disebut jujur, kredit sumber & peran AI jelas |
+
+Diskusikan desain visual Anda atau mintalah uji 5 detik lintas tim melalui [Forum](../forum/index.qmd) (GitHub Discussions) atau GitHub Issues.
+
+## Bukti penggunaan
+
+- **Status uji pengguna:** Belum dilaksanakan *(menunggu uji 5 detik dan uji presentasi oleh minimal 2 penguji di luar Tim 09+10 pada Hari 15–17 menggunakan `templates/user-test.md`)*.
+- **Penguji anonim:** `U01`, `U02` *(belum diisi)*.
+- **Temuan utama & revisi:** Belum ada.
+- **Batasan yang diketahui:** Keterbacaan slide dan grafik sangat dipengaruhi ukuran layar proyektor ruang kelas; selalu lakukan uji tampil layar penuh sebelum presentasi.

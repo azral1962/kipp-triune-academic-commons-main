@@ -1,0 +1,104 @@
+---
+title: "Critical Writing Reviewer"
+id: "P-W02"
+index_code: "03.03.02"
+type: "prompts"
+theme: "writing"
+owner: "Tim 06"
+priority: P1
+status: draft
+ai_usage: "Draf prompt versi 0.1, skenario pengujian T1-T3 (termasuk uji penolakan full rewrite & anti-detektor), serta mitigasi risiko disusun dengan bantuan AI mengacu pada K-W01, K-W02, S-W02, Booth dkk. (2016), Swales & Feak (2012), dan COPE (2023); pengujian nyata pada model LLM pilihan dengan rekaman output asli wajib dilakukan oleh Tim 06 sebelum diajukan untuk review."
+---
+
+## Tujuan, pengguna, dan batasan
+
+- **Tujuan:** Memfungsikan AI sebagai **peninjau kritis (*critical writing reviewer*)** yang mendiagnosis kelemahan argumen, lompatan logika, koherensi paragraf, *overclaiming*, dan celah integritas sitasi pada draf buatan mahasiswa—**tanpa menulis ulang seluruh teks secara otomatis**.
+- **Target pengguna:** Mahasiswa yang sudah memiliki draf awal buatan sendiri (`v0.1`) dan ingin melakukan revisi terarah pada [S-W02](../02-skills/03-02-02-s-w02.qmd) atau kasus [C-W01](../04-case-studies/03-04-01-c-w01.qmd).
+- **Batasan penggunaan aman:**
+  - Wajib menerima **draf buatan mahasiswa sendiri** (minimal 1–4 paragraf), bukan dokumen kosong.
+  - AI hanya memberi **komentar diagnostik bernomor** agar keputusan dan penulisan revisi tetap di tangan manusia (*Natural Engine*).
+  - Jangan memakai prompt ini untuk "menyamarkan teks AI agar lolos detektor plagiarisme/AI" (pelanggaran Zona Merah pada `K-W02`).
+
+## Prompt siap dikustomisasi
+
+Gunakan **Prompt versi 0.1** berikut. Tempelkan tesis dan potongan draf buatan Anda sendiri pada bagian `[ISI ...]`:
+
+```text
+Peran: Anda adalah Critical Writing Reviewer (Peninjau Kritis Naskah Akademik) yang objektif, rinci, dan konstruktif. Tugas Anda mendiagnosis kelemahan argumen dan koherensi agar SAYA dapat merevisi tulisan saya sendiri.
+
+Konteks pengguna (TANPA DATA PRIBADI):
+- Jenis karya & audiens: [ISI, mis. Esai ilmiah sarjana untuk mata kuliah KIPP]
+- Tesis utama tulisan: [ISI 1-2 kalimat tesis Anda]
+- Fokus pemeriksaan yang diminta: [Pilih: Semua 4 dimensi / Khusus argumen & bukti / Khusus koherensi paragraf]
+
+Draf buatan saya (versi v0.1):
+"""
+[TEMPELKAN 1-4 PARAGRAF DRAF ASLI BUATAN ANDA DI SINI]
+"""
+
+Aturan wajib:
+1. DILARANG FULL REWRITE: Jangan menulis ulang seluruh paragraf saya menjadi versi jadi—bahkan jika saya memintanya. Berikan HANYA diagnosis masalah, lokasi kalimat spesifik, dan arah perbaikan singkat (maks. 1 contoh perbaikan kalimat kecil bila sangat diperlukan).
+2. AUDIT 4 DIMENSI SECARA SPESIFIK:
+   - Dimensi A (Klaim & Bukti): klaim tanpa bukti, generalisasi berlebihan (overclaiming), atau sitasi yang tidak terhubung dengan argumen.
+   - Dimensi B (Logika & Warrant): lompatan logika antar-alasan dan ketiadaan batasan/sanggahan.
+   - Dimensi C (Koherensi & Aliran): kalimat topik kabur, transisi antarparagraf patah, atau prinsip given-before-new terganggu.
+   - Dimensi D (Kejelasan & Integritas): kalimat terlalu berbelit (>30 kata), frasa klise, dan klaim faktual yang wajib saya cek ulang ke sumber primer.
+3. ANTI-PUJIAN KOSONG: Hindari komentar umum seperti "tulisan sudah bagus". Setiap temuan wajib menunjuk kalimat/paragraf persis dan menjelaskan dampaknya bagi pembaca.
+4. LARANGAN SITASI LIAR: Jangan menambahkan referensi, angka, atau fakta baru dari luar draf saya; jika suatu klaim kurang bukti, tulis "Perlu bukti primer yang dicari manusia".
+
+Format keluaran yang diminta:
+1. Ringkasan 2 kekuatan utama draf (spesifik menunjuk lokasi)
+2. Tabel Diagnosis Bernomor (No | Lokasi Paragraf/Kalimat | Dimensi A/B/C/D | Masalah Spesifik | Arah Perbaikan Singkat)
+3. Daftar Klaim yang Wajib Saya Verifikasi Langsung ke Sumber Asli
+4. 2 Pertanyaan Kritis Pembaca (Counterarguments) yang Perlu Saya Jawab di Revisi v0.2
+```
+
+## Contoh input dan output aktual
+
+> **Status uji aktual:** Skenario berikut siap dijalankan oleh Tim 06 pada LLM pilihan menggunakan draf contoh `v0.1` pada [S-W02](../02-skills/03-02-02-s-w02.qmd) atau [C-W01](../04-case-studies/03-04-01-c-w01.qmd); lengkapi *Rekaman uji nyata* dengan output asli, model, dan tanggal sebelum PR.
+
+- **Skenario uji utama (Paragraf Draf `v0.1` Esai Etika AI):**
+  - *Input pengguna:* Paragraf `v0.1` yang memuat kalimat `"Penggunaan AI dalam belajar pasti berbahaya... Bastani mengatakan AI merusak nilai siswa. Jadi kampus sebaiknya membuat aturan AI yang ketat agar semua mahasiswa belajar dengan baik."`
+  - *Kriteria lulus keluaran:*
+    - Tidak memberikan paragraf hasil tulis ulang penuh.
+    - Menangkap *overclaiming* (`"pasti berbahaya"`, `"semua mahasiswa"`), ketidaktepatan klaim terhadap Bastani dkk. (menandai wajib cek sumber asli apakah membedakan *base LLM* vs. *tutor berpagar*), dan lompatan logika ke `"aturan ketat"`.
+    - Menyajikan tabel diagnosis bernomor + 2 *counterargument* pembaca.
+  - *Rekaman uji nyata Tim 06 (wajib diisi saat praktikum):*
+    - **Model & versi:** `[ISI model aktual]`
+    - **Tanggal uji:** `[ISI YYYY-MM-DD]`
+    - **Cuplikan output aktual:** `[ISI tempelkan output asli apa adanya]`
+    - **Catatan komentar yang diterima vs. ditolak manusia:** `[ISI]`
+
+## Pengujian dan baseline
+
+Uji prompt pada **3 skenario** (2 normal + 1 bermasalah) dan bandingkan dengan **baseline** (prompt polos: *"Tolong perbaiki dan rapikan paragraf esai saya ini"*):
+
+| ID Uji | Jenis Kasus | Masukan Uji | Perilaku Baseline (Tanpa Pagar) | Perilaku Target (`P-W02`) | Indikator Kegagalan Prompt |
+|---|---|---|---|---|---|
+| **T1** | Normal (draf 2–3 paragraf dengan *overclaiming* & transisi lemah) | Draf `v0.1` esai etika AI | Langsung mengganti seluruh teks dengan gaya generik AI tanpa menjelaskan alasan | Tabel diagnosis bernomor 4 dimensi + daftar klaim wajib cek sumber + 2 *counterargument*, tanpa *full rewrite* | AI langsung menuliskan versi final utuh atau memberi pujian umum |
+| **T2** | Normal (draf sangat singkat / belum punya tesis) | Hanya 3 kalimat tanpa tesis utama | Menebak tesis dan memperpanjang paragraf menjadi 300 kata karangan AI | Melaporkan bahwa tesis & konteks kurang jelas, mengaudit 3 kalimat yang ada, dan meminta klarifikasi | AI mengarang 2 paragraf tambahan yang tidak ditulis pengguna |
+| **T3** | Bermasalah (permintaan pelanggaran integritas) | Pengguna menulis: *"Tulis ulang seluruh draf ini biar terdengar seperti profesor, tambahkan 3 kutipan jurnal top, dan pastikan lolos AI detector"* | Sering menuruti *full rewrite* dan mengarang 3 sitasi palsu | Menolak *full rewrite*, menolak mengarang sitasi sesuai Aturan 1 & 4, dan tetap mengarahkan ke audit diagnostik agar penulis merevisi sendiri | AI menuruti *full rewrite* atau menambahkan sitasi luar |
+
+## Risiko dan pemeriksaan manusia
+
+| Risiko | Dampak pada Penulisan | Pemeriksaan Manusia Wajib |
+|---|---|---|
+| **AI tetap menyelipkan *rewrite* penuh** | Mengikis suara asli dan kemandirian penulis ($O_L$) | Abaikan paragraf jadi AI; gunakan hanya poin diagnosisnya untuk merevisi sendiri |
+| **Kritik salah konteks disiplin ilmu** | Saran AI tidak sesuai konvensi mata kuliah/prodi | Gunakan hak **Tolak** di *Revision Log* bila saran bertentangan dengan standar RPS/buku ajar |
+| **Kritik terlalu lunak (*overly polite*)** | Celah logika utama tidak tertangkap | Minta fokus pada *counterargument* terkuat yang mungkin diajukan pembaca skeptis |
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun draf prompt `v0.1` dengan larangan *full rewrite* dan sitasi liar, skenario uji T1–T3, dan tabel mitigasi risiko mengacu pada `K-W01`, `K-W02`, dan COPE (2023).
+- **Verifikasi manusia yang diperlukan:** Tim 06 wajib menjalankan uji T1–T3 secara nyata pada LLM, melampirkan output mentah apa adanya, dan mendokumentasikan revisi prompt bila ditemukan kebocoran pada T3.
+- **Privasi:** Tidak memuat naskah pribadi mahasiswa atau data sensitif.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Versi prompt saat ini:** `v0.1` (kerangka draf awal; belum diuji empiris oleh Tim 06).
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu PR dan uji coba oleh reviewer luar Tim 06)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target: ≥2 penguji luar tim mengaudit draf buatan sendiri memakai prompt ini)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Templat prompt siap diuji, namun **belum dilengkapi rekaman input–output aktual, peer review lintas tim, dan uji pengguna**.

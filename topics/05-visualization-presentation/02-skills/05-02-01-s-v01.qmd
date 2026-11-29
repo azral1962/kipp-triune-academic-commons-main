@@ -1,0 +1,121 @@
+---
+title: "Diagram konsep dan grafik yang benar"
+id: "S-V01"
+index_code: "05.02.01"
+type: "skills"
+theme: "visualization"
+owner: "Tim 09"
+priority: P1
+status: draft
+ai_usage: "Draf tutorial 6 langkah, contoh Visual Knowledge Specification (VKS), diagram Mermaid tervalidasi, dan checklist audit visual disusun dengan bantuan AI mengacu pada K-V01, P-V01, Cleveland & McGill (1984), dan Rougier dkk. (2014); seluruh langkah wajib dipraktikkan langsung oleh Tim 09 serta diuji penguji luar tim sebelum diubah menjadi reviewed."
+---
+
+## Kompetensi yang dihasilkan
+
+Setelah menyelesaikan tutorial ini, pengguna mampu **merancang dan menghasilkan satu diagram konsep (Mermaid/SVG) dan satu grafik data ilmiah (Matplotlib/vektor)** dari sumber paper atau tabel terverifikasi yang bebas distorsi, ramah buta warna, memiliki *caption* & *alt text* mandiri, serta lolos "uji 5 detik" oleh rekan luar tim.
+
+## Prasyarat dan alat
+
+- **Prasyarat konsep:** Telah membaca [K-V01 — Prinsip komunikasi visual ilmiah](../01-knowledge/05-01-01-k-v01.qmd) dan menyiapkan [P-V01 — Scientific Visual Designer](../03-ai-prompts/05-03-01-p-v01.qmd).
+- **Alat gratis yang dibutuhkan:**
+  - Untuk **diagram konsep:** Mermaid (langsung di Quarto `.qmd` / GitHub Markdown / Mermaid Live Editor) atau Draw.io / Excalidraw (ekspor SVG/PNG).
+  - Untuk **grafik data:** Python + Matplotlib (seperti pada [S-C02](../../04-coding-data/02-skills/04-02-02-s-c02.qmd)) atau Google Sheets/Excel dengan pengaturan skala manual.
+  - Satu sumber data/paper terverifikasi (mis. kartu bacaan `S-R01` atau tabel bersih `S-C02`).
+- **Aturan visual & hak cipta:** Jangan menyalin gambar berhak cipta dari paper tanpa izin; buat ulang visualisasi dengan atribusi sumber data yang jelas. Jangan memakai *image generator* untuk membuat grafik angka.
+
+## Prosedur praktikum
+
+Ikuti **6 langkah berbasis VKS** berikut (estimasi 40–50 menit):
+
+1. **Langkah 1 — Susun *Visual Knowledge Specification* (VKS) 6 Butir (5–8 menit | *Perceive*):**
+   - Tentukan: **(1) Audiens & media**, **(2) Pesan 1 kalimat**, **(3) Sumber data/paper persis**, **(4) Jenis visual**, **(5) Aturan kejujuran & warna**, dan **(6) Batasan**.
+2. **Langkah 2 — Pilih Alat Sesuai Jenis Informasi (*Decide*):**
+   - Hubungan konsep/alur/arsitektur → gunakan **Mermaid / diagram vektor**.
+   - Perbandingan angka/tren/distribusi → gunakan **kode grafik (Matplotlib)** langsung dari tabel terverifikasi (agar angka 100% cocok).
+3. **Langkah 3 — Rancang Sketsa & Draf Kode Visual dengan `P-V01` (10 menit | *Act*):**
+   - Kirim VKS + tabel angka terverifikasi ke [P-V01 — Scientific Visual Designer](../03-ai-prompts/05-03-01-p-v01.qmd) untuk meminta kritik pilihan *encoding* dan draf kode Mermaid/Matplotlib.
+   - Terapkan palet ramah buta warna (mis. Okabe–Ito: biru `#0072B2`, oranye `#D55E00`, abu-abu `#64748B`).
+4. **Langkah 4 — Audit Kejujuran & Kebersihan Visual (8–10 menit | *Verify*):**
+   - Periksa **6 titik audit wajib**:
+     1. Apakah semua angka di grafik **cocok 100%** dengan tabel/paper sumber?
+     2. Jika *bar chart*, apakah sumbu Y mulai dari **0**?
+     3. Apakah satuan, ukuran sampel (`n`), dan *error bar*/rentang sudah tampak?
+     4. Apakah bebas *chartjunk* (tanpa 3D, tanpa garis kisi berat, tanpa label tumpang tindih)?
+     5. Apakah teks tetap terbaca bila diperkecil ke ukuran layar slide/ponsel?
+     6. Apakah *caption*, *alt text*, dan atribusi sumber sudah tertulis?
+5. **Langkah 5 — Uji 5 Detik kepada Rekan Luar Tim (*User Test*, 5 menit | *Learn*):**
+   - Tunjukkan visual + *caption* saja kepada 1 teman selama 5–10 detik **tanpa Anda menjelaskan lisan**. Tanyakan: *"Menurutmu, apa 1 kesimpulan utama gambar ini?"*
+   - Jika tafsir teman berbeda dari VKS Butir 2, perbaiki judul pesan, kontras warna fokus, atau tata letak.
+6. **Langkah 6 — Simpan Aset & Dokumentasikan Metadata (`visuals/`):**
+   - Simpan berkas SVG/PNG resolusi tinggi (≥150 dpi) atau blok Mermaid bersih, lengkapi *alt text* dan sumber data sesuai `visuals/README.md`.
+
+## Contoh masukan dan hasil
+
+### Contoh 1 — Diagram Konsep (Mermaid) untuk Paper Bastani dkk. (2025)
+- **VKS ringkas:** Audiens = mahasiswa sarjana; Pesan = *Desain pagar AI menentukan apakah performa ujian mandiri turun atau terjaga*; Sumber = Bastani dkk. (2025, *PNAS*, `10.1073/pnas.2422633122`); Batasan = konteks eksperimen matematika SMA, tanpa mencantumkan angka persentase tambahan di luar yang dicek di teks asli.
+
+```mermaid
+flowchart LR
+    S["Peserta Belajar<br/>(Matematika SMA)"] --> G1["Kelompok Kontrol<br/>(Tanpa AI)"]
+    S --> G2["Kelompok Base LLM<br/>(Tanpa Pagar)"]
+    S --> G3["Kelompok AI Tutor<br/>(Dengan Pagar Pedagogis)"]
+    G1 --> E1["Ujian Mandiri Tanpa AI:<br/>Baseline Pembanding"]
+    G2 --> E2["Latihan Naik, Namun<br/>Ujian Mandiri TURUN (Crutch Effect)"]
+    G3 --> E3["Latihan Terpandu &<br/>Ujian Mandiri TERJAGA"]
+```
+
+- **Caption mandiri:** *Gambar ilustratif struktur perbandingan 3 kondisi eksperimen pada Bastani dkk. (2025, PNAS, DOI: 10.1073/pnas.2422633122). Arah kualitatif menunjukkan perbedaan dampak AI tanpa pagar vs. tutor AI berpagar ketika bantuan AI dicabut pada ujian mandiri.*
+- **Alt text:** *Diagram alur tiga cabang yang membandingkan kelompok kontrol tanpa AI, kelompok base LLM tanpa pagar yang mengalami penurunan pada ujian mandiri, dan kelompok AI tutor berpagar yang menjaga kinerja ujian mandiri.*
+
+### Contoh 2 — Grafik Data Terprogram (Matplotlib)
+Rujuk langsung kode Matplotlib yang terverifikasi angka dan skalanya pada [S-C02 — Notebook Pandas dan Matplotlib](../../04-coding-data/02-skills/04-02-02-s-c02.qmd) (sumbu Y mulai dari `0`, *error bar* SD, label `n`, palet kontras tinggi, dan catatan kaki `"Data Sintetis"`).
+
+## Troubleshooting dan verifikasi
+
+### Indikator Langkah Berhasil
+- Visual lulus seluruh 6 titik audit kejujuran & kebersihan.
+- Dalam uji 5 detik, rekan luar tim mampu menyebutkan pesan utama yang sama dengan VKS Butir 2 tanpa bantuan penjelasan lisan.
+- Tidak ada angka fiktif, teks terpotong, atau kontras warna yang gagal dibaca pada mode hitam-putih.
+
+### Masalah Umum dan Cara Mengatasinya
+| Masalah | Penyebab | Solusi Cepat |
+|---|---|---|
+| Diagram Mermaid error saat dirender Quarto. | Label node mengandung tanda kurung `(...)` atau kutip tanpa pembungkus tanda petik ganda. | Selalu bungkus label node yang punya tanda baca khusus dengan tanda kutip ganda, mis. `A["Label (Info)"]`. |
+| Label kategori di sumbu X grafik saling bertabrakan. | Nama kategori panjang pada *vertical bar chart*. | Ubah menjadi ***horizontal bar chart* (`ax.barh`)** agar teks mudah dibaca datar dari kiri ke kanan. |
+| Terlalu banyak kotak/panah (>12 node) dalam 1 diagram. | Mencoba memasukkan seluruh isi paper ke 1 gambar. | Pecah menjadi 2 visual terpisah atau pangkas ke 5–8 node inti yang langsung melayani 1 pesan utama. |
+
+## Latihan mandiri
+
+**Tugas praktikum individu (35–45 menit):**
+1. Pilih 1 paper dari Tema 02 atau 1 tabel hasil analisis dari Tema 04.
+2. Tulis **VKS 6 butir**, lalu buat **1 diagram konsep (Mermaid/SVG)** atau **1 grafik data (Matplotlib)** lengkap dengan *assertion title*, *caption*, *alt text*, dan atribusi sumber.
+3. Lakukan **uji 5 detik** kepada 1 rekan luar tim dan catat 1 revisi nyata berdasarkan tafsir rekan tersebut.
+
+**Rubrik pemeriksaan (Skor 0–2 per aspek, lulus minimal 7/10):**
+| Aspek | 0 (Belum) | 1 (Cukup) | 2 (Baik) |
+|---|---|---|---|
+| Kelengkapan VKS 6 butir | Tidak ada VKS | Sebagian terisi | Lengkap: audiens, pesan, sumber, encoding, warna, batasan |
+| Ketepatan *encoding* & bebas distorsi | Ada 3D / potong sumbu Y pada bar | Visual benar tapi masih padat | Encoding akurat, sumbu jujur, bebas *chartjunk* |
+| Konsistensi angka/isi dengan sumber | Ada angka/klaim meleset | Cocok sebagian | 100% cocok dengan sumber primer/tabel |
+| Aksesibilitas & metadata | Tanpa *caption* / warna tabrakan | Ada *caption* tanpa *alt text*/sumber | Ramah buta warna, *caption* + *alt text* + sumber lengkap |
+| Uji 5 detik & revisi | Tidak diuji | Diuji tanpa perbaikan | Ada catatan tafsir rekan + revisi konkret |
+
+## Sumber dan izin penggunaan
+
+- Berlandaskan [K-V01](../01-knowledge/05-01-01-k-v01.qmd) dan terhubung dengan [P-V01](../03-ai-prompts/05-03-01-p-v01.qmd) serta [S-C02](../../04-coding-data/02-skills/04-02-02-s-c02.qmd).
+- Rujukan ilmiah: Cleveland & McGill (1984, DOI: `10.1080/01621459.1984.10478080`) dan Rougier dkk. (2014, DOI: `10.1371/journal.pcbi.1003833`).
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun prosedur 6 langkah berbasis VKS, contoh diagram Mermaid Bastani dkk. (2025), dan rubrik uji 5 detik.
+- **Pemeriksaan manusia yang diperlukan:** Tim 09 wajib mempraktikkan pembuatan grafik Matplotlib + diagram SVG/Mermaid secara nyata, melakukan uji 5 detik ke penguji luar tim, dan melampirkan bukti revisi visual sebelum review.
+- **Etika visual:** Tidak menggunakan *image generator* untuk membuat grafik data kuantitatif.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan uji 5 detik oleh reviewer luar Tim 09)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 09 membuat 1 visual dari VKS memakai tutorial ini)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Tutorial dan contoh VKS/Mermaid telah disusun sesuai templat, namun **belum melalui uji 5 detik pada penguji luar tim dan peer review lintas tim**.

@@ -1,0 +1,127 @@
+---
+title: "Mengukur peningkatan pemahaman satu konsep"
+id: "C-L01"
+index_code: "01.04.01"
+type: "cases"
+theme: "learning"
+owner: "Tim 01+02"
+priority: P2
+status: draft
+ai_usage: "Draf rancangan studi kasus berbasis siklus PUDAL, perhitungan matematis contoh Teorema Bayes, instrumen pre-test/post-test, dan kerangka evaluasi disusun dengan bantuan AI mengacu pada K-L01, K-L02, S-L01, S-L02, P-L01, P-L02, serta Hake (1998) dan Bastani dkk. (2025); data empiris uji pengguna nyata (U01, U02, dst.) sengaja dibiarkan kosong untuk diisi hanya setelah Tim 01+02 melaksanakan pengujian lapangan."
+---
+
+## Masalah nyata dan siapa pengguna
+
+- **Konteks masalah (*Perceive*):** Mahasiswa sarjana sering mengalami kesulitan memahami **probabilitas bersyarat dan Teorema Bayes**—khususnya kesalahan *base-rate fallacy* (mengira hasil tes dengan akurasi 99% otomatis berarti peluang kondisi positif mendekati 99% meski prevalensinya rendah). Ketika mereka meminta AI menjelaskan langsung, mereka sering merasa sudah paham (*illusion of competence*), tetapi kembali keliru saat menghadapi soal transfer baru tanpa bantuan AI.
+- **Pengguna sasaran:** Mahasiswa sarjana tingkat awal–menengah (non-pengembang paket) yang perlu menguasai satu konsep sulit dalam waktu terbatas (≤60 menit) dan membuktikan peningkatan pemahamannya secara mandiri.
+- **Persetujuan dan privasi pengguna:** Pengujian pilot dilakukan secara sukarela oleh minimal **2 penguji di luar Tim 01+02** dengan kode anonim (`U01`, `U02`, dst.). Tidak ada nama asli, NIM, nilai kuliah resmi, atau transkrip pribadi yang dipublikasikan.
+- **Observasi awal kebutuhan:** *(Catatan untuk Tim 01+02: perbarui ringkasan ini dengan temuan faktual dari wawancara ≥3 calon pengguna per tim pada Hari 1–3).*
+
+## Target dan ukuran keberhasilan
+
+### Kondisi Awal ($A$) → Sasaran Terukur ($B$)
+- **Kondisi awal ($A$):** Penguji belum mampu membedakan secara konsisten $P(\text{Positif} \mid \text{Sakit})$ vs. $P(\text{Sakit} \mid \text{Positif})$ dan kesulitan menyelesaikan soal transfer Teorema Bayes tanpa catatan/AI (skor *pre-test* rendah atau mengalami miskonsepsi berkeyakinan tinggi).
+- **Sasaran terukur ($B$):** Setelah menjalani satu siklus belajar 45–60 menit memakai paket artefak Tema 01, penguji mampu mengerjakan *post-test* setara + **1 soal transfer baru sepenuhnya tanpa bantuan AI** serta menjelaskan alasannya secara lisan/tertulis.
+
+### Indikator Keberhasilan Pilot
+1. **Peningkatan skor pemahaman (*Normalized Gain* — Hake, 1998):**
+   $$g = \frac{\text{Skor Post-Test} - \text{Skor Pre-Test}}{100 - \text{Skor Pre-Test}}$$
+   Target pilot awal: $g \ge 0{,}30$ (kategori sedang–tinggi) pada uji mandiri tanpa AI, **tanpa** klaim generalisasi statistik karena ukuran sampel pilot kecil.
+2. **Keberhasilan transfer mandiri ($O_L$):** Penguji mampu menyelesaikan minimal 1 soal transfer konteks baru (mis. filter spam email atau deteksi cacat produksi) tanpa AI dengan penalaran yang benar.
+3. **Perbaikan kalibrasi metakognitif:** Berkurangnya jawaban berstatus *Salah + Keyakinan Tinggi (4–5)* antara *pre-test* dan *post-test*.
+4. **Kemandirian penggunaan paket:** Penguji dapat mengikuti alur `Learning Path` dan instruksi tanpa pendampingan lisan berlebih dari pembuat.
+
+## Artefak yang digunakan
+
+Kasus integratif ini mengikat seluruh 6 artefak Tema 01 dalam satu siklus **PUDAL** (*Perceive → Understand → Decide → Act → Learn*):
+
+| Tahap PUDAL | Artefak yang Dipakai | Peran Spesifik dalam Kasus |
+|---|---|---|
+| **Perceive** | [K-L01 — Prinsip belajar efektif menggunakan AI](../01-knowledge/01-01-01-k-l01.qmd) | Menetapkan pembedaan $O_T$ vs. $O_L$ dan aturan *Attempt Before Prompt* |
+| **Understand** | [K-L02 — Metakognisi, belajar aktif, dan uji pemahaman](../01-knowledge/01-01-02-k-l02.qmd) | Menyiapkan kalibrasi keyakinan (1–5) dan standar umpan balik *Feed Up–Back–Forward* |
+| **Decide** | [Learning Path 01 — AI for Learning](../../../learning-paths/01-ai-learning.qmd) | Memilih rute belajar berpagar dibanding membaca pasif atau AI tanpa pagar |
+| **Act (Belajar)** | [S-L01 — Belajar satu konsep sulit](../02-skills/01-02-01-s-l01.qmd) + [P-L01 — Socratic AI Tutor](../03-ai-prompts/01-03-01-p-l01.qmd) | Menjalankan dialog Sokratik berbasis tabel frekuensi alami 10.000 orang |
+| **Act (Uji)** | [S-L02 — Latihan, kuis, & umpan balik](../02-skills/01-02-02-s-l02.qmd) + [P-L02 — Penguji pemahaman & miskonsepsi](../03-ai-prompts/01-03-02-p-l02.qmd) | Menjalankan uji formatif, mendeteksi miskonsepsi, dan melakukan *fading assistance* |
+| **Learn** | `templates/user-test.md` + Forum GitHub Discussions | Mencatat hasil uji penguji luar tim, hambatan, dan revisi paket |
+
+## Alternatif dan keputusan
+
+Sebelum menetapkan paket Learning Agent berpagar, Tim 01+02 membandingkan 3 alternatif rute belajar untuk konsep Teorema Bayes (*Decide*):
+
+| Alternatif Rute Belajar | Engine Utama | Keunggulan | Risiko Utama | Keputusan |
+|---|---|---|---|---|
+| **Opsi A:** Membaca ulang slide kuliah / buku teks secara mandiri | *Natural Engine* saja | Tidak bergantung alat; 100% sesuai notasi dosen | Sulit mendeteksi *base-rate fallacy* sendiri; retensi rendah jika pasif (Dunlosky dkk., 2013) | Tidak dipilih sebagai rute utama (dipakai hanya sebagai **sumber verifikasi primer**) |
+| **Opsi B:** Menggunakan AI generatif polos (langsung tanya jawaban & rumus) | *Instrumental Engine* tanpa pagar | Sangat cepat menghasilkan $O_T$ | Menimbulkan *crutch effect* & menurunkan performa uji mandiri tanpa AI (Bastani dkk., 2025) | **Ditolak** |
+| **Opsi C:** Rute terpadu **Socratic Tutor (`P-L01`) + Uji Miskonsepsi (`P-L02`) + Verifikasi Buku + Uji Transfer Tanpa AI** | *Mixed Engine* (Manusia + AI berpagar) | Mengaktifkan ICAP konstruktif/interaktif, mengkalibrasi keyakinan, dan membuktikan $O_L$ mandiri | Butuh disiplin waktu (±50 menit) & risiko pagar AI bocor jika prompt tidak dijaga | **Dipilih**, dengan mitigasi verifikasi manual & aturan pagar ketat |
+
+## Proses pengujian dan data
+
+### 1. Skenario Konsep & Verifikasi Matematis Acuan
+Untuk menghindari kesalahan hitungan oleh AI, kunci matematis kasus utama diverifikasi secara manual memakai **frekuensi alami** (*natural frequencies*) pada populasi $N = 10{.}000$ orang:
+
+- Prevalensi penyakit: $P(S) = 1\% \Rightarrow 100$ orang sakit, $9{.}900$ orang sehat.
+- Sensitivitas tes: $P(+ \mid S) = 99\% \Rightarrow 99$ positif benar (*true positive*), $1$ negatif palsu.
+- Spesifisitas tes: $P(- \mid \neg S) = 95\% \Rightarrow$ positif palsu $P(+ \mid \neg S) = 5\% \times 9{.}900 = 495$ orang.
+- Total hasil tes positif $= 99 + 495 = 594$ orang.
+- Probabilitas posterior:
+  $$P(S \mid +) = \frac{99}{99 + 495} = \frac{99}{594} = \frac{1}{6} \approx 16{,}67\%$$
+
+### 2. Protokol Pengujian yang Dapat Direproduksi (Total 50–60 Menit)
+1. **Pre-test mandiri tanpa AI (10 menit):** Penguji mengerjakan 4 soal singkat (skor total 0–100) + mengisi skor keyakinan 1–5 per soal:
+   - *Q1 (25 poin):* Membedakan makna $P(+ \mid S)$ dan $P(S \mid +)$.
+   - *Q2 (25 poin):* Menghitung $P(S \mid +)$ pada kasus penyakit langka (prevalensi 1%, sensitivitas 99%, spesifisitas 95%).
+   - *Q3 (25 poin):* Mendiagnosis kesalahan pada klaim *"akurasi 95% berarti hasil positif 95% pasti cacat"*.
+   - *Q4 (25 poin):* Soal transfer singkat (deteksi spam email dengan proporsi spam 10%).
+2. **Intervensi belajar dengan paket Tema 01 (25–30 menit):** Penguji mengikuti [S-L01](../02-skills/01-02-01-s-l01.qmd) + [P-L01](../03-ai-prompts/01-03-01-p-l01.qmd) lalu [S-L02](../02-skills/01-02-02-s-l02.qmd) + [P-L02](../03-ai-prompts/01-03-02-p-l02.qmd), dan memverifikasi rumus pada sumber kuliah resmi.
+3. **Post-test & soal transfer baru sepenuhnya tanpa AI (10–15 menit):** Penguji mengerjakan 4 soal paralel dengan angka dan konteks berbeda (mis. deteksi transaksi penipuan / uji kualitas sensor) + skor keyakinan 1–5 + penjelasan lisan 2 menit.
+
+### 3. Tabel Pencatatan Data Empiris Uji Pilot *(Wajib Diisi Hanya Setelah Uji Dilaksanakan)*
+
+> **Aturan integritas data:** Jangan mengisi angka sebelum pengujian benar-benar dijalankan. Jika ada penguji yang gagal naik skornya, catat apa adanya sebagai bahan perbaikan (*Learn*).
+
+| Kode Penguji (Anonim) | Asal Tim | Model AI & Tanggal Uji | Skor Pre-Test (0–100) | Skor Post-Test Tanpa AI (0–100) | Normalized Gain ($g$) | Soal *Salah + Yakin 4–5* (Pre → Post) | Hambatan Utama yang Diamati |
+|---|---|---|---:|---:|---:|---|---|
+| `U01` | [ISI tim luar] | [ISI model, YYYY-MM-DD] | [ISI] | [ISI] | [ISI] | [ISI] | [ISI] |
+| `U02` | [ISI tim luar] | [ISI model, YYYY-MM-DD] | [ISI] | [ISI] | [ISI] | [ISI] | [ISI] |
+
+### 4. Keterbatasan Pengujian Pilot
+- Sampel pilot kecil ($\ge 2$ penguji) hanya mengevaluasi keterpakaian dan kejelasan alur paket dalam konteks kelas KIPP, **bukan** uji eksperimen acak berskala besar.
+- Hasil retensi jangka panjang (*spaced retrieval* H+7) belum terukur penuh jika uji hanya dilakukan dalam 1 sesi; disarankan tindak lanjut 1 soal singkat 2–7 hari kemudian.
+
+## TAIDA, nilai, dan dampak
+
+| Tahap TAIDA | Penerapan dalam Kasus `C-L01` | Bukti Komunikasi yang Dicatat |
+|---|---|---|
+| **T — Target** | Mahasiswa mampu menguasai Teorema Bayes hingga lulus uji transfer tanpa AI ($g \ge 0{,}30$). | Rumusan target & rubrik *pre/post-test*. |
+| **A — Attention** | Menunjukkan paradoks nyata: tes berakurasi 99% pada penyakit langka ternyata hanya memberi peluang sakit ~16,67% saat hasil positif. | Respons kaget / dugaan awal penguji pada *pre-test*. |
+| **I — Interest** | Menghubungkan paradoks tersebut ke masalah sehari-hari mahasiswa (kesalahan membaca metrik akurasi, spam filter, ujian probabilitas). | Kesediaan penguji mencoba alur Sokratik. |
+| **D — Desire** | Memperlihatkan bahwa 1 sesi terstruktur 50 menit membuat mereka benar-benar paham tanpa takut "lupa saat ujian tanpa AI". | Umpan balik manfaat realistis dari penguji. |
+| **A — Action** | Penguji menjalankan `S-L01` → `P-L01` → `P-L02` → *post-test* mandiri dan memberi saran perbaikan lewat `templates/user-test.md`. | Bukti hasil uji, revisi paket, dan refleksi komunikasi. |
+
+## Evaluasi dan tindak lanjut
+
+- **Status evaluasi saat ini:** Instrumen uji, kunci matematis, dan matriks keputusan telah siap; **pengumpulan data empiris dari `U01` dan `U02` belum dilaksanakan**.
+- **Rencana tindak lanjut (*Learn*):**
+  1. Jalankan uji lapangan dengan minimal 2 penguji dari tema berbeda (mis. Tim 03–12) pada Hari 15–17.
+  2. Jika penguji mengalami kebuntuan pada instruksi `S-L01`/`S-L02` atau pagar `P-L01`/`P-L02` bocor, dokumentasikan temuan tersebut dan lakukan revisi langsung pada berkas artefak terkait melalui PR sebelum Hari 19.
+  3. Gunakan data uji aktual ini untuk demonstrasi **Showcase Minggu 3** (Hari 20).
+
+### Referensi Pendukung Kasus
+- **Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025).** *Generative AI without guardrails can harm learning: Evidence from high school mathematics.* *PNAS*, 122(26), e2422633122. DOI: [https://doi.org/10.1073/pnas.2422633122](https://doi.org/10.1073/pnas.2422633122)
+- **Dunlosky, J., dkk. (2013).** *Improving Students' Learning With Effective Learning Techniques.* *PSPI*, 14(1), 4–58. DOI: [https://doi.org/10.1177/1529100612453266](https://doi.org/10.1177/1529100612453266)
+- **Hake, R. R. (1998).** *Interactive-engagement versus traditional methods: A six-thousand-student survey of mechanics test data for introductory physics courses.* *American Journal of Physics*, 66(1), 64–74. DOI: [https://doi.org/10.1119/1.18809](https://doi.org/10.1119/1.18809)
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun struktur studi kasus PUDAL, verifikasi tabel alternatif keputusan, perancangan protokol *pre/post-test* paralel, dan struktur evaluasi TAIDA.
+- **Pemeriksaan manusia yang diperlukan:** Tim 01+02 wajib memeriksa ulang seluruh soal *pre/post-test*, menjalankan uji pilot secara nyata dengan penguji di luar tim, menghitung *normalized gain* aktual secara manual, dan melampirkan bukti revisi tanpa merekayasa data.
+- **Privasi:** Penguji dicatat hanya dengan kode anonim (`U01`, `U02`); izin dokumentasi dicatat melalui `templates/user-test.md`.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(anjuran pedoman: pilih reviewer dari tema berbeda, mis. Tim 03–12, agar pemeriksaan kasus bersama Tim 01+02 independen)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(isi tabel data empiris `U01`–`U02` dan tautkan catatan `templates/user-test.md`)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Desain studi kasus dan instrumen pengujian sudah lengkap, namun **belum dilengkapi data hasil uji pengguna nyata dan peer review lintas tim**.

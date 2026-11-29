@@ -1,0 +1,139 @@
+---
+title: "Integritas akademik, sitasi, dan atribusi AI"
+id: "K-W02"
+index_code: "03.01.02"
+type: "knowledge"
+theme: "writing"
+owner: "Tim 06"
+priority: P0
+status: draft
+ai_usage: "Draf awal disusun dengan bantuan AI berdasarkan standar publikasi internasional terverifikasi (COPE 2023; UNESCO 2023; Walters & Wilder 2023) dan aturan proyek KIPP Triune Academic Commons; seluruh klaim, rujukan primer, dan latihan wajib diverifikasi serta diuji oleh mahasiswa Tim 06 dan reviewer lintas tim sebelum diubah menjadi reviewed."
+---
+
+## Sasaran pembelajaran
+
+- **Target pengguna:** Mahasiswa yang memanfaatkan AI dalam proses penulisan akademik dan membutuhkan pedoman tegas mengenai batas etis, sitasi sahih, pencegahan plagiarisme, serta cara menulis pernyataan atribusi AI yang jujur.
+- **Prasyarat:** Memahami struktur dasar argumen ilmiah ([K-W01](03-01-01-k-w01.qmd)) dan *Zero-Fabrication Gate* ([K-R02](../../02-literature-research/01-knowledge/02-01-02-k-r02.qmd)).
+- **Capaian terukur ($A \to B$):** Setelah mempelajari modul ini, pembaca mampu:
+  1. Menjelaskan mengapa **AI tidak dapat dicantumkan sebagai penulis (*author*)** dan mengapa tanggung jawab penuh tetap berada pada manusia (COPE, 2023).
+  2. Membedakan secara tegas **penggunaan AI yang etis & dapat dipertanggungjawabkan** vs. **pelanggaran integritas akademik** (*ghostwriting*, fabrikasi sitasi, *patchwriting*).
+  3. Menerapkan teknik **parafrase sejati + sitasi konsisten** tanpa terjebak plagiarisme struktural.
+  4. Menulis **pernyataan atribusi AI yang transparan dan spesifik** (mencakup tujuan, alat/model, verifikasi manusia, koreksi, dan batasannya).
+
+## Masalah dan relevansi
+
+Kehadiran AI generatif menciptakan wilayah abu-abu baru di kalangan mahasiswa: sebagian merasa takut menyentuh AI sama sekali, sementara sebagian lain menganggap "selama hasil AI diparafrase sedikit, tidak masalah bila tidak dilaporkan". Kedua ekstrem ini keliru:
+- **Menyalin teks AI lalu mengklaimnya sebagai karya mandiri** melanggar kejujuran akademik sekaligus meniadakan proses belajar ($O_L$).
+- **Memakai referensi yang dikarang AI** merupakan pelanggaran integritas serius (fabrikasi sumber), yang terbukti sangat sering terjadi bila tidak diverifikasi manual (Walters & Wilder, 2023).
+- Sebaliknya, **Committee on Publication Ethics (COPE, 2023)** dan **UNESCO (2023)** menekankan prinsip **transparansi dan akuntabilitas manusia**: alat AI boleh membantu aspek tertentu sesuai aturan pengampu/penerbit, **asalkan diungkapkan secara jujur dan seluruh isi diperiksa serta dipertanggungjawabkan sepenuhnya oleh penulis manusia**.
+
+## Konsep inti
+
+### 1. Tiga Pilar Posisi COPE (2023) tentang Kepenulisan dan AI
+
+1. **AI tidak dapat menjadi penulis (*non-authorship*):** Alat AI tidak dapat memegang tanggung jawab hukum/etis, mengelola hak cipta, atau mempertanggungjawabkan kebenaran klaim ilmiah.
+2. **Akuntabilitas penuh pada manusia:** Penulis manusia bertanggung jawab penuh atas **setiap kalimat, angka, gambar, dan sitasi** dalam naskah, termasuk bagian yang dibuat dengan bantuan AI.
+3. **Kewajiban transparansi (*disclosure*):** Jika AI digunakan dalam penulisan, penyuntingan bahasa, pembuatan kode, atau analisis, penulis wajib **menyatakan secara eksplisit alat apa yang dipakai dan untuk bagian/tujuan apa**.
+
+### 2. Spektrum Penggunaan AI dalam Penulisan Akademik
+
+| Zona | Contoh Praktik | Status Etis & Syarat Wajib |
+|---|---|---|
+| **Hijau (Didukung dengan Atribusi)** | Curah gagasan pertanyaan riset, kritik struktur outline (`P-W01`), umpan balik koherensi & kelemahan argumen (`P-W02`), pengecekan ejaan/tata bahasa | **Boleh** (kecuali dilarang khusus oleh dosen pada ujian/tugas tertentu); **wajib dicatat di atribusi AI** dan diperiksa manusia. |
+| **Kuning (Perlu Pengawasan Ketat & Verifikasi Penuh)** | Membantu meringkas paper *teks asli* yang diberikan pengguna (`P-R01`), mengusulkan opsi struktur tabel, membantu merapikan format daftar pustaka dari metadata yang sudah valid | **Hanya boleh** jika 100% klaim/sitasi dicek ulang ke sumber primer dan teks akhir ditulis ulang dengan pemahaman penulis sendiri. |
+| **Merah (Pelanggaran Integritas Akademik)** | Meminta AI menulis seluruh esai lalu dikumpulkan sebagai karya sendiri (*AI ghostwriting*), menyalin sitasi/DOI buatan AI tanpa cek (*citation fabrication*), mengarang data wawancara/uji, atau memakai AI pada ujian yang melarang AI | **Dilarang.** Melanggar kejujuran akademik, standar COPE/UNESCO, dan `QUALITY_GATE.md`. |
+
+### 3. Sitasi Sahih vs. Plagiarisme & *Patchwriting*
+
+- **Kutipan Langsung:** Digunakan hemat hanya untuk definisi formal atau pernyataan kunci yang kata-katanya penting; wajib memakai tanda kutip `"..."` dan nomor halaman bila ada.
+- **Parafrase Sejati:** Menulis ulang gagasan sumber dengan **struktur kalimat dan kata-kata sendiri** setelah benar-benar memahami isinya, **tetap wajib mencantumkan sitasi sumber asli**.
+- ***Patchwriting* (Plagiarisme Terselubung):** Mengganti beberapa kata dengan sinonim (atau meminta AI *"parafrasekan paragraf ini agar lolos detektor plagiarisme"*) tanpa mengubah struktur argumen dan tanpa pemahaman sendiri. Ini tetap berisiko melanggar integritas akademik.
+- **Konsistensi Gaya Sitasi:** Pilih satu standar baku (mis. APA 7th atau IEEE) secara konsisten antara sitasi dalam teks (*in-text citation*) dan daftar pustaka akhir, serta sertakan **DOI resmi** bila tersedia.
+
+### 4. Format Atribusi AI yang Bermutu (Anjuran KIPP)
+
+Hindari atribusi yang terlalu kabur seperti *"AI digunakan untuk membantu penulisan"*. Gunakan format 4 unsur yang dapat diaudit (selaras buku pedoman KIPP):
+
+> *"AI ([nama model/alat], diakses [tanggal]) digunakan untuk [tujuan spesifik, mis. mengkritisi struktur outline dan koherensi draf v0.1]; seluruh keluaran diperiksa terhadap [sumber primer / buku ajar / pengujian manual]; bagian yang saya ubah atau tulis ulang secara mandiri adalah [rincian perubahan nyata]; keterbatasan yang tersisa adalah [batasan jujur]."*
+
+### 5. Miskonsepsi Umum
+
+| Miskonsepsi | Fakta & Koreksi |
+|---|---|
+| *"Kalau hasil AI sudah dicek pakai AI detector dan hasilnya 0% AI, berarti aman tanpa perlu atribusi."* | Detektor teks AI memiliki tingkat salah-positif dan salah-negatif yang tinggi serta **bukan standar integritas**. Integritas diukur dari **kejujuran atribusi, verifikasi sumber, dan kemampuan menjelaskan karya secara mandiri**. |
+| *"Karena saya tidak mengutip langsung, saya tidak perlu mencantumkan sitasi."* | Gagasan, temuan data, dan kerangka teori dari penulis lain **tetap wajib disitasi** walau sudah diparafrase. |
+| *"Kalau AI salah mengutip sumber, itu salah AI, bukan salah saya."* | Menurut COPE (2023), penulis manusia menanggung 100% tanggung jawab atas kesalahan maupun fabrikasi dalam naskahnya. |
+
+## Peta konsep atau visual
+
+```mermaid
+flowchart TD
+    D["Keputusan Pemakaian AI<br/>dalam Penulisan"] --> R{"Diizinkan aturan<br/>mata kuliah / RPS?"}
+    R -- "Tidak (Ujian/Tugas Bebas AI)" --> NO["Kerjakan 100% Tanpa AI"]
+    R -- "Ya (Dengan Aturan)" --> U["Gunakan pada Zona Hijau/Kuning<br/>(Outline, Kritik Argumen, Bahasa)"]
+    U --> V["Verifikasi Manusia Wajib:<br/>Cek DOI/Teks Asli + Tulis Ulang Mandiri"]
+    V --> A["Tulis Atribusi AI 4 Unsur<br/>(Alat, Tujuan, Verifikasi/Koreksi, Batasan)"]
+    A --> O["Uji Kepemilikan Intelektual:<br/>Mampu Menjelaskan Lisan Tanpa AI (O_L)"]
+```
+
+*Keterangan gambar:* Alur pengambilan keputusan etis penggunaan AI dalam penulisan ilmiah yang mengikat aturan COPE (2023), UNESCO (2023), dan prinsip KIPP.
+
+## Contoh penerapan
+
+**Skenario:** Mahasiswa menulis esai 1.000 kata dan menggunakan `P-W02` (*Critical Writing Reviewer*) untuk mengkritisi draf awalnya.
+
+1. **Tindakan etis:** Mahasiswa menulis sendiri `draf v0.1` berdasarkan 5 kartu bacaan terverifikasi (`S-R01`), meminta AI mengidentifikasi celah logika dan kalimat tidak koheren (bukan menulis ulang seluruh esai), lalu **memutuskan dan menulis sendiri** revisinya di `v0.2` dan `v1.0`.
+2. **Audit sitasi:** Sebelum dikumpulkan, mahasiswa mencocokkan seluruh 5 sitasi dalam teks dengan daftar pustaka dan membuka ulang DOI tiap sumber.
+3. **Contoh pernyataan atribusi yang baik:**
+   > *"Gemini (diakses 2026-11-25) digunakan dengan prompt `P-W02` untuk mengkritisi koherensi transisi paragraf dan mencari klaim tanpa bukti pada draf v0.1; seluruh saran diperiksa manual terhadap 5 artikel sumber asli (Kasneci dkk. 2023; UNESCO 2023; Walters & Wilder 2023; Yan dkk. 2024; Bastani dkk. 2025); saya menolak saran AI yang mencoba memperluas klaim ke luar konteks mahasiswa dan menulis ulang sendiri paragraf 3–5; keterbatasan yang tersisa adalah analisis baru mencakup 5 sumber pilot."*
+
+## Latihan dan uji pemahaman
+
+### Latihan 1 — Klasifikasi Kasus Etika (Zona Hijau / Kuning / Merah)
+Tentukan zona etis dan alasan singkat untuk 3 skenario berikut berdasarkan prinsip COPE (2023) & KIPP:
+1. **Kasus A:** Dita menulis sendiri draf esai 800 kata, meminta AI menandai kalimat yang terlalu panjang dan klaim yang belum didukung bukti, lalu memperbaiki sendiri teksnya dan menulis atribusi AI 4 unsur.
+2. **Kasus B:** Rino meminta AI membuatkan 3 paragraf tinjauan pustaka lengkap dengan sitasinya, tidak membuka paper aslinya, lalu mengganti beberapa kata menggunakan alat parafrase otomatis sebelum dikumpulkan tanpa atribusi.
+3. **Kasus C:** Sinta mencantumkan *"ChatGPT"* sebagai penulis kedua di halaman judul makalah kelompok karena AI membantu menyusun outline.
+
+- **Kunci / Indikator jawaban benar:**
+  1. **Kasus A → Zona Hijau:** penggunaan AI terbatas sebagai kritikus/editor, keputusan & penulisan tetap di tangan manusia, disertai atribusi jujur.
+  2. **Kasus B → Zona Merah (Pelanggaran berat):** menggabungkan *AI ghostwriting*, risiko fabrikasi sitasi tak diverifikasi, *patchwriting*, dan penyembunyian penggunaan AI.
+  3. **Kasus C → Keliru secara etika publikasi (COPE, 2023):** AI **tidak boleh** dicantumkan sebagai penulis (*author*) karena tidak bisa bertanggung jawab secara etis/hukum; bantuan outline cukup ditulis pada bagian pernyataan atribusi AI.
+
+### Latihan 2 — Memperbaiki Pernyataan Atribusi AI yang Lemah
+> **Pernyataan awal yang lemah:** `"Saya memakai AI untuk membantu mengerjakan makalah ini."`
+>
+> **Tugas:** Perbaiki pernyataan tersebut menggunakan **format 4 unsur** (alat & tanggal, tujuan spesifik, pemeriksaan/koreksi manusia, dan keterbatasan tersisa) untuk skenario di mana Anda memakai AI untuk menguji outline dan mengecek ejaan.
+
+- **Kunci / Indikator jawaban benar:**
+  - Menyebutkan nama alat/model & tanggal, ruang lingkup terbatas (uji outline & ejaan), bukti pemeriksaan manusia (mis. menolak satu usulan subbab yang keluar dari pertanyaan penelitian dan memverifikasi sendiri semua sitasi), serta keterbatasan yang tersisa.
+
+## Referensi terverifikasi
+
+1. **COPE (Committee on Publication Ethics). (2023).** *Authorship and AI tools: COPE position statement.* DOI: [https://doi.org/10.24318/cCVRZBms](https://doi.org/10.24318/cCVRZBms) | URL: [https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools](https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools)  
+   *Bagian yang mendukung:* Posisi resmi bahwa alat AI tidak memenuhi syarat kepenulisan (*authorship*), kewajiban pengungkapan transparan, dan tanggung jawab penuh penulis manusia.
+2. **UNESCO. (2023).** *Guidance for generative AI in education and research.* Paris: UNESCO. ISBN 978-92-3-100612-8. DOI: [https://doi.org/10.54675/EWZM9535](https://doi.org/10.54675/EWZM9535)  
+   *Bagian yang mendukung:* Pedoman integritas akademik, transparansi penggunaan AI generatif, dan akuntabilitas manusia di pendidikan dan riset.
+3. **Walters, W. H., & Wilder, E. I. (2023).** *Fabrication and errors in the bibliographic citations generated by ChatGPT.* *Scientific Reports*, 13, 14045. DOI: [https://doi.org/10.1038/s41598-023-41032-5](https://doi.org/10.1038/s41598-023-41032-5)  
+   *Bagian yang mendukung:* Bukti empiris risiko fabrikasi sitasi yang menuntut verifikasi manual seluruh referensi.
+
+> **Catatan verifikasi tim:** Tim 06 dan reviewer lintas tim wajib membaca langsung halaman pernyataan COPE (2023) dan dokumen UNESCO (2023) sebelum mengubah status dari `draft` ke `reviewed`.
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun struktur modul, tabel zona etis Hijau–Kuning–Merah, diagram alur keputusan, dan latihan audit atribusi berdasarkan standar COPE (2023) dan UNESCO (2023).
+- **Pemeriksaan manusia yang diperlukan:** Tim 06 wajib menyelaraskan aturan ini dengan kebijakan resmi RPS/pengampu kelas, memverifikasi tautan sumber primer, dan menguji latihan kepada penguji di luar tim.
+- **Privasi:** Tidak memuat kasus pelanggaran nyata atau identitas mahasiswa mana pun.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan pemeriksaan lintas tim sesuai `governance/team-roster.csv`)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 06 mengerjakan Latihan 1–2 dan mengevaluasi kejelasan batas zona etis)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+**Keterkaitan antarartefak Tema 03:**
+- Prasyarat struktur tulisan: [K-W01 — Struktur karya ilmiah dan argumentasi](03-01-01-k-w01.qmd).
+- Terapkan pada revisi & kritik draf: [S-W02 — Revisi paragraf, koherensi, dan argumentasi](../02-skills/03-02-02-s-w02.qmd) dan [P-W02 — Critical Writing Reviewer](../03-ai-prompts/03-03-02-p-w02.qmd).
+
+> **Status DRAFT:** Konten awal telah diisi sesuai struktur templat, namun **belum melalui verifikasi penuh manusia, peer review lintas tim, dan uji pengguna**.

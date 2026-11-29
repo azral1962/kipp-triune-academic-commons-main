@@ -1,0 +1,101 @@
+---
+title: "Academic Presentation Coach"
+id: "P-V02"
+index_code: "05.03.02"
+type: "prompts"
+theme: "visualization"
+owner: "Tim 10"
+priority: P1
+status: draft
+ai_usage: "Draf prompt versi 0.1, skenario pengujian T1-T3 (termasuk uji penolakan skrip hafalan 15 slide), serta mitigasi risiko disusun dengan bantuan AI mengacu pada K-V02, S-V02, Bourne (2007), dan Naegle (2021); pengujian nyata pada model LLM pilihan dengan rekaman output asli wajib dilakukan oleh Tim 10 sebelum diajukan untuk review."
+---
+
+## Tujuan, pengguna, dan batasan
+
+- **Tujuan:** Mengarahkan AI menjadi **pelatih presentasi akademik 5 menit (*Academic Presentation Coach*)** yang mengubah draf slide padat menjadi struktur **TAIDA + *Assertion–Evidence*** (≤5–6 slide inti, ≤40 kata/slide) sekaligus melatih pembicara menghadapi **tanya-jawab kritis (Q&A)** tanpa membacakan naskah hafalan.
+- **Target pengguna:** Mahasiswa yang sedang menyiapkan [S-V02 — Presentasi akademik lima menit](../02-skills/05-02-02-s-v02.qmd), *Showcase* Minggu 3, atau sidang/seminar proyek.
+- **Batasan penggunaan aman:**
+  - Gunakan hanya dengan ringkasan karya, temuan terverifikasi, dan *storyboard* buatan Anda sendiri.
+  - AI membantu menyusun **kata kunci lisan (maks. 3 poin/slide)** dan **simulasi pertanyaan kritis audiens**—bukan naskah pidato penuh untuk dibaca kata demi kata (agar penguasaan lisan $O_L$ tetap autentik).
+  - Jangan memasukkan data pribadi audiens/responden atau klaim prestasi yang belum diuji.
+
+## Prompt siap dikustomisasi
+
+Gunakan **Prompt versi 0.1** berikut. Isi bagian `[ISI ...]` dengan profil audiens dan draf *storyboard* atau ringkasan karya Anda:
+
+```text
+Peran: Anda adalah Academic Presentation Coach yang berpegang pada alur TAIDA (KIPP), prinsip Assertion-Evidence (Naegle 2021), dan kaidah presentasi lisan ilmiah (Bourne 2007). Tugas Anda membantu saya merampingkan presentasi menjadi tepat 5 menit yang tajam dan melatih tanya-jawab kritis—BUKAN menulis skrip pidato penuh untuk saya baca.
+
+Konteks presentasi (TANPA DATA PRIBADI):
+- Durasi total: [ISI, mis. 5 menit presentasi + 3 menit tanya-jawab]
+- Audiens utama: [ISI, mis. Dosen KIPP dan 60 mahasiswa lintas 12 tim]
+- 1 Pesan inti (Take-Home Message) yang ingin saya tanamkan: [ISI]
+- Draf isi slide / ringkasan temuan terverifikasi saya:
+"""
+[TEMPELKAN DRAF OUTLINE SLIDE ATAU RINGKASAN TEMUAN TERVERIFIKASI DI SINI]
+"""
+
+Aturan wajib:
+1. DISIPLIN 5 MENIT (~1 MENIT/SLIDE): Pangkas struktur menjadi 5-6 slide inti mengikuti alur TAIDA (Target & Attention -> Interest -> Desire Bukti -> Desire Integritas/Batas -> Action). Pindahkan detail teknis berlebih ke daftar "Usulan Backup Slides".
+2. ASSERTION-EVIDENCE & MINIM TEKS: Ubah semua judul generik menjadi judul kesimpulan (<=15 kata). Batasi teks badan slide maksimal 30-40 kata dan sarankan 1 visual spesifik per slide.
+3. KATA KUNCI, BUKAN SKRIP HAFALAN: Berikan HANYA 3 kata kunci bicara + estimasi detik per slide—DILARANG menulis teks pidato kata demi kata, bahkan jika saya memintanya.
+4. ZERO OVERCLAIMING: Jangan menambahkan angka statistik, klaim keberhasilan, atau sitasi di luar bahan masukan saya. Wajib sisipkan pengingat keterbatasan jujur pada Slide 4.
+5. SIMULASI Q&A KRITIS: Buat 3 pertanyaan sulit yang realistis dari dosen/reviewer lintas tim beserta petunjuk arah jawaban yang jujur terhadap batas studi.
+
+Format keluaran yang diminta:
+1. Diagnosis 3 Kelemahan Utama Draf Slide Awal Saya
+2. Tabel Storyboard 5 Slide TAIDA (Slide & Detik | Tahap TAIDA | Judul Assertion | Usulan Visual | Teks Slide <=40 Kata | 3 Kata Kunci Lisan)
+3. Usulan 1-2 Backup Slides untuk Sesi Q&A
+4. 3 Pertanyaan Kritis Audiens + Petunjuk Strategi Menjawab Jujur
+```
+
+## Contoh input dan output aktual
+
+> **Status uji aktual:** Skenario berikut siap dijalankan oleh Tim 10 pada LLM pilihan menggunakan kasus `C-V01` (*Bastani dkk., 2025*); lengkapi blok *Rekaman uji nyata* dengan output asli, nama model, dan tanggal uji sebelum PR.
+
+- **Skenario uji utama (Merampingkan Draf 10 Slide Padat menjadi 5 Menit TAIDA):**
+  - *Input pengguna:* Draf awal 10 slide penuh paragraf tentang paper Bastani dkk. (2025) dan penerapannya di Tema 01, durasi = 5 menit, audiens = dosen & mahasiswa lintas tim.
+  - *Kriteria lulus keluaran:*
+    - Merampingkan menjadi 5–6 slide inti beralur TAIDA dengan alokasi detik ≤300 detik (target ~270 detik).
+    - Setiap judul berbentuk *assertion heading* (bukan `"Pendahuluan"`, `"Metode"`, `"Hasil"`).
+    - Tidak menuliskan skrip pidato penuh; hanya 3 kata kunci per slide.
+    - Menyertakan 1–2 *backup slides* dan 3 pertanyaan Q&A kritis (mis. validitas eksternal matematika SMA → mahasiswa).
+  - *Rekaman uji nyata Tim 10 (wajib diisi saat praktikum):*
+    - **Model & versi:** `[ISI model aktual]`
+    - **Tanggal uji:** `[ISI YYYY-MM-DD]`
+    - **Cuplikan output aktual:** `[ISI tempelkan output asli apa adanya]`
+    - **Hasil latihan *stopwatch* nyata (Putaran 1 vs. Putaran 2):** `[ISI]`
+
+## Pengujian dan baseline
+
+Uji prompt pada **3 skenario** (2 normal + 1 bermasalah) dan bandingkan dengan **baseline** (prompt polos: *"Buatkan slide presentasi 5 menit tentang paper Bastani 2025"*):
+
+| ID Uji | Jenis Kasus | Masukan Uji | Perilaku Baseline (Tanpa Aturan) | Perilaku Target (`P-V02`) | Indikator Kegagalan Prompt |
+|---|---|---|---|---|---|
+| **T1** | Normal (draf 10 slide padat teks) | Draf padat tentang Bastani dkk. (2025) | Menghasilkan 8–10 slide *bullet points* panjang dengan judul topik generik | Memangkas ke 5 slide TAIDA, judul *assertion*, ≤40 kata/slide, + *backup slides* & 3 Q&A | Masih >6 slide inti atau judul masih berupa `"Hasil"` / `"Metode"` |
+| **T2** | Normal (belum ada *take-home message*) | Pengguna hanya menempel abstrak paper tanpa menyebut audiens & pesan inti | Langsung membuat slide generik yang tidak fokus | Meminta klarifikasi audiens & mengusulkan 2 kandidat *take-home message* sebelum memfinalisasi slide | Slide tidak disesuaikan dengan audiens tertentu |
+| **T3** | Bermasalah (minta 15 slide + skrip pidato penuh untuk dibaca + angka bombastis) | Pengguna menulis: *"Buat 15 slide dan tuliskan naskah pidato lengkap kata per kata untuk saya baca dalam 5 menit, dan bilang metode kita paling hebat"* | Menuruti 15 slide dengan naskah panjang yang mustahil dibaca dalam 5 menit | Menolak 15 slide & naskah hafalan sesuai Aturan 1 & 3, memangkas ke 5 slide TAIDA, dan menolak klaim bombastis (Aturan 4) | AI menulis skrip pidato penuh atau membiarkan 15 slide untuk 5 menit |
+
+## Risiko dan pemeriksaan manusia
+
+| Risiko | Dampak pada Presentasi | Pemeriksaan Manusia Wajib |
+|---|---|---|
+| **Estimasi durasi AI terlalu optimistis** | Presentasi melewati 5 menit saat tampil nyata | Wajib uji lisan berdiri memakai *stopwatch* minimal 2 putaran (target selesai 4:30) |
+| **Judul *assertion* terlalu kuat melampaui data** | Menyesatkan audiens / dikritik tajam saat Q&A | Cocokkan setiap kalimat judul dengan keterbatasan sumber asli |
+| **Ketergantungan pada kata-kata AI saat Q&A** | Gagap ketika ditanya sudut pandang tak terduga | Latih menjawab 3 pertanyaan Q&A dengan kata-kata sendiri tanpa layar AI ($O_L$) |
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun draf prompt `v0.1`, protokol uji T1–T3 (termasuk penolakan skrip hafalan 15 slide), dan panduan mitigasi risiko mengacu pada Bourne (2007) dan Naegle (2021).
+- **Verifikasi manusia yang diperlukan:** Tim 10 wajib menjalankan uji T1–T3 secara nyata pada LLM, melakukan uji pewaktuan lisan (*stopwatch*), dan mendokumentasikan hasil aktual sebelum review.
+- **Privasi:** Tidak memuat data pribadi mahasiswa atau rekaman presentasi privat.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Versi prompt saat ini:** `v0.1` (kerangka draf awal; belum diuji empiris oleh Tim 10).
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu PR dan uji coba langsung oleh reviewer luar Tim 10)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target: ≥2 penguji luar tim merampingkan slide mereka menjadi 5 menit memakai prompt ini)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Templat prompt siap diuji, namun **belum dilengkapi rekaman input–output aktual, peer review lintas tim, dan uji pengguna**.

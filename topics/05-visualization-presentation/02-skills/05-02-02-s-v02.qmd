@@ -1,0 +1,112 @@
+---
+title: "Presentasi akademik lima menit"
+id: "S-V02"
+index_code: "05.02.02"
+type: "skills"
+theme: "visualization"
+owner: "Tim 10"
+priority: P1
+status: draft
+ai_usage: "Draf tutorial 6 langkah penyusunan presentasi 5 menit berbasis TAIDA dan Assertion-Evidence disusun dengan bantuan AI mengacu pada K-V02, P-V02, Bourne (2007), dan Naegle (2021); seluruh langkah dan uji latihan pewaktuan wajib dipraktikkan langsung oleh Tim 10 serta penguji luar tim sebelum diubah menjadi reviewed."
+---
+
+## Kompetensi yang dihasilkan
+
+Setelah menyelesaikan tutorial ini, pengguna mampu **merancang, menyusun, dan membawakan satu presentasi akademik berdurasi tepat 5 menit (5–6 slide inti + 1–2 *backup slides*)** dengan format *Assertion–Evidence* dan alur **TAIDA**, disertai latihan pewaktuan (*stopwatch*) dan kesiapan menjawab pertanyaan kritis secara lisan tanpa membaca teks penuh.
+
+## Prasyarat dan alat
+
+- **Prasyarat konsep & bahan:**
+  - Telah membaca [K-V02 — Presentasi akademik, storytelling, dan TAIDA](../01-knowledge/05-01-02-k-v02.qmd).
+  - Menyiapkan 1 karya/paper/hasil kasus yang sudah memiliki minimal 1 visual terverifikasi ([S-V01](05-02-01-s-v01.qmd)).
+  - Menyiapkan prompt [P-V02 — Academic Presentation Coach](../03-ai-prompts/05-03-02-p-v02.qmd).
+- **Alat gratis:** Quarto RevealJS (`.qmd` → slide HTML, lihat contoh `templates/capstone/presentasi-taida.qmd`), Google Slides, PowerPoint, atau Canva + *stopwatch* (ponsel/komputer).
+- **Aturan data & kredit:** Cantumkan kredit sumber data, paper, dan atribusi AI pada slide terkait; jangan tampilkan data pribadi responden.
+
+## Prosedur praktikum
+
+Ikuti **6 langkah berikut** (estimasi 45–60 menit termasuk latihan lisan):
+
+1. **Langkah 1 — Tetapkan 1 Pesan Inti (*Take-Home Message*) & Profil Audiens (5 menit | *Perceive*):**
+   - Tulis dalam **1 kalimat (≤20 kata)** apa satu hal yang wajib diingat audiens 1 hari setelah presentasi Anda berakhir (Bourne, 2007).
+   - Catat profil audiens (dosen, mahasiswa lintas tim, atau praktisi) dan istilah teknis apa yang harus disederhanakan.
+2. **Langkah 2 — Buat *Storyboard* 5 Slide Mengikuti TAIDA (10 menit | *Decide*):**
+   - Tetapkan **tepat 5 slide inti** (target 50–55 detik per slide → total ±4 menit 30 detik):
+     - **Slide 1 (T & A — 55 dtk):** Masalah nyata + bukti kontras + target pengguna.
+     - **Slide 2 (I — 55 dtk):** Pendekatan / metode / diagram alur solusi.
+     - **Slide 3 (D Bukti — 60 dtk):** 1 grafik/hasil uji terkuat + angka terverifikasi.
+     - **Slide 4 (D Integritas — 50 dtk):** Hasil revisi, peran II/CI/AI, dan keterbatasan jujur.
+     - **Slide 5 (A — 50 dtk):** *Take-home message* + langkah aksi konkret / ajakan umpan balik.
+   - Siapkan 1–2 ***backup slides*** (mis. tabel metode rinci atau rumus lengkap) khusus untuk sesi tanya-jawab.
+3. **Langkah 3 — Audit *Storyboard* & Rancang Pertanyaan Q&A dengan `P-V02` (10 menit | *Understand*):**
+   - Kirim *storyboard* 5 slide Anda ke [P-V02 — Academic Presentation Coach](../03-ai-prompts/05-03-02-p-v02.qmd) untuk memeriksa apakah judul sudah berbentuk *assertion*, apakah ada slide terlalu padat teks, dan untuk menghasilkan **3 pertanyaan kritis audiens** yang mungkin muncul.
+4. **Langkah 4 — Bangun Slide Minim Teks (*Assertion–Evidence*, 10–15 menit | *Act*):**
+   - Terapkan batas keras: **maksimal 30–40 kata per slide**, ukuran font badan minimal **20–24 pt** (judul ≥32 pt), kontras tinggi, dan **1 visual utama** yang tajam per slide (Naegle, 2021).
+   - Simpan poin bicara sebagai **3 kata kunci per slide** (bukan paragraf naskah hafalan).
+5. **Langkah 5 — Latihan Lisan + *Stopwatch* Minimal 2 Putaran (10 menit | *Verify*):**
+   - **Putaran 1:** Latih bicara berdiri/nyaring dengan *stopwatch*. Catat durasi tiap slide. Jika total >4 menit 45 detik, pangkas kalimat pengisi (*filler*) atau pindahkan detail ke *backup slide*.
+   - **Putaran 2:** Latih di depan 1 teman dan minta teman mengajukan 2 pertanyaan kritis tanpa Anda membuka catatan panjang.
+6. **Langkah 6 — Finalisasi Cek Teknis & Refleksi (5 menit | *Learn*):**
+   - Uji tampilan slide pada layar penuh (cek font tidak pecah, grafik tidak buram, dan *caption* sumber terbaca dari jarak 2–3 meter).
+
+## Contoh masukan dan hasil
+
+### Contoh *Storyboard* 5 Menit — Kasus `C-V01` (*Bastani dkk., 2025: AI Tanpa Pagar vs. Tutor Berpagar*)
+
+| Slide & Waktu | Tahap TAIDA | *Assertion Heading* (Judul Kesimpulan) | Visual Utama Slide | Kata Kunci Lisan (Maks. 3 Poin) |
+|---|---|---|---|---|
+| **1** (0:00–0:55) | Target & Attention | *AI Generatif Mempercepat Latihan, Tetapi Dapat Melemahkan Ujian Mandiri* | Kontras 2 ikon: Latihan (Naik) vs. Ujian Tanpa AI (Turun) | Masalah mahasiswa; paradoks *crutch effect*; target sesi ini |
+| **2** (0:55–1:50) | Interest | *Bastani dkk. (2025) Menguji 3 Kondisi Belajar pada Eksperimen Lapangan* | Diagram 3 cabang (Kontrol vs. Base LLM vs. Tutor Berpagar) | Desain eksperimen; pembeda utama: ada/tidaknya pagar tutor |
+| **3** (1:50–2:50) | Desire (Bukti) | *Tutor AI Berpagar Menjaga Performa Saat Bantuan AI Dicabut* | Grafik/skema perbandingan 2 fase (Dengan AI vs. Tanpa AI) + DOI | Temuan kunci; mengapa pagar Sokratik mencegah ketergantungan |
+| **4** (2:50–3:40) | Desire (Integritas) | *Temuan Matematika SMA Ini Perlu Diuji Ulang pada Konteks Kuliah Kita* | Kotak ringkas 2 kolom: Yang Terbukti vs. Batas & Adaptasi KIPP | Batas validitas eksternal; peran II/CI/AI; transparansi sumber |
+| **5** (3:40–4:30) | Action | *Gunakan Pagar Sokratik (`P-L01`) dan Uji Mandiri Sebelum Ujian* | QR/tautan ringkas ke Portal KIPP & 3 langkah mulai | *Take-home message*; ajakan mencoba hari ini; undangan pertanyaan |
+
+## Troubleshooting dan verifikasi
+
+### Indikator Langkah Berhasil
+- Total durasi latihan lisan konsisten antara **4 menit 15 detik hingga 4 menit 50 detik** (tidak melewati batas 5 menit).
+- Seluruh 5 slide memakai judul *assertion*, ≤40 kata/slide, dan memiliki atribusi sumber jelas.
+- Pembicara dapat menjawab 2 pertanyaan kritis rekan secara lisan tanpa membaca layar/AI.
+
+### Masalah Umum dan Cara Mengatasinya
+| Gejala / Masalah | Penyebab | Solusi Cepat |
+|---|---|---|
+| Durasi tembus 6–7 menit di latihan pertama. | Terlalu lama di Slide 1–2 (latar belakang) atau slide penuh teks yang dibaca satu per satu. | Terapkan batas ketat 55 detik/slide; pindahkan detail metode ke *backup slide*. |
+| Pembicara gugup dan terus menoleh membaca layar. | Slide berisi kalimat penuh, bukan kata kunci visual. | Pangkas isi slide menjadi 1 visual + 3 kata kunci; latih transisi antarslide 2 kali dengan *stopwatch*. |
+| Audiens bingung membaca grafik dari barisan belakang. | Font label sumbu terlalu kecil (<14 pt) atau terlalu banyak seri warna. | Perbesar font grafik, sorot hanya 1–2 elemen fokus, dan jelaskan sumbu X/Y dalam 5 detik pertama. |
+
+## Latihan mandiri
+
+**Tugas praktikum individu (45 menit):**
+1. Susun **dek presentasi 5 slide inti + 1 *backup slide*** untuk 1 artefak/kasus proyek Anda mengikuti *storyboard* TAIDA di atas.
+2. Jalankan audit *storyboard* dan simulasi Q&A menggunakan [P-V02](../03-ai-prompts/05-03-02-p-v02.qmd).
+3. Lakukan 2 putaran latihan *stopwatch* (catat durasi tiap putaran) bersama 1 rekan, lalu catat 2 perbaikan spesifik antara Putaran 1 dan Putaran 2.
+
+**Rubrik evaluasi (Skor 0–2 per aspek, lulus minimal 7/10):**
+| Aspek | 0 (Belum) | 1 (Cukup) | 2 (Baik) |
+|---|---|---|---|
+| Alur TAIDA & *Take-Home Message* | Tidak runtut / tanpa pesan inti | Alur ada tapi terlalu panjang di latar | TAIDA jernih; 1 pesan inti melekat kuat |
+| Desain *Assertion–Evidence* | Slide *wall of text* & judul generik | Sebagian *assertion* | 1 ide/slide, judul kesimpulan, visual bersih, ≤40 kata |
+| Ketepatan pewaktuan (≤5 menit) | >5:30 atau <3:00 tanpa kontrol | 5:00–5:30 | Tepat 4:15–5:00 dengan tempo stabil |
+| Kejujuran bukti, batas, & atribusi | Ada angka tanpa sumber / klaim mutlak | Sumber ada tapi batas absen | Sumber & batasan jujur + kredit AI jelas |
+| Penguasaan lisan & Q&A ($O_L$) | Membaca teks penuh / buntu Q&A | Menjawab sebagian | Komunikatif ke audiens & menjawab Q&A secara logis |
+
+## Sumber dan izin penggunaan
+
+- Berlandaskan [K-V02](../01-knowledge/05-01-02-k-v02.qmd), [assessments/showcase-guide.md](../../../assessments/showcase-guide.md), dan terhubung dengan [P-V02](../03-ai-prompts/05-03-02-p-v02.qmd).
+- Rujukan ilmiah: Bourne (2007, DOI: `10.1371/journal.pcbi.0030077`) dan Naegle (2021, DOI: `10.1371/journal.pcbi.1009554`).
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun prosedur 6 langkah presentasi 5 menit, contoh *storyboard* TAIDA untuk kasus `C-V01`, tabel *troubleshooting*, dan rubrik penilaian.
+- **Pemeriksaan manusia yang diperlukan:** Tim 10 wajib mencoba langsung presentasi 5 menit dengan *stopwatch*, melampirkan bukti perbaikan antara Putaran 1 dan Putaran 2, serta menguji prosedur pada penguji luar tim.
+- **Privasi:** Tidak memuat rekaman video/audio pribadi mahasiswa.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan uji coba oleh reviewer luar Tim 10)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 10 menyusun & melatih presentasi 5 menit memakai panduan ini)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Tutorial presentasi 5 menit telah disusun sesuai templat, namun **belum melalui uji latihan nyata oleh penguji luar tim dan peer review lintas tim**.

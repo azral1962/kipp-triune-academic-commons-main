@@ -1,0 +1,197 @@
+---
+title: "Notebook Pandas dan Matplotlib"
+id: "S-C02"
+index_code: "04.02.02"
+type: "skills"
+theme: "coding-data"
+owner: "Tim 08"
+priority: P1
+status: draft
+ai_usage: "Draf tutorial 6 langkah, skrip Pandas dan Matplotlib, serta hasil verifikasi angka pada datasets/synthetic-quiz-scores.csv disusun dengan bantuan AI dan diverifikasi secara programatis memakai Python pada data sintetis; eksekusi ulang pada notebook Jupyter dengan Pandas/Matplotlib dan uji pengguna luar tim wajib dilakukan Tim 08 sebelum diubah menjadi reviewed."
+---
+
+## Kompetensi yang dihasilkan
+
+Setelah menyelesaikan tutorial ini, pengguna mampu **membuat satu notebook analisis data reproduksibel menggunakan Pandas dan Matplotlib** yang mencakup:
+1. Validasi dan pembersihan data terprogram (5 pilar *Data Quality Gate*),
+2. Ringkasan statistik lengkap per kelompok (`n`, `mean`, `median`, `SD`, *normalized gain*) yang lolos pemeriksaan `assert`,
+3. Grafik Matplotlib yang jujur secara visual (sumbu mulai dari 0 untuk *bar chart*, label `n`, *error bar* / sebaran, judul & keterangan sumber data sintetis).
+
+## Prasyarat dan alat
+
+- **Prasyarat konsep:** Telah membaca [K-C02 — Analisis data, validasi, dan reproduksibilitas](../01-knowledge/04-01-02-k-c02.qmd) dan menyelesaikan [S-C01](04-02-01-s-c01.qmd).
+- **Alat gratis yang dibutuhkan:**
+  - Python `3.10+` dengan paket `pandas` (`>=2.0`) dan `matplotlib` (`>=3.7`) pada Jupyter / VS Code / Google Colab.
+  - Dataset sintetis bawaan repositori: [datasets/synthetic-quiz-scores.csv](../../../datasets/synthetic-quiz-scores.csv).
+  - Templat auditor: [P-C02 — Data Analysis and Result Verification](../03-ai-prompts/04-03-02-p-c02.qmd).
+- **Data aman:** Dataset bersifat 100% sintetis tanpa identitas mahasiswa asli; dilarang menggantinya dengan berkas nilai kuliah asli yang memuat nama/NIM tanpa izin dan anonimisasi.
+
+## Prosedur praktikum
+
+Ikuti **6 langkah berikut** (estimasi 45–60 menit):
+
+1. **Langkah 1 — Catat Lingkungan & Muat Data Mentah (*Read-Only*, 5 menit | *Perceive*):**
+   - Impor `pandas`, `matplotlib.pyplot`, dan cetak versi keduanya (`pd.__version__`, `matplotlib.__version__`) demi reproduksibilitas (Rule dkk., 2019).
+   - Muat CSV memakai *relative path* tanpa pernah menimpa file sumber mentah.
+2. **Langkah 2 — Jalankan 5 Pilar Validasi Data (10 menit | *Understand*):**
+   - Periksa `df.shape`, `df.dtypes`, `df.isna().sum()`, `df.duplicated().sum()`, rentang `min`/`max` (`0–100`), dan `value_counts()` kategori.
+   - Bersihkan data secara terprogram ke DataFrame baru `df_clean` dan cetak log transparan (`n awal → n bersih`).
+3. **Langkah 3 — Hitung Metrik & Ringkasan per Kelompok (10 menit | *Act*):**
+   - Hitung kolom `delta = post_quiz - pre_quiz` dan `norm_gain = (post_quiz - pre_quiz) / (100 - pre_quiz)`.
+   - Agregasi per `study_mode` dengan **minimal 4 metrik**: `n` (`count`), `mean`, `median`, dan `std` (jangan hanya `mean`).
+4. **Langkah 4 — Pasang *Sanity Check* (`assert`) & Audit dengan `P-C02` (8 menit | *Verify*):**
+   - Verifikasi `df_clean["pre_quiz"].between(0, 100).all()` dan `df_clean["post_quiz"].between(0, 100).all()`.
+   - Kirim tabel ringkasan aktual (bukan data mentah sensitif) ke [P-C02](../03-ai-prompts/04-03-02-p-c02.qmd) untuk memeriksa kewajaran angka dan kehati-hatian klaim.
+5. **Langkah 5 — Buat Grafik Matplotlib yang Jujur & Terbaca (10 menit | *Visualize*):**
+   - Gambar grafik perbandingan rata-rata `delta` per `study_mode` dengan sumbu Y dimulai dari `0`, batang galat (`yerr=std`), label angka + `n` per kelompok, dan catatan kaki `"Sumber: datasets/synthetic-quiz-scores.csv (Data Sintetis, n=22)"`.
+   - Simpan grafik resolusi tinggi (`dpi=150`) agar siap dipakai di Tema 05 ([S-V01](../../05-visualization-presentation/02-skills/05-02-01-s-v01.qmd)).
+6. **Langkah 6 — Uji Reproduksibilitas Penuh (*Restart & Run All*, 5 menit | *Learn*):**
+   - Jalankan **Restart Kernel & Run All Cells** dan pastikan seluruh angka di narasi Markdown cocok 100% dengan output tabel terakhir.
+
+## Contoh masukan dan hasil
+
+### Kode Pandas & Matplotlib Siap Jalankan
+
+```python
+from pathlib import Path
+import pandas as pd
+import matplotlib.pyplot as plt
+
+print("pandas:", pd.__version__)
+
+# 1. Muat data mentah (read-only) dengan relative path
+csv_path = Path("datasets/synthetic-quiz-scores.csv")
+df_raw = pd.read_csv(csv_path)
+
+# 2. Validasi & pembersihan terprogram (5 pilar)
+df_dedup = df_raw.drop_duplicates()
+df_nonnull = df_dedup.dropna(subset=["pre_quiz", "post_quiz"])
+valid_mask = (
+    df_nonnull["pre_quiz"].between(0, 100)
+    & df_nonnull["post_quiz"].between(0, 100)
+)
+df_clean = df_nonnull.loc[valid_mask].copy()
+
+print(
+    f"Audit pembersihan: raw={len(df_raw)} -> dedup={len(df_dedup)} "
+    f"-> nonnull={len(df_nonnull)} -> clean={len(df_clean)}"
+)
+assert len(df_clean) == 22
+assert df_clean["pre_quiz"].between(0, 100).all()
+assert df_clean["post_quiz"].between(0, 100).all()
+
+# 3. Hitung metrik perubahan & ringkasan per kelompok
+df_clean["delta"] = df_clean["post_quiz"] - df_clean["pre_quiz"]
+df_clean["norm_gain"] = df_clean["delta"] / (100 - df_clean["pre_quiz"])
+
+summary = (
+    df_clean.groupby("study_mode")
+    .agg(
+        n=("student_code", "count"),
+        pre_mean=("pre_quiz", "mean"),
+        post_mean=("post_quiz", "mean"),
+        delta_mean=("delta", "mean"),
+        delta_median=("delta", "median"),
+        delta_sd=("delta", "std"),
+        norm_gain_mean=("norm_gain", "mean"),
+    )
+    .round(2)
+)
+print(summary)
+
+# 4. Grafik Matplotlib jujur (bar chart mulai 0, error bar SD, label n)
+order = ["guardrail_tutor", "self_study", "base_ai_direct"]
+plot_df = summary.loc[order]
+
+fig, ax = plt.subplots(figsize=(7, 4.5))
+bars = ax.bar(
+    plot_df.index,
+    plot_df["delta_mean"],
+    yerr=plot_df["delta_sd"],
+    capsize=5,
+    color=["#1d4ed8", "#0f766e", "#64748b"],
+)
+ax.set_ylim(0, 40)
+ax.set_ylabel("Rata-rata Kenaikan Skor (Post - Pre)")
+ax.set_title("Perbandingan Kenaikan Skor Kuis per Mode Belajar (Data Sintetis)")
+for bar, (_, row) in zip(bars, plot_df.iterrows()):
+    ax.text(
+        bar.get_x() + bar.get_width() / 2,
+        bar.get_height() + row["delta_sd"] + 1.0,
+        f"{row['delta_mean']:.2f}\n(n={int(row['n'])})",
+        ha="center",
+        va="bottom",
+        fontsize=9,
+    )
+fig.text(
+    0.01,
+    0.01,
+    "Sumber: datasets/synthetic-quiz-scores.csv (data sintetis, n=22 setelah validasi; error bar = SD)",
+    fontsize=8,
+    color="#475569",
+)
+plt.tight_layout(rect=[0, 0.04, 1, 1])
+plt.savefig("quiz-gain-by-mode.png", dpi=150)
+plt.show()
+```
+
+### Tabel Keluaran Terverifikasi (`datasets/synthetic-quiz-scores.csv`, `n = 22`)
+
+| `study_mode` | `n` | Rata-rata Pre | Rata-rata Post | Rata-rata Delta | Median Delta | SD Delta | Rata-rata *Normalized Gain* |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| `guardrail_tutor` | 8 | 55,00 | 82,50 | 27,50 | 27,50 | 5,98 | 0,616 |
+| `self_study` | 6 | 55,00 | 70,00 | 15,00 | 15,00 | 0,00 | 0,340 |
+| `base_ai_direct` | 8 | 56,88 | 61,25 | 4,38 | 5,00 | 4,17 | 0,090 |
+
+> **Catatan *sanity check*:** Perhatikan `SD Delta = 0,00` pada kelompok `self_study`—seluruh 6 baris sintetisnya memiliki selisih tepat +15 poin. Menemukan pola seperti ini lewat pengecekan `SD` adalah contoh nyata mengapa analisis data tidak boleh hanya melihat rata-rata dan wajib menyatakan sifat data secara jujur.
+
+## Troubleshooting dan verifikasi
+
+### Indikator Langkah Berhasil
+- Audit pembersihan mencatat `raw=25 -> dedup=24 -> nonnull=23 -> clean=22` secara otomatis lewat kode.
+- Angka tabel pada notebook cocok persis dengan tabel terverifikasi di atas.
+- Grafik PNG tersimpan bersih dengan label sumbu, satuan, `n`, *error bar*, dan catatan sumber data sintetis.
+
+### Masalah Umum dan Cara Mengatasinya
+| Masalah | Penyebab | Solusi Praktis |
+|---|---|---|
+| `SettingWithCopyWarning` di Pandas saat menambah kolom `delta`. | Menambah kolom langsung pada irisan DataFrame tanpa `.copy()`. | Selalu gunakan `.loc[mask].copy()` saat membuat `df_clean`. |
+| Label judul/sumbu terpotong saat `plt.savefig(...)`. | Margin gambar kurang lebar. | Gunakan `plt.tight_layout(...)` atau `bbox_inches="tight"` saat menyimpan PNG. |
+| `ModuleNotFoundError: No module named 'pandas'` | Paket belum terpasang di lingkungan Python lokal. | Pasang di lingkungan virtual (`pip install pandas matplotlib`) atau jalankan di Google Colab. |
+
+## Latihan mandiri
+
+**Tugas praktikum individu (35–45 menit):**
+1. Jalankan kode di atas di Jupyter Notebook / Google Colab hingga menghasilkan tabel dan gambar `quiz-gain-by-mode.png`.
+2. Tambahkan **1 grafik kedua** (*scatter plot* `study_hours` vs. `delta`, dibedakan warna per `study_mode`) untuk memeriksa apakah jam belajar berkorelasi dengan kenaikan skor.
+3. Jalankan audit kesimpulan menggunakan [P-C02](../03-ai-prompts/04-03-02-p-c02.qmd) dan tulis 1 paragraf interpretasi terukur (maks. 120 kata) tanpa klaim kausal berlebihan.
+
+**Rubrik pemeriksaan (Skor 0–2 per aspek, lulus minimal 7/10):**
+| Aspek | 0 (Belum) | 1 (Cukup) | 2 (Baik) |
+|---|---|---|---|
+| Audit 5 pilar & `assert` | Data mentah langsung diplot | Pembersihan ada tanpa log | Log `25 -> 22` + `assert` lulus bersih |
+| Kelengkapan ringkasan statistik | Hanya *mean* | *Mean* + `n` | `n`, *mean*, *median*, `SD`, & *normalized gain* |
+| Kejujuran grafik Matplotlib | Tanpa judul/sumbu/sumber | Cukup rapi tapi tanpa `n`/sumber | Sumbu jujur, label `n`, *error bar*, & catatan sumber |
+| Interpretasi terukur (`P-C02`) | Mengklaim kausal mutlak | Cukup hati-hati | Jelas menyebut sifat sintetis, sampel kecil, & batas klaim |
+| Reproduksibilitas | Gagal *Restart & Run All* | Jalan sebagian | Lulus *Restart & Run All* & mencantumkan versi paket |
+
+## Sumber dan izin penggunaan
+
+- Berlandaskan [K-C02](../01-knowledge/04-01-02-k-c02.qmd) dan terhubung dengan [P-C02](../03-ai-prompts/04-03-02-p-c02.qmd) serta [C-C01](../04-case-studies/04-04-01-c-c01.qmd).
+- Dataset sintetis: [datasets/synthetic-quiz-scores.csv](../../../datasets/synthetic-quiz-scores.csv) (dibuat khusus untuk latihan pilot KIPP, bebas data pribadi).
+- Rujukan ilmiah: Wilson dkk. (2017, DOI: `10.1371/journal.pcbi.1005510`), Rule dkk. (2019, DOI: `10.1371/journal.pcbi.1007007`), dan Peng (2011, DOI: `10.1126/science.1213847`).
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun draf kode Pandas/Matplotlib, struktur tutorial 6 langkah, dan rubrik penilaian; seluruh angka pada tabel keluaran telah diverifikasi langsung melalui eksekusi skrip Python pada `datasets/synthetic-quiz-scores.csv`.
+- **Pemeriksaan manusia yang diperlukan:** Tim 08 wajib mengeksekusi penuh notebook dengan `pandas` dan `matplotlib`, menyimpan tangkapan grafik yang dihasilkan, serta mengujinya pada penguji luar tim.
+- **Privasi:** Menggunakan 100% data sintetis tanpa identitas mahasiswa asli.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan uji jalankan ulang notebook oleh reviewer luar Tim 08)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 08 menjalankan notebook dan menghasilkan 2 grafik tanpa error)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Tutorial dan kode analisis telah disusun serta angka ringkasannya diverifikasi secara programatis, namun **belum melalui uji jalankan notebook penuh oleh penguji luar tim dan peer review lintas tim**.

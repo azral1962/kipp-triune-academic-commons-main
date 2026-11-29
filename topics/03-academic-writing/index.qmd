@@ -1,0 +1,43 @@
+---
+title: "AI for Academic Writing"
+---
+
+# AI for Academic Writing
+
+**Penanggung jawab:** Tim 05–06.  
+**Status:** draf lengkap (menunggu uji lapangan, rekaman *Revision Log* nyata, dan peer review lintas tim).
+
+## Target pengguna
+
+Mahasiswa sarjana yang sedang menyusun esai ilmiah, makalah mata kuliah, atau laporan penelitian dan ingin memanfaatkan AI secara etis sebagai **pelatih struktur outline (`P-W01`)** dan **peninjau kritis argumen (`P-W02`)**—bukan sebagai *ghostwriter*—dengan **jejak revisi yang dapat diaudit, sitasi 100% terverifikasi, dan atribusi AI transparan**.
+
+> **Catatan wawancara lapangan:** Tim 05–06 tetap perlu memperbarui paragraf ini dengan ringkasan kebutuhan nyata dari minimal 3 calon pengguna per tim (tanpa identitas sensitif) pada Hari 1–3.
+
+## Daftar artefak berdasarkan prioritas
+
+- [K-W01 — Struktur karya ilmiah dan argumentasi](01-knowledge/03-01-01-k-w01.qmd) · `03.01.01` · P0 · Tim 05
+- [K-W02 — Integritas akademik, sitasi, dan atribusi AI](01-knowledge/03-01-02-k-w02.qmd) · `03.01.02` · P0 · Tim 06
+- [S-W01 — Membuat outline dari pertanyaan penelitian](02-skills/03-02-01-s-w01.qmd) · `03.02.01` · P1 · Tim 05
+- [S-W02 — Revisi paragraf, koherensi, dan argumentasi](02-skills/03-02-02-s-w02.qmd) · `03.02.02` · P1 · Tim 06
+- [P-W01 — Academic Outline Coach](03-ai-prompts/03-03-01-p-w01.qmd) · `03.03.01` · P1 · Tim 05
+- [P-W02 — Critical Writing Reviewer](03-ai-prompts/03-03-02-p-w02.qmd) · `03.03.02` · P1 · Tim 06
+- [C-W01 — Revisi draf dengan jejak perbaikan](04-case-studies/03-04-01-c-w01.qmd) · `03.04.01` · P2 · Tim 05+06
+
+Lihat [alur belajar tema ini](../../learning-paths/03-academic-writing.qmd).
+
+## Spesifikasi Minimum Writing Agent Package (Tema 03)
+
+Mengikuti pedoman *Triune Academic Commons*, seluruh artefak Tema 03 diikat menjadi satu **Writing Agent Package** berbasis prototipe prompt dan prosedur terpandu (tanpa mewajibkan backend atau layanan berbayar):
+
+| Komponen Paket | Spesifikasi Operasional |
+|---|---|
+| **Misi** | Membantu mahasiswa membangun kerangka argumen ilmiah dari pertanyaan penelitian, merevisi draf buatan sendiri secara kritis, serta menghasilkan karya dengan jejak perbaikan dan atribusi AI transparan. |
+| **Pengguna** | Mahasiswa sarjana yang menulis esai ilmiah, makalah kuliah, atau bagian tinjauan/pembahasan riset. |
+| **Masukan** | (1) Pertanyaan penelitian & tesis sementara buatan sendiri, (2) daftar 3–5 sumber terverifikasi DOI, (3) draf awal buatan sendiri (`v0.1`) untuk ditinjau (*tanpa* data pribadi atau naskah rahasia). |
+| **Batas kewenangan** | AI bertindak sebagai *Outline Coach* (`P-W01`) dan *Critical Reviewer* (`P-W02`). AI **dilarang** melakukan *ghostwriting/full rewrite* naskah akhir, menyelipkan sitasi luar yang tidak diverifikasi, atau dicantumkan sebagai penulis (COPE, 2023). |
+| **Pengetahuan dasar** | [K-W01](01-knowledge/03-01-01-k-w01.qmd) (5 unsur argumen Booth/Toulmin, CARS, kohesi *given-before-new*) dan [K-W02](01-knowledge/03-01-02-k-w02.qmd) (posisi COPE 2023, zona etis Hijau–Kuning–Merah, parafrase sejati, atribusi 4 unsur). |
+| **Prosedur (PUDAL)** | *Perceive* (kunci RQ, tesis, & baseline `v0.1`) → *Understand* (pahami 5 unsur argumen & batas COPE) → *Decide* (`S-W01` + `P-W01` pilih struktur outline) → *Act* (`S-W02` + `P-W02` audit 4 dimensi + triase Terima/Modifikasi/Tolak + revisi mandiri) → *Learn* (susun *Revision Log*, atribusi 4 unsur, & uji penjelasan lisan). |
+| **Keputusan & kendali risiko** | Memilih *Diagnostic Review + Human Rewrite* dibanding *AI Full Rewrite* (`C-W01`); mitigasi *ghostwriting*, hilangnya suara penulis, *overclaiming*, dan kebocoran sitasi liar. |
+| **Keluaran & verifikasi** | *Argumentative Outline* lulus *Reverse Logic Check*, draf final `v1.0` bersitasi 100% valid, *Revision Log* (`v0.1 → v0.2 → v1.0`), dan pernyataan atribusi AI 4 unsur. |
+| **Pengujian** | Diuji melalui studi kasus [C-W01](04-case-studies/03-04-01-c-w01.qmd) oleh minimal 2 penguji di luar Tim 05+06 (`U01`, `U02`). |
+| **Cara memulai & umpan balik** | Mulai dari [Learning Path 03](../../learning-paths/03-academic-writing.qmd); laporkan kendala atau saran perbaikan melalui GitHub Issues / Discussions. |

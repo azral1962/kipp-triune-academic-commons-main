@@ -1,0 +1,109 @@
+---
+title: "Analisis masalah berbantuan AI"
+id: "S-P01"
+index_code: "06.02.01"
+type: "skills"
+theme: "problem-solving"
+owner: "Tim 11"
+priority: P1
+status: draft
+ai_usage: "Draf prosedur praktikum 6 langkah, contoh peta 5 Whys & stakeholder, serta rubrik evaluasi disusun dengan bantuan AI mengacu pada K-P01, P-P01, Dorst (2011), dan Hammond dkk. (1998); seluruh langkah wajib dipraktikkan dengan wawancara nyata oleh Tim 11 serta diuji penguji luar tim sebelum diubah menjadi reviewed."
+---
+
+## Kompetensi yang dihasilkan
+
+Setelah menyelesaikan tutorial ini, pengguna mampu **menganalisis satu masalah nyata kehidupan akademik dari gejala permukaan hingga akar masalah terverifikasi** menggunakan wawancara anonim, *5 Whys / Fishbone*, peta pemangku kepentingan, dan *reframing* kritis berbantuan AI (`P-P01`) tanpa terjebak *solution bias*.
+
+## Prasyarat dan alat
+
+- **Prasyarat konsep:** Telah membaca [K-P01 — Problem framing dan identifikasi kebutuhan](../01-knowledge/06-01-01-k-p01.qmd) dan menyiapkan [P-P01 — Problem Framing and Root Cause Analyst](../03-ai-prompts/06-03-01-p-p01.qmd).
+- **Alat gratis yang dibutuhkan:**
+  - Lembar catatan wawancara (Markdown/Docs/kertas) untuk mencatat hasil wawancara minimal 3 narasumber secara anonim (`R01`, `R02`, `R03`).
+  - Satu layanan LLM berbasis teks sebagai mitra penguji asumsi (`P-P01`).
+- **Aturan privasi & etika wawancara:** Minta persetujuan lisan/tertulis sebelum mencatat, gunakan kode anonim, jangan sebut nama staf/dosen tertentu secara personal, dan jangan unggah rekaman atau data pribadi ke layanan AI.
+
+## Prosedur praktikum
+
+Ikuti **6 langkah berikut** (estimasi 45–60 menit setelah wawancara singkat):
+
+1. **Langkah 1 — Lakukan Wawancara Singkat Non-Menggiring (≥3 Responden | *Perceive*):**
+   - Ajukan 3 pertanyaan terbuka: *(a) Kapan terakhir kali masalah ini mengganggu Anda?, (b) Langkah apa yang sudah Anda coba dan di mana macetnya?, (c) Dampak waktu/tenaga/hasil apa yang paling terasa?*
+   - Pisahkan catatan ke 3 kolom: **Fakta Teramati**, **Pendapat Responden**, dan **Asumsi Tim**.
+2. **Langkah 2 — Tulis Rumusan Masalah Awal Mandiri (5 menit | *Baseline*):**
+   - Sebelum membuka AI, tulis 2 kalimat rumusan masalah awal Anda sendiri dan cek apakah masih mengandung kata nama solusi (*"karena belum ada aplikasi..."*).
+3. **Langkah 3 — Jalankan Bedah Akar Masalah & *Reframing* dengan `P-P01` (10–15 menit | *Understand*):**
+   - Kirim catatan teranonimkan (3 kolom) ke [P-P01 — Problem Framing and Root Cause Analyst](../03-ai-prompts/06-03-01-p-p01.qmd).
+   - Minta AI membangun **pohon *5 Whys* / kategori *Fishbone*** (Manusia, Proses, Informasi, Alat/Lingkungan), menandai asumsi tersembunyi, dan mengusulkan **2 sudut pandang *reframing*** (mis. dari sudut mahasiswa vs. sudut staf layanan).
+4. **Langkah 4 — Verifikasi Akar Masalah ke Realitas Lapangan (10 menit | *Verify*):**
+   - Periksa tiap akar masalah yang diusulkan AI: coret penyebab yang hanya tebakan AI tanpa dukungan wawancara/observasi, atau tandai sebagai **`[HIPOTESIS — PERLU CEK LAPANGAN]`**.
+5. **Langkah 5 — Kunci *Problem Statement* Final & Kriteria Sukses ($A \to B$) (10 menit | *Decide*):**
+   - Tulis 1 *problem statement* netral teknologi + 3–4 kriteria keberhasilan terukur (yang akan menjadi kolom bobot pada [S-P02](06-02-02-s-p02.qmd)) + daftar batasan (biaya, waktu, privasi).
+6. **Langkah 6 — Uji Pemahaman Ulang ke Pihak Luar (*Sanity Check*, 5 menit | *Learn*):**
+   - Minta 1 teman di luar tim membaca *problem statement* Anda lalu mengulangnya dengan bahasanya sendiri. Bila tafsirnya berbeda, perjelas ruang lingkupnya.
+
+## Contoh masukan dan hasil
+
+Berikut ilustrasi keluaran **Lembar Analisis Masalah** untuk kasus **Antrean Layanan Administrasi Akademik Kampus** (untuk diuji ulang dengan data wawancara nyata Tim 11):
+
+- **Peta Pemangku Kepentingan:**
+  - *Mahasiswa pemohon:* butuh kepastian waktu tunggu & kejelasan syarat dokumen sejak awal.
+  - *Staf tata usaha:* butuh alur berkas rapi tanpa harus menjelaskan syarat dasar berulang-ulang di loket.
+  - *Pimpinan prodi:* butuh layanan tertib, aman privasi, dan tidak membebani anggaran baru.
+- **Pohon *5 Whys* Ringkas (terpisah antara fakta & hipotesis):**
+  1. *Gejala:* Antrean loket layanan akademik menumpuk >30 menit menjelang tenggat semester.
+  2. *Why 1:* Rata-rata waktu layanan per mahasiswa lama dan banyak mahasiswa datang bersamaan di jam istirahat/siang.
+  3. *Why 2:* Sebagian pengajuan tertahan di loket karena dokumen prasyarat kurang atau format surat salah.
+  4. *Why 3:* Informasi syarat dokumen tersebar di beberapa kanal (pengumuman lama, grup chat, papan tempel) dan tidak seragam.
+  5. *Akar Masalah Terpilih (yang dapat diintervensi dalam lingkup mahasiswa/pilot):* Ketiadaan **satu panduan *checklist* prasyarat mandiri yang terverifikasi** dan **pengaturan jadwal kedatangan (*slot*)** untuk memecah puncak antrean.
+- ***Problem Statement* Final ($A \to B$):**
+  > *"Bagaimana menurunkan waktu tunggu loket dan proporsi pengajuan tertolak akibat berkas tidak lengkap bagi mahasiswa sarjana pada layanan administrasi prodi, dengan tetap menjaga beban kerja staf dan perlindungan data pribadi?"*
+
+## Troubleshooting dan verifikasi
+
+### Indikator Langkah Berhasil
+- Catatan wawancara teranonimkan dan memisahkan tegas **Fakta vs. Pendapat vs. Asumsi**.
+- *Problem statement* final 100% netral terhadap teknologi/solusi tertentu.
+- Minimal 1 akar masalah yang awalnya hanya asumsi berhasil ditandai sebagai hipotesis untuk dicek ulang.
+
+### Masalah Umum dan Cara Mengatasinya
+| Masalah | Penyebab | Solusi Praktis |
+|---|---|---|
+| AI langsung mengusulkan solusi aplikasi/AI di paragraf pertama. | Prompt tidak melarang *solution jumping*. | Gunakan `P-P01` dengan aturan keras: *"Dilarang mengusulkan solusi di tahap ini; fokus hanya pada peta gejala, akar masalah, asumsi, dan pertanyaan verifikasi."* |
+| Akar masalah berhenti pada menyalahkan individu (*"staf lambat"* / *"mahasiswa malas"*). | Analisis kurang menyentuh sistem, proses, dan informasi. | Gunakan 4 kategori *Fishbone* (**Proses, Informasi, Alat, Lingkungan**) agar analisis objektif dan konstruktif sesuai etika KIPP. |
+| Ruang lingkup terlalu raksasa (*"memperbaiki seluruh sistem pendidikan kampus"*). | Tidak ada batasan waktu/wewenang. | Persempit ke 1 layanan atau 1 jenis tugas konkret yang bisa diuji prototipenya dalam 1–3 minggu. |
+
+## Latihan mandiri
+
+**Tugas praktikum individu/tim (45 menit):**
+1. Wawancarai secara singkat 2–3 rekan tentang 1 hambatan nyata dalam kegiatan akademik mereka (anonimkan sebagai `R01`–`R03`).
+2. Susun tabel **Fakta vs. Pendapat vs. Asumsi**, jalankan `P-P01`, dan hasilkan 1 **pohon *5 Whys*** serta 1 ***Problem Statement* netral teknologi** beserta 3 kriteria keberhasilan ($B$).
+3. Minta 1 teman luar tim mengulang *problem statement* tersebut dengan bahasanya sendiri untuk menguji kejelasan.
+
+**Rubrik pemeriksaan (Skor 0–2 per aspek, lulus minimal 7/10):**
+| Aspek | 0 (Belum) | 1 (Cukup) | 2 (Baik) |
+|---|---|---|---|
+| Bukti wawancara & privasi | Tanpa wawancara / sebut nama asli | Ada catatan tanpa anonimisasi penuh | ≥3 responden anonim, pertanyaan non-menggiring |
+| Pemisahan Fakta/Pendapat/Asumsi | Tercampur semua | Sebagian terpisah | Terpisah tegas + hipotesis ditandai jelas |
+| Kedalaman *Root Cause* (*5 Whys*) | Berhenti di gejala / menyalahkan orang | Menyentuh proses sebagian | Menemukan akar sistemik/informasi yang dapat diintervensi |
+| Kualitas *Problem Statement* | Bias solusi (*solution-in-disguise*) | Netral tapi terlalu luas | Netral teknologi, sempit, & terukur ($A \to B$) |
+| Peta *stakeholder* & batasan | Tidak ada | Hanya 1 pihak | Memuat ≥2 pemangku kepentingan + batasan nyata |
+
+## Sumber dan izin penggunaan
+
+- Berlandaskan [K-P01](../01-knowledge/06-01-01-k-p01.qmd) dan terhubung dengan [P-P01](../03-ai-prompts/06-03-01-p-p01.qmd) serta [S-P02](06-02-02-s-p02.qmd).
+- Rujukan: Dorst (2011, DOI: `10.1016/j.destud.2011.07.006`), Hammond dkk. (1998, ISBN `978-0-87584-857-0`), dan Keeney (1992, ISBN `978-0-674-93198-5`).
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun prosedur 6 langkah, contoh peta *5 Whys* layanan kampus, *troubleshooting*, dan rubrik penilaian mandiri.
+- **Pemeriksaan manusia yang diperlukan:** Tim 11 wajib melaksanakan wawancara lapangan nyata (teranonimkan), menjalankan `P-P01` pada data wawancara tersebut, dan menguji prosedur pada penguji luar tim.
+- **Privasi:** Tidak memuat identitas responden maupun nama unit/individu tertentu.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan uji coba langkah oleh reviewer luar Tim 11)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 11 menganalisis 1 masalah akademik mereka memakai tutorial ini)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Tutorial analisis masalah telah disusun sesuai templat, namun **belum melalui pengujian langsung oleh penguji luar tim dan peer review lintas tim**.

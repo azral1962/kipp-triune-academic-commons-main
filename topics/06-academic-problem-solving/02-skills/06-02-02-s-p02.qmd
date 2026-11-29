@@ -1,0 +1,136 @@
+---
+title: "Decision matrix, simulasi, dan risiko"
+id: "S-P02"
+index_code: "06.02.02"
+type: "skills"
+theme: "problem-solving"
+owner: "Tim 12"
+priority: P1
+status: draft
+ai_usage: "Draf tutorial 6 langkah, tabel Weighted Decision Matrix, skrip uji sensitivitas bobot Python, dan templat Project Premortem disusun dengan bantuan AI dan diverifikasi matematis dengan Python; eksekusi pada kasus lapangan Tim 12 dan uji pengguna luar tim wajib dilakukan sebelum diubah menjadi reviewed."
+---
+
+## Kompetensi yang dihasilkan
+
+Setelah menyelesaikan tutorial ini, pengguna mampu **membangun *Weighted Decision Matrix* untuk membandingkan minimal 3 alternatif solusi sejati, menjalankan simulasi sensitivitas bobot (manual/Python), melakukan *Project Premortem* berbantuan AI (`P-P02`), dan menghasilkan rekomendasi keputusan terjustifikasi beserta rencana mitigasi risiko**.
+
+## Prasyarat dan alat
+
+- **Prasyarat konsep & bahan:**
+  - Telah membaca [K-P02 — Alternatif solusi, keputusan, dan evaluasi nilai](../01-knowledge/06-01-02-k-p02.qmd) dan menyelesaikan *problem statement* dari [S-P01](06-02-01-s-p01.qmd).
+  - Menyiapkan prompt [P-P02 — Solution Critic and Decision Support](../03-ai-prompts/06-03-02-p-p02.qmd).
+- **Alat gratis yang dibutuhkan:** Spreadsheet (Google Sheets / Excel) atau Python 3.10+ (untuk verifikasi skor & simulasi sensitivitas) + satu layanan LLM sebagai *devil's advocate*.
+- **Data aman:** Gunakan estimasi transparan dan data teranonimkan; jangan memasukkan data keuangan/kepegawaian rahasia institusi.
+
+## Prosedur praktikum
+
+Ikuti **6 langkah berikut** (estimasi 45–60 menit):
+
+1. **Langkah 1 — Tetapkan 4–5 Kriteria Nilai & Bobot Total 100% *Sebelum* Skoring (8 menit | *Perceive*):**
+   - Turunkan kriteria langsung dari tujuan ($B$) dan batasan di `S-P01` (contoh: `Dampak 35%`, `Kelayakan Biaya 25%`, `Kecepatan Pilot 20%`, `Adopsi & Privasi 20%`).
+   - Tentukan **definisi skala skor 1–5** yang eksplisit agar setiap anggota menilai dengan ukuran yang sama (`1 = sangat lemah/tidak layak`, `3 = cukup`, `5 = sangat kuat/optimal`).
+2. **Langkah 2 — Kembangkan Minimal 3 Alternatif Solusi yang Benar-Benar Berbeda (8 menit | *Decide*):**
+   - Pastikan mencakup spektrum nyata: misalnya *(1) opsi sumber daya/fisik*, *(2) opsi proses + digital ringan*, dan *(3) opsi otomatisasi/AI penuh*—hindari "opsi boneka".
+3. **Langkah 3 — Isi *Weighted Decision Matrix* & Verifikasi Hitungan (10 menit | *Act*):**
+   - Beri skor 1–5 untuk tiap sel disertai **1 alasan faktual singkat**.
+   - Hitung skor total berbobot menggunakan formula spreadsheet atau skrip Python (jangan mengandalkan hitungan mental chatbot!).
+4. **Langkah 4 — Jalankan Simulasi Sensitivitas Bobot (8 menit | *Simulate*):**
+   - Uji minimal **2 skenario bobot berbeda** (mis. *Skenario A: Prioritas Dampak Maksimum 60%*, *Skenario B: Anggaran Sangat Ketat 50%*).
+   - Amati apakah pemenang tetap stabil (*robust*) atau berubah (*sensitive*).
+5. **Langkah 5 — Lakukan *Project Premortem* & Uji Kritik dengan `P-P02` (10 menit | *Verify*):**
+   - Kirim matriks dan opsi pemenang ke [P-P02 — Solution Critic and Decision Support](../03-ai-prompts/06-03-02-p-p02.qmd) untuk bertindak sebagai kritikus keras (*devil's advocate*): cari asumsi terlemah, potensi dampak tak terduga bagi pemangku kepentingan lain, dan 3 skenario kegagalan *premortem* (Klein, 2007).
+6. **Langkah 6 — Finalisasi Keputusan, Mitigasi Risiko, & Indikator Awal (*Learn*):**
+   - Susun **Risk Register ringkas** (Risiko | Kemungkinan × Dampak | Mitigasi | Indikator Peringatan Dini) dan tuliskan 1 paragraf rekomendasi keputusan jujur beserta *trade-off* yang diterima.
+
+## Contoh masukan dan hasil
+
+### 1. Tabel *Weighted Decision Matrix* — Kasus Antrean Layanan Akademik
+
+| Kriteria | Bobot Dasar | Opsi 1: Tambah Loket & Staf Fisik | Opsi 2: *Slot Booking* + *Checklist* Prasyarat Digital | Opsi 3: Chatbot AI Otonom Terintegrasi SIAKAD |
+|---|---:|---:|---:|---:|
+| C1. Penurunan waktu tunggu & berkas ditolak | 35% | 4 | 4 | 5 |
+| C2. Kelayakan biaya & sumber daya kampus | 25% | 1 | 5 | 2 |
+| C3. Kecepatan implementasi pilot (≤1 semester) | 20% | 2 | 5 | 1 |
+| C4. Kemudahan adopsi & rendahnya risiko privasi | 20% | 4 | 4 | 2 |
+| **Skor Total Berbobot (Skenario Dasar)** | **100%** | **2,85** | **4,45** | **2,85** |
+| **Skor Uji Sensitivitas (`C1=60%, C2=15%, C3=10%, C4=15%`)** | **100%** | **3,35** | **4,25** | **3,70** |
+
+**Interpretasi simulasi:** Bahkan ketika bobot dampak (`C1`) dinaikkan ekstrem menjadi `60%`, **Opsi 2 tetap unggul (`4,25` vs. `3,70` dan `3,35`)**, menunjukkan keputusan bersifat *robust* terhadap perubahan prioritas moderat.
+
+### 2. Skrip Python Verifikasi Skor & Simulasi Sensitivitas
+
+```python
+scores = {
+    "Opsi 1 (Tambah Loket)": [4, 1, 2, 4],
+    "Opsi 2 (Slot Booking + Checklist)": [4, 5, 5, 4],
+    "Opsi 3 (Chatbot AI SIAKAD)": [5, 2, 1, 2],
+}
+scenarios = {
+    "Dasar (35/25/20/20)": [0.35, 0.25, 0.20, 0.20],
+    "Prioritas Dampak (60/15/10/15)": [0.60, 0.15, 0.10, 0.15],
+}
+
+for scen_name, weights in scenarios.items():
+    assert abs(sum(weights) - 1.0) < 1e-9
+    print(f"=== {scen_name} ===")
+    for opt, vals in scores.items():
+        total = sum(w * v for w, v in zip(weights, vals))
+        print(f"  {opt}: {total:.2f}")
+```
+
+### 3. Ringkasan *Premortem* & Mitigasi untuk Opsi 2
+| Risiko *Premortem* | Kemungkinan / Dampak | Mitigasi Konkret | Indikator Peringatan Dini |
+|---|---|---|---|
+| Mahasiswa tetap datang *walk-in* tanpa *booking* | Tinggi / Tinggi | Sediakan 20% kuota darurat *walk-in* + QR *booking* & *checklist* di pintu loket | >30% pemohon datang tanpa *slot* di minggu 1 |
+| Pemohon *booking* lalu tidak hadir (*no-show*) | Sedang / Sedang | Pengingat singkat + aturan rilis otomatis slot bila telat >10 menit | Tingkat *no-show* >20% per hari |
+| *Checklist* prasyarat tidak diperbarui saat aturan prodi berubah | Sedang / Tinggi | Tetapkan 1 penanggung jawab pembaruan per semester + tanggal versi di dokumen | Muncul ≥2 pengajuan ditolak walau sudah ikut *checklist* |
+
+## Troubleshooting dan verifikasi
+
+### Indikator Langkah Berhasil
+- Jumlah bobot tepat `100%`, seluruh hitungan terverifikasi lewat spreadsheet/Python, dan minimal 2 skenario sensitivitas telah dijalankan.
+- Tersedia minimal 3 risiko *premortem* konkret beserta mitigasi dan indikator peringatan dini.
+- Penulis dapat menjelaskan alasan skor tiap sel secara lisan tanpa AI.
+
+### Masalah Umum dan Cara Mengatasinya
+| Masalah | Penyebab | Solusi Praktis |
+|---|---|---|
+| Semua alternatif berakhir dengan skor hampir sama (mis. 3,4 vs. 3,5). | Skala skor 1–5 kurang tajam atau kriteria terlalu kabur. | Definisikan jangkar angka (`1`, `3`, `5`) secara kuantitatif (mis. `5 = biaya <Rp1 juta`, `1 = >Rp20 juta`). |
+| Tim mengubah-ubah bobot diam-diam sampai opsi favoritnya menang. | *Confirmation bias* / manipulasi matriks. | Kunci bobot **sebelum** mengisi skor dan catat setiap perubahan bobot pada `decision-log.md`. |
+| Hitungan total dari teks LLM meleset 0,1–0,3 poin. | LLM sering salah menjumlahkan perkalian desimal. | Selalu hitung ulang memakai Excel/Google Sheets atau skrip Python di atas. |
+
+## Latihan mandiri
+
+**Tugas praktikum individu/pasangan (40–50 menit):**
+1. Gunakan *problem statement* dari `S-P01`, tetapkan 4 kriteria berbobot total `100%`, dan rancang **3 alternatif solusi sejati**.
+2. Hitung *Weighted Decision Matrix* + jalankan **1 simulasi sensitivitas bobot** di spreadsheet atau Python.
+3. Jalankan `P-P02` untuk menyusun **3 risiko *premortem* + mitigasi + indikator peringatan dini** untuk opsi pemenang.
+
+**Rubrik pemeriksaan (Skor 0–2 per aspek, lulus minimal 7/10):**
+| Aspek | 0 (Belum) | 1 (Cukup) | 2 (Baik) |
+|---|---|---|---|
+| Kualitas ≥3 alternatif | Hanya 1 opsi nyata + opsi boneka | 3 opsi cukup berbeda | ≥3 opsi sejati lintas mekanisme |
+| Ketepatan bobot & hitungan | Bobot ≠100% / salah hitung | Hitungan benar tanpa alasan skor | Bobot 100%, terverifikasi rumus/kode + alasan tiap skor |
+| Uji sensitivitas bobot | Tidak dilakukan | Ada perubahan bobot tanpa analisis | Minimal 1 simulasi + analisis *robust/sensitive* |
+| Mutu *Premortem* & mitigasi | Risiko normatif tanpa mitigasi | Ada risiko tapi tanpa indikator dini | ≥3 risiko konkret + mitigasi + indikator peringatan dini |
+| Kejujuran *trade-off* & kendali manusia | Menyerahkan keputusan ke AI | Ada alasan singkat | Keputusan di tangan manusia, mengakui *trade-off* jujur |
+
+## Sumber dan izin penggunaan
+
+- Berlandaskan [K-P02](../01-knowledge/06-01-02-k-p02.qmd) dan terhubung dengan [P-P02](../03-ai-prompts/06-03-02-p-p02.qmd) serta [C-P01](../04-case-studies/06-04-01-c-p01.qmd).
+- Rujukan: Hammond dkk. (1998, ISBN `978-0-87584-857-0`), Keeney (1992, ISBN `978-0-674-93198-5`), dan Klein (2007, *HBR*, 85(9), 18–19).
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun prosedur 6 langkah, contoh *Decision Matrix*, kode verifikasi sensitivitas Python, dan tabel *Premortem*; seluruh hitungan matriks telah diverifikasi langsung memakai Python.
+- **Pemeriksaan manusia yang diperlukan:** Tim 12 wajib memverifikasi skor pada konteks wawancara nyata, menjalankan `P-P02` untuk menguji ketahanan rekomendasi, dan menguji tutorial pada penguji luar tim.
+- **Privasi:** Tidak memuat data rahasia institusi atau pribadi.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan uji coba langkah oleh reviewer luar Tim 12)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 12 membangun Decision Matrix + simulasi sensitivitas memakai panduan ini)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Tutorial *Decision Matrix*, simulasi, dan *Premortem* telah disusun serta terverifikasi matematis, namun **belum melalui pengujian langsung oleh penguji luar tim dan peer review lintas tim**.

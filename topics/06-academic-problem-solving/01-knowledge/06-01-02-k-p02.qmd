@@ -1,0 +1,134 @@
+---
+title: "Alternatif solusi, keputusan, dan evaluasi nilai"
+id: "K-P02"
+index_code: "06.01.02"
+type: "knowledge"
+theme: "problem-solving"
+owner: "Tim 12"
+priority: P0
+status: draft
+ai_usage: "Draf awal disusun dengan bantuan AI berdasarkan kerangka KIPP Triune Academic Commons, buku PUDAL, serta referensi terverifikasi (Hammond dkk. 1998; Keeney 1992; Klein 2007); seluruh klaim, rujukan primer, dan perhitungan contoh keputusan wajib diverifikasi serta diuji oleh mahasiswa Tim 12 dan reviewer lintas tim sebelum diubah menjadi reviewed."
+---
+
+## Sasaran pembelajaran
+
+- **Target pengguna:** Mahasiswa yang perlu membandingkan beberapa alternatif solusi secara objektif, menimbang *trade-off* dan risiko, serta membenarkan keputusan akhir secara transparan kepada pemangku kepentingan.
+- **Prasyarat:** Telah merumuskan masalah dan nilai tujuan secara jelas ([K-P01](06-01-01-k-p01.qmd)).
+- **Capaian terukur ($A \to B$):** Setelah mempelajari modul ini, pembaca mampu:
+  1. Menerapkan kerangka **PrOACT** (*Problem, Objectives, Alternatives, Consequences, Tradeoffs* — Hammond dkk., 1998) untuk membandingkan minimal 3 alternatif solusi yang benar-benar berbeda.
+  2. Menyusun **Weighted Decision Matrix** yang logis beserta **uji sensitivitas bobot** agar keputusan tidak rentan manipulasi skor.
+  3. Melaksanakan analisis risiko proaktif **Project Premortem** (Klein, 2007) untuk menemukan titik kegagalan sebelum implementasi.
+  4. Mengevaluasi **nilai nyata (*value evaluation*)** dari solusi terpilih berdasarkan manfaat pengguna, biaya/sumber daya, dampak relasi, dan batasan etis.
+
+## Masalah dan relevansi
+
+Setelah masalah dirumuskan, tim mahasiswa sering langsung jatuh cinta pada **ide pertama** (*anchoring bias*) lalu hanya mencari alasan untuk membenarkannya (*confirmation bias*). Ketika diminta menyusun alternatif, sering kali mereka hanya membuat 2 "opsi boneka" yang sengaja dibuat buruk agar ide favoritnya menang.
+
+Padahal, keputusan akademik maupun profesional selalu melibatkan ***trade-off***: solusi berkinerja teknis tertinggi sering terlalu mahal atau lama dibangun, sedangkan solusi tercepat kadang kurang berdampak. Kerangka **PrOACT** (Hammond dkk., 1998), **Value-Focused Thinking** (Keeney, 1992), dan **Project Premortem** (Klein, 2007) memastikan keputusan diambil secara transparan, diuji ketahanannya, dan dapat dipertanggungjawabkan.
+
+## Konsep inti
+
+### 1. Lima Unsur Inti Keputusan Terstruktur (PrOACT — Hammond dkk., 1998)
+
+1. **Problem:** Masalah yang sudah di-*frame* bersih di `K-P01`.
+2. **Objectives (Kriteria Nilai):** Kriteria terukur yang mewakili nilai pemangku kepentingan (Keeney, 1992)—bobot total `100%` ditetapkan **sebelum** memberi skor alternatif agar objektif.
+3. **Alternatives:** Minimal **3 alternatif sejati** yang berbeda mekanismenya (mis. perbaikan proses/prosedur, solusi digital ringan, dan otomatisasi penuh)—bukan variasi kosmetik dari satu ide yang sama.
+4. **Consequences:** Memetakan dampak nyata tiap alternatif terhadap tiap kriteria (dengan skala konsisten, mis. 1–5 disertai definisi skala yang jelas).
+5. **Tradeoffs & Uncertainty:** Menilai kompromi antar-kriteria, melakukan **uji sensitivitas** (*"apakah pemenang berubah jika bobot kriteria utama digeser?"*), serta memperhitungkan ketidakpastian dan risiko.
+
+### 2. Analisis Risiko Proaktif: *Project Premortem* (Klein, 2007)
+
+Berbeda dari *postmortem* yang dilakukan setelah proyek gagal, **Project Premortem** dilakukan **sebelum** solusi dijalankan:
+1. Bayangkan tim berada 6 bulan di masa depan dan **solusi terpilih ternyata gagal total**.
+2. Setiap anggota (dan AI sebagai kritikus di `P-P02`) menuliskan secara independen **mengapa solusi itu gagal** (mis. staf enggan mengadopsi, mahasiswa tidak mengisi formulir awal, atau kebijakan privasi dilanggar).
+3. Kelompokkan 3–5 risiko terbesar pada matriks **Kemungkinan × Dampak**, lalu rancang **mitigasi konkret** dan **indikator peringatan dini (*early warning*)**.
+
+### 3. Evaluasi Nilai (*Value Evaluation*) Berpusat Manusia
+
+Dalam KIPP, keberhasilan solusi tidak hanya diukur dari kecanggihan teknologi, tetapi dari 4 dimensi nilai:
+- **Nilai fungsional:** Apakah masalah terukur ($A \to B$) benar-benar membaik?
+- **Efisiensi sumber daya:** Apakah sepadan dengan waktu, biaya, dan tenaga (*Acquire–Convert–Store–Execute*)?
+- **Nilai relasional & keadilan:** Apakah adil bagi semua pemangku kepentingan (termasuk kelompok minoritas/staf operasional)?
+- **Integritas & keberlanjutan:** Apakah aman privasi dan masih bisa dirawat setelah proyek 3 minggu berakhir?
+
+### 4. Miskonsepsi Umum
+
+| Miskonsepsi | Risiko | Koreksi |
+|---|---|---|
+| *"Skor tertinggi di Decision Matrix otomatis menjadi keputusan mutlak tanpa diskusi."* | Angka skor bisa subjektif atau menyembunyikan 1 risiko fatal (*deal-breaker*, mis. melanggar privasi). | Perlakukan matriks sebagai alat berpikir transparan + lakukan **uji sensitivitas** dan **cek syarat batas fatal**. |
+| *"AI boleh langsung menentukan bobot kriteria dan memilihkan solusi terbaik bagi tim kita."* | Bobot kriteria mencerminkan **nilai dan prioritas manusia**, bukan keputusan mesin. | Manusia menetapkan bobot & keputusan akhir; AI dipakai sebagai kritikus (*devil's advocate*, `P-P02`) untuk menguji celah logika. |
+| *"Solusi berbasis AI selalu lebih unggul dibanding perbaikan proses sederhana."* | Sering menciptakan *over-engineering* berbiaya tinggi dan sulit dirawat. | Selalu sertakan minimal 1 alternatif non-AI / proses ringan sebagai pembanding adil. |
+
+## Peta konsep atau visual
+
+```mermaid
+flowchart LR
+    OBJ["1. Tetapkan Kriteria & Bobot<br/>(Total 100%, sebelum skoring)"] --> ALT["2. Bangun >=3 Alternatif Sejati<br/>(Proses / Ringan / Otomasi)"]
+    ALT --> DM["3. Weighted Decision Matrix<br/>(Skor 1-5 + Bukti Alasan)"]
+    DM --> SEN["4. Uji Sensitivitas Bobot &<br/>Project Premortem (Klein, 2007)"]
+    SEN --> CHECK{"Ada Risiko Fatal<br/>Tak Termitigasi?"}
+    CHECK -- "Ya" --> ALT
+    CHECK -- "Tidak" --> DEC["5. Keputusan Terjustifikasi +<br/>Rencana Mitigasi & Evaluasi Nilai (S-P02)"]
+```
+
+*Keterangan gambar:* Alur pengambilan keputusan terstruktur (PrOACT + *Premortem*) yang memandu praktikum [S-P02](../02-skills/06-02-02-s-p02.qmd) dan prompt [P-P02](../03-ai-prompts/06-03-02-p-p02.qmd).
+
+## Contoh penerapan
+
+**Skenario:** Memilih solusi penurunan antrean layanan akademik kampus dengan 4 kriteria (`Dampak 35%`, `Biaya/Kelayakan 25%`, `Kecepatan Pilot 20%`, `Adopsi & Privasi 20%`):
+- **Opsi 1 (Tambah loket & staf fisik):** Skor `(4, 1, 2, 4)` → Total **`2,85`** (terhambat biaya/anggaran).
+- **Opsi 2 (Slot booking terjadwal + checklist prasyarat digital):** Skor `(4, 5, 5, 4)` → Total **`4,45`** (paling seimbang, cepat diuji, biaya rendah).
+- **Opsi 3 (Chatbot AI otonom terintegrasi SIAKAD):** Skor `(5, 2, 1, 2)` → Total **`2,85`** (tinggi risiko privasi, biaya integrasi, & lambat diuji).
+- **Uji *Premortem* pada Opsi 2:** Risiko terbesar adalah mahasiswa tetap datang langsung tanpa *booking* (*walk-in*). Mitigasi: sisakan kuota darurat 20% untuk *walk-in* dan pasang QR *checklist* tepat di depan loket.
+
+## Latihan dan uji pemahaman
+
+### Latihan 1 — Menghitung dan Menguji Sensitivitas *Decision Matrix*
+Sebuah tim membandingkan 2 opsi dengan kriteria `Dampak (40%)`, `Biaya (30%)`, `Kecepatan (30%)`:
+- **Opsi X:** Dampak `5`, Biaya `2`, Kecepatan `2`
+- **Opsi Y:** Dampak `3`, Biaya `5`, Kecepatan `4`
+
+**Pertanyaan:**
+1. Hitung skor berbobot masing-masing opsi. Opsi mana yang unggul?
+2. Jika bobot berubah karena proyek mendesak menjadi `Dampak (70%)`, `Biaya (15%)`, `Kecepatan (15%)`, apakah pemenangnya berubah? Apa arti hasil ini bagi pengambilan keputusan tim?
+
+- **Kunci / Indikator jawaban benar:**
+  1. Awal: Opsi X $= 0{,}4(5)+0{,}3(2)+0{,}3(2) = 2{,}0+0{,}6+0{,}6 = \mathbf{3{,}20}$; Opsi Y $= 0{,}4(3)+0{,}3(5)+0{,}3(4) = 1{,}2+1{,}5+1{,}2 = \mathbf{3{,}90}$ → **Opsi Y unggul**.
+  2. Setelah bobot digeser: Opsi X $= 0{,}7(5)+0{,}15(2)+0{,}15(2) = 3{,}5+0{,}3+0{,}3 = \mathbf{4{,}10}$; Opsi Y $= 0{,}7(3)+0{,}15(5)+0{,}15(4) = 2{,}1+0{,}75+0{,}6 = \mathbf{3{,}45}$ → **Pemenang berbalik ke Opsi X**. Artinya keputusan sensitif terhadap bobot prioritas sehingga tim wajib memusyawarahkan bobot bersama pemangku kepentingan sebelum memutuskan.
+
+### Latihan 2 — Menjalankan Mini *Premortem* (Klein, 2007)
+Anda memilih solusi **sistem *slot booking* online** untuk layanan bimbingan akademik.
+**Tugas:** Tuliskan **2 skenario kegagalan realistis** 3 bulan setelah peluncuran dan **1 tindakan mitigasi konkret** untuk masing-masing skenario.
+
+- **Kunci / Indikator jawaban benar:**
+  - Contoh valid: (1) *Mahasiswa memesan slot lalu tidak hadir (no-show)* → mitigasi: konfirmasi H-1 dan pelepasan otomatis slot bila terlambat >10 menit; (2) *Dosen/staf kesulitan memperbarui jadwal secara rutin* → mitigasi: gunakan templat jadwal berulang mingguan sederhana yang dikelola bersama admin.
+
+## Referensi terverifikasi
+
+1. **Hammond, J. S., Keeney, R. L., & Raiffa, H. (1998).** *Smart Choices: A Practical Guide to Making Better Decisions.* Boston: Harvard Business School Press. ISBN 978-0-87584-857-0.  
+   *Bagian yang mendukung:* Kerangka pengambilan keputusan **PrOACT**, tabel konsekuensi, analisis *trade-off*, dan mitigasi jebakan psikologis (*anchoring*, *status quo*, *confirmation bias*).
+2. **Keeney, R. L. (1992).** *Value-Focused Thinking: A Path to Creative Decisionmaking.* Cambridge, MA: Harvard University Press. ISBN 978-0-674-93198-5.  
+   *Bagian yang mendukung:* Perumusan kriteria keputusan berbasis nilai pemangku kepentingan.
+3. **Klein, G. (2007).** *Performing a Project Premortem.* *Harvard Business Review*, 85(9), 18–19.  
+   *Bagian yang mendukung:* Metode *Project Premortem* untuk mengidentifikasi titik kegagalan dan merancang mitigasi sebelum keputusan dieksekusi.
+
+> **Catatan verifikasi tim:** Tim 12 dan reviewer lintas tim wajib memeriksa rujukan primer di atas dan menghitung ulang contoh skor sebelum mengubah status dari `draft` ke `reviewed`.
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun struktur modul, penjelasan PrOACT & *Premortem*, contoh perhitungan *Decision Matrix*, dan 2 latihan evaluasi keputusan.
+- **Pemeriksaan manusia yang diperlukan:** Tim 12 wajib memverifikasi ulang seluruh hitungan matematika, memeriksa sumber primer, dan menguji latihan ke penguji luar tim.
+- **Prinsip keputusan:** Penetapan bobot nilai dan keputusan akhir harus selalu dilakukan oleh manusia, bukan diserahkan kepada AI.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan pemeriksaan lintas tim sesuai `governance/team-roster.csv`)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 12 mengerjakan Latihan 1–2 dan mengevaluasi kejelasan matriks keputusan)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+**Keterkaitan antarartefak Tema 06:**
+- Prasyarat *problem framing*: [K-P01 — Problem framing dan identifikasi kebutuhan](06-01-01-k-p01.qmd).
+- Praktikkan matriks keputusan & simulasi: [S-P02 — Decision matrix, simulasi, dan risiko](../02-skills/06-02-02-s-p02.qmd) dan [P-P02 — Solution Critic and Decision Support](../03-ai-prompts/06-03-02-p-p02.qmd).
+
+> **Status DRAFT:** Konten awal telah diisi sesuai struktur templat, namun **belum melalui verifikasi penuh manusia, peer review lintas tim, dan uji pengguna**.

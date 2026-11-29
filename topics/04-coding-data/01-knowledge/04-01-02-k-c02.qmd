@@ -1,0 +1,140 @@
+---
+title: "Analisis data, validasi, dan reproduksibilitas"
+id: "K-C02"
+index_code: "04.01.02"
+type: "knowledge"
+theme: "coding-data"
+owner: "Tim 08"
+priority: P0
+status: draft
+ai_usage: "Draf awal disusun dengan bantuan AI berdasarkan standar komputasi ilmiah terverifikasi (Peng 2011; Wilson dkk. 2017; Rule dkk. 2019); seluruh klaim, rujukan primer, dan latihan wajib diverifikasi serta diuji oleh mahasiswa Tim 08 dan reviewer lintas tim sebelum diubah menjadi reviewed."
+---
+
+## Sasaran pembelajaran
+
+- **Target pengguna:** Mahasiswa yang mengolah dataset akademik menggunakan Python/Pandas/Matplotlib berbantuan AI dan ingin memastikan analisisnya **valid secara data, jujur secara statistik, dan dapat dijalankan ulang oleh orang lain (*reproducible*)**.
+- **Prasyarat:** Memahami dasar pemrograman dan debugging ([K-C01](04-01-01-k-c01.qmd)).
+- **Capaian terukur ($A \to B$):** Setelah mempelajari modul ini, pembaca mampu:
+  1. Menjelaskan spektrum **reproduksibilitas komputasional** (Peng, 2011) dan mengapa notebook yang "hanya jalan di laptop sendiri" gagal memenuhi standar ilmiah.
+  2. Menerapkan 5 pilar **validasi data** sebelum analisis (*skema/tipe, missing values, duplikat, rentang/outlier, dan konsistensi kategori*).
+  3. Menerapkan praktik notebook reproduksibel (Wilson dkk., 2017; Rule dkk., 2019): data mentah *read-only*, eksekusi bersih dari atas ke bawah (*Restart & Run All*), *random seed* tetap, dan pencatatan versi paket.
+  4. Membedakan **korelasi deskriptif** dari **klaim kausal** saat menafsirkan output analisis AI.
+
+## Masalah dan relevansi
+
+Dalam praktikum atau riset mahasiswa, ada tiga kegagalan klasik yang sering terjadi saat menganalisis data dengan bantuan AI:
+1. **Data kotor masuk langsung ke rumus (*Garbage In, Garbage Out*):** Nilai kosong, baris duplikat, atau salah ketik (mis. skor `105` pada skala 0–100) langsung masuk ke perhitungan rata-rata dan grafik karena kode AI tidak diberi pengecekan skema.
+2. **Notebook tidak reproduksibel:** Sel dijalankan melompat-lompat (*out-of-order execution*), file data mentah diubah manual di Excel tanpa catatan, atau kode memakai *absolute path* lokal seperti `C:\Users\Budi\Downloads\data.csv` sehingga langsung gagal ketika dicoba reviewer di komputer lain (Rule dkk., 2019).
+3. **Kesalahan interpretasi statistik (*over-interpretation*):** AI sering menyimpulkan *"X menyebabkan Y"* hanya dari korelasi atau perbedaan rata-rata pada sampel sangat kecil ($n = 20$) tanpa menyebut ukuran sampel, sebaran, atau keterbatasan desain studi.
+
+## Konsep inti
+
+### 1. Spektrum Reproduksibilitas (Peng, 2011)
+
+Peng (2011) menempatkan **reproduksibilitas komputasional** sebagai standar minimum bukti ilmiah: pihak independen yang diberi **kode + data + dokumentasi lingkungan** harus dapat menghasilkan angka, tabel, dan grafik yang sama persis.
+
+| Unsur Reproduksibilitas | Praktik Buruk (Sering Gagal di Reviewer) | Praktik Baik (*Good Enough Practices* — Wilson dkk., 2017; Rule dkk., 2019) |
+|---|---|---|
+| **Data mentah (*Raw Data*)** | Mengedit CSV asli langsung di Excel lalu menimpanya | Perlakukan data mentah sebagai **read-only**; semua pembersihan dilakukan lewat skrip/notebook tercatat |
+| **Jalur berkas (*Path*)** | `C:\Users\Nama\Desktop\quiz.csv` | Gunakan **relative path** (mis. `datasets/synthetic-quiz-scores.csv`) |
+| **Urutan eksekusi notebook** | Menjalankan sel #7 lalu #3 lalu #5 (*hidden state*) | Wajib lulus **Restart Kernel & Run All Cells** dari sel 1 sampai terakhir tanpa error |
+| **Keacakan & versi alat** | Tanpa *seed*; tidak mencatat versi Python/Pandas | Tetapkan `seed` tetap (mis. `SEED = 42`) dan catat versi Python, Pandas, Matplotlib |
+| **Privasi & izin data** | Mengunggah data nilai asli bernama/ber-NIM mahasiswa | Hanya gunakan **data terbuka, data sintetis, atau data berizin yang sudah dianonimkan** |
+
+### 2. Lima Pilar Validasi Data Sebelum Analisis (*Data Quality Gate*)
+
+Sebelum menjalankan agregasi (`groupby`, korelasi, atau grafik), setiap dataset wajib melewati 5 pemeriksaan terprogram:
+1. **Skema & Tipe Data:** Cek jumlah baris–kolom (`df.shape`), nama kolom persis, dan tipe (`int`/`float`/`str`—waspadai angka tersimpan sebagai teks).
+2. **Nilai Hilang (*Missing Values*):** Hitung `df.isna().sum()`. Putuskan secara sadar dan catat alasannya: apakah baris dihapus (*drop*), diimputasi, atau dipisahkan—jangan membiarkan AI diam-diam mengisi `0`.
+3. **Duplikat:** Cek `df.duplicated().sum()` (baik seluruh baris maupun kunci ID seperti `student_code`).
+4. **Rentang Valid & Anomali (*Range / Sanity Check*):** Periksa `min` dan `max` terhadap aturan domain (mis. nilai kuis wajib `0 <= skor <= 100`, jam belajar `>= 0`).
+5. **Konsistensi Kategori:** Cek nilai unik (`df['kolom'].value_counts()`) untuk menangkap salah ketik seperti `"Yes"` vs. `"yes"` vs. `"yes "`.
+
+### 3. Verifikasi Hasil Analisis (Menghindari Jebakan Interpretasi AI)
+
+- **Cek silang dengan metode alternatif:** Bandingkan hasil `groupby().mean()` dengan hitungan manual pada 1 subkelompok kecil atau cek median & simpangan baku (*IQR/SD*) agar *outlier* tidak menipu.
+- **Pisahkan observasi vs. klaim kausal:** Pada data observasional atau sampel kecil, gunakan bahasa terukur (*"berasosiasi dengan"*, *"pada sampel sintetis n=22 terlihat perbedaan rata-rata sebesar..."*), bukan *"terbukti secara kausal"*.
+- **Integrasi kode–teks:** Mengikuti Wilson dkk. (2017), pastikan setiap angka yang dikutip di laporan berasal langsung dari eksekusi kode versi terakhir, bukan salinan manual dari versi lama.
+
+### 4. Miskonsepsi Umum
+
+| Miskonsepsi | Fakta & Koreksi |
+|---|---|
+| *"Rata-rata (mean) saja sudah cukup merangkum satu kelompok data."* | *Mean* sangat peka terhadap *outlier* dan *skewness*; selalu dampingi dengan jumlah sampel ($n$), median, dan sebaran (SD/IQR). |
+| *"Menghapus baris bermasalah diam-diam tidak perlu dicatat asalkan hasilnya rapi."* | Pembersihan tanpa log merusak transparansi ilmiah; selalu laporkan jumlah baris sebelum dan sesudah pembersihan beserta kriteria penghapusan. |
+| *"Kalau grafik sudah keluar cantik, datanya pasti sudah bersih."* | Matplotlib/Pandas akan tetap menggambar nilai `105` atau baris duplikat tanpa error kecuali Anda memasang validasi eksplisit. |
+
+## Peta konsep atau visual
+
+```mermaid
+flowchart TD
+    RAW["Data Mentah (Read-Only)<br/>Izin / Sintetis / Teranonimkan"] --> VAL["1. Data Quality Gate (5 Pilar)<br/>Skema, Missing, Duplikat, Rentang, Kategori"]
+    VAL --> LOG["2. Log Pembersihan Terprogram<br/>Catat n awal -> n bersih & alasan"]
+    LOG --> ANA["3. Analisis & Visualisasi<br/>Mean + Median + SD + n"]
+    ANA --> VER["4. Verifikasi Silang (P-C02)<br/>Cek manual subkelompok & batas klaim"]
+    VER --> REP["5. Uji Reproduksibilitas<br/>Restart & Run All + Relative Path + Seed"]
+    REP --> OUT["Temuan Data Terpercaya (S-C02 & C-C01)"]
+```
+
+*Keterangan gambar:* Alur analisis data terverifikasi dan reproduksibel yang memadukan praktik Wilson dkk. (2017), Rule dkk. (2019), dan Peng (2011).
+
+## Contoh penerapan
+
+**Skenario:** Memeriksa dataset sintetis [datasets/synthetic-quiz-scores.csv](../../../datasets/synthetic-quiz-scores.csv) (25 baris mentah) sebelum dianalisis di [S-C02](../02-skills/04-02-02-s-c02.qmd):
+1. **Cek skema & jumlah awal:** 25 baris, 6 kolom (`student_code`, `study_mode`, `study_hours`, `pre_quiz`, `post_quiz`, `ai_guardrail`).
+2. **Temuan 5 Pilar Validasi:**
+   - **Duplikat:** ditemukan 1 baris duplikat persis (`S01` muncul dua kali) → hapus 1 duplikat (`25 → 24`).
+   - **Nilai hilang:** 1 baris (`S23`) memiliki `pre_quiz` kosong → keluarkan dari analisis *pre–post* berpasangan (`24 → 23`) dan catat alasannya.
+   - **Rentang tidak valid:** 1 baris (`S24`) memiliki `post_quiz = 105` di luar skala 0–100 → tandai sebagai anomali input dan keluarkan (`23 → 22`).
+3. **Hasil audit transparan:** Laporan mencatat jelas **`n awal = 25 → n bersih = 22`** (3 baris dikeluarkan dengan aturan terprogram yang dapat diulang siapa saja).
+
+## Latihan dan uji pemahaman
+
+### Latihan 1 — Audit Reproduksibilitas Sebuah Notebook
+> Seorang rekan mengirim notebook analisis dengan kondisi: (1) memuat `pd.read_csv("D:/Kuliah/nilai_asli_kelas.csv")` yang berisi kolom `nama_lengkap` dan `NIM`, (2) urutan eksekusi sel terlihat `[12]`, `[4]`, `[9]`, (3) langsung menggambar bar chart rata-rata tanpa mengecek *missing values* maupun duplikat.
+>
+> **Pertanyaan:** Sebutkan **4 masalah kritis** (privasi, reproduksibilitas, dan validasi) pada notebook tersebut serta perbaikan konkret masing-masing.
+
+- **Kunci / Indikator jawaban benar:**
+  1. **Privasi:** Berisi data pribadi (`nama_lengkap`, `NIM`) → anonimkan atau gunakan data sintetis/berizin.
+  2. **Absolute path (`D:/Kuliah/...`):** Gagal di komputer lain → ganti dengan *relative path* dalam struktur repositori.
+  3. **Out-of-order execution (`[12], [4], [9]`):** Rawan *hidden state* → wajib jalankan *Restart Kernel & Run All Cells*.
+  4. **Absen *Data Quality Gate*:** Tidak ada cek *missing values*, duplikat, dan rentang nilai → tambahkan sel validasi 5 pilar + `assert` sebelum grafik.
+
+### Latihan 2 — Memperbaiki Klaim Statistik yang Berlebihan
+> Dari 22 baris data sintetis kuis, kelompok `guardrail_tutor` ($n=8$) memiliki rata-rata kenaikan nilai lebih tinggi daripada `base_ai_direct` ($n=8$). AI menulis kesimpulan: *"Data membuktikan secara mutlak bahwa tutor AI menaikkan nilai seluruh mahasiswa Indonesia sebesar 25 poin."*
+>
+> **Tugas:** Perbaiki kalimat kesimpulan tersebut agar jujur secara ilmiah dan sesuai batas data.
+
+- **Kunci / Indikator jawaban benar:**
+  - Menyatakan jelas bahwa ini adalah **dataset sintetis / sampel kecil ($n=22$)**, menyebutkan arah dan besar selisih deskriptif **pada sampel tersebut** (beserta sebaran/median bila tersedia), serta **tidak mengklaim kausalitas mutlak atau generalisasi ke seluruh populasi**.
+
+## Referensi terverifikasi
+
+1. **Peng, R. D. (2011).** *Reproducible Research in Computational Science.* *Science*, 334(6060), 1226–1227. DOI: [https://doi.org/10.1126/science.1213847](https://doi.org/10.1126/science.1213847)  
+   *Bagian yang mendukung:* Spektrum reproduksibilitas komputasional (kode + data + lingkungan sebagai standar minimum verifikasi ilmiah).
+2. **Rule, A., Birmingham, A., Zuniga, C., Altintas, I., Huang, S.-C., Knight, R., dkk. (2019).** *Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks.* *PLOS Computational Biology*, 15(7), e1007007. DOI: [https://doi.org/10.1371/journal.pcbi.1007007](https://doi.org/10.1371/journal.pcbi.1007007)  
+   *Bagian yang mendukung:* Praktik berbagi notebook reproduksibel (narasi jelas, sel modular, bebas *hidden state*, dan dokumentasi dependensi).
+3. **Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., & Teal, T. K. (2017).** *Good enough practices in scientific computing.* *PLOS Computational Biology*, 13(6), e1005510. DOI: [https://doi.org/10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)  
+   *Bagian yang mendukung:* Manajemen data mentah *read-only*, pembersihan terprogram, struktur folder proyek, dan otomatisasi angka/grafik.
+
+> **Catatan verifikasi tim:** Tim 08 dan reviewer lintas tim wajib membuka teks asli ketiga rujukan di atas sebelum mengubah status dari `draft` ke `reviewed`.
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun struktur modul, tabel praktik reproduksibilitas, 5 pilar validasi data, diagram Mermaid, dan latihan audit notebook berdasarkan referensi terverifikasi.
+- **Pemeriksaan manusia yang diperlukan:** Tim 08 wajib memeriksa sumber primer, menguji 5 pilar validasi secara langsung pada `datasets/synthetic-quiz-scores.csv`, dan menguji latihan ke penguji luar tim.
+- **Privasi:** Seluruh contoh memakai dataset sintetis teranonimkan (`S01`–`S24`).
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan pemeriksaan lintas tim sesuai `governance/team-roster.csv`)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 08 mengerjakan Latihan 1–2 dan mengevaluasi kejelasan 5 pilar validasi)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+**Keterkaitan antarartefak Tema 04:**
+- Prasyarat kode & debugging: [K-C01 — Pemrograman berbantuan AI dan debugging](04-01-01-k-c01.qmd).
+- Praktikkan pada Pandas & Matplotlib: [S-C02 — Notebook Pandas dan Matplotlib](../02-skills/04-02-02-s-c02.qmd) dan [P-C02 — Data Analysis and Result Verification](../03-ai-prompts/04-03-02-p-c02.qmd).
+
+> **Status DRAFT:** Konten awal telah diisi sesuai struktur templat, namun **belum melalui verifikasi penuh manusia, peer review lintas tim, dan uji pengguna**.

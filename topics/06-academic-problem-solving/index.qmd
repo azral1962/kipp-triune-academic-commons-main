@@ -1,0 +1,43 @@
+---
+title: "AI for Academic Problem Solving"
+---
+
+# AI for Academic Problem Solving
+
+**Penanggung jawab:** Tim 11–12.  
+**Status:** draf lengkap (menunggu data wawancara anonim nyata, uji prototipe oleh penguji luar tim, dan peer review lintas tim).
+
+## Target pengguna
+
+Mahasiswa sarjana yang menghadapi persoalan nyata kehidupan akademik, organisasi kampus, atau tugas proyek dan membutuhkan metode terstruktur untuk **memetakan akar masalah tanpa bias solusi (`K-P01`, `S-P01`, `P-P01`)**, **membandingkan ≥3 alternatif solusi lewat *Weighted Decision Matrix* & uji sensitivitas (`K-P02`, `S-P02`)**, serta **mengantisipasi kegagalan lewat *Project Premortem* (`P-P02`)**.
+
+> **Catatan wawancara lapangan:** Tim 11–12 tetap perlu memperbarui paragraf ini dengan ringkasan kebutuhan nyata dari minimal 3 calon pengguna per tim (tanpa identitas sensitif) pada Hari 1–3.
+
+## Daftar artefak berdasarkan prioritas
+
+- [K-P01 — Problem framing dan identifikasi kebutuhan](01-knowledge/06-01-01-k-p01.qmd) · `06.01.01` · P0 · Tim 11
+- [K-P02 — Alternatif solusi, keputusan, dan evaluasi nilai](01-knowledge/06-01-02-k-p02.qmd) · `06.01.02` · P0 · Tim 12
+- [S-P01 — Analisis masalah berbantuan AI](02-skills/06-02-01-s-p01.qmd) · `06.02.01` · P1 · Tim 11
+- [S-P02 — Decision matrix, simulasi, dan risiko](02-skills/06-02-02-s-p02.qmd) · `06.02.02` · P1 · Tim 12
+- [P-P01 — Problem Framing and Root Cause Analyst](03-ai-prompts/06-03-01-p-p01.qmd) · `06.03.01` · P1 · Tim 11
+- [P-P02 — Solution Critic and Decision Support](03-ai-prompts/06-03-02-p-p02.qmd) · `06.03.02` · P1 · Tim 12
+- [C-P01 — Solusi untuk masalah nyata kehidupan akademik](04-case-studies/06-04-01-c-p01.qmd) · `06.04.01` · P2 · Tim 11+12
+
+Lihat [alur belajar tema ini](../../learning-paths/06-academic-problem-solving.qmd).
+
+## Spesifikasi Minimum Problem-Solving Agent Package (Tema 06)
+
+Mengikuti pedoman *Triune Academic Commons*, seluruh artefak Tema 06 diikat menjadi satu **Problem-Solving Agent Package** berbasis prototipe prompt dan prosedur keputusan terpandu (tanpa mewajibkan backend atau layanan berbayar):
+
+| Komponen Paket | Spesifikasi Operasional |
+|---|---|
+| **Misi** | Membantu mahasiswa membingkai masalah nyata secara netral teknologi, menemukan akar penyebab sistemik, membandingkan ≥3 alternatif lewat *Decision Matrix* + uji sensitivitas, dan menyusun mitigasi *Premortem*. |
+| **Pengguna** | Mahasiswa sarjana, tim proyek, atau pengurus komunitas/organisasi kampus yang mengambil keputusan solusi berbasis bukti. |
+| **Masukan** | (1) Catatan wawancara anonim ≥3 narasumber (`R01`–`R03`), (2) daftar pemangku kepentingan & batasan sumber daya, (3) kriteria nilai berbobot 100% dan ≥3 alternatif sejati (*tanpa* data rahasia atau nama individu). |
+| **Batas kewenangan** | AI bertindak sebagai *Root Cause Analyst* (`P-P01`) dan *Devil's Advocate* (`P-P02`). AI **dilarang** melompat ke solusi saat *framing*, memanipulasi bobot demi opsi favorit, mengarang fakta wawancara, atau mengambil keputusan nilai akhir menggantikan manusia. |
+| **Pengetahuan dasar** | [K-P01](01-knowledge/06-01-01-k-p01.qmd) (*problem framing* Dorst 2011, *Value-Focused Thinking* Keeney 1992, Fakta vs. Pendapat vs. Asumsi) dan [K-P02](01-knowledge/06-01-02-k-p02.qmd) (PrOACT Hammond dkk. 1998, *Premortem* Klein 2007, evaluasi nilai). |
+| **Prosedur (PUDAL)** | *Perceive* (wawancara anonim & pisahkan fakta/asumsi) → *Understand* (`S-P01` + `P-P01` *5 Whys* & *reframing*) → *Decide* (`S-P02` kriteria 100% & ≥3 alternatif) → *Act* (hitung *Decision Matrix* + uji sensitivitas Python/Excel + `P-P02` *Premortem*) → *Learn* (uji prototipe ke pengguna luar & revisi). |
+| **Keputusan & kendali risiko** | Memilih alur *PrOACT + Sensitivitas + Premortem* terverifikasi dibanding ide instan (*solution bias*) (`C-P01`); mitigasi *anchoring*, *confirmation bias*, opsi boneka, dan kesalahan hitung LLM. |
+| **Keluaran & verifikasi** | *Problem statement* netral teknologi ($A \to B$), peta *5 Whys*, *Weighted Decision Matrix* + simulasi sensitivitas terverifikasi rumus/Python, dan tabel *Premortem* ≥3 risiko + indikator dini. |
+| **Pengujian** | Diuji melalui kasus layanan akademik pada [C-P01](04-case-studies/06-04-01-c-p01.qmd) bersama minimal 2 penguji di luar Tim 11+12 (`U01`, `U02`). |
+| **Cara memulai & umpan balik** | Mulai dari [Learning Path 06](../../learning-paths/06-academic-problem-solving.qmd); laporkan temuan atau usulan perbaikan melalui GitHub Issues / Discussions. |

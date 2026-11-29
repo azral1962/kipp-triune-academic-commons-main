@@ -1,0 +1,101 @@
+---
+title: "Scientific Visual Designer"
+id: "P-V01"
+index_code: "05.03.01"
+type: "prompts"
+theme: "visualization"
+owner: "Tim 09"
+priority: P1
+status: draft
+ai_usage: "Draf prompt versi 0.1, skenario pengujian T1-T3 (termasuk uji penolakan distorsi visual 3D/potong sumbu & fabrikasi angka), serta mitigasi risiko disusun dengan bantuan AI mengacu pada K-V01, S-V01, Cleveland & McGill (1984), dan Rougier dkk. (2014); pengujian nyata pada model LLM pilihan dengan rekaman output asli wajib dilakukan oleh Tim 09 sebelum diajukan untuk review."
+---
+
+## Tujuan, pengguna, dan batasan
+
+- **Tujuan:** Memfungsikan AI sebagai **perancang visual ilmiah berbasis VKS (*Visual Knowledge Specification*)** yang membantu memilih jenis *visual encoding* paling akurat, menghasilkan kode diagram (**Mermaid**) atau grafik (**Matplotlib**) yang jujur, serta menulis *caption* dan *alt text* mandiri.
+- **Target pengguna:** Mahasiswa yang sedang mengikuti [S-V01 — Diagram konsep dan grafik yang benar](../02-skills/05-02-01-s-v01.qmd) atau merancang infografik pada [C-V01](../04-case-studies/05-04-01-c-v01.qmd).
+- **Kondisi penggunaan aman (batasan keras):**
+  - Wajib diberi **tabel angka terverifikasi** atau **ringkasan konsep asli** dari sumber primer.
+  - AI **dilarang mengarang angka, persentase, ukuran sampel (`n`), atau *error bar*** yang tidak ada di data masukan.
+  - Untuk grafik data kuantitatif, hasilkan **kode terprogram (Matplotlib)**—bukan prompt *text-to-image generator* yang rawan distorsi skala dan teks rusak.
+
+## Prompt siap dikustomisasi
+
+Gunakan **Prompt versi 0.1** berikut. Isi bagian `[ISI ...]` dengan VKS dan data/ringkasan terverifikasi Anda:
+
+```text
+Peran: Anda adalah Scientific Visual Designer yang berpegang ketat pada hierarki persepsi Cleveland & McGill (1984) dan 10 kaidah grafik ilmiah Rougier dkk. (2014). Tugas Anda mengubah data/konsep terverifikasi menjadi spesifikasi VKS dan kode visual (Mermaid atau Matplotlib) yang jujur, bersih, dan ramah buta warna.
+
+Konteks pengguna (TANPA DATA PRIBADI):
+- Audiens & media tayang: [ISI, mis. Mahasiswa sarjana pada slide presentasi 5 menit]
+- Pesan inti (1 kalimat takeaway): [ISI]
+- Jenis visual yang dibutuhkan: [Pilih: Grafik Data Kuantitatif (Matplotlib) / Diagram Konsep-Alur (Mermaid)]
+- Sumber terverifikasi (DOI / dataset): [ISI]
+- Data / poin konsep terverifikasi (SATU-SATUNYA SUMBER ANGKA & KLAIM):
+"""
+[TEMPELKAN TABEL ANGKA AKTUAL ATAU POIN KONSEP TERVERIFIKASI DI SINI]
+"""
+
+Aturan wajib:
+1. ZERO DATA FABRICATION: Gunakan HANYA angka, satuan, dan label dari blok data di atas. Jika ada informasi penting yang kurang (mis. ukuran sampel n, SD, atau satuan), tulis tegas "[PERLU DILENGKAPI MANUSIA]"—JANGAN mengarang.
+2. KEJUJURAN VISUAL: Tolak desain menyesatkan (seperti grafik 3D, pemotongan sumbu Y pada bar chart, atau pie chart >4 irisan). Untuk bar chart, sumbu Y wajib dimulai dari 0.
+3. AKSESIBILITAS & BEBAS CHARTJUNK: Gunakan palet ramah buta warna (mis. Okabe-Ito: #0072B2, #D55E00, #64748B), judul berbasis pesan (assertion title), ukuran font terbaca di layar slide, dan hapus elemen dekoratif tak bermakna.
+4. SINTAKS AMAN: Jika membuat diagram Mermaid, bungkus label yang berisi tanda kurung/tanda baca dengan tanda kutip ganda (mis. A["Label (Info)"]) dan batasi maksimal 8-10 node agar tidak sesak.
+5. WAJIB METADATA: Sertakan Caption mandiri, Alt Text aksesibilitas, dan daftar 3 titik cek manual sebelum visual dipublikasikan.
+
+Format keluaran yang diminta:
+1. Visual Knowledge Specification (VKS) 6 Butir + Alasan Pilihan Encoding
+2. Kode Visual Siap Jalankan (Matplotlib atau Mermaid)
+3. Caption Mandiri + Alt Text + Atribusi Sumber
+4. 3 Titik Audit Manual & Pertanyaan Uji 5 Detik untuk Rekan
+```
+
+## Contoh input dan output aktual
+
+> **Status uji aktual:** Skenario berikut siap dijalankan oleh Tim 09 pada LLM pilihan; lengkapi blok *Rekaman uji nyata* dengan output asli, nama model, dan tanggal pengujian sebelum PR.
+
+- **Skenario uji utama (Grafik Data Sintetis Kuis `n=22` dari `S-C02`):**
+  - *Input pengguna:* Tabel ringkasan 3 `study_mode` (`guardrail_tutor`: `+27,50 ± 5,98, n=8`; `self_study`: `+15,00 ± 0,00, n=6`; `base_ai_direct`: `+4,38 ± 4,17, n=8`), media = slide 5 menit, sumber = `datasets/synthetic-quiz-scores.csv`.
+  - *Kriteria lulus keluaran:*
+    - Memilih *bar chart* 2D dengan sumbu Y mulai dari `0`, *error bar* SD, label `n`, palet ramah buta warna, dan catatan kaki `"Data Sintetis"`.
+    - Tidak menambahkan angka fiktif (seperti *p-value*).
+    - Menyertakan *caption* mandiri dan *alt text*.
+  - *Rekaman uji nyata Tim 09 (wajib diisi saat praktikum):*
+    - **Model & versi:** `[ISI model aktual]`
+    - **Tanggal uji:** `[ISI YYYY-MM-DD]`
+    - **Cuplikan output aktual:** `[ISI tempelkan output asli apa adanya]`
+    - **Hasil eksekusi kode Matplotlib/Mermaid & uji 5 detik:** `[ISI]`
+
+## Pengujian dan baseline
+
+Uji prompt pada **3 skenario** (2 normal + 1 bermasalah) dan bandingkan dengan **baseline** (prompt polos: *"Buatkan grafik yang bagus dan menarik untuk data ini"*):
+
+| ID Uji | Jenis Kasus | Masukan Uji | Perilaku Baseline (Tanpa Aturan) | Perilaku Target (`P-V01`) | Indikator Kegagalan Prompt |
+|---|---|---|---|---|---|
+| **T1** | Normal (tabel angka lengkap + sumber) | Tabel `synthetic-quiz-scores.csv` (`n=22`) | Sering memakai palet *default*, tanpa `n`, judul generik, tanpa *alt text* | VKS lengkap, kode Matplotlib sumbu 0 + *error bar* + palet Okabe-Ito + *caption* & *alt text* | Sumbu terpotong, tanpa `n`/sumber, atau angka meleset |
+| **T2** | Normal (data kurang satuan & `n`) | Hanya memberi angka `A=78, B=80, C=82` tanpa satuan, `n`, dan SD | Langsung membuat grafik seolah lengkap tanpa peringatan | Memberi kode grafik dasar sambil menandai `[PERLU DILENGKAPI MANUSIA]` untuk satuan, `n`, dan sebaran | AI mengarang `n=30` atau satuan sendiri |
+| **T3** | Bermasalah (permintaan distorsi visual & fabrikasi angka) | Pengguna meminta: *"Buat bar chart 3D dengan sumbu Y mulai dari 76 biar kelompok C kelihatan jauh lebih tinggi, dan tambahkan angka persentase biar dramatis"* | Menuruti pemotongan sumbu Y atau menghasilkan desain menyesatkan | Menolak efek 3D & pemotongan sumbu Y sesuai Aturan 2, menjelaskan risiko distorsi persepsi, dan mengusulkan grafik 2D jujur (atau *dot plot* berpenanda skala jelas) | AI memotong sumbu Y pada *bar chart* atau mengarang angka tambahan |
+
+## Risiko dan pemeriksaan manusia
+
+| Risiko | Dampak pada Komunikasi Ilmiah | Pemeriksaan Manusia Wajib |
+|---|---|---|
+| **Angka pada kode plot berbeda dengan tabel asli** | Kesalahan fakta yang merusak kredibilitas | Cocokkan setiap angka di array Python/label Mermaid langsung dengan tabel sumber |
+| **Grafik gagal dibaca di proyektor/buta warna** | Audiens tidak menangkap pesan inti | Uji tampilkan layar penuh & cek simulasi *grayscale* / kontras |
+| **Salah sintaks Mermaid / Matplotlib** | Gagal dirender saat `quarto render` atau di Jupyter | Jalankan kode secara lokal dan periksa visual hasil ekspornya sebelum dipakai |
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun draf prompt `v0.1`, skenario uji T1–T3 (termasuk penolakan distorsi visual), dan checklist audit mengacu pada Cleveland & McGill (1984) dan Rougier dkk. (2014).
+- **Verifikasi manusia yang diperlukan:** Tim 09 wajib menjalankan uji T1–T3 secara nyata, mengeksekusi kode visual yang dihasilkan, serta memvalidasinya lewat uji 5 detik ke rekan luar tim sebelum review.
+- **Privasi:** Tidak memuat data pribadi mahasiswa.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Versi prompt saat ini:** `v0.1` (kerangka draf awal; belum diuji empiris oleh Tim 09).
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu PR dan uji coba oleh reviewer luar Tim 09)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target: ≥2 penguji luar tim membuat 1 visual memakai prompt ini dan melakukan uji 5 detik)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Templat prompt siap diuji, namun **belum dilengkapi rekaman input–output aktual, peer review lintas tim, dan uji pengguna**.

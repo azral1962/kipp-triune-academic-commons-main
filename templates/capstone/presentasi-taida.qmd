@@ -1,0 +1,42 @@
+---
+title: "{{TOPIK}}"
+subtitle: "Showcase 5 Menit (TAIDA) — Triune Academic Capstone"
+author: "{{NAMA}} ({{NIM}})"
+date: "{{TANGGAL}}"
+format:
+  revealjs:
+    slide-number: true
+    transition: fade
+---
+
+## 1. Target & Attention — Masalah Nyata
+- **Siapa pengguna yang dibantu:** [ISI]
+- **Masalah inti ($A$):** [ISI dengan data/bukti singkat]
+- **Target perubahan ($B$):** [ISI]
+
+---
+
+## 2. Interest — Fondasi Konsep & Literatur
+- **Konsep kunci (Tema 01):** [ISI 1–2 poin inti]
+- **Temuan 5 paper terverifikasi & gap (Tema 02):** [ISI]
+
+---
+
+## 3. Desire — Bukti Data, Visual, & Pilihan Solusi
+- **Hasil analisis data (Tema 04):** [ISI angka/pola kunci yang terverifikasi]
+- **Visual utama (Tema 05):** [Sisipkan grafik/diagram akurat]
+- **Keputusan solusi (Tema 06):** [ISI pilihan terbaik & alasan trade-off]
+
+---
+
+## 4. Evolusi Triune: `v0.1` → `v0.2` → `v1.0`
+- **Tahap 1 (CI + AI → `v0.1`):** [ISI apa yang didapat cepat & kelemahannya]
+- **Tahap 2 (+ Prompt Khusus CI → `v0.2`):** [ISI lonjakan spesifik per tema]
+- **Tahap 3 (+ Personal Intelligence → `v1.0`):** [ISI 1 kesalahan AI yang dikoreksi + nilai tambah unik manusia]
+
+---
+
+## 5. Action — Rekomendasi & Keterbatasan
+- **Langkah aksi pertama:** [ISI]
+- **Keterbatasan jujur:** [ISI]
+- **Pertanyaan untuk audiens / reviewer:** [ISI]

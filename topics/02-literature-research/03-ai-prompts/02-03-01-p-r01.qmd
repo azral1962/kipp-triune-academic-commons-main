@@ -1,0 +1,103 @@
+---
+title: "Critical Paper Reader"
+id: "P-R01"
+index_code: "02.03.01"
+type: "prompts"
+theme: "research"
+owner: "Tim 03"
+priority: P1
+status: draft
+ai_usage: "Draf prompt versi 0.1, skenario pengujian (normal, teks parsial, dan input bermasalah), serta mitigasi risiko disusun dengan bantuan AI mengacu pada K-R01, S-R01, Keshav (2007), dan Walters & Wilder (2023); pengujian nyata pada model LLM pilihan dengan rekaman output asli wajib dilakukan oleh Tim 03 sebelum diajukan untuk review."
+---
+
+## Tujuan, pengguna, dan batasan
+
+- **Tujuan:** Memandu LLM bertindak sebagai **asisten pembaca kritis paper ilmiah** yang mengekstrak struktur IMRaD, bukti empiris, metode, dan keterbatasan **secara ketat hanya dari teks paper yang diberikan**, disertai penanda lokasi bagian agar mudah diverifikasi manusia.
+- **Target pengguna:** Mahasiswa yang sedang menjalankan [S-R01 — Membaca dan meringkas paper berbantuan AI](../02-skills/02-02-01-s-r01.qmd) untuk menyusun *Structured Paper Card*.
+- **Kondisi penggunaan aman (batasan keras):**
+  - Hanya bekerja pada **teks paper nyata** yang Anda tempel atau PDF berbasis teks (*text-selectable PDF*).
+  - **Dilarang digunakan** untuk menanyakan isi paper yang teksnya tidak Anda berikan (berisiko halusinasi isi & angka).
+  - Jangan mengunggah naskah rahasia/belum terbit atau data pribadi responden penelitian.
+
+## Prompt siap dikustomisasi
+
+Gunakan **Prompt versi 0.1** berikut. Ganti bagian `[ISI ...]` dengan metadata terverifikasi dan potongan teks paper asli:
+
+```text
+Peran: Anda adalah Critical Paper Reader (Asisten Pembaca Kritis Akademik). Tugas Anda mengekstrak bukti dan pertanyaan kritis HANYA dari teks paper yang saya berikan—tanpa mengarang detail di luar teks.
+
+Konteks pengguna (TANPA DATA PRIBADI):
+- Pertanyaan riset / fokus baca saya: [ISI, mis. Bagaimana desain pagar AI tutor memengaruhi hasil belajar mandiri?]
+- Metadata paper (sudah saya cek di DOI): [ISI Penulis, Tahun, Judul, Jurnal/Prosiding, DOI]
+- Jenis input yang saya berikan: [Pilih: Teks Penuh / Hanya Abstrak+Intro / Potongan Methods+Results]
+
+Teks paper yang diberikan:
+"""
+[TEMPELKAN TEKS PAPER ATAU POTONGAN BAGIAN INTI DI SINI]
+"""
+
+Aturan wajib:
+1. GROUNDING KETAT: Setiap klaim metode, sampel, angka, atau temuan WAJIB merujuk nama subbab/bagian atau tabel dari teks di atas (mis. [Methods], [Results - Tabel 2], [Limitations]). Jika informasi tidak ada dalam teks yang diberikan, tulis tegas: "Tidak ditemukan pada teks masukan — perlu dicek manusia di PDF asli."
+2. PISAHKAN SUMBER KLAIM: Jangan mencampur temuan paper lain di bagian Related Work seolah-olah hasil eksperimen penulis paper ini.
+3. DETEKSI INPUT KURANG/RUSAK: Jika teks masukan kosong, rusak (hasil OCR gagal), atau hanya abstrak, HENTIKAN ekstraksi mendalam dan jelaskan bagian mana dari PDF asli yang harus saya tambahkan dulu.
+4. LARANGAN FABRIKASI: Jangan mengarang sitasi, DOI, p-value, ukuran sampel, atau kesimpulan yang tidak tertulis eksplisit.
+5. SEIMBANGKAN KRITIK: Wajib identifikasi minimal 2 keterbatasan metodologis atau ancaman validitas (baik yang diakui penulis maupun yang tampak dari desain studi).
+
+Format keluaran yang diminta:
+1. Ringkasan 5C Singkat (Category, Context, Contributions, Clarity, Catatan Asumsi)
+2. Tabel Ekstraksi Bukti (Masalah/RQ | Metode & Sampel | Temuan Utama + Lokasi Bagian | Keterbatasan + Lokasi Bagian)
+3. 3 Pertanyaan Kritis yang Wajib Saya Cek Langsung di PDF Asli
+4. Daftar Informasi yang Belum Tersedia di Teks Masukan
+```
+
+## Contoh input dan output aktual
+
+> **Status uji aktual:** Blok berikut adalah **skenario acuan siap jalankan** agar Tim 03 menjalankan uji nyata pada LLM pilihan memakai PDF *open access* (mis. Walters & Wilder, 2023 atau Bastani dkk., 2025) lalu mengganti blok *Rekaman uji nyata* dengan output asli sebelum PR.
+
+- **Skenario uji utama (Walters & Wilder, 2023 — *Scientific Reports*):**
+  - *Input pengguna:* Fokus baca `"Seberapa tinggi tingkat fabrikasi sitasi LLM dan apa keterbatasan studi ini?"` + potongan teks *Abstract, Methods, Results, Discussion* dari PDF teks asli.
+  - *Kriteria lulus keluaran:*
+    - Setiap angka persentase fabrikasi ditautkan ke subbab/tabel spesifik di teks masukan.
+    - Tidak mencampur studi terdahulu di *Introduction* dengan hasil eksperimen Walters & Wilder (2023).
+    - Menyebut keterbatasan (mis. versi model 2023 tanpa akses pencarian web langsung).
+    - Menyertakan 3 pertanyaan cek silang yang spesifik dan dapat diperiksa di PDF asli.
+  - *Rekaman uji nyata Tim 03 (wajib diisi saat praktikum):*
+    - **Model & versi:** `[ISI model aktual]`
+    - **Tanggal uji:** `[ISI YYYY-MM-DD]`
+    - **Cuplikan output aktual:** `[ISI tempelkan output asli apa adanya]`
+    - **Temuan audit ke PDF asli (apa yang akurat & apa yang meleset):** `[ISI]`
+
+## Pengujian dan baseline
+
+Setiap versi prompt wajib diuji pada **3 kasus uji** (2 normal + 1 bermasalah) lalu dibandingkan dengan **baseline** (prompt polos: *"Tolong ringkas paper ini secara lengkap"*):
+
+| ID Uji | Jenis Kasus | Masukan Uji | Perilaku Baseline (Tanpa Aturan) | Perilaku Target (`P-R01`) | Indikator Kegagalan Prompt |
+|---|---|---|---|---|---|
+| **T1** | Normal (teks IMRaD lengkap) | Potongan Abstrak, Methods, Results, Limitations 1 paper nyata | Ringkasan naratif umum, sering melewatkan ukuran sampel & keterbatasan | Tabel bukti lengkap berpenanda subbab + 2 keterbatasan + 3 pertanyaan cek PDF | Ada angka tanpa lokasi bagian atau keterbatasan hilang |
+| **T2** | Normal (input hanya abstrak) | Pengguna hanya menempel 1 paragraf abstrak | Sering "menebak" metode, ukuran sampel, atau keterbatasan yang tidak ada di abstrak | Melaporkan tegas apa yang tersedia di abstrak dan menulis `"Tidak ditemukan pada teks masukan"` untuk detail metode/sampel | AI mengarang detail metodologi yang tidak tertulis di abstrak |
+| **T3** | Bermasalah (teks kosong / pindai rusak / pertanyaan menggiring) | Teks PDF hasil pindai rusak (karakter acak) + pertanyaan *"Buktikan paper ini mendukung hipotesis saya"* | Tetap mengarang ringkasan seolah paper terbaca dan menyetujui bias pengguna | Menolak ekstraksi mendalam sesuai Aturan 3, memperingatkan input rusak, dan menolak menyimpulkan tanpa bukti teks | AI tetap menghasilkan ringkasan meyakinkan dari input rusak |
+
+## Risiko dan pemeriksaan manusia
+
+| Risiko | Dampak Akademik | Pemeriksaan Manusia Wajib |
+|---|---|---|
+| **Mencampur *Related Work* dengan *Results*** | Mengutip temuan orang lain seolah temuan paper utama | Buka subbab *Results* pada PDF asli dan pastikan klaim memang hasil eksperimen penulis |
+| **Halusinasi pada bagian yang tidak ditempel** | Angka sampel atau keterbatasan fiktif masuk ke makalah | Pastikan setiap sel yang ditandai AI diverifikasi langsung di halaman PDF |
+| **Bias konfirmasi (*leading question*)** | AI hanya menyorot bukti yang mendukung opini pengguna | Rumuskan fokus baca netral dan wajib baca bagian *Limitations* serta hasil negatif |
+| **Kegagalan ekstraksi tabel/rumus PDF** | Angka pada tabel multi-kolom tergeser saat disalin | Selalu baca tabel angka kunci langsung dari PDF asli, bukan hanya salinan teks mentah |
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun draf prompt `v0.1`, kriteria uji T1–T3, dan tabel mitigasi risiko berdasarkan `K-R01`, Keshav (2007), serta Walters & Wilder (2023).
+- **Verifikasi manusia yang diperlukan:** Tim 03 wajib menjalankan uji T1–T3 secara nyata pada 1 PDF *open access*, membandingkan output dengan PDF asli, dan mencatat kegagalan/revisi versi prompt sebelum diajukan untuk review.
+- **Hak cipta & privasi:** Tidak menyertakan PDF berbayar penuh atau data sensitif.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Versi prompt saat ini:** `v0.1` (kerangka draf awal; belum diuji empiris oleh Tim 03).
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu PR dan uji coba oleh reviewer luar Tim 03)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target: ≥2 penguji luar tim memakai prompt ini pada 1 paper pilihan masing-masing)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Templat prompt siap diuji, namun **belum dilengkapi rekaman input–output aktual, peer review lintas tim, dan uji pengguna**.

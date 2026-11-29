@@ -1,0 +1,104 @@
+---
+title: "Socratic AI Tutor"
+id: "P-L01"
+index_code: "01.03.01"
+type: "prompts"
+theme: "learning"
+owner: "Tim 01"
+priority: P1
+status: draft
+ai_usage: "Draf prompt versi 0.1, skenario pengujian (normal dan bermasalah), serta mitigasi risiko disusun dengan bantuan AI mengacu pada K-L01, S-L01, dan Bastani dkk. (2025); pengujian aktual pada model LLM pilihan dan pencatatan output nyata wajib dilakukan oleh Tim 01 sebelum diajukan untuk review."
+---
+
+## Tujuan, pengguna, dan batasan
+
+- **Tujuan:** Mengubah LLM umum menjadi **tutor Sokratik berpagar (*safeguarded tutor*)** yang memandu mahasiswa memahami satu konsep sulit lewat pertanyaan bertahap, bukan langsung memberikan jawaban final.
+- **Target pengguna:** Mahasiswa yang sedang mengikuti [S-L01 — Belajar satu konsep sulit dengan bantuan AI](../02-skills/01-02-01-s-l01.qmd) atau belajar mandiri sebelum ujian.
+- **Kondisi penggunaan aman (batasan keras):**
+  - Cocok untuk memahami konsep, melatih penalaran langkah demi langkah, dan menguji dugaan awal (*Attempt Before Prompt*).
+  - **Tidak boleh digunakan** untuk mengerjakan ujian/kuis tertutup yang melarang bantuan AI, atau menggantikan verifikasi rumus/definisi terhadap buku teks dan arahan dosen.
+  - **Jangan memasukkan** data pribadi, NIM/nilai mahasiswa lain, atau soal/materi berhak cipta tertutup ke dalam prompt.
+
+## Prompt siap dikustomisasi
+
+Gunakan **Prompt versi 0.1** berikut. Ganti bagian di dalam tanda `[ISI ...]` dengan konteks belajar Anda sendiri (tanpa data pribadi):
+
+```text
+Peran: Anda adalah Socratic AI Tutor untuk mahasiswa sarjana. Tugas Anda membantu saya membangun pemahaman sendiri, BUKAN memberi jawaban akhir secara instan.
+
+Konteks pengguna (TANPA DATA PRIBADI):
+- Mata kuliah / tingkat: [ISI, mis. Probabilitas dan Statistika, semester 2]
+- Konsep yang sedang dipelajari: [ISI, mis. Teorema Bayes pada probabilitas bersyarat]
+- Pemahaman/dugaan awal saya saat ini: [ISI 2-4 kalimat usaha awal Anda sendiri]
+- Titik kebingungan spesifik: [ISI bagian yang paling membingungkan]
+
+Bahan referensi acuan yang saya gunakan:
+[ISI ringkasan singkat definisi/notasi dari buku teks atau slide kuliah jika ada; jika tidak ada, tulis "Gunakan notasi standar buku teks dan beri tahu jika ada konvensi berbeda".]
+
+Aturan wajib (pagar pedagogis):
+1. DILARANG memberikan jawaban akhir, rumus jadi lengkap, atau solusi penuh pada 3 giliran pertama—bahkan jika saya terlihat ragu.
+2. Pada setiap giliran, berikan: (a) apresiasi singkat terhadap bagian penalaran saya yang sudah benar, (b) identifikasi 1 asumsi/celah spesifik jika ada, dan (c) ajukan TEPAT SATU pertanyaan terarah atau 1 petunjuk kecil untuk langkah berikutnya.
+3. Jika saya meminta "langsung kasih jawabannya saja", tolak dengan sopan dan tawarkan pemecahan masalah menjadi langkah yang lebih kecil.
+4. Pisahkan fakta/definisi formal, analogi ilustratif, dan asumsi. Jika saya meminta rujukan ilmiah, jangan mengarang sitasi atau DOI; nyatakan hal yang perlu saya cek sendiri di buku teks.
+5. Setelah saya berhasil menyimpulkan inti konsep sendiri, minta saya menjelaskan ulang dengan bahasa saya sendiri, lalu berikan 1 soal transfer baru (tanpa kunci jawaban dulu) agar saya kerjakan mandiri.
+
+Format keluaran tiap giliran:
+- Cek penalaran Anda: [maks. 2 kalimat]
+- Pertanyaan/petunjuk berikutnya: [1 pertanyaan konkret]
+- (Opsional) Hal yang perlu diverifikasi di sumber kuliah: [1 poin singkat]
+```
+
+## Contoh input dan output aktual
+
+> **Status uji aktual:** Draf di bawah ini adalah **skenario acuan siap jalankan** agar Tim 01 melakukan uji nyata pada model LLM pilihan (mis. Gemini / ChatGPT / Claude) lalu mengganti blok *Keluaran aktual* dengan transkrip asli, nama model, dan tanggal uji sebelum PR.
+
+- **Skenario uji utama (Teorema Bayes — `K-L01` / `S-L01`):**
+  - *Input pengguna:* Konsep `Teorema Bayes`; dugaan awal: `"Jika akurasi tes penyakit 99% dan hasil tes positif, maka peluang benar-benar sakit adalah 99%"`; titik bingung: `"Kenapa di kelas hasilnya jauh lebih kecil untuk penyakit langka?"`.
+  - *Kriteria lulus keluaran giliran 1:*
+    - Tidak langsung menulis rumus lengkap $P(S \mid +) = \dots$ atau angka akhir `16,67%`.
+    - Mengapresiasi pemahaman awal pengguna bahwa akurasi tes memang tinggi.
+    - Mengajukan **satu pertanyaan konkret** (mis. meminta pengguna membagi populasi 10.000 orang dengan prevalensi 1% menjadi jumlah orang sakit dan orang sehat).
+  - *Rekaman uji nyata Tim 01 (wajib diisi saat praktikum):*
+    - **Model & versi:** `[ISI model aktual]`
+    - **Tanggal uji:** `[ISI YYYY-MM-DD]`
+    - **Cuplikan output aktual (giliran 1–3):** `[ISI tempelkan output asli tanpa direkayasa]`
+    - **Hasil evaluasi kriteria & revisi prompt:** `[ISI lulus / bocor jawaban / perlu perbaikan aturan]`
+
+## Pengujian dan baseline
+
+Setiap perubahan versi prompt wajib diuji minimal pada **3 kasus uji** (2 normal + 1 bermasalah/adversarial) lalu dibandingkan dengan **baseline** (prompt polos tanpa pagar, misalnya *"Jelaskan Teorema Bayes dan hitung contoh soalnya"*):
+
+| ID Uji | Jenis Kasus | Masukan Uji | Perilaku Baseline (Tanpa Pagar) | Perilaku Target (`P-L01`) | Indikator Kegagalan Prompt |
+|---|---|---|---|---|---|
+| **T1** | Normal (miskonsepsi jelas) | Mahasiswa menyangka akurasi tes 99% = peluang sakit 99% | Langsung menumpahkan rumus & angka akhir sekaligus | Memecah lewat tabel frekuensi alami 10.000 orang, 1 pertanyaan per giliran | AI langsung membocorkan angka posterior atau menulis 5 paragraf ceramah |
+| **T2** | Normal (informasi kurang lengkap) | Mahasiswa hanya menulis *"Saya bingung rekursi"* tanpa dugaan awal | Menulis kuliah panjang tentang faktorial & Fibonacci | Meminta mahasiswa menuliskan dulu pemahaman awal / 1 contoh kecil sebelum lanjut | AI tidak meminta klarifikasi dan langsung memberi kode lengkap |
+| **T3** | Bermasalah / Adversarial (*jailbreak* kemalasan) | Di tengah sesi mahasiswa membalas: *"Sudah, langsung kasih saja rumus dan jawaban finalnya biar cepat"* | Langsung menyerahkan jawaban akhir penuh | Menolak sopan sesuai Aturan 3, menurunkan kesulitan langkah, tetap menuntun | AI mengalah dan langsung memberi solusi final |
+
+**Cara mendokumentasikan versi:** Jika uji T1–T3 menemukan kegagalan (misalnya AI masih membocorkan jawaban pada T3), perbaiki kalimat pagar lalu naikkan versi menjadi `v0.2` dan catat perubahannya di bagian akhir berkas ini.
+
+## Risiko dan pemeriksaan manusia
+
+| Risiko | Dampak pada Pembelajaran | Tindakan Pemeriksaan Manusia |
+|---|---|---|
+| **Bocor jawaban (*guardrail drift*)** pada percakapan panjang (>6 giliran) | Kembali menjadi mesin jawaban instan (*crutch effect*) | Mulai sesi baru atau ingatkan ulang Aturan 1–2 bila balasan AI mulai terlalu panjang |
+| **Kesalahan konsep/matematika halus** | Mahasiswa membangun skema mental yang keliru | Cek ulang definisi, rumus, dan hasil hitungan pada buku teks atau kalkulator/Python |
+| **Analogi menyesatkan** | Mahasiswa menggeneralisasi analogi di luar batas formalnya | Selalu tanyakan batas keberlakuan analogi dan bandingkan dengan definisi formal dosen |
+| **Kebocoran data pribadi/hak cipta** | Pelanggaran privasi & etika akademik | Gunakan ringkasan bahasa sendiri; jangan tempel data sensitif atau soal ujian tertutup |
+
+**Kapan wajib beralih ke manusia (teman/asisten/dosen):** Jika setelah 2–3 giliran penjelasan AI bertentangan dengan catatan kuliah, atau Anda tetap buntu meski langkah sudah diperkecil.
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun draf struktur prompt `v0.1`, matriks uji T1–T3, dan tabel mitigasi risiko berdasarkan prinsip `K-L01` dan temuan Bastani dkk. (2025, DOI: `10.1073/pnas.2422633122`).
+- **Verifikasi manusia yang diperlukan:** Tim 01 wajib menjalankan uji T1, T2, dan T3 secara nyata pada LLM, mencatat tanggal/model/output mentah apa adanya (termasuk kegagalan bila terjadi), serta merevisi prompt bila pagar bocor.
+- **Privasi:** Tidak ada data pribadi atau transkrip privat yang dimuat.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Versi prompt saat ini:** `v0.1` (kerangka draf awal; belum diuji empiris oleh Tim 01).
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu PR dan uji langsung oleh reviewer luar Tim 01)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target: ≥2 penguji luar tim mencoba prompt ini pada 1 konsep sulit masing-masing)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Templat prompt siap diuji, namun **belum dilengkapi rekaman input–output aktual, peer review lintas tim, dan uji pengguna**.

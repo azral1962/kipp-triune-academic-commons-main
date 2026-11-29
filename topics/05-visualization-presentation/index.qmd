@@ -1,0 +1,43 @@
+---
+title: "AI for Visualization & Presentation"
+---
+
+# AI for Visualization & Presentation
+
+**Penanggung jawab:** Tim 09–10.  
+**Status:** draf lengkap (menunggu uji 5 detik visual, uji latihan presentasi 5 menit oleh penguji luar tim, dan peer review lintas tim).
+
+## Target pengguna
+
+Mahasiswa sarjana yang perlu menyajikan temuan paper, hasil analisis data, atau solusi proyek dalam bentuk **diagram konsep, grafik ilmiah akurat, infografik 1 halaman, dan presentasi 5 menit berbasis TAIDA + *Assertion–Evidence***—bebas distorsi visual, bebas *wall of text*, dan bebas angka fiktif.
+
+> **Catatan wawancara lapangan:** Tim 09–10 tetap perlu memperbarui paragraf ini dengan ringkasan kebutuhan nyata dari minimal 3 calon pengguna per tim (tanpa identitas sensitif) pada Hari 1–3.
+
+## Daftar artefak berdasarkan prioritas
+
+- [K-V01 — Prinsip komunikasi visual ilmiah](01-knowledge/05-01-01-k-v01.qmd) · `05.01.01` · P0 · Tim 09
+- [K-V02 — Presentasi akademik, storytelling, dan TAIDA](01-knowledge/05-01-02-k-v02.qmd) · `05.01.02` · P0 · Tim 10
+- [S-V01 — Diagram konsep dan grafik yang benar](02-skills/05-02-01-s-v01.qmd) · `05.02.01` · P1 · Tim 09
+- [S-V02 — Presentasi akademik lima menit](02-skills/05-02-02-s-v02.qmd) · `05.02.02` · P1 · Tim 10
+- [P-V01 — Scientific Visual Designer](03-ai-prompts/05-03-01-p-v01.qmd) · `05.03.01` · P1 · Tim 09
+- [P-V02 — Academic Presentation Coach](03-ai-prompts/05-03-02-p-v02.qmd) · `05.03.02` · P1 · Tim 10
+- [C-V01 — Paper menjadi infografik dan presentasi akurat](04-case-studies/05-04-01-c-v01.qmd) · `05.04.01` · P2 · Tim 09+10
+
+Lihat [alur belajar tema ini](../../learning-paths/05-visualization-presentation.qmd).
+
+## Spesifikasi Minimum Visualization Agent Package (Tema 05)
+
+Mengikuti pedoman *Triune Academic Commons*, seluruh artefak Tema 05 diikat menjadi satu **Visualization Agent Package** berbasis prototipe prompt dan prosedur terpandu (tanpa mewajibkan backend atau layanan berbayar):
+
+| Komponen Paket | Spesifikasi Operasional |
+|---|---|
+| **Misi** | Membantu mahasiswa mengubah paper ilmiah atau hasil analisis data menjadi visualisasi akurat (diagram/grafik/infografik) dan presentasi 5 menit berbasis TAIDA yang siap menghadapi sesi tanya-jawab. |
+| **Pengguna** | Mahasiswa sarjana yang menyiapkan presentasi seminar, poster, infografik, atau *Showcase* proyek. |
+| **Masukan** | (1) Audiens & 1 kalimat *take-home message*, (2) tabel angka terverifikasi atau kartu bacaan paper (`S-R01`/`S-C02`), (3) draf *storyboard* slide awal (*tanpa* data pribadi atau gambar berhak cipta tanpa izin). |
+| **Batas kewenangan** | AI bertindak sebagai perancang VKS/kode visual (`P-V01`) dan pelatih *storyboard* & Q&A (`P-V02`). AI **dilarang** mengarang angka grafik, memotong sumbu Y pada *bar chart*, memakai *image generator* untuk data kuantitatif, atau menulis skrip pidato penuh untuk dihafal. |
+| **Pengetahuan dasar** | [K-V01](01-knowledge/05-01-01-k-v01.qmd) (Cleveland & McGill 1984; Rougier dkk. 2014; VKS 6 butir) dan [K-V02](01-knowledge/05-01-02-k-v02.qmd) (TAIDA 5 menit, *Assertion–Evidence* Naegle 2021, kaidah lisan Bourne 2007). |
+| **Prosedur (PUDAL)** | *Perceive* (kenali audiens & susun VKS 6 butir) → *Understand* (pilih *encoding* akurat & alur TAIDA) → *Decide* (pilih Mermaid/Matplotlib + 5 slide inti) → *Act* (`S-V01` + `P-V01` + `S-V02` + `P-V02`) → *Learn* (uji 5 detik visual, latihan *stopwatch* 2 putaran, & revisi). |
+| **Keputusan & kendali risiko** | Memilih visual terprogram & dek *Assertion–Evidence* dibanding *AI auto-slide/image generator* polos (`C-V01`); mitigasi *chartjunk*, *wall of text*, pelanggaran warna buta warna, dan kelebihan durasi >5 menit. |
+| **Keluaran & verifikasi** | VKS 6 butir, visual bersih ber-*caption* & *alt text* (lulus uji 5 detik), dek 5 slide TAIDA (≤40 kata/slide) + *backup slides*, dan catatan latihan *stopwatch* (4:15–5:00). |
+| **Pengujian** | Diuji melalui studi kasus [C-V01](04-case-studies/05-04-01-c-v01.qmd) oleh minimal 2 penguji di luar Tim 09+10 (`U01`, `U02`). |
+| **Cara memulai & umpan balik** | Mulai dari [Learning Path 05](../../learning-paths/05-visualization-presentation.qmd); laporkan kendala visual/render atau saran perbaikan melalui GitHub Issues / Discussions. |

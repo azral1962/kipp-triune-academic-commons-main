@@ -1,0 +1,43 @@
+---
+title: "AI for Coding & Data Analysis"
+---
+
+# AI for Coding & Data Analysis
+
+**Penanggung jawab:** Tim 07–08.  
+**Status:** draf lengkap (menunggu uji reproduksibilitas notebook di komputer penguji luar tim dan peer review lintas tim).
+
+## Target pengguna
+
+Mahasiswa sarjana yang menggunakan Python, Pandas, dan Matplotlib berbantuan AI untuk praktikum, tugas proyek, atau riset dan ingin memastikan kode mereka **bebas *silent bug*, teruji dengan `assert`, reproduksibel lintas komputer (*Restart & Run All*), aman privasi, dan jujur pada batas interpretasi statistik**.
+
+> **Catatan wawancara lapangan:** Tim 07–08 tetap perlu memperbarui paragraf ini dengan ringkasan kebutuhan nyata dari minimal 3 calon pengguna per tim (tanpa identitas sensitif) pada Hari 1–3.
+
+## Daftar artefak berdasarkan prioritas
+
+- [K-C01 — Pemrograman berbantuan AI dan debugging](01-knowledge/04-01-01-k-c01.qmd) · `04.01.01` · P0 · Tim 07
+- [K-C02 — Analisis data, validasi, dan reproduksibilitas](01-knowledge/04-01-02-k-c02.qmd) · `04.01.02` · P0 · Tim 08
+- [S-C01 — Notebook Python dari masalah ke pengujian](02-skills/04-02-01-s-c01.qmd) · `04.02.01` · P1 · Tim 07
+- [S-C02 — Notebook Pandas dan Matplotlib](02-skills/04-02-02-s-c02.qmd) · `04.02.02` · P1 · Tim 08
+- [P-C01 — Coding Tutor and Debugging Assistant](03-ai-prompts/04-03-01-p-c01.qmd) · `04.03.01` · P1 · Tim 07
+- [P-C02 — Data Analysis and Result Verification](03-ai-prompts/04-03-02-p-c02.qmd) · `04.03.02` · P1 · Tim 08
+- [C-C01 — Analisis dataset akademik dengan verifikasi](04-case-studies/04-04-01-c-c01.qmd) · `04.04.01` · P2 · Tim 07+08
+
+Lihat [alur belajar tema ini](../../learning-paths/04-coding-data.qmd) dan dataset latihan sintetis di [`datasets/synthetic-quiz-scores.csv`](../../datasets/synthetic-quiz-scores.csv).
+
+## Spesifikasi Minimum Coding & Data Agent Package (Tema 04)
+
+Mengikuti pedoman *Triune Academic Commons*, seluruh artefak Tema 04 diikat menjadi satu **Coding & Data Agent Package** berbasis prototipe prompt dan prosedur notebook terpandu (tanpa mewajibkan backend atau layanan berbayar):
+
+| Komponen Paket | Spesifikasi Operasional |
+|---|---|
+| **Misi** | Membantu mahasiswa membangun skrip/notebook Python, membersihkan & menganalisis data dengan Pandas/Matplotlib, melakukan *debugging* sistematis, dan memverifikasi hasil secara reproduksibel. |
+| **Pengguna** | Mahasiswa sarjana yang mengerjakan tugas pemrograman atau analisis data akademik. |
+| **Masukan** | (1) Spesifikasi masalah & 2–3 contoh uji manual, (2) potongan kode MRE + *traceback* + hipotesis awal (`P-C01`), atau (3) dataset terbuka/sintetis + output tabel statistik aktual (`P-C02`) — *tanpa* data pribadi atau API key. |
+| **Batas kewenangan** | AI bertindak sebagai *Coding Tutor/Debugger* (`P-C01`) dan *Verification Auditor* (`P-C02`). AI **dilarang** mengarang angka statistik/*p-value*, menyarankan *p-hacking*, atau menggantikan eksekusi kode dan pemeriksaan `assert` manusia. |
+| **Pengetahuan dasar** | [K-C01](01-knowledge/04-01-01-k-c01.qmd) (siklus kode terkendali, debugging 5 langkah, risiko keamanan Perry dkk. 2023) dan [K-C02](01-knowledge/04-01-02-k-c02.qmd) (5 pilar validasi data, reproduksibilitas Peng 2011, Wilson dkk. 2017, Rule dkk. 2019). |
+| **Prosedur (PUDAL)** | *Perceive* (spesifikasi & cek skema/izin data) → *Understand* (5 pilar *Data Quality Gate* & hipotesis bug) → *Decide* (pilih fungsi modular & metrik sebaran) → *Act* (`S-C01` + `P-C01` + `S-C02` + `P-C02`) → *Learn* (*Restart & Run All*, verifikasi di komputer lain, & audit batas klaim). |
+| **Keputusan & kendali risiko** | Memilih notebook reproduksibel berpagar dibanding chatbot upload-CSV polos (`C-C01`); mitigasi *silent logic bug*, *hidden state*, *absolute path*, dan klaim kausal berlebihan. |
+| **Keluaran & verifikasi** | Notebook Python lulus *Restart & Run All*, seluruh `assert` lolos, log pembersihan transparan (`n awal → n bersih`), tabel statistik lengkap (`n`, *mean*, *median*, `SD`), dan grafik jujur berlabel sumber. |
+| **Pengujian** | Diuji melalui kasus [C-C01](04-case-studies/04-04-01-c-c01.qmd) pada komputer minimal 2 penguji di luar Tim 07+08 (`U01`, `U02`). |
+| **Cara memulai & umpan balik** | Mulai dari [Learning Path 04](../../learning-paths/04-coding-data.qmd); laporkan kendala kode/versi paket melalui GitHub Issues / Discussions. |

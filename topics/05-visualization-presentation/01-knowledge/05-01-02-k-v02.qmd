@@ -1,0 +1,141 @@
+---
+title: "Presentasi akademik, storytelling, dan TAIDA"
+id: "K-V02"
+index_code: "05.01.02"
+type: "knowledge"
+theme: "visualization"
+owner: "Tim 10"
+priority: P0
+status: draft
+ai_usage: "Draf awal disusun dengan bantuan AI berdasarkan kerangka KIPP (TAIDA), buku PUDAL, serta referensi terverifikasi (Bourne 2007; Naegle 2021; Rougier dkk. 2014); seluruh klaim, rujukan primer, dan latihan wajib diverifikasi serta diuji oleh mahasiswa Tim 10 dan reviewer lintas tim sebelum diubah menjadi reviewed."
+---
+
+## Sasaran pembelajaran
+
+- **Target pengguna:** Mahasiswa sarjana yang perlu menyajikan hasil studi kasus, proyek, atau riset akademik dalam waktu singkat (5 menit / *showcase*) secara jelas, persuasif, dan berbasis bukti.
+- **Prasyarat:** Memahami dasar komunikasi visual ilmiah ([K-V01](05-01-01-k-v01.qmd)) dan kerangka komunikasi **TAIDA** pada mata kuliah KIPP.
+- **Capaian terukur ($A \to B$):** Setelah mempelajari modul ini, pembaca mampu:
+  1. Merancang alur **storytelling akademik berbasis TAIDA** (*Target, Attention, Interest, Desire, Action*) yang dimulai dari kebutuhan audiens (*person-before-message*).
+  2. Menerapkan prinsip desain slide **Assertion–Evidence** (1 ide per slide, judul berupa kalimat kesimpulan, visual sebagai bukti, minim teks — Naegle, 2021).
+  3. Menerapkan aturan presentasi lisan efektif (alokasi ~1 menit per slide, pesan inti yang melekat, latihan pewaktuan, dan persiapan tanya-jawab — Bourne, 2007).
+  4. Mengenali dan memperbaiki 4 kesalahan umum slide buatan AI (*wall of text*, judul generik, angka tak terverifikasi, dan tempo terlalu cepat).
+
+## Masalah dan relevansi
+
+Dalam presentasi mahasiswa (termasuk *showcase* proyek), pesan yang sebenarnya bagus sering hilang karena tiga kesalahan berulang:
+1. **Slide berubah menjadi "dokumen yang ditempel" (*wall of text*):** Audiens dipaksa membaca paragraf panjang sambil mendengar pembicara bicara hal lain, sehingga terjadi *cognitive overload* (Naegle, 2021).
+2. **Alur kronologis yang membosankan tanpa cerita:** Pembicara menghabiskan 3 dari 5 menit hanya untuk membaca latar belakang umum dan daftar isi, lalu terburu-buru melewati hasil uji dan kesimpulan di 30 detik terakhir (Bourne, 2007).
+3. **Slide buatan AI polos yang seragam & generik:** Alat pembuat slide otomatis sering mengisi tiap slide dengan 5–6 poin klise tanpa visual data terverifikasi dan tanpa disesuaikan dengan audiens nyata.
+
+**Storytelling akademik** bukan berarti mendramatisasi data, melainkan **menata bukti ilmiah menjadi perjalanan logis yang membuat audiens peduli, paham, percaya, dan tergerak bertindak (TAIDA)**.
+
+## Konsep inti
+
+### 1. Memetakan Alur TAIDA ke Presentasi Akademik 5 Menit
+
+Menggabungkan kerangka **TAIDA (KIPP)** dengan aturan **~1 menit per slide** (Naegle, 2021; Bourne, 2007):
+
+| Menit | Tahap TAIDA | Pertanyaan yang Dijawab di Benak Audiens | Isi Inti Slide & Narasi Lisan |
+|---|---|---|---|
+| **Menit 1** | **Target & Attention** | *"Masalah nyata apa yang penting bagi saya/audiens?"* | Sebut siapa pengguna yang dibantu + 1 bukti/kontras tajam yang langsung menarik perhatian (hindari pembuka klise) |
+| **Menit 2** | **Interest** | *"Mengapa pendekatan/metode ini relevan dan berbeda?"* | Tunjukkan konsep/metode utama atau perbandingan alternatif dengan 1 diagram ringkas |
+| **Menit 3** | **Desire (Bukti)** | *"Apa bukti nyata bahwa pendekatan ini bekerja?"* | Tampilkan **1 visual bukti terkuat** (grafik data terverifikasi / demonstrasi kasus) beserta angka kunci |
+| **Menit 4** | **Desire (Integritas)** | *"Apa batasannya dan bagaimana validasinya?"* | Sampaikan hasil uji pengguna/revisi, peran II/CI/AI, dan **keterbatasan jujur** (membangun kepercayaan ilmiah) |
+| **Menit 5** | **Action** | *"Apa pesan utama dan langkah konkret selanjutnya?"* | Tegaskan 1 *take-home message* yang melekat + ajakan mencoba/memberi umpan balik (tautan repo/portal) |
+
+### 2. Prinsip Desain Slide *Assertion–Evidence* (Naegle, 2021)
+
+1. **Satu ide utama per slide:** Jika ada dua gagasan besar, pecah menjadi dua slide.
+2. **Judul = Kalimat Kesimpulan (*Assertion Heading*):** Ganti judul topik generik (`"Hasil Uji"`) menjadi kalimat pesan penuh (`"Tutor AI Berpagar Mencegah Penurunan Skor Ujian Mandiri"`).
+3. **Bukti visual, bukan tembok teks:** Isi badan slide dengan **1 grafik/diagram bersih** atau tabel ringkas (maks. 3–4 baris × 3–4 kolom), bukan 60 kata *bullet points*.
+4. **Ramah audiens yang sempat terdistraksi (*Rule 8* — Naegle, 2021):** Jika seorang pendengar melamun 15 detik lalu melihat layar, ia tetap menangkap poin utama hanya dari **judul kesimpulan + visual utama**.
+5. **Atribusi eksplisit (*Rule 5*):** Cantumkan sitasi sumber, asal data, dan kredit alat/AI secara ringkas di bagian bawah slide terkait.
+
+### 3. Kaidah Penyampaian Lisan & Tanya-Jawab (Bourne, 2007)
+
+- **Bicara kepada audiens, bukan membaca layar:** Slide adalah jangkar visual, bukan skrip penuh.
+- **Latihan dengan *stopwatch*:** Presentasi 5 menit idealnya berdurasi **4 menit 30 detik saat latihan** (menyisakan 30 detik ruang napas dan transisi).
+- **Kejujuran saat tanya-jawab (*Q&A*):** Jika mendapat pertanyaan di luar cakupan data, jawab jujur batas studi Anda lalu tawarkan cara mengujinya—jangan mengarang jawaban.
+
+### 4. Miskonsepsi Umum
+
+| Miskonsepsi | Risiko | Koreksi |
+|---|---|---|
+| *"Makin banyak slide dan makin padat teks, makin terlihat menguasai materi."* | Audiens kelelahan kognitif dan tidak mengingat satu pun pesan utama. | 5 menit = 5–6 slide inti; kurangi teks slide, simpan detail teknis di slide cadangan (*backup slides*). |
+| *"Storytelling berarti mengurangi ketelitian ilmiah."* | Mengira cerita harus fiktif/emosional berlebihan. | *Storytelling* ilmiah tetap 100% berlandaskan bukti, dengan alur ketegangan (*masalah → uji → resolusi & batas*). |
+| *"AI sudah membuatkan skrip bicara lengkap, jadi tinggal saya baca saja."* | Intonasi kaku dan gagal saat ditanya lisan di luar skrip. | Gunakan AI hanya sebagai pelatih struktur & penanya uji (`P-V02`), lalu latih bicara dengan kata-kata sendiri ($O_L$). |
+
+## Peta konsep atau visual
+
+```mermaid
+flowchart LR
+    T["Slide 1 (0:00-1:00)<br/>TARGET & ATTENTION<br/>Masalah nyata + bukti kontras"] --> I["Slide 2 (1:00-2:00)<br/>INTEREST<br/>Metode / diagram alur solusi"]
+    I --> D1["Slide 3 (2:00-3:00)<br/>DESIRE (BUKTI)<br/>1 grafik/hasil uji utama"]
+    D1 --> D2["Slide 4 (3:00-4:00)<br/>DESIRE (INTEGRITAS)<br/>Revisi, peran II/CI/AI, & batas jujur"]
+    D2 --> A["Slide 5 (4:00-5:00)<br/>ACTION<br/>Take-home message + ajakan aksi"]
+```
+
+*Keterangan gambar:* Arsitektur presentasi akademik 5 menit yang menyatukan alur **TAIDA**, aturan ~1 menit/slide (Naegle, 2021), dan kelogisan penyampaian lisan (Bourne, 2007).
+
+## Contoh penerapan
+
+**Skenario:** Mengubah judul slide generik menjadi format *Assertion–Evidence* pada presentasi paper Bastani dkk. (2025):
+- **Versi lemah (topik generik + *wall of text*):**
+  - *Judul:* `"Hasil Penelitian Bastani dkk. (2025)"`
+  - *Isi:* 5 poin teks penuh (85 kata) menjelaskan desain eksperimen, hasil latihan, hasil ujian, dan saran guru.
+- **Versi kuat (*Assertion–Evidence*):**
+  - *Judul:* `"AI Tanpa Pagar Menurunkan Skor Ujian Mandiri, Sedangkan Tutor Berpagar Mencegah Penurunan"`
+  - *Isi:* 1 diagram perbandingan sederhana 3 kelompok (Kontrol vs. Base LLM vs. Safeguarded Tutor pada fase *Latihan* vs. *Ujian Mandiri Tanpa AI*) + catatan kaki sumber `Bastani dkk. (2025), PNAS, DOI: 10.1073/pnas.2422633122` (maks. 20 kata teks di slide; penjelasan detail disampaikan secara lisan).
+
+## Latihan dan uji pemahaman
+
+### Latihan 1 — Mengubah Judul Topik Menjadi *Assertion Heading*
+Ubah 3 judul slide generik berikut menjadi **judul kesimpulan (*assertion headings*)** yang jelas, ringkas (≤15 kata), dan jujur terhadap data:
+1. `"Metodologi Pembersihan Data"` (konteks: dari 25 baris data sintetis ditemukan 3 baris kotor)
+2. `"Tinjauan Pustaka Sitasi AI"` (konteks: Walters & Wilder 2023 menemukan banyak sitasi buatan ChatGPT fiktif)
+3. `"Kesimpulan dan Saran"` (konteks: merekomendasikan penerapan 3 pagar AI di kelas)
+
+- **Kunci / Indikator jawaban benar:**
+  - Masing-masing judul berupa **kalimat aktif bermakna kesimpulan** (bukan sekadar frasa benda), presisi, dan tidak melebih-lebihkan data. Contoh:
+    1. *"Validasi 5 Pilar Menangkap 3 Baris Kotor Sebelum Merusak Analisis (25 → 22)"*
+    2. *"Sitasi dari Chatbot Polos Rawan Fabrikasi dan Wajib Dicek via DOI (Walters & Wilder, 2023)"*
+    3. *"Terapkan Pagar Tutor, Verifikasi Sumber, dan Atribusi AI pada Tugas Kelas"*
+
+### Latihan 2 — Memangkas Presentasi yang Kelebihan Waktu
+Sebuah tim menyiapkan **14 slide penuh teks** untuk jatah *Showcase* **5 menit**.
+**Pertanyaan:** Sebutkan **3 langkah perbaikan strategis** berdasarkan Naegle (2021) dan Bourne (2007) agar presentasi pas 5 menit, tajam, dan siap menghadapi tanya-jawab.
+
+- **Kunci / Indikator jawaban benar:**
+  1. Pangkas menjadi **5–6 slide inti** mengikuti alur TAIDA (~1 menit/slide) dan pindahkan detail teknis tambahan ke *backup slides* untuk sesi tanya-jawab.
+  2. Ganti paragraf teks dengan **judul *assertion* + 1 visual utama per slide** agar bebas *cognitive overload*.
+  3. Latih lisan dengan *stopwatch* (target selesai 4 menit 30 detik) dan siapkan 2–3 jawaban jujur atas potensi pertanyaan kritis tentang keterbatasan.
+
+## Referensi terverifikasi
+
+1. **Bourne, P. E. (2007).** *Ten Simple Rules for Making Good Oral Presentations.* *PLOS Computational Biology*, 3(4), e77. DOI: [https://doi.org/10.1371/journal.pcbi.0030077](https://doi.org/10.1371/journal.pcbi.0030077)  
+   *Bagian yang mendukung:* Kaidah presentasi ilmiah lisan (*talk to the audience*, *less is more*, *take-home message*, alur logis, dan latihan pewaktuan).
+2. **Naegle, K. M. (2021).** *Ten simple rules for effective presentation slides.* *PLOS Computational Biology*, 17(12), e1009554. DOI: [https://doi.org/10.1371/journal.pcbi.1009554](https://doi.org/10.1371/journal.pcbi.1009554)  
+   *Bagian yang mendukung:* Prinsip 1 ide/slide, ~1 menit/slide, judul *assertion–evidence*, pencegahan *cognitive overload*, atribusi kredit, dan keterbacaan bagi audiens terdistraksi.
+3. **Rougier, N. P., Droettboom, M., & Bourne, P. E. (2014).** *Ten Simple Rules for Better Figures.* *PLOS Computational Biology*, 10(9), e1003833. DOI: [https://doi.org/10.1371/journal.pcbi.1003833](https://doi.org/10.1371/journal.pcbi.1003833)  
+   *Bagian yang mendukung:* Adaptasi ukuran teks dan kejelasan visual khusus untuk media layar presentasi.
+
+> **Catatan verifikasi tim:** Tim 10 dan reviewer lintas tim wajib membuka teks asli rujukan di atas sebelum mengubah status dari `draft` ke `reviewed`.
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun struktur modul, pemetaan 5 menit TAIDA, diagram alur Mermaid, contoh *Assertion–Evidence*, dan latihan perbaikan slide berdasarkan referensi terverifikasi.
+- **Pemeriksaan manusia yang diperlukan:** Tim 10 wajib mengecek sumber primer Bourne (2007) dan Naegle (2021), menyesuaikan contoh dengan panduan *Showcase* kelas (`assessments/showcase-guide.md`), dan menguji latihan ke penguji luar tim.
+- **Privasi:** Tidak memuat slide atau rekaman presentasi pribadi mahasiswa.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan pemeriksaan lintas tim sesuai `governance/team-roster.csv`)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 10 mengerjakan Latihan 1–2 dan menilai keterpakaian tabel TAIDA 5 menit)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+**Keterkaitan antarartefak Tema 05:**
+- Prasyarat visual ilmiah: [K-V01 — Prinsip komunikasi visual ilmiah](05-01-01-k-v01.qmd).
+- Praktikkan pada presentasi 5 menit: [S-V02 — Presentasi akademik lima menit](../02-skills/05-02-02-s-v02.qmd) dan [P-V02 — Academic Presentation Coach](../03-ai-prompts/05-03-02-p-v02.qmd).
+
+> **Status DRAFT:** Konten awal telah diisi sesuai struktur templat, namun **belum melalui verifikasi penuh manusia, peer review lintas tim, dan uji pengguna**.

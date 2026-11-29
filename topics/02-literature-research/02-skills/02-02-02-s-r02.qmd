@@ -1,0 +1,113 @@
+---
+title: "Matriks literatur dan identifikasi research gap"
+id: "S-R02"
+index_code: "02.02.02"
+type: "skills"
+theme: "research"
+owner: "Tim 04"
+priority: P1
+status: draft
+ai_usage: "Draf tutorial penyusunan matriks literatur berbasis konsep dan identifikasi research gap disusun dengan bantuan AI mengacu pada Webster & Watson (2002), Snyder (2019), K-R02, dan P-R02; seluruh langkah dan contoh tabel wajib dipraktikkan serta diuji oleh mahasiswa Tim 04 dan penguji luar tim sebelum diubah menjadi reviewed."
+---
+
+## Kompetensi yang dihasilkan
+
+Setelah menyelesaikan tutorial ini, pengguna mampu **mengubah kumpulan 5 kartu bacaan paper terverifikasi menjadi Matriks Literatur Berbasis Konsep (*Concept-Centric Matrix*)** dan merumuskan **minimal 2 *research gap* yang berlandaskan bukti silang antarpaper** (bukan sekadar merangkum paper satu per satu secara terpisah).
+
+## Prasyarat dan alat
+
+- **Prasyarat konsep & berkas:**
+  - Telah membaca [K-R02 — Strategi penelusuran dan validasi sumber](../01-knowledge/02-01-02-k-r02.qmd).
+  - Telah memiliki **minimal 3–5 kartu bacaan terverifikasi** hasil praktikum [S-R01](02-02-01-s-r01.qmd) (seluruh DOI sudah dibuka dan dicek).
+  - Menyiapkan templat prompt [P-R02 — Literature Comparison and Synthesis](../03-ai-prompts/02-03-02-p-r02.qmd).
+- **Alat gratis:** Spreadsheet (Google Sheets / Excel / LibreOffice Calc) atau tabel Markdown, plus satu layanan LLM sebagai asisten pembanding.
+- **Data aman:** Masukkan hanya catatan kartu bacaan buatan sendiri yang sudah terverifikasi (tanpa data pribadi atau naskah rahasia).
+
+## Prosedur praktikum
+
+Ikuti **6 langkah berikut** untuk berpindah dari daftar ringkasan (*author-centric*) ke sintesis berbasis konsep (*concept-centric*, Webster & Watson, 2002):
+
+1. **Langkah 1 — Tetapkan Pertanyaan Sintesis & Dimensi Pembanding (5–10 menit | *Perceive*):**
+   - Tulis 1 pertanyaan sintesis utama (mis. *"Bagaimana efektivitas, risiko, dan prasyarat tata kelola LLM dalam pembelajaran dan riset mahasiswa?"*).
+   - Tentukan **5–6 kolom dimensi pembanding tetap** yang sama untuk semua paper: `Konteks/Populasi`, `Jenis Studi/Metode`, `Temuan/Peluang Utama`, `Risiko/Keterbatasan`, dan `Fokus Dimensi (Pedagogi / Integritas / Evaluasi Mandiri)`.
+2. **Langkah 2 — Bangun Tabel Matriks Awal dari Kartu Bacaan (10 menit | *Understand*):**
+   - Isi baris demi baris untuk ke-5 paper terverifikasi menggunakan data dari kartu bacaan `S-R01`.
+   - Jika suatu paper tidak membahas satu dimensi tertentu, tulis secara jujur **`Tidak dibahas`**, jangan mengarang isi agar tabel terlihat penuh.
+3. **Langkah 3 — Petakan Pola Lintas Paper dengan `P-R02` (10 menit | *Decide*):**
+   - Berikan tabel matriks awal tersebut ke AI memakai prompt [P-R02](../03-ai-prompts/02-03-02-p-r02.qmd) untuk mengidentifikasi:
+     - **Konsensus** (hal yang disepakati ≥2 paper),
+     - **Kontradiksi / Ketegangan** (hasil atau perspektif yang berbeda antarpaper beserta kemungkinan penyebab metodologisnya),
+     - **Kandidat *Research Gap*** (sel kosong pada peta konsep, keterbatasan metode berulang, atau konteks yang belum diuji).
+4. **Langkah 4 — Klasifikasi Jenis *Research Gap* (5–10 menit | *Act*):**
+   - Periksa setiap kandidat *gap* buatan AI lalu kelompokkan jenisnya agar tajam:
+     - *Empirical/Context Gap:* sudah dibahas secara konseptual/kebijakan atau di SMA, tetapi belum diuji empiris pada konteks mahasiswa/prodi tertentu.
+     - *Methodological Gap:* mayoritas studi hanya mengukur jangka pendek ($O_T$) tanpa menguji retensi mandiri tanpa AI ($O_L$).
+     - *Evidence-Contradiction Gap:* hasil studi A dan B berbeda karena perbedaan desain pagar (*guardrails*) atau instrumen ukur.
+5. **Langkah 5 — Audit Silang Klaim Sintesis ke Tiap Paper (5–10 menit | *Verify*):**
+   - Cek setiap kalimat sintesis: pastikan klaim *"Paper X dan Y sepakat tentang Z"* benar-benar didukung oleh kedua paper tersebut, bukan generalisasi halusinasi AI.
+6. **Langkah 6 — Tulis 1–2 Paragraf Sintesis Berbasis Konsep (*Learn*):**
+   - Susun paragraf sintesis yang mengelompokkan argumen berdasarkan **tema/konsep** (bukan paragraf 1 = Paper A, paragraf 2 = Paper B), lalu akhiri dengan 1–2 rumusan *research gap* yang terukur.
+
+## Contoh masukan dan hasil
+
+Berikut contoh potongan **Matriks Berbasis Konsep** untuk 3 dari 5 paper terverifikasi (versi lengkap 5 paper tersedia pada [C-R01](../04-case-studies/02-04-01-c-r01.qmd)):
+
+| Paper (Terverifikasi DOI) | Jenis Studi | Konteks | Temuan Inti | Keterbatasan / Sel Kosong |
+|---|---|---|---|---|
+| **Kasneci dkk. (2023)** (`10.1016/j.lindif.2023.102274`) | *Position paper* | Pendidikan umum & tinggi | Memetakan peluang personalisasi tutor AI serta risiko halusinasi, bias, & ketergantungan | Bersifat konseptual/posisi; belum menyajikan data eksperimen lapangan langsung |
+| **Walters & Wilder (2023)** (`10.1038/s41598-023-41032-5`) | Evaluasi empiris sitasi | Tinjauan literatur akademik | Membuktikan tingginya fabrikasi & kesalahan metadata pada sitasi keluaran ChatGPT | Fokus pada integritas bibliografi model 2023 tanpa mengevaluasi dampak ke pemahaman belajar |
+| **Bastani dkk. (2025)** (`10.1073/pnas.2422633122`) | Eksperimen lapangan acak | Matematika SMA | AI tanpa pagar menurunkan skor ujian mandiri tanpa AI; tutor berpagar mencegah penurunan | Populasi siswa SMA pada 1 mata pelajaran; belum menguji tugas literatur/penulisan perguruan tinggi |
+
+- **Contoh Rumusan *Research Gap* Berbasis Bukti Matriks:**
+  > *"Sementara Kasneci dkk. (2023) dan UNESCO (2023) merumuskan prinsip literasi AI secara konseptual dan Bastani dkk. (2025) membuktikan efek pagar tutor pada matematika SMA, **masih terbatas studi empiris pada konteks mahasiswa sarjana yang menggabungkan pagar pedagogis tutor AI sekaligus protokol verifikasi anti-fabrikasi sitasi (Walters & Wilder, 2023) serta mengukur peningkatan pemahaman mandiri tanpa AI**."*
+
+## Troubleshooting dan verifikasi
+
+### Indikator Langkah Berhasil
+- Tabel matriks tersusun seragam pada 5–6 dimensi yang sama dengan sel kosong ditandai jujur (`Tidak dibahas`).
+- Minimal 1 konsensus, 1 perbedaan/ketegangan metodologis, dan 2 *research gap* terhubung langsung ke bukti spesifik antarpaper.
+- Paragraf sintesis berbentuk *concept-centric* (membandingkan beberapa paper dalam satu paragraf), bukan ringkasan berderet per penulis.
+
+### Masalah Umum dan Cara Mengatasinya
+| Masalah | Penyebab | Solusi Cepat |
+|---|---|---|
+| Hasil sintesis AI hanya merangkum Paper 1, lalu Paper 2, lalu Paper 3 secara terpisah. | Struktur prompt belum memaksa pengelompokan per konsep (*concept-centric*). | Gunakan `P-R02` dan minta secara eksplisit: *"Kelompokkan sintesis ke dalam 3 tema lintas paper; setiap tema wajib membandingkan minimal 2 paper secara bersamaan."* |
+| AI menyatakan "Research gap: belum banyak penelitian tentang AI di pendidikan" (terlalu umum/klise). | Tidak diminta mengaitkan *gap* dengan sel kosong atau keterbatasan spesifik di matriks. | Tolak *gap* umum tersebut; minta AI menurunkan *gap* **hanya** dari kolom `Keterbatasan` dan perbedaan metode pada tabel matriks yang Anda berikan. |
+| AI menambahkan sitasi paper ke-6 yang tidak pernah Anda berikan. | Model menarik memori latihannya sendiri di luar tabel masukan. | Aktifkan aturan keras di `P-R02`: *"Hanya gunakan 5 paper dalam tabel masukan. Dilarang keras menambah paper luar."* |
+
+## Latihan mandiri
+
+**Tugas praktikum individu/pasangan:**
+1. Ambil minimal **3 paper terverifikasi** hasil praktikum `S-R01` Anda.
+2. Buat tabel matriks konsep dengan minimal 5 kolom dimensi (tandai `Tidak dibahas` bila memang tidak ada).
+3. Jalankan pemetaan konsensus, ketegangan, dan 2 *research gap* memakai `P-R02`, lalu audit setiap klaim terhadap kartu bacaan asli.
+4. Tulis **1 paragraf sintesis *concept-centric*** (150–250 kata) buatan sendiri.
+
+**Rubrik pemeriksaan (Skor 0–2 per aspek, lulus minimal 7/10):**
+| Aspek | 0 (Belum) | 1 (Cukup) | 2 (Baik) |
+|---|---|---|---|
+| Validitas seluruh sumber | Ada sitasi tak dicek | Semua ada, metadata kurang | Semua DOI & metadata terverifikasi |
+| Struktur matriks konsep | Daftar ringkasan bebas | Kolom ada tapi tidak konsisten | 5+ dimensi seragam, sel kosong jujur |
+| Identifikasi pola lintas paper | Tidak ada perbandingan | Hanya sebut kemiripan umum | Memuat konsensus + perbedaan metode/hasil |
+| Ketajaman *research gap* | Terlalu klise/umum | Cukup fokus | Spesifik diturunkan dari keterbatasan/sel kosong matriks |
+| Paragraf sintesis | *Author-centric* (per paper) | Campuran | *Concept-centric* dan bebas tambahan paper liar AI |
+
+## Sumber dan izin penggunaan
+
+- Berlandaskan [K-R02 — Strategi penelusuran dan validasi sumber](../01-knowledge/02-01-02-k-r02.qmd) dan terhubung dengan [P-R02 — Literature Comparison and Synthesis](../03-ai-prompts/02-03-02-p-r02.qmd).
+- Rujukan metodologis utama: Webster & Watson (2002, DOI: `10.2307/4132319`) dan Snyder (2019, DOI: `10.1016/j.jbusres.2019.07.039`).
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun prosedur 6 langkah, contoh matriks 3 paper terverifikasi, klasifikasi *research gap*, dan tabel *troubleshooting*.
+- **Pemeriksaan manusia yang diperlukan:** Tim 04 wajib menguji prosedur ini pada 5 paper nyata di `C-R01`, memverifikasi langsung isi artikel asli, dan menguji kejelasan langkah pada penguji di luar tim.
+- **Integritas:** Dilarang mengizinkan AI menambah referensi di luar sumber yang telah diverifikasi manusia.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan review lintas tim)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 penguji luar Tim 04 menyusun matriks minimal 3 paper memakai langkah ini)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Prosedur awal telah disusun sesuai templat, namun **belum melalui pengujian langsung oleh penguji luar tim dan peer review lintas tim**.

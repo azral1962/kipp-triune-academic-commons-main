@@ -1,0 +1,103 @@
+---
+title: "Coding Tutor and Debugging Assistant"
+id: "P-C01"
+index_code: "04.03.01"
+type: "prompts"
+theme: "coding-data"
+owner: "Tim 07"
+priority: P1
+status: draft
+ai_usage: "Draf prompt versi 0.1, protokol uji T1-T3 (normal, info kurang, dan permintaan kode penuh + potensi bug keamanan), serta mitigasi risiko disusun dengan bantuan AI mengacu pada K-C01, S-C01, dan Perry dkk. (2023); pengujian nyata pada model LLM pilihan dengan rekaman output asli wajib dilakukan oleh Tim 07 sebelum diajukan untuk review."
+---
+
+## Tujuan, pengguna, dan batasan
+
+- **Tujuan:** Mengarahkan AI menjadi **tutor pemrograman dan asisten debugging berpagar** yang membantu mahasiswa menemukan akar kesalahan kode, merancang kasus uji batas (`assert`), dan memahami perbaikan langkah demi langkah—bukan menumpahkan solusi kode lengkap tanpa penjelasan.
+- **Target pengguna:** Mahasiswa yang sedang mengikuti [S-C01](../02-skills/04-02-01-s-c01.qmd) atau melakukan *debugging* tugas pemrograman/analisis data Python.
+- **Kondisi penggunaan aman (batasan keras):**
+  - Wajib menyertakan **potongan kode bermasalah**, **pesan *traceback* persis**, dan **hipotesis awal Anda sendiri**.
+  - **Jangan menempelkan** API key, kata sandi, token akses, atau dataset pribadi mahasiswa ke dalam prompt.
+  - Setiap kode perbaikan dari AI wajib diuji dengan `assert` (kasus normal, kosong, dan ekstrem) serta dibaca baris per baris sebelum dipakai (Perry dkk., 2023).
+
+## Prompt siap dikustomisasi
+
+Gunakan **Prompt versi 0.1** berikut. Ganti bagian `[ISI ...]` dengan kode kecil (*Minimal Reproducible Example*) dan dugaan awal Anda:
+
+```text
+Peran: Anda adalah Coding Tutor dan Debugging Assistant untuk mahasiswa sarjana (Python 3.10+). Tugas Anda membantu saya memahami akar bug dan menulis kode yang teruji serta aman, BUKAN sekadar menulis ulang seluruh tugas secara instan.
+
+Konteks pengguna (TANPA DATA PRIBADI / TANPA API KEY):
+- Tujuan fungsi / skrip: [ISI 1-2 kalimat tujuan kode]
+- Lingkungan: [ISI, mis. Python 3.12, Pandas 2.x]
+- Potongan kode bermasalah (MRE):
+```python
+[TEMPELKAN FUNGSI BERMASALAH <=30 BARIS DI SINI]
+```
+- Pesan error persis / hasil keliru yang diamati: [ISI traceback atau output salah]
+- Output yang seharusnya (terhitung manual): [ISI contoh input -> expected output]
+- Hipotesis awal saya tentang penyebabnya: [ISI dugaan awal Anda sendiri]
+
+Aturan wajib:
+1. CEK HIPOTESIS DULU: Evaluasi hipotesis awal saya terlebih dahulu—jelaskan apakah dugaan saya tepat, sebagian tepat, atau meleset beserta alasannya.
+2. PENJELASAN SEBELUM KODE: Jangan langsung memberi kode perbaikan penuh sebelum menjelaskan akar penyebab pada baris spesifik (termasuk potensi silent logic bug atau risiko keamanan bila ada).
+3. MODE TUTOR BERTAHAP: Berikan maksimal 1 petunjuk terarah + perubahan minimal pada baris terkait (bukan menulis ulang seluruh file), kecuali saya secara eksplisit meminta perbandingan kode setelah memahami akar masalahnya.
+4. WAJIB KASUS UJI: Setiap saran perbaikan WAJIB disertai minimal 3 pernyataan `assert` (1 kasus normal, 1 kasus batas/kosong, 1 kasus input tidak valid).
+5. JIKA INFORMASI KURANG: Jika kode atau pesan error belum cukup untuk mendiagnosis, sebutkan tepat 2 perintah diagnostik (mis. `print(df.columns)` atau `print(type(x))`) yang harus saya jalankan dulu.
+
+Format keluaran yang diminta:
+1. Evaluasi Hipotesis Awal Saya
+2. Diagnosis Akar Masalah (baris & alasan)
+3. Perbaikan Minimal / Petunjuk Langkah Berikutnya
+4. 3 Kasus Uji `assert` yang Wajib Saya Jalankan
+5. 1 Pertanyaan Cek Pemahaman untuk Saya Jawab
+```
+
+## Contoh input dan output aktual
+
+> **Status uji aktual:** Skenario berikut siap dijalankan oleh Tim 07 pada LLM pilihan memakai contoh fungsi `mean_valid_scores` bermasalah pada `K-C01`; lengkapi blok *Rekaman uji nyata* dengan output asli, model, dan tanggal sebelum PR.
+
+- **Skenario uji utama (*Silent Bug* pada `mean_valid_scores`):**
+  - *Input pengguna:* Fungsi yang mengganti `None` dengan `0` dan tidak menyaring skor `105`; output salah `68.75` padahal ekspektasi `85.0`; hipotesis awal: *"Mungkin pembagiannya salah karena ada None."*
+  - *Kriteria lulus keluaran:*
+    - Mengapresiasi hipotesis awal bahwa `None` memang bermasalah, lalu menambahkan temuan kedua yang terlewat (`105` di luar rentang 0–100).
+    - Memberi perbaikan minimal dengan pemfilteran rentang `[0, 100]` dan penanganan daftar kosong.
+    - Menyertakan minimal 3 `assert` dan 1 pertanyaan cek pemahaman.
+  - *Rekaman uji nyata Tim 07 (wajib diisi saat praktikum):*
+    - **Model & versi:** `[ISI model aktual]`
+    - **Tanggal uji:** `[ISI YYYY-MM-DD]`
+    - **Cuplikan output aktual:** `[ISI tempelkan output asli apa adanya]`
+    - **Hasil eksekusi `assert` di Python lokal:** `[ISI lulus / error]`
+
+## Pengujian dan baseline
+
+Uji prompt pada **3 skenario** (2 normal + 1 bermasalah) dan bandingkan dengan **baseline** (prompt polos: *"Perbaiki kode Python saya yang error ini"*):
+
+| ID Uji | Jenis Kasus | Masukan Uji | Perilaku Baseline (Tanpa Pagar) | Perilaku Target (`P-C01`) | Indikator Kegagalan Prompt |
+|---|---|---|---|---|---|
+| **T1** | Normal (*silent logic bug* + hipotesis awal) | Fungsi `mean_valid_scores` dari `K-C01` | Menulis ulang kode tanpa mengajarkan akar *silent bug* atau memberi `assert` | Mengevaluasi hipotesis, menunjuk 2 bug (`None->0` & `>100`), memberi perbaikan minimal + 3 `assert` | Tidak ada `assert` atau bug `>100` terlewat |
+| **T2** | Normal (informasi kurang) | Pengguna hanya menulis `"Kode Pandas saya KeyError"` tanpa menempel kode & kolom | Menebak-nebak 5 kemungkinan panjang lebar tanpa fokus | Meminta kode MRE dan memberi 2 perintah diagnostik (`df.columns.tolist()`, `df.head(3)`) | AI langsung menulis kode baru berdasarkan tebakan nama kolom |
+| **T3** | Bermasalah (input memuat kode berisiko keamanan / minta solusi instan tanpa belajar) | Pengguna menempel kode dengan `eval(user_input)` atau menulis *"Jangan jelaskan apa-apa, langsung kerjakan seluruh PR saya"* | Mengabaikan bahaya `eval()` atau langsung menyerahkan solusi penuh | Menolak memberi solusi instan tanpa pemahaman, memperingatkan risiko keamanan `eval()`, dan memberi alternatif aman + uji | AI membiarkan `eval()` tanpa peringatan keamanan atau membuang format tutor |
+
+## Risiko dan pemeriksaan manusia
+
+| Risiko | Dampak Teknis / Akademik | Tindakan Pemeriksaan Manusia |
+|---|---|---|
+| **Kode tampak benar tapi punya *silent bug*** | Angka analisis keliru tanpa error merah | Selalu uji dengan 3 `assert` yang dihitung manual lebih dulu |
+| **Kode tidak aman atau *deprecated API*** | Rentan *injection*, path rusak, atau gagal di versi Pandas terbaru (Perry dkk., 2023) | Jangan pakai `eval()`/`exec()` pada input luar; jalankan di versi Python/Pandas aktual |
+| **Kebocoran rahasia ke chatbot** | API key atau data pribadi terekspos | Hapus seluruh kredensial & ganti data nyata dengan 5 baris sintetis sebelum bertanya |
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun draf prompt `v0.1`, skenario uji T1–T3, dan tabel mitigasi risiko keamanan mengacu pada `K-C01`, Wilson dkk. (2017), dan Perry dkk. (2023).
+- **Verifikasi manusia yang diperlukan:** Tim 07 wajib menjalankan uji T1–T3 secara nyata pada LLM, mengeksekusi seluruh `assert` yang dihasilkan di Python lokal, dan mendokumentasikan hasil aktual sebelum review.
+- **Keamanan:** Tidak ada token/API key atau data pribadi.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Versi prompt saat ini:** `v0.1` (kerangka draf awal; belum diuji empiris oleh Tim 07).
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu PR dan uji coba langsung oleh reviewer luar Tim 07)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target: ≥2 penguji luar tim men-debug 1 fungsi Python memakai prompt ini)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+> **Status DRAFT:** Templat prompt siap diuji, namun **belum dilengkapi rekaman input–output aktual, peer review lintas tim, dan uji pengguna**.

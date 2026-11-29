@@ -1,0 +1,149 @@
+---
+title: "Struktur karya ilmiah dan argumentasi"
+id: "K-W01"
+index_code: "03.01.01"
+type: "knowledge"
+theme: "writing"
+owner: "Tim 05"
+priority: P0
+status: draft
+ai_usage: "Draf awal disusun dengan bantuan AI berdasarkan kerangka KIPP Triune Academic Commons, buku PUDAL (Bab 21 — Esai Berbasis Gagasan dan Bukti), serta referensi terverifikasi (Booth dkk. 2016; Toulmin 2003; Swales & Feak 2012); seluruh klaim, rujukan primer, dan latihan wajib diverifikasi serta diuji oleh mahasiswa Tim 05 dan reviewer lintas tim sebelum diubah menjadi reviewed."
+---
+
+## Sasaran pembelajaran
+
+- **Target pengguna:** Mahasiswa sarjana yang ingin menyusun esai ilmiah, makalah kuliah, atau laporan penelitian yang runtut, logis, dan ditopang bukti—bukan sekadar kumpulan paragraf deskriptif buatan AI.
+- **Prasyarat:** Memahami cara menelaah sumber terverifikasi pada Tema 02 ([K-R01](../../02-literature-research/01-knowledge/02-01-01-k-r01.qmd), [K-R02](../../02-literature-research/01-knowledge/02-01-02-k-r02.qmd)).
+- **Capaian terukur ($A \to B$):** Setelah mempelajari modul ini, pembaca mampu:
+  1. Membedakan **tulisan deskriptif** vs. **tulisan argumentatif berbasis bukti**.
+  2. Menerapkan 5 unsur argumen riset (**Claim, Reasons, Evidence, Warrant, Acknowledgment & Response** — Booth dkk., 2016; Toulmin, 2003) pada satu paragraf maupun keseluruhan naskah.
+  3. Menata arsitektur karya ilmiah makro (Pendahuluan model CARS → Badan Argumen → Diskusi/Batasan → Simpulan) dan mikro (struktur paragraf kohesif *given-before-new*, Swales & Feak, 2012).
+  4. Mengenali kelemahan khas draf tulisan buatan AI (klaim umum tanpa *warrant*, lompatan logika, dan hilangnya sanggahan/batasan).
+
+## Masalah dan relevansi
+
+Mahasiswa sering mengalami dua masalah saat menulis karya ilmiah:
+1. **Kehilangan benang merah (*structural drift*):** Tulisan berisi banyak kutipan dan paragraf panjang, tetapi pembaca tidak menangkap satu tesis utama yang sedang dibela dan mengapa tiap bagian berada di tempatnya.
+2. **Terjebak gaya generik AI (*fluent but hollow prose*):** Ketika mahasiswa meminta AI menulis draf esai langsung dari topik singkat, hasilnya terdengar lancar dan formal (*"Di era digital yang semakin berkembang pesat..."*), tetapi **miskin bukti spesifik, tanpa sanggahan (*counterargument*), dan mudah runtuh saat diuji secara kritis**.
+
+Karya ilmiah yang kuat bukan diukur dari seberapa puitis kalimatnya, melainkan dari **seberapa jernih pertanyaan yang dijawab, seberapa kokoh rantai klaim–bukti–penalarannya, dan seberapa jujur batasannya**.
+
+## Konsep inti
+
+### 1. Lima Unsur Argumen Ilmiah (Booth dkk., 2016; Toulmin, 2003)
+
+Setiap argumen akademik yang sahih—baik di level esai utuh maupun di level subbab—dibangun dari lima unsur yang saling mengunci:
+
+| Unsur Argumen | Pertanyaan yang Dijawab | Contoh pada Topik Etika AI di Perguruan Tinggi |
+|---|---|---|
+| **1. Claim (Tesis / Klaim)** | Apa posisi spesifik yang Anda ajukan? *(harus dapat diperdebatkan, bukan fakta sepele)* | Perguruan tinggi sebaiknya mengatur penggunaan AI melalui pagar pedagogis dan atribusi transparan, bukan pelarangan total. |
+| **2. Reasons (Alasan)** | Mengapa klaim itu masuk akal secara konseptual? | Karena pelarangan total sulit ditegakkan dan menghilangkan peluang latihan literasi kritis, sedangkan penggunaan tanpa pagar melemahkan hasil belajar mandiri. |
+| **3. Evidence (Bukti)** | Data, hasil studi, atau dokumen resmi apa yang menopang alasan tersebut? | Eksperimen lapangan Bastani dkk. (2025) menunjukkan *base LLM* tanpa pagar menurunkan nilai ujian mandiri, sedangkan tutor berpagar mencegah penurunan; panduan UNESCO (2023) menekankan literasi dan transparansi. |
+| **4. Warrant (Penalaran Penghubung)** | Mengapa bukti tersebut sah untuk mendukung klaim pada konteks kita? | Bukti eksperimen menunjukkan bahwa *desain aturan interaksi* (bukan sekadar ada/tidaknya AI) adalah faktor penentu hasil belajar. |
+| **5. Acknowledgment & Response (Sanggahan & Batasan)** | Keberatan apa yang mungkin diajukan pembaca kritis, dan bagaimana Anda menanggapinya? | Kritikus dapat berargumen bahwa penerapan pagar butuh waktu dan pelatihan dosen; hal ini dapat dimitigasi bertahap lewat templat prompt terbuka dan asesmen lisan tanpa AI. |
+
+### 2. Struktur Makro Karya Ilmiah & Model CARS (Swales & Feak, 2012)
+
+Untuk **Pendahuluan**, model **CARS (*Create a Research Space*)** menuntun pembaca dalam 3 langkah logis:
+1. **Move 1 — Establishing a Territory:** Tunjukkan mengapa topik ini penting dan ringkas lanskap riset saat ini.
+2. **Move 2 — Establishing a Niche:** Tunjukkan celah (*gap*), ketegangan, atau masalah nyata yang belum tuntas terjawab.
+3. **Move 3 — Occupying the Niche:** Nyatakan tujuan tulisan, pertanyaan inti, klaim utama, dan peta struktur bahasan.
+
+Untuk **Badan Tulisan**, setiap subbab harus mewakili **satu alasan/tema** yang melayani tesis utama—bukan sekadar satu ringkasan per sumber.
+
+### 3. Struktur Mikro Paragraf & Koherensi (*Given-Before-New*)
+
+Satu paragraf akademik yang kokoh umumnya mengikuti pola **TEEL / PEEL**:
+- **Topic Sentence (Kalimat Topik):** Menyatakan 1 ide utama paragraf yang terhubung langsung ke tesis.
+- **Evidence (Bukti):** Menyajikan data, hasil studi, atau contoh konkret yang terverifikasi.
+- **Explanation / Analysis (Penalaran):** Menjelaskan *bagaimana* bukti tersebut mendukung kalimat topik (bukan membiarkan kutipan berdiri sendiri).
+- **Link / Transition (Tautan):** Menghubungkan kalimat akhir ke ide paragraf berikutnya memakai prinsip **aliran informasi lama → baru (*given-before-new*)** (Swales & Feak, 2012).
+
+### 4. Miskonsepsi Umum dalam Penulisan Akademik Berbantuan AI
+
+| Miskonsepsi | Mengapa Keliru | Praktik yang Benar |
+|---|---|---|
+| *"Bahasa yang panjang dan penuh istilah rumit membuat tulisan lebih ilmiah."* | Kalimat berbelit justru mengaburkan argumen dan menyembunyikan celah logika. | Utamakan kejelasan, ketepatan istilah, dan kepadatan makna (1 paragraf = 1 gagasan inti). |
+| *"Menulis dimulai dari membuka dokumen kosong lalu menyuruh AI membuat paragraf pertama."* | Menulis tanpa peta argumen dan bukti melahirkan teks generik (*fluff*). | Mulai dari **pertanyaan penelitian → tesis sementara → matriks klaim–bukti → outline** (`S-W01`), baru menulis draf. |
+| *"Menyebut kelemahan argumen sendiri akan melemahkan nilai makalah."* | Mengabaikan keberatan pembaca justru membuat argumen tampak bias dan naif. | Sertakan *Acknowledgment & Response* dan batasan studi secara jujur (Booth dkk., 2016). |
+
+## Peta konsep atau visual
+
+```mermaid
+flowchart TD
+    RQ["Pertanyaan Penelitian / Masalah Nyata"] --> CL["Claim (Tesis Spesifik & Dapat Diuji)"]
+    CL --> R1["Reason 1 (Subbab 1)"]
+    CL --> R2["Reason 2 (Subbab 2)"]
+    CL --> AR["Acknowledgment & Response<br/>(Sanggahan & Batasan)"]
+    R1 --> E1["Evidence Terverifikasi + Warrant"]
+    R2 --> E2["Evidence Terverifikasi + Warrant"]
+    E1 --> COH["Paragraf Kohesif (Topic-Evidence-Analysis-Link)<br/>& Aliran Given-Before-New"]
+    E2 --> COH
+    AR --> COH
+    COH --> OUT["Karya Ilmiah Runtut & Dapat Dipertanggungjawabkan"]
+```
+
+*Keterangan gambar:* Peta struktur argumentasi dari pertanyaan penelitian hingga paragraf kohesif yang menjadi fondasi bagi [S-W01](../02-skills/03-02-01-s-w01.qmd) dan [S-W02](../02-skills/03-02-02-s-w02.qmd).
+
+## Contoh penerapan
+
+**Skenario:** Mengubah topik kabur *"AI di kampus"* menjadi kerangka argumen terstruktur:
+1. **Pertajam menjadi Pertanyaan Penelitian:** *"Bagaimana kebijakan penggunaan AI generatif di mata kuliah sarjana dapat mencegah ketergantungan mahasiswa tanpa menghilangkan manfaat belajarnya?"*
+2. **Rumuskan Tesis (Claim):** *"Kebijakan AI di kelas sarjana lebih efektif jika menerapkan pagar pedagogis dan kewajiban atribusi transparan dibanding pelarangan total atau pembiaran tanpa aturan."*
+3. **Pecah menjadi 3 Blok Badan Tulisan:**
+   - *Blok 1:* Mengapa pembiaran tanpa pagar menurunkan penguasaan mandiri (Bukti: Bastani dkk., 2025; Walters & Wilder, 2023).
+   - *Blok 2:* Mengapa pagar tutor dan verifikasi manusia menjaga hasil belajar sekaligus integritas (Bukti: Bastani dkk., 2025; UNESCO, 2023; COPE, 2023).
+   - *Blok 3:* Antisipasi keberatan (beban waktu verifikasi dosen/mahasiswa) dan batas penerapan di kelas besar (*Acknowledgment & Response*).
+
+## Latihan dan uji pemahaman
+
+### Latihan 1 — Audit 5 Unsur Argumen pada Satu Paragraf
+> **Paragraf contoh:**  
+> *"Di era modern saat ini, AI sangat bermanfaat bagi semua mahasiswa di dunia. Banyak orang menggunakan chatbot setiap hari karena cepat dan canggih. Oleh karena itu, semua universitas harus mewajibkan AI di setiap ujian akhir tanpa syarat."*
+>
+> **Pertanyaan:**
+> 1. Identifikasi minimal **3 kelemahan struktural/argumentatif** paragraf di atas berdasarkan kerangka Booth dkk. (2016).
+> 2. Tulis ulang **1 kalimat klaim (tesis)** yang jauh lebih spesifik, dapat diuji, dan berimbang.
+
+- **Kunci / Indikator jawaban benar:**
+  1. Kelemahan: (a) pembuka klise tanpa masalah spesifik, (b) klaim mutlak/berlebihan (*"semua universitas... tanpa syarat"*), (c) tidak ada *evidence* terverifikasi ("banyak orang" adalah klaim kosong), (d) lompatan logika tanpa *warrant* dari "cepat" ke "wajib di ujian akhir", (e) tidak ada *acknowledgment/batasan*.
+  2. Tesis perbaikan harus spesifik konteksnya, tidak mutlak, dan menyebut mekanisme/syarat (mis. membedakan asesmen formatif berbantuan AI berpagar vs. uji kompetensi mandiri tanpa AI).
+
+### Latihan 2 — Memetakan 3 Move CARS pada Pendahuluan
+Anda akan menulis esai singkat 1.200 kata tentang **risiko sitasi palsu saat memakai LLM untuk tugas kuliah**.
+**Tugas:** Susun 3 poin singkat (masing-masing 1–2 kalimat) yang mewakili **Move 1 (Territory)**, **Move 2 (Niche)**, dan **Move 3 (Occupying the Niche)**.
+
+- **Kunci / Indikator jawaban benar:**
+  - *Move 1:* Menjelaskan meluasnya penggunaan LLM oleh mahasiswa dalam pencarian referensi dan penulisan tugas.
+  - *Move 2:* Menunjuk celah/masalah konkret (mis. tingginya fabrikasi sitasi menurut Walters & Wilder, 2023, dan belum seragamnya protokol cek sitasi di tingkat mahasiswa).
+  - *Move 3:* Menyatakan secara jelas tujuan esai, tesis/rekomendasi protokol verifikasi, dan alur bahasan.
+
+## Referensi terverifikasi
+
+1. **Booth, W. C., Colomb, G. G., Williams, J. M., Bizup, J., & FitzGerald, W. T. (2016).** *The Craft of Research* (4th ed.). Chicago: The University of Chicago Press. ISBN 978-0-226-23973-6.  
+   *Bagian yang mendukung:* Kerangka 5 unsur argumen penelitian (*Claim, Reasons, Evidence, Warrant, Acknowledgment & Response*).
+2. **Swales, J. M., & Feak, C. B. (2012).** *Academic Writing for Graduate Students: Essential Tasks and Skills* (3rd ed.). Ann Arbor: University of Michigan Press. ISBN 978-0-472-03475-8.  
+   *Bagian yang mendukung:* Model pendahuluan CARS (*Create a Research Space*) dan prinsip kohesi/aliran informasi paragraf (*given-before-new*).
+3. **Toulmin, S. E. (2003).** *The Uses of Argument* (Updated ed.). Cambridge: Cambridge University Press. DOI: [https://doi.org/10.1017/CBO9780511840005](https://doi.org/10.1017/CBO9780511840005)  
+   *Bagian yang mendukung:* Struktur dasar penalaran argumentatif (*Claim, Data/Grounds, Warrant, Backing, Qualifier, Rebuttal*).
+
+> **Catatan verifikasi tim:** Tim 05 dan reviewer lintas tim wajib memeriksa langsung bab terkait pada rujukan di atas sebelum mengubah status dari `draft` ke `reviewed`.
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun struktur modul, tabel 5 unsur argumen, diagram Mermaid, contoh esai etika AI, dan 2 latihan audit argumentasi berdasarkan tiga buku rujukan baku.
+- **Pemeriksaan manusia yang diperlukan:** Tim 05 wajib menyelaraskan contoh dengan hasil wawancara kebutuhan menulis mahasiswa (Hari 1–3), mengecek langsung bab pada buku rujukan, dan menguji latihan kepada penguji di luar tim.
+- **Privasi:** Tidak ada draf pribadi mahasiswa atau data sensitif yang dicantumkan.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan review lintas tim sesuai `governance/team-roster.csv`)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(target pilot: ≥2 mahasiswa luar Tim 05 mengerjakan Latihan 1–2 dan menilai kejelasan contoh)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+**Keterkaitan antarartefak Tema 03:**
+- Lanjutkan ke etika penulisan & atribusi: [K-W02 — Integritas akademik, sitasi, dan atribusi AI](03-01-02-k-w02.qmd).
+- Praktikkan penyusunan outline: [S-W01 — Membuat outline dari pertanyaan penelitian](../02-skills/03-02-01-s-w01.qmd) dan [P-W01 — Academic Outline Coach](../03-ai-prompts/03-03-01-p-w01.qmd).
+
+> **Status DRAFT:** Konten awal telah diisi sesuai struktur templat, namun **belum melalui verifikasi penuh manusia, peer review lintas tim, dan uji pengguna**.

@@ -1,0 +1,294 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 920" width="1440" height="920" role="img" aria-labelledby="title desc">
+  <title id="title">Infogram Workflow Proyek Pamungkas Individual — Triune Academic Capstone</title>
+  <desc id="desc">Diagram alur kerja 5 langkah dan 3 tahap (v0.1 ke v0.2 ke v1.0) yang memadukan Collective Intelligence dari repositori GitHub (6 tema, 42 artefak), Artificial Intelligence sebagai intermediari, dan Personal Intelligence di folder privat personal/.</desc>
+
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f294a" />
+      <stop offset="55%" stop-color="#174276" />
+      <stop offset="100%" stop-color="#0d6e7a" />
+    </linearGradient>
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7" />
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d9488" />
+    </marker>
+    <filter id="cardShadow" x="-2%" y="-2%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08" />
+    </filter>
+  </defs>
+
+  <style>
+    .font { font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; }
+    .mono { font-family: "Consolas", "Cascadia Code", monospace; }
+    .h1 { font-size: 26px; font-weight: 700; fill: #ffffff; }
+    .sub { font-size: 13.5px; fill: #dbeafe; }
+    .pill-txt { font-size: 11px; font-weight: 700; letter-spacing: 0.6px; }
+    .sec-title { font-size: 14px; font-weight: 700; fill: #0f294a; letter-spacing: 0.4px; }
+    .card-title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+    .body { font-size: 12px; fill: #334155; }
+    .muted { font-size: 11px; fill: #64748b; }
+    .code { font-size: 11px; fill: #0f172a; font-weight: 600; }
+    .badge { font-size: 11px; font-weight: 700; fill: #ffffff; }
+  </style>
+
+  <!-- Canvas Background -->
+  <rect width="1440" height="920" fill="#f8fafc" />
+
+  <!-- Top Header Banner -->
+  <rect x="0" y="0" width="1440" height="96" fill="url(#headerGrad)" />
+  <rect x="32" y="18" width="228" height="22" rx="11" fill="#ffffff" fill-opacity="0.18" />
+  <text x="146" y="33" text-anchor="middle" class="font pill-txt" fill="#e0f2fe">KIPP TRIUNE ACADEMIC COMMONS</text>
+  <text x="32" y="65" class="font h1">Workflow Proyek Pamungkas Individual — Triune Academic Capstone</text>
+  <text x="32" y="85" class="font sub">Sinergi Collective Intelligence (Repo GitHub) + Artificial Intelligence (Intermediari) + Personal Intelligence (Folder Privat personal/)</text>
+
+  <rect x="1156" y="24" width="252" height="48" rx="10" fill="#ffffff" fill-opacity="0.14" stroke="#93c5fd" stroke-opacity="0.35" />
+  <text x="1282" y="45" text-anchor="middle" class="font" font-size="12" font-weight="700" fill="#ffffff">Evolusi Wajib 3 Tahap</text>
+  <text x="1282" y="62" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#fde68a">v0.1  →  v0.2  →  v1.0</text>
+
+  <!-- ROW 1: DUAL WORKSPACE ARCHITECTURE -->
+  <text x="32" y="122" class="font sec-title">1. ARSITEKTUR RUANG KERJA LOKAL MAHASISWA (SETELAH GIT CLONE)</text>
+
+  <!-- Collective Intelligence Box -->
+  <rect x="32" y="132" width="465" height="106" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.6" filter="url(#cardShadow)" />
+  <rect x="46" y="144" width="184" height="22" rx="6" fill="#1d4ed8" />
+  <text x="138" y="159" text-anchor="middle" class="font badge">COLLECTIVE INTELLIGENCE (CI)</text>
+  <text x="242" y="159" class="mono muted">Sinkron via GitHub</text>
+  <text x="46" y="185" class="font body">• <tspan font-weight="700">topics/</tspan> — 6 Tema, 42 Artefak (12K · 12S · 12P · 6C)</text>
+  <text x="46" y="204" class="font body">• <tspan font-weight="700">learning-paths/</tspan> — 6 Rute PUDAL &amp; 6 Agent Packages</text>
+  <text x="46" y="223" class="font body">• <tspan font-weight="700">datasets/ &amp; templates/</tspan> — Data sintetis &amp; templat Capstone</text>
+
+  <!-- AI Intermediary Center Box -->
+  <rect x="557" y="138" width="326" height="94" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="1.6" filter="url(#cardShadow)" />
+  <rect x="615" y="148" width="210" height="22" rx="6" fill="#d97706" />
+  <text x="720" y="163" text-anchor="middle" class="font badge">ARTIFICIAL INTELLIGENCE (AI)</text>
+  <text x="720" y="189" text-anchor="middle" class="font body" font-weight="700">Intermediari &amp; Kritikus Terpandu</text>
+  <text x="720" y="207" text-anchor="middle" class="font muted">Menjembatani CI → Draft Awal (v0.1) &amp; Enhancemen (v0.2)</text>
+  <text x="720" y="222" text-anchor="middle" class="font muted">Tidak memegang otoritas verifikasi maupun keputusan akhir</text>
+
+  <!-- Personal Intelligence Box -->
+  <rect x="943" y="132" width="465" height="106" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.6" filter="url(#cardShadow)" />
+  <rect x="957" y="144" width="176" height="22" rx="6" fill="#059669" />
+  <text x="1045" y="159" text-anchor="middle" class="font badge">PERSONAL INTELLIGENCE (PI)</text>
+  <text x="1144" y="159" class="mono muted">Privat · .gitignore &amp; !personal/**</text>
+  <text x="957" y="185" class="font body">• <tspan font-weight="700">personal/00-personal-context/</tspan> — Profil A, wawancara, data lokal</text>
+  <text x="957" y="204" class="font body">• <tspan font-weight="700">personal/capstone/</tspan> — stage-1, stage-2, stage-3, &amp; evidence/</text>
+  <text x="957" y="223" class="font body">• <tspan font-weight="700">Kendali Manusia:</tspan> Cek DOI/PDF asli, suara sendiri, &amp; uji O_L</text>
+
+  <!-- Connectors Row 1 -->
+  <line x1="497" y1="185" x2="551" y2="185" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arrowBlue)" />
+  <line x1="883" y1="185" x2="937" y2="185" stroke="#0d9488" stroke-width="2.5" marker-end="url(#arrowTeal)" />
+
+  <!-- ROW 2: 5-STEP WORKFLOW PIPELINE -->
+  <text x="32" y="268" class="font sec-title">2. ALUR EKSEKUSI 5 LANGKAH &amp; 3 TAHAP PRODUKSI KARYA (DI FOLDER personal/capstone/)</text>
+
+  <!-- Step 0 -->
+  <rect x="32" y="280" width="248" height="218" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" filter="url(#cardShadow)" />
+  <rect x="32" y="280" width="248" height="36" rx="12" fill="#1e3a8a" />
+  <rect x="32" y="302" width="248" height="14" fill="#1e3a8a" />
+  <text x="46" y="303" class="font badge">LANGKAH 0 · INISIALISASI</text>
+  <text x="46" y="337" class="font card-title">Siapkan Ruang Privat</text>
+  <text x="46" y="357" class="font body">1. Jalankan skrip inisialisasi:</text>
+  <rect x="44" y="365" width="224" height="34" rx="6" fill="#f1f5f9" stroke="#cbd5e1" />
+  <text x="52" y="380" class="mono code">python scripts/</text>
+  <text x="52" y="393" class="mono code">init_personal_capstone.py</text>
+  <text x="46" y="418" class="font body">2. Isi <tspan font-weight="700">00-personal-context/</tspan></text>
+  <text x="46" y="436" class="font body">3. Kunci <tspan font-weight="700">brief-pudal.md</tspan></text>
+  <text x="58" y="452" class="font muted">(Masalah pribadi, A → B,</text>
+  <text x="58" y="466" class="font muted">batas privasi &amp; izin data)</text>
+  <rect x="44" y="476" width="224" height="16" rx="4" fill="#eff6ff" />
+  <text x="156" y="488" text-anchor="middle" class="font muted" font-weight="700">Output: 17 berkas starter aman</text>
+
+  <!-- Arrow 0 -> 1 -->
+  <line x1="280" y1="389" x2="306" y2="389" stroke="#334155" stroke-width="2.2" marker-end="url(#arrowDark)" />
+
+  <!-- Stage 1 -->
+  <rect x="314" y="280" width="256" height="218" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.6" filter="url(#cardShadow)" />
+  <rect x="314" y="280" width="256" height="36" rx="12" fill="#d97706" />
+  <rect x="314" y="302" width="256" height="14" fill="#d97706" />
+  <text x="328" y="303" class="font badge">TAHAP 1 · CI + AI → v0.1</text>
+  <text x="328" y="337" class="font card-title">Generasi Draft Awal</text>
+  <text x="328" y="358" class="font body">• AI membaca <tspan font-weight="700">brief-pudal.md</tspan>,</text>
+  <text x="336" y="374" class="font body"><tspan font-weight="700">learning-paths/</tspan> &amp; <tspan font-weight="700">01-knowledge/</tspan></text>
+  <text x="328" y="395" class="font body">• Menghasilkan kerangka utuh 6 bab</text>
+  <text x="336" y="411" class="mono code">stage-1-draft-awal/draft-v0.1.qmd</text>
+  <text x="328" y="432" class="font body">• Audit kelemahan awal di</text>
+  <text x="336" y="448" class="mono code">stage-1-log.md</text>
+  <text x="336" y="464" class="font muted">(bagian generik, data &amp; DOI belum cek)</text>
+  <rect x="326" y="476" width="232" height="16" rx="4" fill="#fffbeb" />
+  <text x="442" y="488" text-anchor="middle" class="font" font-size="11" font-weight="700" fill="#b45309">Sifat v0.1: Cepat &amp; luas, masih mentah</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="570" y1="389" x2="596" y2="389" stroke="#334155" stroke-width="2.2" marker-end="url(#arrowDark)" />
+
+  <!-- Stage 2 -->
+  <rect x="604" y="280" width="268" height="218" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="1.6" filter="url(#cardShadow)" />
+  <rect x="604" y="280" width="268" height="36" rx="12" fill="#0284c7" />
+  <rect x="604" y="302" width="268" height="14" fill="#0284c7" />
+  <text x="618" y="303" class="font badge">TAHAP 2 · + PROMPT KHUSUS → v0.2</text>
+  <text x="618" y="337" class="font card-title">Enhancemen 6 Tema CI</text>
+  <text x="618" y="358" class="font body">• Bedah bagian spesifik <tspan font-weight="700">v0.1</tspan> dengan</text>
+  <text x="626" y="374" class="font body"><tspan font-weight="700">03-ai-prompts/</tspan> &amp; <tspan font-weight="700">02-skills/</tspan> tiap tema</text>
+  <text x="618" y="395" class="font body">• Hasilkan 6 modul khusus (<tspan font-weight="700">lihat Row 3</tspan>)</text>
+  <text x="618" y="415" class="font body">• Gabungkan menjadi:</text>
+  <text x="626" y="431" class="mono code">stage-2-draft-khusus/draft-v0.2.qmd</text>
+  <text x="618" y="451" class="font body">• Rekam proses di <tspan class="mono code">stage-2-enhancement.md</tspan></text>
+  <rect x="616" y="476" width="244" height="16" rx="4" fill="#f0f9ff" />
+  <text x="738" y="488" text-anchor="middle" class="font" font-size="11" font-weight="700" fill="#0369a1">Sifat v0.2: Tajam &amp; metodologis per tema</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="872" y1="389" x2="898" y2="389" stroke="#334155" stroke-width="2.2" marker-end="url(#arrowDark)" />
+
+  <!-- Stage 3 -->
+  <rect x="906" y="280" width="264" height="218" rx="12" fill="#ffffff" stroke="#059669" stroke-width="1.6" filter="url(#cardShadow)" />
+  <rect x="906" y="280" width="264" height="36" rx="12" fill="#059669" />
+  <rect x="906" y="302" width="264" height="14" fill="#059669" />
+  <text x="920" y="303" class="font badge">TAHAP 3 · PERSONAL INTEL → v1.0</text>
+  <text x="920" y="337" class="font card-title">Penyempurnaan Final PI</text>
+  <text x="920" y="357" class="font body">• Buka &amp; cek langsung <tspan font-weight="700">≥5 PDF/DOI asli</tspan></text>
+  <text x="920" y="375" class="font body">• <tspan font-weight="700">Restart &amp; Run All</tspan> notebook + cek grafik</text>
+  <text x="920" y="393" class="font body">• Suntik konteks lokal &amp; suara sendiri di:</text>
+  <text x="928" y="409" class="mono code">stage-3-final-result/karya-final-v1.0.qmd</text>
+  <text x="920" y="428" class="font body">• Bukti evolusi + ≥3 koreksi error AI:</text>
+  <text x="928" y="444" class="mono code">delta-triune.md</text>
+  <text x="920" y="462" class="font body">• Atribusi COPE &amp; refleksi: <tspan class="mono code">ai-ledger.md</tspan></text>
+  <rect x="918" y="476" width="240" height="16" rx="4" fill="#ecfdf5" />
+  <text x="1038" y="488" text-anchor="middle" class="font" font-size="11" font-weight="700" fill="#047857">Sifat v1.0: Terverifikasi, autentik, bernilai</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="1170" y1="389" x2="1196" y2="389" stroke="#334155" stroke-width="2.2" marker-end="url(#arrowDark)" />
+
+  <!-- Step 4 -->
+  <rect x="1204" y="280" width="204" height="218" rx="12" fill="#ffffff" stroke="#6366f1" stroke-width="1.6" filter="url(#cardShadow)" />
+  <rect x="1204" y="280" width="204" height="36" rx="12" fill="#4f46e5" />
+  <rect x="1204" y="302" width="204" height="14" fill="#4f46e5" />
+  <text x="1218" y="303" class="font badge">LANGKAH 4 · SHOWCASE</text>
+  <text x="1218" y="337" class="font card-title">Render &amp; Uji O_L</text>
+  <text x="1218" y="357" class="font body">• Render mandiri Quarto:</text>
+  <text x="1226" y="373" class="mono code">karya-final-v1.0.html</text>
+  <text x="1226" y="388" class="mono code">presentasi-taida.html</text>
+  <text x="1218" y="409" class="font body">• Presentasi <tspan font-weight="700">5' TAIDA</tspan></text>
+  <text x="1226" y="425" class="font muted">(5 slide ≤40 kata + Q&amp;A</text>
+  <text x="1226" y="439" class="font muted">lisan TANPA AI)</text>
+  <text x="1218" y="460" class="font body">• <tspan font-weight="700">Umpan balik PI → CI:</tspan></text>
+  <rect x="1216" y="476" width="180" height="16" rx="4" fill="#eef2ff" />
+  <text x="1306" y="488" text-anchor="middle" class="font" font-size="11" font-weight="700" fill="#4338ca">PR perbaikan umum ke GitHub</text>
+
+  <!-- Vertical connector from Stage 2 down to Row 3 (6 Themes) -->
+  <line x1="738" y1="498" x2="738" y2="528" stroke="#0284c7" stroke-width="2.2" stroke-dasharray="5,4" marker-end="url(#arrowBlue)" />
+
+  <!-- ROW 3: 6-THEME INTEGRATION MATRIX IN STAGE 2 -->
+  <rect x="32" y="534" width="1376" height="214" rx="14" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.5" />
+  <text x="50" y="560" class="font sec-title">3. INTEGRASI SELURUH 6 TEMA PORTAL PADA TAHAP 2 (stage-2-draft-khusus/)</text>
+  <text x="1390" y="560" text-anchor="end" class="font muted">Setiap tema meng-enhance satu bab organik karya final</text>
+
+  <!-- Theme Card 1: T06 -->
+  <rect x="50" y="574" width="214" height="156" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.4" />
+  <rect x="50" y="574" width="214" height="28" rx="10" fill="#0f766e" />
+  <rect x="50" y="592" width="214" height="10" fill="#0f766e" />
+  <text x="62" y="593" class="font badge">1 · TEMA 06 · PROBLEM SOLVING</text>
+  <text x="62" y="620" class="mono code">P-P01/02 · S-P01/02</text>
+  <text x="62" y="639" class="font body">• Problem framing netral</text>
+  <text x="62" y="656" class="font body">• 5 Whys &amp; Fishbone</text>
+  <text x="62" y="673" class="font body">• Decision Matrix + Sensitivitas</text>
+  <text x="62" y="690" class="font body">• Project Premortem</text>
+  <text x="62" y="716" class="mono muted">→ t06-problem-decision.md</text>
+
+  <!-- Theme Card 2: T01 -->
+  <rect x="275" y="574" width="214" height="156" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4" />
+  <rect x="275" y="574" width="214" height="28" rx="10" fill="#1d4ed8" />
+  <rect x="275" y="592" width="214" height="10" fill="#1d4ed8" />
+  <text x="287" y="593" class="font badge">2 · TEMA 01 · AI FOR LEARNING</text>
+  <text x="287" y="620" class="mono code">P-L01/02 · S-L01/02</text>
+  <text x="287" y="639" class="font body">• Peta konsep teori inti</text>
+  <text x="287" y="656" class="font body">• Dialog Socratic Tutor</text>
+  <text x="287" y="673" class="font body">• Kalibrasi keyakinan (1–5)</text>
+  <text x="287" y="690" class="font body">• Perbaikan miskonsepsi</text>
+  <text x="287" y="716" class="mono muted">→ t01-concept-mastery.md</text>
+
+  <!-- Theme Card 3: T02 -->
+  <rect x="500" y="574" width="214" height="156" rx="10" fill="#ffffff" stroke="#047857" stroke-width="1.4" />
+  <rect x="500" y="574" width="214" height="28" rx="10" fill="#047857" />
+  <rect x="500" y="592" width="214" height="10" fill="#047857" />
+  <text x="512" y="593" class="font badge">3 · TEMA 02 · LITERATURE</text>
+  <text x="512" y="620" class="mono code">P-R01/02 · S-R01/02</text>
+  <text x="512" y="639" class="font body">• Zero-Fabrication Gate DOI</text>
+  <text x="512" y="656" class="font body">• Structured Paper Cards</text>
+  <text x="512" y="673" class="font body">• Matriks Concept-Centric</text>
+  <text x="512" y="690" class="font body">• ≥2 Research Gap berbasis tabel</text>
+  <text x="512" y="716" class="mono muted">→ t02-literature-matrix.md</text>
+
+  <!-- Theme Card 4: T04 -->
+  <rect x="725" y="574" width="214" height="156" rx="10" fill="#ffffff" stroke="#0369a1" stroke-width="1.4" />
+  <rect x="725" y="574" width="214" height="28" rx="10" fill="#0369a1" />
+  <rect x="725" y="592" width="214" height="10" fill="#0369a1" />
+  <text x="737" y="593" class="font badge">4 · TEMA 04 · CODING &amp; DATA</text>
+  <text x="737" y="620" class="mono code">P-C01/02 · S-C01/02</text>
+  <text x="737" y="639" class="font body">• Validasi data 5 pilar</text>
+  <text x="737" y="656" class="font body">• Fungsi modular + assert</text>
+  <text x="737" y="673" class="font body">• Agregasi Pandas &amp; plot</text>
+  <text x="737" y="690" class="font body">• Audit batas klaim statistik</text>
+  <text x="737" y="716" class="mono muted">→ t04-analysis.ipynb</text>
+
+  <!-- Theme Card 5: T05 -->
+  <rect x="950" y="574" width="214" height="156" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="1.4" />
+  <rect x="950" y="574" width="214" height="28" rx="10" fill="#7c3aed" />
+  <rect x="950" y="592" width="214" height="10" fill="#7c3aed" />
+  <text x="962" y="593" class="font badge">5 · TEMA 05 · VISUAL &amp; TAIDA</text>
+  <text x="962" y="620" class="mono code">P-V01/02 · S-V01/02</text>
+  <text x="962" y="639" class="font body">• VKS 6 butir &amp; palet aksesibel</text>
+  <text x="962" y="656" class="font body">• Diagram Mermaid / grafik 2D</text>
+  <text x="962" y="673" class="font body">• Uji 5 detik keterpahaman</text>
+  <text x="962" y="690" class="font body">• 5 Slide Assertion-Evidence</text>
+  <text x="962" y="716" class="mono muted">→ t05-visuals-taida/</text>
+
+  <!-- Theme Card 6: T03 -->
+  <rect x="1175" y="574" width="214" height="156" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="1.4" />
+  <rect x="1175" y="574" width="214" height="28" rx="10" fill="#c2410c" />
+  <rect x="1175" y="592" width="214" height="10" fill="#c2410c" />
+  <text x="1187" y="593" class="font badge">6 · TEMA 03 · WRITING</text>
+  <text x="1187" y="620" class="mono code">P-W01/02 · S-W01/02</text>
+  <text x="1187" y="639" class="font body">• Argumentative Outline (CARS)</text>
+  <text x="1187" y="656" class="font body">• Kritik diagnostik 4 dimensi</text>
+  <text x="1187" y="673" class="font body">• Triase Terima/Modif/Tolak</text>
+  <text x="1187" y="690" class="font body">• Atribusi AI 4 unsur (COPE)</text>
+  <text x="1187" y="716" class="mono muted">→ t03-argument-outline.md</text>
+
+  <!-- ROW 4: BOTTOM SUMMARY CARDS (RUBRIC + QUALITY GATE + FEEDBACK LOOP) -->
+  <!-- Rubric Card -->
+  <rect x="32" y="766" width="540" height="126" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" filter="url(#cardShadow)" />
+  <text x="48" y="790" class="font sec-title">USULAN RUBRIK PENILAIAN CAPSTONE (100%)</text>
+  <!-- Stacked Bar -->
+  <rect x="48" y="802" width="152" height="16" rx="3" fill="#1d4ed8" />
+  <rect x="202" y="802" width="127" height="16" rx="3" fill="#0284c7" />
+  <rect x="331" y="802" width="102" height="16" rx="3" fill="#059669" />
+  <rect x="435" y="802" width="76" height="16" rx="3" fill="#d97706" />
+  <rect x="513" y="802" width="43" height="16" rx="3" fill="#4f46e5" />
+  <text x="48" y="838" class="font body"><tspan font-weight="700" fill="#1d4ed8">30%</tspan> Karya Final v1.0 &amp; Integrasi 6 Tema   ·   <tspan font-weight="700" fill="#0284c7">25%</tspan> Lompatan Nilai 3 Tahap (v0.1→v0.2→v1.0)</text>
+  <text x="48" y="858" class="font body"><tspan font-weight="700" fill="#059669">20%</tspan> Verifikasi Sumber &amp; Integritas AI   ·   <tspan font-weight="700" fill="#d97706">15%</tspan> Uji Mandiri Tanpa AI (O_L) &amp; TAIDA</text>
+  <text x="48" y="878" class="font body"><tspan font-weight="700" fill="#4f46e5">10%</tspan> Refleksi Metakognitif &amp; Umpan Balik PI → CI</text>
+
+  <!-- Deliverables Card -->
+  <rect x="590" y="766" width="420" height="126" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" filter="url(#cardShadow)" />
+  <text x="606" y="790" class="font sec-title">PAKET KELUARAN WAJIB INDIVIDU</text>
+  <text x="606" y="814" class="font body">✓ <tspan font-weight="700">karya-final-v1.0.qmd / HTML / PDF</tspan> (6 bab terpadu)</text>
+  <text x="606" y="834" class="font body">✓ <tspan font-weight="700">presentasi-taida.qmd / HTML</tspan> (5 slide ≤40 kata)</text>
+  <text x="606" y="854" class="font body">✓ <tspan font-weight="700">delta-triune.md</tspan> (bukti v0.1 → v0.2 → v1.0 &amp; koreksi AI)</text>
+  <text x="606" y="874" class="font body">✓ <tspan font-weight="700">t04-analysis.ipynb</tspan> + <tspan font-weight="700">ai-ledger.md</tspan> (cek ≥5 DOI &amp; O_L)</text>
+
+  <!-- Core Principles Card -->
+  <rect x="1028" y="766" width="380" height="126" rx="12" fill="#0f294a" filter="url(#cardShadow)" />
+  <text x="1044" y="790" class="font" font-size="13.5" font-weight="700" fill="#93c5fd">PRINSIP KUNCI TRIUNE INTELLIGENCE</text>
+  <text x="1044" y="815" class="font" font-size="12" fill="#f8fafc">1. AI membantu; manusia memeriksa &amp; bertanggung jawab.</text>
+  <text x="1044" y="836" class="font" font-size="12" fill="#f8fafc">2. Nol fabrikasi sitasi, angka statistik, atau hasil uji.</text>
+  <text x="1044" y="857" class="font" font-size="12" fill="#f8fafc">3. Folder personal/ tetap privat; hanya perbaikan umum</text>
+  <text x="1058" y="874" class="font" font-size="12" fill="#cbd5e1">yang dikontribusikan balik (PI → CI) via Pull Request.</text>
+
+  <!-- Footer -->
+  <text x="32" y="909" class="font muted">KIPP Triune Academic Commons · Sumber panduan: docs/individual-capstone.qmd · Skrip: scripts/init_personal_capstone.py</text>
+  <text x="1408" y="909" text-anchor="end" class="font muted">Visualisasi vektor bebas distorsi · Palet kontras tinggi</text>
+</svg>
