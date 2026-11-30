@@ -1,0 +1,55 @@
+---
+title: "Ujian Akhir Semester"
+format:
+  typst:
+    page-orientation: landscape
+---
+
+::: {.callout-important title="Tip with Title"}
+Tugas ini di kumpulkan ke dalam portal tugas mingguan pada .
+:::
+
+Buat tulisaan dan presentasi 5 menit yang mendorong orang lain (pembaca) untuk melakukan aksi yang disarankan. Aksi ini adalah solusi dari masalah yang dihadapi pembaca. Strategi penulisan ini menggunakan pendekatan TAIDA (Target, Attention, Interest, Desire, Action) yang memandu pembaca untuk memahami masalah dan solusi yang ditawarkan.
+
+Tugas ini memanfaatkan semua kompetensi yang telah dipelajari dalam Kuliah, termasuk kemampuan untuk memecahkan masalah, menulis dokumen akademik, dan membuat presentasi visual. Tugas ini juga mengharuskan peserta untuk mengintegrasikan elemen tematik dari semua fase dalam portal academic common, mulai dari pembelajaran awal hingga publikasi.
+
+# Tulisan
+
+Tulisan ilmiah menggunakan struktur yang memandu pembaca untuk memahami masalah dan solusi yang ditawarkan. Struktur ini terdiri dari pendahuluan, studi literatur, metoda, hasil dan diskusi, kesimpulan dan saran. Setiap bagian memiliki tujuan tertentu dalam membimbing pembaca melalui proses pemahaman masalah dan solusi.
+
+# Presentasi
+
+Presentasi yang efektif menggunakan pendekatan TAIDA untuk menarik perhatian audiens, membangkitkan minat mereka terhadap solusi yang ditawarkan, dan mendorong mereka untuk mengambil tindakan. Presentasi ini harus jelas, ringkas, dan fokus pada pesan utama yang ingin disampaikan.
+
+# Elemen tematik
+
+Tulisan dan presentasi harus mencakup elemen tematik yang relevan dengan masalah dan solusi yang dibahas. Elemen ini membantu pembaca dan audiens untuk memahami konteks dan pentingnya masalah serta solusi yang diusulkan.
+
+- Tema 1: Learning
+- Tema 2: Field Study and Literature
+- Tema 3: Academic Document Writing
+- Tema 4: Research and Development (coding, prototyping, testing)
+- Tema 5: VisualPresentation Document
+- Tema 6: Problem Solving and Innovation and Improvement
+
+# Strategi Penulisan
+
+|   | Target | Attention | Interest | Desire | Act |
+|------------|------------|------------|------------|------------|------------|
+| Tujuan | Pembaca Setuju Dengan Kesimpulan Aksi | Pembaca menganggap kesimpulan ini penting baginya | Pembaca percaya kesimpulan in benar | Pembaca memutuskan menuruti kesimpulan ini | Pembaca melaksan kesimpulan imi |
+| *Pendahuluan* | Memperkenalkan aksi dan menawarkannya untuk dikerjakan | \(1\) Sampaikan bahwa pembaca memiliki masalah atau peluang dan mengajak untuk melakukan aksi |  |  |  |
+| *Studi Literatur* | Menjelaskan akar masalah, serta pilihan aksi yang ada, dengan kelebihan dan kekurangan | \(2\) Pilihan aksi ada apa saja dengan kelebihan dan kekuranganya | \(3\) Konsep ilmiah tentang permaslahan ini apa, Akar masalah apa |  |  |
+| *Metoda* | Menerangkan aksi dan alasan nya |  | \(4\) Solusi yang baru itu apa dan Jelaskan cara kerja |  |  |
+| *Hasil dan Diskusi* | sampaikan bukti keberhasilan aksi |  |  | \(5\) Jelaskan hasil bila kesimpulan dijalankan konsisten dengan cara kerja |  |
+| *Kesimpulan dan Saran* | Aksi yang disampaikan adalah solusi terbaik buat pembaca |  |  |  | \(6\) Ajak untuk melakukannya serta saran tambahan dan what next |
+
+# Elemen dan Tema
+
+|   | 1 Learning | 2 Studi Literatur | 3 Academic Writing | 4 Coding & Data | 4 Visualizing | 6 Problem Solving |
+|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
+| \(3\) Konsep ilmiah tentang permasalahan ini apa, Akar masalah apa | Ya |  | ya |  | ya | ya |
+| \(4\) Solusi yang baru itu apa dan Jelaskan cara kerja |  |  | Ya | ya | ya | ya |
+| \(2\) Pilihan aksi ada apa saja dengan kelebihan dan kekuranganya |  | ya | Ya |  | ya |  |
+| \(1\) Sampaikan bahwa pembaca memiliki masalah atau peluang dan mengajak untuk melakukan aksi |  |  | ya |  | ya | ya |
+| \(5\) Jelaskan hasil bila kesimpulan dijalankan konsisten dengan cara kerja |  |  | ya |  | ya |  |
+| \(6\) Ajak untuk melakukannya serta saran tambahan dan what next |  |  | ya |  | ya |  |

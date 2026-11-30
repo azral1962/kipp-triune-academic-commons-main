@@ -1,0 +1,18 @@
+# Tahapan Belajar UAS
+## Belajar TISE
+Fase awal belajar tentang cara memecahkan masalah menggunakan pendekatan dan paradigma TISE, dimana masalah di pandang sebagai gap antara titik A dan Titik B dari Stakeholders. Gap ini berupa ketersediaan PSKVE (produk, servicem knowledge, value, environment). Solusi adalah jaringan rute pertukaran PSKVE yang menghubungkan A dan B yang bisa ditempuh oleh stakeholder. Ini pada dasarnya menggunakan Tema 1 untuk mempelajari Tema 6. Disini dipelajari juga pendekatan lima layer pemecahan masalah (smart engine), serta siklus cerdas PUDAL menggunakan Triune Intelligence. Suatu solusi pada prinsipnya adalah sebuah ekosistem yang mengkonversikan sumber PSKVE yang berlimpah dan murah menjadi PSKVE yang dibutuhkan stakeholder. Dan solusi itu mungkin bila stakeholders mampu membayar biaya sumber PSKVE ditambah dengan biaya mengkonversikannya menjadi PSKVE yang dibutuhkan.  Luaran dari fase ini adalah template dokumen Master  Dengan Plot TAIDA (Target: Stakeholdres, Attention: Your attention please, I know what your problems  are, Interest: I do have solution lke this, Desire: how it works and it's logic, Action: you can afford it, access it and use it.) 
+
+## Fase Studi Lapangan dan Literatur
+Fase berikutnya (Tema 2) adalah studi lapangan dan literatur yang menerapkan kompetensi pemecahan masalah pada situasi yang nyata, melakukan observasi dan studi pustaka untuk menemukan masalah dan memformulasikan nya dan menemukan solusi-solusi yang sudah ada. Disini ditemukan ekosistem yang saat ini bekerja. Ini kemudian dipetakan menjadi titk A, Titik B, rute sesuai paradigma TISE. Di sini juga ditetapkan ukuran keberhasilan, misalnya lebih terjangkau, berkualitas, lebih ber fitur, lebih mencerdaskan, dan lebih hemat. Hasilnya Dokumen Akademik (Tema 3) dan Dokumen Presentasi (Tema 5)
+
+## Fase Gagasan Riset dan Development
+Fase berikutnya menggagas rute baru yang lebih baik (Tema 6). Di sini inovasi di satu atau lebih layer dihipotesis kan. lalu rencana untuk mewujukan nya di usulkan menjadi proposal riset dan development, di mana satu demi satu layer di rencanaka perwujudkan (Tema 4), dan direncanakan cara mengukur kinerja nya (Tema 5). Di sini kita mensetup Mini Lab untuk menajdi konteks dari ekosistem yang hendak digunakan. Hasilnya Dokmen Akademik dan Dokumen Presentasi
+
+### Fase Implementasi dan Evaluasi
+Fase berikutnya adalah implementasi dan evaluasi (Tema 4 dan 5). Di sini rute baru yang diusulkan diimplementasikan, dan kinerjanya diukur. Hasilnya Dokumen Akademik dan Dokumen Presentasi
+
+### Fase Publikasi dan Komersialisasi
+Fase terakhir adalah publikasi dan komersialisasi (Tema 4 dan 5).
+
+## Buku Master
+Buku Master adalah buku yang memuat semua dokumen akademik dan dokumen presentasi dari semua fase belajar UAS. Buku Master ini bisa diakses oleh semua stakeholder yang berkepentingan. Buku Master ini juga bisa menjadi referensi bagi stakeholder lain yang ingin memecahkan masalah serupa.
