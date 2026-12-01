@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-01",
+  "date_basis": "User Asia/Jakarta work date; publication cutoff follows protocol",
+  "search_requests": 6,
+  "exact_queries": 8,
+  "planned_queries": 6,
+  "access_followup_queries": 2,
+  "request_note": "First request batched queries1-3; five subsequent requests each had one query. Open/find/click are source access, not search queries.",
+  "access_notes": [
+    {"id":"A01","access":"Publisher full article and correction opened; correction concerns Osbert Bastani affiliation; Table1 and ExperimentalDesign inspected."},
+    {"id":"A02","access":"NatureHTML/PDF and DOI redirects fail with idp500; Springer alternate unavailable; PMC recaptcha. No core effects extracted."},
+    {"id":"A03","access":"Science final metadata/abstract; supplement click redirected cookieAbsent. MIT original15page workingpaper March2 opened for MethodsResults. Do not merge453final with444preprint."},
+    {"id":"A04","access":"Published42page originalPDF on PHBern institutional mirror; arxivHTML only appendix inspected, not treated independent study. Methods/Results/Appendix conflict retained."},
+    {"id":"A05","access":"SpringerHTML and28pagePDF inspected. Direct tableURL failed; table13 obtained in publisherPDF. Delayed timing conflict retained."},
+    {"id":"A06","access":"ScienceDirect DOI403; published13page PDF on CSU East Bay read. Bibliographic header and MethodsTable2 inspected."},
+    {"id":"A07","access":"arxivHTMLv1August has corrupt numerical substitutions; latest PDFtitleOctober2026 used exclusively for outcome extraction. PDF source100pages; no versionnumber guessed."},
+    {"id":"A08","access":"Springer original fullHTML, Methods and RQ1/RQ2results inspected. Sharedguardrails and missingT2 checked."},
+    {"id":"A09","access":"OriginalIZA18338 Methods/Table1 read, then excluded as duplicate of coordinatorR03; no repeated effects."},
+    {"id":"A10","access":"Original projectpage identifies simulation plus reanalysis; not independent trial."},
+    {"id":"A11","access":"Publisher metadata/abstract identifies criticalreview; context only."}
+  ],
+  "correction_check_limit": "Visible notices inspected where surfaced; no claim of comprehensive retraction or correction search.",
+  "copyright": "No full original papers or search snippets copied into repository. Notes are brief paraphrase, metadata and links; source cards point to one primary record."
+}

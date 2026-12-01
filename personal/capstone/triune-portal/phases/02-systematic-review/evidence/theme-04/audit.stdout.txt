@@ -1,0 +1,1 @@
+{"valid_structure": true, "complete_inputs": true, "counts": {"registry_records": 27, "by_strand": {"coordinator": 4, "theme-02": 11, "theme-06": 12}, "by_status": {"core": 9, "core_preprint": 7, "context": 2, "awaiting_fulltext": 7, "exclude": 2}, "outcome_rows": 34, "core_outcome_rows": 33}, "errors": 0, "warnings": 0}

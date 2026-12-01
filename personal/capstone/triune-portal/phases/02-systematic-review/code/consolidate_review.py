@@ -28,21 +28,33 @@ def csv_out(name, fields, rows):
         writer.writerows(rows)
 
 
+def study_key(study):
+    doi = str(study.get('doi', '')).strip().lower()
+    title = str(study.get('title', '')).strip().lower()
+    if doi not in ('', 'not_available', 'none'):
+        return 'doi:' + doi
+    if title not in ('', 'not_available'):
+        return 'title:' + re.sub(r'\W+', '', title)
+    return 'url:' + str(study.get('url'))
+
+
 def main():
     source_paths = [BASE / f'evidence/{strand}/studies.json' for strand in ('theme-02', 'theme-06', 'coordinator')]
     search_paths = [BASE / f'evidence/{strand}/searches.json' for strand in ('theme-02', 'theme-06', 'coordinator')]
     studies, seen, screen, outcomes, searches = [], {}, [], [], []
+    # Prefer an inspected full source over an excluded cross-reference encountered first.
+    rank = {'core': 0, 'core_preprint': 1, 'context': 2, 'awaiting_fulltext': 3, 'exclude': 4}
+    candidates = [s for path in source_paths for s in read(path)['studies']]
+    for candidate in sorted(candidates, key=lambda s: rank.get(s['status'], 9)):
+        seen.setdefault(study_key(candidate), candidate['id'])
     for source in source_paths:
         for raw in read(source)['studies']:
             study = dict(raw)
             study['source_record'] = source.relative_to(BASE).as_posix()
             doi = str(study.get('doi', '')).strip().lower()
             usable_doi = doi not in ('', 'not_available', 'none')
-            title = str(study.get('title', '')).strip().lower()
-            key = ('doi:' + doi if usable_doi else
-                   'title:' + re.sub(r'\W+', '', title) if title not in ('', 'not_available') else
-                   'url:' + str(study.get('url')))
-            if key in seen:
+            key = study_key(study)
+            if key in seen and seen[key] != study['id']:
                 study['duplicate_of'] = seen[key]
                 study['status'] = 'duplicate'
             else:
@@ -83,7 +95,7 @@ def main():
     destination = BASE / 'evidence/coordinator'
     destination.mkdir(exist_ok=True)
     (destination / 'registry.json').write_text(json.dumps({'studies': studies}, ensure_ascii=False, indent=2), encoding='utf-8')
-    summary = {'candidate_reports': len(studies), 'status_counts': dict(collections.Counter(s['status'] for s in studies)),
+    summary = {'candidate_records': len(studies), 'unique_reports_after_dedup': sum(s['status'] != 'duplicate' for s in studies), 'status_counts': dict(collections.Counter(s['status'] for s in studies)),
                'outcome_rows': len(outcomes), 'query_records': len(searches),
                'limits': ['Counts concern assessed candidates, not all search hits',
                           'Core includes heterogeneous empirical designs, not equivalent independent randomized trials',

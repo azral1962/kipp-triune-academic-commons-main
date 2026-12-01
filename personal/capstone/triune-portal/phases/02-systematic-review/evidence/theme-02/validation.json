@@ -1,0 +1,19 @@
+{
+  "json_parse": "passed",
+  "study_count": 11,
+  "status_counts": {
+    "core": 5,
+    "awaiting_fulltext": 1,
+    "core_preprint": 2,
+    "context": 1,
+    "exclude": 2
+  },
+  "outcome_rows": 18.0,
+  "exact_queries": 8,
+  "source_cards": 11,
+  "duplicate_ids": 0,
+  "schema_issues": [],
+  "local_link_issues": [],
+  "worker_words": 1082,
+  "scope": "record validation only, no experimental or statistical analysis"
+}

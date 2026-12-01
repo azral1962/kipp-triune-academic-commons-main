@@ -1,0 +1,90 @@
+{
+  "command": [
+    "C:\\Python314\\python.exe",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\phases\\02-systematic-review\\code\\theme-04\\audit_evidence.py",
+    "--output",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\phases\\02-systematic-review\\evidence\\theme-04\\audit.json"
+  ],
+  "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+  "started_at_utc": "2026-12-01T04:13:42.059951+00:00",
+  "finished_at_utc": "2026-12-01T04:13:42.383031+00:00",
+  "exit_code": 0,
+  "stdout": "audit.stdout.txt",
+  "stderr": "audit.stderr.txt",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "code_sha256": "49202b69840d5cee66fd12fa2d9b8198202e0e06e837a2e6981297a6b08d20cd",
+  "raw_before_sha256": {
+    "evidence\\coordinator\\studies.json": "b0434d3dc23d24d507207f59fb0bc186acad006ca437408606a58c5456ab0ad9",
+    "evidence\\theme-02\\studies.json": "4c17720c7e936e2025558f1095e9329e047143f8817de3fbcce47332db184790",
+    "evidence\\theme-06\\studies.json": "5d1455468fa930b04ae25fc9bd267382383e353f4cd48ca5285bf8aee6485201"
+  },
+  "raw_after_sha256": {
+    "evidence\\coordinator\\studies.json": "b0434d3dc23d24d507207f59fb0bc186acad006ca437408606a58c5456ab0ad9",
+    "evidence\\theme-02\\studies.json": "4c17720c7e936e2025558f1095e9329e047143f8817de3fbcce47332db184790",
+    "evidence\\theme-06\\studies.json": "5d1455468fa930b04ae25fc9bd267382383e353f4cd48ca5285bf8aee6485201"
+  },
+  "raw_unchanged": true,
+  "negative_checks": {
+    "temporary_copied_duplicate_id_detected": true,
+    "temporary_missing_datasets_refused": true
+  },
+  "csv_checks": {
+    "checked": true,
+    "row_counts": {
+      "screening.csv": 27,
+      "evidence-matrix.csv": 33,
+      "search-log.csv": 20
+    },
+    "screening_decisions": {
+      "core": 9,
+      "awaiting_fulltext": 7,
+      "core_preprint": 7,
+      "duplicate": 1,
+      "exclude": 1,
+      "context": 2
+    },
+    "screening_ids_match_raw": true,
+    "matrix_outcome_counts_match_selected_raw": true,
+    "expected_matrix_by_id": {
+      "R01": 3,
+      "R02": 2,
+      "R03": 2,
+      "A01": 4,
+      "A03": 2,
+      "A04": 3,
+      "A05": 2,
+      "A06": 1,
+      "A07": 4,
+      "A08": 2,
+      "C01": 1,
+      "C02": 2,
+      "C03": 2,
+      "C04": 1,
+      "C05": 1,
+      "C06": 1
+    },
+    "actual_matrix_by_id": {
+      "A01": 4,
+      "A03": 2,
+      "A04": 3,
+      "A05": 2,
+      "A06": 1,
+      "A07": 4,
+      "A08": 2,
+      "C01": 1,
+      "C02": 2,
+      "C03": 2,
+      "C04": 1,
+      "C05": 1,
+      "C06": 1,
+      "R01": 3,
+      "R02": 2,
+      "R03": 2
+    },
+    "csv_sha256": {
+      "screening.csv": "93dae7830c5ec4cfe5c423b5024ff853f283c10c6449bf7e5bb03592f5aaf4d2",
+      "evidence-matrix.csv": "1cd13ca8beb20ee60c5bace1b70bc6a8e8e87bb5f8efe3bd49716c305be7a85b",
+      "search-log.csv": "7fea6fbf5ae96742151426acde2b7d3cc5c3980828ea8ade28d554e18fcbb2b1"
+    }
+  }
+}
