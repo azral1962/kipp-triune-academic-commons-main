@@ -1,0 +1,519 @@
+[
+  {
+    "study_id": "A01",
+    "title": "Where and with whom does a brief social-belonging intervention promote progress in college?",
+    "authors": [
+      "Gregory M. Walton et al."
+    ],
+    "year": 2023,
+    "doi": "10.1126/science.ade4420",
+    "url": "https://www.gregorywalton.com/uploads/4/9/4/4/49448111/waltonetal2023.pdf",
+    "access": "Author-hosted original main PDF read; PubMed erratum indexed; journal erratum403. Corrected supplementary file reported to coordinator separately, not inspected by this worker.",
+    "decision": "include",
+    "reason": "Primary multisite college RCT; context-dependent relational alternative.",
+    "design": "Double-blind randomized field trial, two cohorts,22institutions",
+    "population": "US entering college students",
+    "sample": {
+      "intent_to_treat": 26911,
+      "institutions": 22
+    },
+    "comparator": "Matched control reading/writing materials; exact local variants in supplement not extracted.",
+    "outcomes": [
+      {
+        "metric": "First-year full-time completion CATE, medium/high belonging-affordance groups",
+        "value": 1.1,
+        "unit": "percentage points",
+        "uncertainty": "SE0.005 on probability scale; p0.040; CI not transcribed due apparent PDF text-extraction ambiguity",
+        "source_location": "Main Results,pp4–5,conditional subgroup analysis"
+      }
+    ],
+    "findings": "Effects vary by identities and opportunity to belong; no universal effect asserted.",
+    "limitations": "Nonrandom moderator contexts; US→STI transfer untested; correction details require supplement check.",
+    "quality": "Strong randomized core; subgroup/model and contextual interpretation require caution.",
+    "recommendations": {
+      "author": "Pair psychological intervention with contexts affording belonging.",
+      "own_inference": "Measure actual access to supportive relationships."
+    },
+    "source_locations": [
+      "Main PDF pp1–3:intervention/design;pp4–6:heterogeneity",
+      "https://pubmed.ncbi.nlm.nih.gov/39265033/"
+    ]
+  },
+  {
+    "study_id": "A02",
+    "title": "Female peer mentors early in college have lasting positive impacts on female engineering students that persist beyond graduation",
+    "authors": [
+      "Deborah J. Wu",
+      "Kelsey C. Thiem",
+      "Nilanjana Dasgupta"
+    ],
+    "year": 2022,
+    "doi": "10.1038/s41467-022-34508-x",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9652302/",
+    "access": "Original journal article full text in PMC; publisher landing redirected inaccessible.",
+    "decision": "include",
+    "reason": "Longitudinal randomized mentoring alternative.",
+    "design": "Three-arm field RCT longitudinal follow-up",
+    "population": "Women entering/transfer engineering students,UMass Amherst",
+    "sample": {
+      "total": 150,
+      "female_mentor": 52,
+      "male_mentor": 51,
+      "no_mentor": 47
+    },
+    "comparator": "Male mentor and no mentor",
+    "outcomes": [
+      {
+        "metric": "Confidence trajectory contrast,female vs other arms",
+        "value": 0.14,
+        "unit": "scale points/year",
+        "uncertainty": "SE0.06;p0.010",
+        "source_location": "Results:Confidence in overall engineering abilities"
+      }
+    ],
+    "findings": "Benefits on confidence and STEM persistence; follow-up of2017cohort,not independent replication.",
+    "limitations": "Single institution; women only; longitudinal survey attrition; same-cohort publication dependence.",
+    "quality": "Random assignment and transcript outcomes; limited external validity.",
+    "recommendations": {
+      "author": "Create authentic peer-mentoring relationships.",
+      "own_inference": "Komunion can be operationalized as support access,not narrative alone."
+    },
+    "source_locations": [
+      "Methods:Participants/Procedure",
+      "Results;Table2:survey retention vs complete transcripts"
+    ]
+  },
+  {
+    "study_id": "A03",
+    "title": "Self-Compassion Increases Self-Improvement Motivation",
+    "authors": [
+      "Juliana G. Breines",
+      "Serena Chen"
+    ],
+    "year": 2012,
+    "doi": "10.1177/0146167212445599",
+    "url": "https://self-compassion.org/wp-content/uploads/publications/selfimp.motivation.pdf",
+    "access": "Original SAGE OnlineFirst PDF on researcher archive; publisher title/DOI metadata checked.",
+    "decision": "include",
+    "reason": "Randomized response-to-failure experiments;extract focuses Exp3.",
+    "design": "Four experiments;Exp3 randomized laboratory comparison",
+    "population": "UC Berkeley undergraduates,Exp3",
+    "sample": {
+      "recruited_exp3": 103,
+      "excluded_nonfluent_English": 17,
+      "analyzed_exp3": 86
+    },
+    "comparator": "Self-esteem prime and no intervention",
+    "outcomes": [
+      {
+        "metric": "Study time:self-compassion/self-esteem/control",
+        "value": [
+          306.5,
+          229.9,
+          203.2
+        ],
+        "unit": "seconds",
+        "uncertainty": "SD236.95/119.15/101.09;omnibus p<.05;SCvsSEp.085",
+        "source_location": "Exp3 Results,PDFp7"
+      },
+      {
+        "metric": "Second-test between-condition significance",
+        "value": null,
+        "unit": "p-value",
+        "uncertainty": "p>.6,not significant",
+        "source_location": "Exp3 Results,PDFp7"
+      }
+    ],
+    "findings": "Greater study effort did not establish better immediate test performance.",
+    "limitations": "Small single-session verbal task;17language exclusions; no long-term grades.",
+    "quality": "Randomized active/control comparisons; bounded behavioral endpoint.",
+    "recommendations": {
+      "author": "Investigate longer-term educational applications.",
+      "own_inference": "Separate compassionate correction from guaranteed redemptive success."
+    },
+    "source_locations": [
+      "Exp3 Method/Results,PDFpp6–7",
+      "General Discussion,PDFpp9–10"
+    ]
+  },
+  {
+    "study_id": "A04",
+    "title": "Goal Setting, Information, and Goal Revision: A Field Experiment",
+    "authors": [
+      "Max van Lent"
+    ],
+    "year": 2019,
+    "doi": "10.1111/geer.12199",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/geer.12199",
+    "access": "Publisher full text,methods and tables read.",
+    "decision": "include",
+    "reason": "College cluster RCT with null and adverse outcome signals.",
+    "design": "Tutorial-group randomized field experiment,three goal arms/control",
+    "population": "First-/second-year Erasmus University Rotterdam students",
+    "sample": {
+      "targeted": "nearly2100",
+      "survey1": 1134
+    },
+    "comparator": "Same survey without goal prompts",
+    "outcomes": [
+      {
+        "metric": "Combined goal arms:final-exam effect",
+        "value": -0.02,
+        "unit": "SD",
+        "uncertainty": "SE0.05;not significant",
+        "source_location": "Table4,Final exam"
+      },
+      {
+        "metric": "T2:second-midterm effect",
+        "value": -0.15,
+        "unit": "SD",
+        "uncertainty": "SE0.07;p<.05",
+        "source_location": "Table4,MidtermII"
+      }
+    ],
+    "findings": "No average final-exam benefit; some midterm outcomes worse.",
+    "limitations": "Low survey uptake and differential attrition; light-touch goals; gender imbalance controlled.",
+    "quality": "Cluster randomization,administrative outcomes; post-treatment goal-selected analyses less causal.",
+    "recommendations": {
+      "author": "Do not expect goal prompts always to improve performance.",
+      "own_inference": "Allow realistic revision; benchmark simpler reflection without presuming benefit."
+    },
+    "source_locations": [
+      "Sections2–4:design/sample/attrition",
+      "Section5.1,Table4:effects",
+      "Section6:interpretation"
+    ]
+  },
+  {
+    "study_id": "A05",
+    "title": "Can peer mentoring improve online teaching effectiveness? An RCT during the COVID-19 pandemic",
+    "authors": [
+      "David Hardt",
+      "Markus Nagler",
+      "Johannes Rincke"
+    ],
+    "year": 2022,
+    "doi": "10.1016/j.labeco.2022.102220",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0927537122001075",
+    "access": "Original publisher indexed full-text sections2.3–5 read through search tool; direct publisher403/PMCchallenge. Ifo2021original manuscript full PDF read for triangulation; no version-specific numeric treatment effects pooled.",
+    "decision": "include",
+    "reason": "Primary randomized college mentoring alternative with average academic null.",
+    "design": "Randomized invitation;ITT and IV take-up analyses",
+    "population": "Second-term German business/economics students during2020online term",
+    "sample": {
+      "randomized": 691,
+      "survey": 404
+    },
+    "comparator": "No program invitation",
+    "outcomes": [
+      {
+        "metric": "Average earned-credits effect",
+        "value": null,
+        "unit": "ECTS",
+        "uncertainty": "Reported small/non-significant;exact coefficient not extracted",
+        "source_location": "Published Section5 Conclusion"
+      },
+      {
+        "metric": "Average GPA effect",
+        "value": null,
+        "unit": "GPA",
+        "uncertainty": "Not significant;exact coefficient unextracted",
+        "source_location": "Published Section5 Conclusion"
+      }
+    ],
+    "findings": "Motivation/study behavior improved;average credits/GPA did not.",
+    "limitations": "Pandemic-specific context;incomplete take-up;survey response58.5%;version/access limits.",
+    "quality": "Registered randomized invitation with administrative outcomes;generalization constrained.",
+    "recommendations": {
+      "author": "Test more targeted mentoring/tutoring.",
+      "own_inference": "Measure behavioral and academic endpoints separately."
+    },
+    "source_locations": [
+      "Published Sections2.3,3.1,3.3,4,5 via indexed original",
+      "https://www.ifo.de/sites/default/files/events/2021/ee21_Nagler.pdf,pp2–3"
+    ]
+  },
+  {
+    "study_id": "A06",
+    "title": "Turning Failures into Opportunities? Unexpected Outcomes of a Failure-Reframing Intervention",
+    "authors": [
+      "Xiaolu Zhang",
+      "Naaz Sibia",
+      "Veronika Job",
+      "Andrew Petersen",
+      "Christina Bauer"
+    ],
+    "year": 2024,
+    "doi": "10.21203/rs.3.rs-5660898/v1",
+    "url": "https://assets-eu.researchsquare.com/files/rs-5660898/v1/11ba88f3-f1a8-4409-8a02-fc713ecd0051.pdf?c=1741244950",
+    "access": "Original preprint full text read;peer-reviewed version not located.",
+    "decision": "context",
+    "reason": "Preprint RCT:705initial,611grade records,389survey;no positive outcome signal;possible adverse effects require caution.",
+    "design": "Randomized failure-reframing versus active control,one semester;preprint",
+    "population": "Introductory computer-science students during online pandemic instruction",
+    "sample": {
+      "initial_intervention": 705,
+      "grade_records": 611,
+      "outcome_survey": 389
+    },
+    "comparator": "Active control",
+    "outcomes": [],
+    "findings": "No positive effects;possible unexpected adverse well-being/preparedness signals.",
+    "limitations": "Unreviewed preprint;dropout and outcome-specific denominators;unexpected effects near significance threshold.",
+    "quality": "Context only;do not place in peer-reviewed causal core.",
+    "recommendations": {
+      "author": "Test failure-reframing jointly with broader mindset/context supports.",
+      "own_inference": "Track adverse outcomes;do not guarantee every failure is beneficial."
+    },
+    "source_locations": [
+      "Methods,pp8–9;Discussionpp6–7"
+    ]
+  },
+  {
+    "study_id": "A07",
+    "title": "Female peer mentors early in college increase women’s positive academic experiences and retention in engineering",
+    "authors": [
+      "Tara C. Dennehy",
+      "Nilanjana Dasgupta"
+    ],
+    "year": 2017,
+    "doi": "10.1073/pnas.1613117114",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5468611/",
+    "access": "Original indexed abstract plus Wu2022same-cohort account.",
+    "decision": "context",
+    "reason": "Same150-person cohort as A02;do not double-count as independent trial.",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": null,
+    "quality": null,
+    "recommendations": {
+      "author": null,
+      "own_inference": null
+    },
+    "source_locations": [
+      "Abstract;A02Introduction"
+    ]
+  },
+  {
+    "study_id": "A08",
+    "title": "Not Learning From Failure—the Greatest Failure of All",
+    "authors": [
+      "Lauren Eskreis-Winkler",
+      "Ayelet Fishbach"
+    ],
+    "year": 2019,
+    "doi": "10.1177/0956797619881133",
+    "url": "https://journals.sagepub.com/doi/10.1177/0956797619881133",
+    "access": "Publisher abstract read;original fulltext not yet obtained.",
+    "decision": "awaiting_fulltext",
+    "reason": "Five studies,total1674;abstract-only,no deep extraction.",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": null,
+    "quality": null,
+    "recommendations": {
+      "author": null,
+      "own_inference": null
+    },
+    "source_locations": [
+      "Publisher abstract"
+    ]
+  },
+  {
+    "study_id": "A09",
+    "title": "Exploring why we learn from productive failure: insights from the cognitive and learning sciences",
+    "authors": [
+      "Naomi Steenhof",
+      "Nicole N. Woods",
+      "Maria Mylopoulos"
+    ],
+    "year": 2020,
+    "doi": "10.1007/s10459-020-10013-y",
+    "url": "https://doi.org/10.1007/s10459-020-10013-y",
+    "access": "Publisher abstract accessible.",
+    "decision": "awaiting_fulltext",
+    "reason": "Randomized42pharmacy students;requires original methods/results before inclusion.",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": null,
+    "quality": null,
+    "recommendations": {
+      "author": null,
+      "own_inference": null
+    },
+    "source_locations": [
+      "Publisher abstract"
+    ]
+  },
+  {
+    "study_id": "A10",
+    "title": "The effect of goal-setting prompts in a blended learning environment—evidence from a field experiment",
+    "authors": [
+      "Erwin Amann",
+      "Sylvi Rzepka"
+    ],
+    "year": 2023,
+    "doi": "10.1016/j.econedurev.2022.102331",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0272775722001042",
+    "access": "Original publisher abstract/section preview.",
+    "decision": "awaiting_fulltext",
+    "reason": "Prompts bundled with reminders;deep extraction not completed.",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": null,
+    "quality": null,
+    "recommendations": {
+      "author": null,
+      "own_inference": null
+    },
+    "source_locations": [
+      "Publisher abstract/preview"
+    ]
+  },
+  {
+    "study_id": "A11",
+    "title": "Randomized controlled trial of graduate-to-undergraduate student mentoring program.",
+    "authors": null,
+    "year": 2013,
+    "doi": null,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24267940/",
+    "access": "Index abstract only.",
+    "decision": "awaiting_fulltext",
+    "reason": "Nursing mentoring RCT;metadata/fulltext unresolved.",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": null,
+    "quality": null,
+    "recommendations": {
+      "author": null,
+      "own_inference": null
+    },
+    "source_locations": [
+      "PubMed abstract"
+    ]
+  },
+  {
+    "study_id": "A12",
+    "title": "Emotion regulation and learning from academic failures",
+    "authors": null,
+    "year": 2026,
+    "doi": "10.1016/j.learninstruc.2026.102385",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0959475226000708",
+    "access": "Publisher abstract only.",
+    "decision": "awaiting_fulltext",
+    "reason": "Two observational college studies;no causal claim extracted.",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": null,
+    "quality": null,
+    "recommendations": {
+      "author": null,
+      "own_inference": null
+    },
+    "source_locations": [
+      "Publisher abstract"
+    ]
+  },
+  {
+    "study_id": "A13",
+    "title": "Who benefits from mentoring? A randomized controlled trial at Tilburg university",
+    "authors": null,
+    "year": 2022,
+    "doi": null,
+    "url": "https://run.unl.pt/entities/publication/0b67a61c-0098-4bf2-b4e2-ee8b30984be4",
+    "access": "Repository search record only.",
+    "decision": "awaiting_fulltext",
+    "reason": "Potential college mentoring comparator;fulltext not retrieved.",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": null,
+    "quality": null,
+    "recommendations": {
+      "author": null,
+      "own_inference": null
+    },
+    "source_locations": [
+      "Repository search record"
+    ]
+  },
+  {
+    "study_id": "A14",
+    "title": "Effectiveness of the Components of a Digital Multiple Health Behavior Intervention Among University Students (Buddy): Factorial Randomized Trial",
+    "authors": null,
+    "year": 2026,
+    "doi": null,
+    "url": "https://www.jmir.org/2026/1/e88884/",
+    "access": "Publisher search excerpt reviewed.",
+    "decision": "exclude",
+    "reason": "Health behaviors rather than target academic/development outcomes;not extracted.",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": null,
+    "quality": null,
+    "recommendations": {
+      "author": null,
+      "own_inference": null
+    },
+    "source_locations": [
+      "Publisher search result"
+    ]
+  },
+  {
+    "study_id": "A15",
+    "title": "Getting by with a Little Help from Friends: A Qualitative Case Study of Students’ Strategies for Coping with Failure in an Undergraduate Biology Laboratory Course",
+    "authors": null,
+    "year": 2022,
+    "doi": null,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9508915/",
+    "access": "Original abstract reviewed through search result.",
+    "decision": "awaiting_fulltext",
+    "reason": "Qualitative5student case study;potential contextual mechanism source,not causal.",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": null,
+    "quality": null,
+    "recommendations": {
+      "author": null,
+      "own_inference": null
+    },
+    "source_locations": [
+      "Original abstract"
+    ]
+  }
+]

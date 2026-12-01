@@ -1,0 +1,22 @@
+---
+title: "Performance Report"
+format: [html, typst]
+---
+
+## Proposal version and evaluation questions
+[TODO]
+
+## Execution evidence and deviations
+[TODO]
+
+## Results against baselines and original thresholds
+[TODO]
+
+## Uncertainty, reproducibility, and comparison with literature
+[TODO]
+
+## Failure diagnosis and limitations
+Distinguish idea failure, implementation failure, and inconclusive evidence: [TODO]
+
+## Implications for the next decision
+[TODO]

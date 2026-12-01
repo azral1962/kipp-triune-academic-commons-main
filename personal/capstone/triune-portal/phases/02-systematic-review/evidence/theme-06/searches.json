@@ -1,0 +1,93 @@
+[
+  {
+    "query": "\"learning by reviewing\" \"Cho\" \"MacArthur\" 2011",
+    "date": "2026-12-01",
+    "purpose": "planned CI/peer/OER strand",
+    "results": [
+      {
+        "title": "Learning by reviewing",
+        "url": "https://scholarx.skku.edu/item/b1f1cbe4-d40a-43f2-8cb9-f9298e0ecc31"
+      }
+    ],
+    "limitations": "Web search engine via web.run; hit universe unavailable. Results are retained reviewed candidates, not complete ranking. Combined call outputs for queries4â€“6 truncated; no reconstructable per-query results retained. Followup returned broad merged matches; Fischer-specific hits not retained. No claim of independent human screening. Queries1–3 executed as one batch; attribution of candidate to an individual query is approximate, not a recovered engine ranking."
+  },
+  {
+    "query": "peer feedback academic writing college students randomized experiment review learning",
+    "date": "2026-12-01",
+    "purpose": "planned CI/peer/OER strand",
+    "results": [],
+    "limitations": "Web search engine via web.run; hit universe unavailable. Results are retained reviewed candidates, not complete ranking. Combined call outputs for queries4â€“6 truncated; no reconstructable per-query results retained. Followup returned broad merged matches; Fischer-specific hits not retained. No claim of independent human screening. Li2026 was actually discovered during followup Q07; no retained per-query result is assigned here."
+  },
+  {
+    "query": "PeerWise student generated questions university learning performance empirical study",
+    "date": "2026-12-01",
+    "purpose": "planned CI/peer/OER strand",
+    "results": [
+      {
+        "title": "Learning from peer feedback on student-generated multiple choice questions: Views of introductory physics students",
+        "url": "https://www.research.ed.ac.uk/files/64284670/PhysRevPhysEducRes.14.010119.pdf"
+      },
+      {
+        "title": "Formative student-authored question bank: perceptions, question quality and association with summative performance",
+        "url": "https://pmj.bmj.com/content/postgradmedj/94/1108/97.full.pdf"
+      },
+      {
+        "title": "Student Use of LLMs and the Limits of AI-Generated Question Difficulty in Data Science Courses",
+        "url": "https://arxiv.org/html/2609.27063v1"
+      },
+      {
+        "title": "Enhancing Student Learning with LLM-Generated Retrieval Practice Questions: An Empirical Study in Data Science Courses",
+        "url": "https://arxiv.org/html/2507.05629v1"
+      },
+      {
+        "title": "Enhancing Students' Learning Process Through Self-Generated Tests",
+        "url": "https://arxiv.org/abs/2403.15488"
+      }
+    ],
+    "limitations": "Web search engine via web.run; hit universe unavailable. Results are retained reviewed candidates, not complete ranking. Combined call outputs for queries4â€“6 truncated; no reconstructable per-query results retained. Followup returned broad merged matches; Fischer-specific hits not retained. No claim of independent human screening. Queries1–3 batch: these candidate URLs were visible in the combined response, not necessarily all returned for Q03 individually."
+  },
+  {
+    "query": "Fischer Hilton Robinson Wiley 2015 open textbooks learning outcomes multi institutional study",
+    "date": "2026-12-01",
+    "purpose": "planned CI/peer/OER strand",
+    "results": [],
+    "limitations": "Web search engine via web.run; hit universe unavailable. Results are retained reviewed candidates, not complete ranking. Combined call outputs for queries4â€“6 truncated; no reconstructable per-query results retained. Followup returned broad merged matches; Fischer-specific hits not retained. No claim of independent human screening."
+  },
+  {
+    "query": "Colvard Watson Park 2018 impact open educational resources student success",
+    "date": "2026-12-01",
+    "purpose": "planned CI/peer/OER strand",
+    "results": [],
+    "limitations": "Web search engine via web.run; hit universe unavailable. Results are retained reviewed candidates, not complete ranking. Combined call outputs for queries4â€“6 truncated; no reconstructable per-query results retained. Followup returned broad merged matches; Fischer-specific hits not retained. No claim of independent human screening."
+  },
+  {
+    "query": "generative AI assisted peer feedback university writing randomized experiment 2025 2026",
+    "date": "2026-12-01",
+    "purpose": "planned CI/peer/OER strand",
+    "results": [],
+    "limitations": "Web search engine via web.run; hit universe unavailable. Results are retained reviewed candidates, not complete ranking. Combined call outputs for queries4â€“6 truncated; no reconstructable per-query results retained. Followup returned broad merged matches; Fischer-specific hits not retained. No claim of independent human screening."
+  },
+  {
+    "query": "\"Learning by reviewing\" \"Cho\" \"MacArthur\" pdf",
+    "date": "2026-12-01",
+    "purpose": "targeted fulltext access gap",
+    "results": [
+      {
+        "title": "Learning by reviewing",
+        "url": "https://scholarx.skku.edu/item/b1f1cbe4-d40a-43f2-8cb9-f9298e0ecc31"
+      },
+      {
+        "title": "Formative feedback across sources: Student perceptions and writing outcomes with instructor, peer, and AI-generated feedback",
+        "url": "https://link.springer.com/article/10.1007/s11145-026-10761-0"
+      }
+    ],
+    "limitations": "Web search engine via web.run; hit universe unavailable. Results are retained reviewed candidates, not complete ranking. Combined call outputs for queries4â€“6 truncated; no reconstructable per-query results retained. Followup returned broad merged matches; Fischer-specific hits not retained. No claim of independent human screening."
+  },
+  {
+    "query": "\"Fischer\" \"2015\" \"9396\" open textbooks full text",
+    "date": "2026-12-01",
+    "purpose": "targeted fulltext access gap",
+    "results": [],
+    "limitations": "Web search engine via web.run; hit universe unavailable. Results are retained reviewed candidates, not complete ranking. Combined call outputs for queries4â€“6 truncated; no reconstructable per-query results retained. Followup returned broad merged matches; Fischer-specific hits not retained. No claim of independent human screening."
+  }
+]

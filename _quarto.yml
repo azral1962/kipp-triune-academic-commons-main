@@ -6,6 +6,7 @@ project:
     - "!docs/student-workflow.qmd"
     - "!personal/**"
     - "!.agents/**"
+    - "!templates/research-workflow/**"
 
 website:
   title: "KIPP Triune Academic Commons"
@@ -24,6 +25,8 @@ website:
         text: Panduan Proyek
       - href: docs/individual-capstone.qmd
         text: Capstone Individu
+      - href: docs/uas.qmd
+        text: Panduan UAS
       - href: docs/student-workflow.md
         text: Git & GitHub
   sidebar:
@@ -41,8 +44,9 @@ website:
       - section: "Learning Paths"
         contents:
           - learning-paths/index.qmd
-      - section: "Proyek Pamungkas"
+      - section: "Proyek Pamungkas & UAS"
         contents:
+          - docs/uas.qmd
           - docs/individual-capstone.qmd
 
 format:

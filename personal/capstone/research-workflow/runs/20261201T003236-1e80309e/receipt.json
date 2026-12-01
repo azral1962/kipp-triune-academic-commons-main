@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "summary": "Iteration001 proposal and prospective evaluation plan prepared, audited, validated and rendered; field execution unready and unexecuted.",
+  "evidence": [
+    "iterations/iteration-001/04-proposal/proposal.qmd",
+    "iterations/iteration-001/04-proposal/evaluation-plan.json",
+    "iterations/iteration-001/04-proposal/coordination/handoff.md",
+    "iterations/iteration-001/04-proposal/evidence/integration-checks.json",
+    "iterations/iteration-001/04-proposal/proposal.html",
+    "iterations/iteration-001/04-proposal/proposal.pdf"
+  ],
+  "checks": [
+    "Plan and all three worker tasks current; integration artifacts pass runner schema/placeholder checks",
+    "All seven source/input hashes unchanged",
+    "Arithmetic and QMD/JSON parameters consistent:24/12,4slots,60min cycles/180total,36staff-hours,IDR500000,80% integers10/12 and39/48,10000 participant-bootstrap resamples",
+    "Reviewed proportion/percentage-point units, separate transfer, missingness and consent no-pass rule, full-rating coverage, and explicit worker-recommendation adjudication",
+    "All 9 local Markdown links resolve",
+    "HTML and PDF rendered successfully; all six PDF page images visually inspected: readable tables, no clipped/overlapping text or missing glyphs",
+    "No field observations, experiments, or synthetic effect analysis created; human learning remains not_started/unassessed"
+  ],
+  "issues": [
+    "Design parameters unvalidated; pilot unpowered",
+    "Field readiness not established; no recruitment or experimental results",
+    "Worker recommendations differ; final decisions recorded in handoff",
+    "Human understanding not assessed"
+  ]
+}

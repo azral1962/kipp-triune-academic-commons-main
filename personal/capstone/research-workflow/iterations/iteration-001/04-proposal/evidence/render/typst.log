@@ -1,0 +1,27 @@
+
+pandoc --output proposal.typ
+  to: typst
+  standalone: true
+  shift-heading-level-by: -1
+  default-image-extension: svg
+  wrap: none
+  citeproc: false
+  
+metadata
+  title: Menulis Kisah Hidup melalui Tindakan Belajar Berbukti
+  subtitle: 'Proposal iterasi 001: tambahan narasi pada siklus regulasi belajar'
+  date: '2026-12-01'
+  lang: id
+  version: proposal-iteration-001-v0.1
+  papersize: a4
+  fontsize: 10.5pt
+  margin:
+    top: 20mm
+    bottom: 20mm
+    left: 22mm
+    right: 22mm
+  
+[typst]: Compiling proposal.typ to proposal.pdf...DONE
+
+Output created: proposal.pdf
+

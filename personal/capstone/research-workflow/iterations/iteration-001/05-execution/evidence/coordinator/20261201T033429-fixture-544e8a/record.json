@@ -1,0 +1,38 @@
+{
+  "label": "fixture",
+  "command": "python -X utf8 personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py fixture --output personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json",
+  "argv": [
+    "python",
+    "-X",
+    "utf8",
+    "personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py",
+    "fixture",
+    "--output",
+    "personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json"
+  ],
+  "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+  "timestamp": "2026-12-01T03:34:29.936543+00:00",
+  "completed_at": "2026-12-01T03:34:30.443557+00:00",
+  "elapsed_seconds": 0.507033,
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "expectation_met": true,
+  "data_kind": "synthetic",
+  "purpose": "software checks only; no human observations or efficacy assessment",
+  "artifacts": [
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-fixture-544e8a/stdout.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-fixture-544e8a/stderr.log",
+    "iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json"
+  ],
+  "artifact_hashes": {
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-fixture-544e8a/stdout.log": "8f95fbf369b9c64b208f3ab6625fd423ef1906c5c683a78c40031cc7938475be",
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-fixture-544e8a/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json": "977680502cc3f1eaf93edb3fe42b356b0df3c985e500390c760dbb75d1dbba4e"
+  },
+  "missing_declared_artifacts": [],
+  "environment": {
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Python314\\python.exe",
+    "platform": "Windows-10-10.0.19045-SP0"
+  }
+}

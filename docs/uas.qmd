@@ -1,55 +1,120 @@
 ---
-title: "Ujian Akhir Semester"
-format:
-  typst:
-    page-orientation: landscape
+title: "Ujian Akhir Semester (UAS) — KIPP Triune Academic Commons"
 ---
 
-::: {.callout-important title="Tip with Title"}
-Tugas ini di kumpulkan ke dalam portal tugas mingguan pada .
+::: {.callout-important title="Ketentuan Pengerjaan & Pengumpulan UAS"}
+- **Tempat pengerjaan:** Seluruh pengerjaan **Proyek Tim** maupun **Karya Individual (Proyek Pamungkas)** dilakukan di repositori **KIPP Triune Academic Commons** ini agar mahasiswa dapat mengakses seluruh sumber daya *Collective Intelligence* (`topics/`, `learning-paths/`, `templates/`).
+- **Tempat pengumpulan:** Hasil akhir **Karya Individual** (paper dan presentasi dalam format **HTML dan PDF**) beserta tautan bukti **Proyek Tim** dimasukkan ke folder `portfolio/UAS/` pada **portal mingguan mahasiswa** (`kipp-students`), lalu di-*compile* (`quarto render`) dan di-*push* ke GitHub masing-masing selambat-lambatnya saat jadwal UAS.
+- **Lampiran proses** (`delta-triune.md`, `ai-ledger.md`, `t04-analysis.ipynb`) **tidak wajib** diunggah ke portal mingguan, namun wajib disiapkan di ruang kerja lokal `personal/capstone/` untuk verifikasi lisan atau bila diminta penilai.
 :::
 
-Buat tulisaan dan presentasi 5 menit yang mendorong orang lain (pembaca) untuk melakukan aksi yang disarankan. Aksi ini adalah solusi dari masalah yang dihadapi pembaca. Strategi penulisan ini menggunakan pendekatan TAIDA (Target, Attention, Interest, Desire, Action) yang memandu pembaca untuk memahami masalah dan solusi yang ditawarkan.
+## 1. Dua Komponen UAS
 
-Tugas ini memanfaatkan semua kompetensi yang telah dipelajari dalam Kuliah, termasuk kemampuan untuk memecahkan masalah, menulis dokumen akademik, dan membuat presentasi visual. Tugas ini juga mengharuskan peserta untuk mengintegrasikan elemen tematik dari semua fase dalam portal academic common, mulai dari pembelajaran awal hingga publikasi.
+UAS mata kuliah ini memadukan kecerdasan kolektif (*Collective Intelligence*), kecerdasan artifisial (*Artificial Intelligence*), dan kecerdasan pribadi (*Personal Intelligence*) melalui dua komponen yang saling melengkapi:
 
-# Tulisan
+1. **Komponen Tim (Proyek Kelas Collective Intelligence):** Kontribusi pada pengembangan, *peer review* lintas tim, uji pengguna, dan *showcase* 42 artefak pada repositori Triune ini (bukti dirangkum pada halaman `01`–`04` di `portfolio/UAS/`).
+2. **Komponen Individual (Proyek Pamungkas / Triune Academic Capstone):** Setiap mahasiswa secara mandiri menyusun **satu tulisan ilmiah (paper)** dan **satu presentasi 5 menit** yang mendorong pembaca/audiens melakukan aksi nyata sebagai solusi atas masalah yang mereka hadapi, menggunakan pendekatan **TAIDA** (*Target, Attention, Interest, Desire, Action*) dan memanfaatkan keenam tema akademik.
 
-Tulisan ilmiah menggunakan struktur yang memandu pembaca untuk memahami masalah dan solusi yang ditawarkan. Struktur ini terdiri dari pendahuluan, studi literatur, metoda, hasil dan diskusi, kesimpulan dan saran. Setiap bagian memiliki tujuan tertentu dalam membimbing pembaca melalui proses pemahaman masalah dan solusi.
+---
 
-# Presentasi
+## 2. Bentuk Karya Individual
 
-Presentasi yang efektif menggunakan pendekatan TAIDA untuk menarik perhatian audiens, membangkitkan minat mereka terhadap solusi yang ditawarkan, dan mendorong mereka untuk mengambil tindakan. Presentasi ini harus jelas, ringkas, dan fokus pada pesan utama yang ingin disampaikan.
+### A. Tulisan Ilmiah (Paper — HTML & PDF)
 
-# Elemen tematik
+Tulisan ilmiah menggunakan **struktur 5 bagian konvensional** yang memandu pembaca dari kesadaran akan masalah hingga keputusan untuk bertindak:
 
-Tulisan dan presentasi harus mencakup elemen tematik yang relevan dengan masalah dan solusi yang dibahas. Elemen ini membantu pembaca dan audiens untuk memahami konteks dan pentingnya masalah serta solusi yang diusulkan.
+1. **Pendahuluan** — Menetapkan siapa audiens target, memaparkan masalah/peluang nyata ($A \to B$), dan memperkenalkan aksi solusi yang ditawarkan.
+2. **Studi Literatur dan Fondasi Konsep** — Mengulas pilihan aksi yang ada beserta kelebihan dan kekurangannya (*decision matrix*), menjelaskan konsep ilmiah dan akar masalah yang mendasarinya, serta menyintesis minimal **5 paper asli terverifikasi** dan *research gap*.
+3. **Metoda** — Menerangkan solusi baru beserta cara kerjanya, sekaligus menjelaskan **bagaimana bukti diperoleh** (sumber/izin data, prototipe, skrip/notebook Python, dan desain pengujian yang dapat direproduksi).
+4. **Hasil dan Diskusi** — Menyajikan **bukti nyata yang terverifikasi** (data, hasil uji, grafik akurat) atas efektivitas solusi, membandingkannya dengan literatur, serta mengulas **keterbatasan dan risiko** secara jujur.
+5. **Kesimpulan dan Saran** — Menegaskan mengapa aksi yang diusulkan merupakan pilihan terbaik bagi audiens target, merumuskan langkah implementasi konkret, serta saran lanjutan (*what next*).
 
-- Tema 1: Learning
-- Tema 2: Field Study and Literature
-- Tema 3: Academic Document Writing
-- Tema 4: Research and Development (coding, prototyping, testing)
-- Tema 5: VisualPresentation Document
-- Tema 6: Problem Solving and Innovation and Improvement
+### B. Presentasi 5 Menit (HTML Reveal.js & PDF)
 
-# Strategi Penulisan
+Presentasi dirancang ringkas, visual, dan terfokus pada alur **TAIDA** agar audiens memahami masalah, memercayai bukti, dan terdorong melakukan aksi:
 
-|   | Target | Attention | Interest | Desire | Act |
-|------------|------------|------------|------------|------------|------------|
-| Tujuan | Pembaca Setuju Dengan Kesimpulan Aksi | Pembaca menganggap kesimpulan ini penting baginya | Pembaca percaya kesimpulan in benar | Pembaca memutuskan menuruti kesimpulan ini | Pembaca melaksan kesimpulan imi |
-| *Pendahuluan* | Memperkenalkan aksi dan menawarkannya untuk dikerjakan | \(1\) Sampaikan bahwa pembaca memiliki masalah atau peluang dan mengajak untuk melakukan aksi |  |  |  |
-| *Studi Literatur* | Menjelaskan akar masalah, serta pilihan aksi yang ada, dengan kelebihan dan kekurangan | \(2\) Pilihan aksi ada apa saja dengan kelebihan dan kekuranganya | \(3\) Konsep ilmiah tentang permaslahan ini apa, Akar masalah apa |  |  |
-| *Metoda* | Menerangkan aksi dan alasan nya |  | \(4\) Solusi yang baru itu apa dan Jelaskan cara kerja |  |  |
-| *Hasil dan Diskusi* | sampaikan bukti keberhasilan aksi |  |  | \(5\) Jelaskan hasil bila kesimpulan dijalankan konsisten dengan cara kerja |  |
-| *Kesimpulan dan Saran* | Aksi yang disampaikan adalah solusi terbaik buat pembaca |  |  |  | \(6\) Ajak untuk melakukannya serta saran tambahan dan what next |
+| Slide | Tahap TAIDA | Fokus Utama |
+|---|---|---|
+| **Slide 1** | **Target & Attention** | Siapa audiensnya, masalah nyata ($A$), dan perubahan yang dituju ($B$) |
+| **Slide 2** | **Interest** | Konsep kunci, akar masalah, dan celah dari ≥5 paper terverifikasi |
+| **Slide 3** | **Desire** | Cara kerja solusi, bukti data/pengujian nyata, grafik utama, dan *trade-off* keputusan |
+| **Slide 4** | **Evolusi Triune** | Bukti peningkatan mutu `v0.1 → v0.2 → v1.0` dan koreksi manusia atas keluaran AI |
+| **Slide 5** | **Action** | Langkah aksi pertama yang konkret, keterbatasan jujur, dan tindak lanjut |
 
-# Elemen dan Tema
+---
 
-|   | 1 Learning | 2 Studi Literatur | 3 Academic Writing | 4 Coding & Data | 4 Visualizing | 6 Problem Solving |
-|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
-| \(3\) Konsep ilmiah tentang permasalahan ini apa, Akar masalah apa | Ya |  | ya |  | ya | ya |
-| \(4\) Solusi yang baru itu apa dan Jelaskan cara kerja |  |  | Ya | ya | ya | ya |
-| \(2\) Pilihan aksi ada apa saja dengan kelebihan dan kekuranganya |  | ya | Ya |  | ya |  |
-| \(1\) Sampaikan bahwa pembaca memiliki masalah atau peluang dan mengajak untuk melakukan aksi |  |  | ya |  | ya | ya |
-| \(5\) Jelaskan hasil bila kesimpulan dijalankan konsisten dengan cara kerja |  |  | ya |  | ya |  |
-| \(6\) Ajak untuk melakukannya serta saran tambahan dan what next |  |  | ya |  | ya |  |
+## 3. Strategi Penulisan: Peta TAIDA × Struktur Tulisan
+
+Enam langkah bernomor **(1) s.d. (6)** berikut menjadi **Outline & Alur Argumen** yang wajib disusun di **Fase 1A** (`outline-v0.0.md`) sebelum menulis draf awal (`draft-v0.1.qmd`):
+
+| Bagian Tulisan | Target | Attention | Interest | Desire | Action |
+|---|---|---|---|---|---|
+| **Tujuan TAIDA** | Menetapkan siapa audiens target & membuat mereka sepakat dengan arah aksi | Pembaca menyadari masalah ini penting dan mendesak baginya | Pembaca percaya landasan ilmiah & cara kerja solusi ini benar | Pembaca yakin solusi ini layak dijalankan berdasarkan bukti nyata | Pembaca terdorong melaksanakan aksi & langkah lanjutan |
+| **1. Pendahuluan** | Menetapkan audiens target & memperkenalkan aksi yang ditawarkan | **(1)** Sampaikan bahwa pembaca memiliki masalah/peluang nyata ($A \to B$) dan perkenalkan aksi yang diusulkan | | | |
+| **2. Studi Literatur & Fondasi Konsep** | Memetakan opsi solusi dan dasar ilmiahnya | **(2)** Uraikan pilihan aksi yang ada beserta kelebihan, kekurangan, dan *decision matrix* | **(3)** Jelaskan konsep ilmiah, akar masalah, sintesis ≥5 paper terverifikasi, dan *research gap* | | |
+| **3. Metoda** | Menerangkan rancangan aksi dan metode pembuktiannya | | **(4)** Uraikan solusi baru, cara kerjanya, serta desain data/prototipe/pengujian untuk memperoleh bukti | | |
+| **4. Hasil dan Diskusi** | Menyampaikan bukti keberhasilan dan batasan aksi | | | **(5)** Sajikan bukti nyata hasil pengujian/analisis data, visualisasi akurat, perbandingan literatur, serta keterbatasan & risiko | |
+| **5. Kesimpulan dan Saran** | Menegaskan aksi sebagai solusi terbaik bagi audiens | | | | **(6)** Ajak audiens melaksanakan aksi, sertakan langkah implementasi, dan saran lanjutan (*what next*) |
+
+---
+
+## 4. Integrasi 6 Tema Akademik
+
+Keenam tema pada repositori *Collective Intelligence* merupakan kompetensi yang bekerja lintas bagian tulisan, bukan bab yang terpisah-pisah:
+
+| Langkah Strategi Penulisan | `01` AI for Learning | `02` Literature Research | `03` Academic Writing | `04` Coding & Data | `05` Visualization & Presentation | `06` Problem Solving |
+|---|---|---|---|---|---|---|
+| **(1)** Masalah/peluang pembaca & ajakan aksi | | Bukti konteks | Ya | | Ya | Ya (*problem framing*) |
+| **(2)** Pilihan aksi, untung-rugi, & *decision matrix* | | Ya | Ya | | Ya | Ya (*decision matrix*) |
+| **(3)** Konsep ilmiah, akar masalah, & *research gap* | Ya (konsep & miskonsepsi) | Ya (≥5 paper) | Ya | | Ya (peta konsep) | Ya (akar masalah) |
+| **(4)** Solusi baru, cara kerja, & desain pengujian | | | Ya | Ya (kode/prototipe) | Ya (diagram) | Ya |
+| **(5)** Bukti hasil nyata, analisis, & keterbatasan | | Pembanding | Ya | Ya (data & verifikasi) | Ya (grafik akurat) | Ya (evaluasi & risiko) |
+| **(6)** Ajakan aksi, implementasi, & *what next* | Refleksi $O_L$ | | Ya | | Ya (TAIDA) | Ya (rencana aksi) |
+
+---
+
+## 5. Alur Pengerjaan & Pengumpulan
+
+Panduan rinci tahap demi tahap tersedia di [Panduan Proyek Pamungkas Individual](individual-capstone.qmd). Ringkasannya:
+
+1. **Inisialisasi ruang kerja privat** di repositori Academic Commons ini:
+   ```bash
+   python scripts/init_personal_capstone.py --name "Nama Lengkap" --nim "NIM" --topic "Judul Topik"
+   ```
+2. **Fase 0 — Orientasi PUDAL:** Isi `personal/capstone/brief-pudal.md`.
+3. **Fase 1A — Outline & Alur TAIDA:** Susun `personal/capstone/stage-1-draft-awal/outline-v0.0.md` (target audiens, pertanyaan penelitian, alur langkah `(1)`–`(6)`, rencana grafik).
+4. **Fase 1B — Draft Awal (`v0.1`):** Gunakan `CI + AI` untuk menghasilkan `draft-v0.1.qmd` dan audit kelemahan di `stage-1-log.md`.
+5. **Fase 2 — Enhancemen 6 Tema (`v0.2`):** Perdalam setiap aspek memakai `02-skills/` dan `03-ai-prompts/` lintas 6 tema (`t06`, `t01`, `t02`, `t04.ipynb`, `t05-visuals-taida/`, `t03`) lalu gabungkan ke `draft-v0.2.qmd`.
+6. **Fase 3 — Penyempurnaan Personal Intelligence (`v1.0`):** Verifikasi sendiri ≥5 paper asli, jalankan ulang notebook, suntikkan konteks & suara personal, susun `karya-final-v1.0.qmd`, `presentasi-taida.qmd`, `delta-triune.md`, dan `ai-ledger.md`. Pastikan bebas `[PERLU VERIFIKASI]` dan `[ISI]`.
+7. **Fase 4 — Ekspor ke Portal Mingguan & Push:** Jalankan skrip ekspor dari akar repositori Academic Commons ini:
+   ```bash
+   python scripts/export_uas.py --portal "../kipp-students"
+   ```
+   Skrip otomatis memeriksa kesiapan Tahap 3, merender **PDF** paper dan presentasi memakai Quarto/Typst di repositori ini, lalu menyalin hasilnya ke `portfolio/UAS/` pada portal mingguan Anda:
+   - `portfolio/UAS/paper.qmd` (dirender menjadi HTML oleh situs portal)
+   - `portfolio/UAS/presentasi.qmd` (dirender menjadi HTML Reveal.js oleh situs portal)
+   - `portfolio/UAS/figures/` (aset gambar/grafik yang dirujuk)
+   - `portfolio/UAS/bukti/paper.pdf` dan `portfolio/UAS/bukti/presentasi.pdf`
+   - `portfolio/UAS/index.qmd` (tautan ke karya individual + 4 halaman bukti proyek tim tetap terjaga)
+
+   Selanjutnya, buka folder portal mingguan Anda, jalankan `quarto render`, pastikan tampilan HTML dan tautan PDF berjalan baik, ubah status di `portfolio/UAS/index.qmd` menjadi **Siap dinilai**, lalu `git add`, `git commit`, dan `git push` ke GitHub Anda.
+
+*(Opsional: tambahkan flag `--include-lampiran` pada `export_uas.py` jika Anda juga ingin menyertakan `delta-triune.md`, `ai-ledger.md`, dan `t04-analysis.ipynb` ke dalam `portfolio/UAS/bukti/`.)*
+
+---
+
+## 6. Rubrik Penilaian UAS
+
+### A. Rubrik Karya Individual — Proyek Pamungkas *(usulan)*
+
+| Kriteria | Bobot | Bukti yang Dinilai |
+|---|---:|---|
+| **Kualitas Karya Final (`v1.0`) & Integrasi 6 Tema** | 30% | Ketajaman masalah, ketepatan konsep, sintesis ≥5 paper, analisis data/prototipe reproduksibel, visual akurat, dan kualitas tulisan 5 bagian |
+| **Lompatan Nilai 3 Tahap (`v0.1 → v0.2 → v1.0`)** | 25% | Evolusi nyata antarversi: pemanfaatan CI, efektivitas prompt khusus, dan penyempurnaan kritis *Personal Intelligence* |
+| **Verifikasi, Integritas AI, & Akuntabilitas** | 20% | Nol sitasi/data fiktif, kelengkapan atribusi AI, koreksi kesalahan AI oleh manusia, dan kepatuhan privasi |
+| **Penguasaan Mandiri Tanpa AI ($O_L$) & Presentasi TAIDA** | 15% | Presentasi 5 menit berbasis TAIDA dan kemampuan menjawab pertanyaan acak secara lisan tanpa AI |
+| **Refleksi Metakognitif & Umpan Balik ke CI** | 10% | Refleksi perubahan kompetensi ($A \to B$) serta catatan/PR perbaikan umum untuk ekosistem CI |
+
+### B. Rubrik Proyek Tim (CI)
+
+Kontribusi pada proyek kelas 42 artefak tetap dinilai sesuai [assessments/rubric.md](../assessments/rubric.md) (kontribusi individual 25%, komunikasi & TAIDA 25%, kolaborasi & peer review 20%, kualitas artefak 20%, refleksi & integritas AI 10%) melalui bukti pada halaman `01`–`04` di `portfolio/UAS/`.

@@ -1,0 +1,67 @@
+[
+  {
+    "search_id": "C01",
+    "engine": "web search tool",
+    "exact_query": "\"Seeing Your Life Story as a Hero’s Journey Increases Meaning in Life\" paper full text",
+    "searched_at": "2026-12-01 Asia/Jakarta",
+    "kind": "targeted_verification",
+    "returned_urls": [
+      "https://static1.squarespace.com/static/5e57f82eb306fc38c7637f33/t/64f22a0e9b657d6785502f5f/1693592079431/Hero%27s%2BJourney%2BPaper.pdf"
+    ],
+    "limitations": "Only inspected/retained scholarly URLs are recorded; total engine result universe not supplied."
+  },
+  {
+    "search_id": "C02",
+    "engine": "web search tool",
+    "exact_query": "\"Improving Academic Performance Through Personal Goal Setting\" Morisano 2010 pdf",
+    "searched_at": "2026-12-01 Asia/Jakarta",
+    "kind": "targeted_verification",
+    "returned_urls": [],
+    "limitations": "Combined search response did not provide an inspected original full text for this query; worker handles access verification."
+  },
+  {
+    "search_id": "C03",
+    "engine": "web search tool",
+    "exact_query": "\"PRISMA 2020\" reporting systematic review statement BMJ",
+    "searched_at": "2026-12-01 Asia/Jakarta",
+    "kind": "methodological_context",
+    "returned_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005924/"
+    ],
+    "limitations": "BMJ direct pages403; original open-access article verified through PMC. Reporting context only."
+  },
+  {
+    "search_id": "C04",
+    "engine": "web search tool",
+    "exact_query": "\"10.1126/science.ads9718\" correction erratum belonging",
+    "searched_at": "2026-12-01 Asia/Jakarta",
+    "kind": "correction_check",
+    "returned_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/39265033/"
+    ],
+    "limitations": "Erratum metadata accessible; journal full notice403."
+  },
+  {
+    "search_id": "C05",
+    "engine": "web search tool",
+    "exact_query": "\"Where and with whom does a brief social-belonging intervention promote progress in college\" correction 2024",
+    "searched_at": "2026-12-01 Asia/Jakarta",
+    "kind": "correction_check",
+    "returned_urls": [
+      "https://www.gregorywalton.com/research.html",
+      "https://www.gregorywalton.com/uploads/4/9/4/4/49448111/waltonetal2023.pdf",
+      "https://www.gregorywalton.com/uploads/4/9/4/4/49448111/waltonetal2023_sm.pdf",
+      "https://journals.sagepub.com/doi/10.1177/21677026231220060"
+    ],
+    "limitations": "Author page identifies corrected supplement Sept12,2024 TableS6; no claim of fully reviewing erratum narrative."
+  },
+  {
+    "search_id": "C06",
+    "engine": "web search tool",
+    "exact_query": "\"van Lent\" \"2019\" \"goal setting\" \"2100\"",
+    "searched_at": "2026-12-01 Asia/Jakarta",
+    "kind": "targeted_verification",
+    "returned_urls": [],
+    "limitations": "Secondary tables surfaced; not used as original evidence. Worker verifies original publication."
+  }
+]

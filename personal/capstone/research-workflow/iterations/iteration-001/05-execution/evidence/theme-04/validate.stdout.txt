@@ -1,0 +1,9 @@
+{
+  "valid": true,
+  "errors": [],
+  "warnings": [],
+  "participant_records": 4,
+  "slot_records": 16,
+  "transfer_records": 8,
+  "scope": "File/provenance contract only; artifact contents and ratings do not independently establish human truth/readiness."
+}

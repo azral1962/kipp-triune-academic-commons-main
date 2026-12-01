@@ -1,0 +1,22 @@
+---
+title: "Revised Solution Proposal"
+format: [html, typst]
+---
+
+## Reader problem and desired change
+[TODO]
+
+## Literature and fundamental mechanism
+[TODO]
+
+## Proposed actions and design changes
+Trace changes to evidence or explicit hypotheses: [TODO]
+
+## Alternatives and expected advantage
+[TODO]
+
+## Implementation and evaluation plan
+Reference evaluation-plan.json; define baselines and thresholds before execution: [TODO]
+
+## Resources, risks, failure conditions, and next steps
+[TODO]

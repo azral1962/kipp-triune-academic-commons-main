@@ -1,0 +1,33 @@
+{
+  "status": "complete",
+  "summary": "Fase02 selesai pada cakupan pencarian sistematis terbatas:10paperprimer,log39query45eksekusi,registry34kandidat,21outcome,paperHTML/PDF6halaman.",
+  "evidence": [
+    "phases/02-systematic-review/review-protocol.md",
+    "phases/02-systematic-review/search-log.csv",
+    "phases/02-systematic-review/screening.csv",
+    "phases/02-systematic-review/evidence-matrix.csv",
+    "phases/02-systematic-review/review.qmd",
+    "phases/02-systematic-review/coordination/handoff.md",
+    "phases/02-systematic-review/review.pdf",
+    "phases/02-systematic-review/review.html",
+    "phases/02-systematic-review/evidence/integration-checks.json",
+    "phases/02-systematic-review/evidence/theme-04/final-reconciliation.json"
+  ],
+  "checks": [
+    "Six integration outputs pass required file/template/schema checks.",
+    "Input and Phase01 upstream hashes unchanged.",
+    "Final CSV fingerprints match independent audit.",
+    "Selection34=10+7+16+1;21outcome rows;39queryrecords represent45executions.",
+    "Local Markdown links resolve.",
+    "HTML and PDF rendered successfully using local Quarto and workspace-local child-process cache.",
+    "PDF six A4 pages rendered by Poppler; all pages visually reviewed across initial/final pass.",
+    "Main evidence table moved to one page and font adjusted to avoid split rows.",
+    "HTML DOI links and PDF representative text checked."
+  ],
+  "issues": [
+    "16kandidat menunggu teks/metadata;cakupan/bias akses dijelaskan.",
+    "N02 belum spotcheckprimer oleh auditor kedua;N05/N11 ketidakselarasan denominator tetap dicatat.",
+    "Keunggulan hero journey pada prestasiSTI belum terbukti;hasil null aktif dan konteks transfer dipertahankan.",
+    "Tidak ada screening manusia independen,meta-analisis,atau penilaian bias formal."
+  ]
+}

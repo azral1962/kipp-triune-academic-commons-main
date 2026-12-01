@@ -1,0 +1,130 @@
+[
+  {
+    "query": "generative AI university learning unaided performance randomized experiment self regulated learning peer feedback",
+    "date": "2026-12-01",
+    "purpose": "Coordinator refinement and latest direct/hybrid/unaided evidence",
+    "results": [
+      {
+        "title": "Human-centered GenAI feedback design",
+        "url": "https://link.springer.com/article/10.1186/s41239-026-00614-9"
+      },
+      {
+        "title": "Instructor-designed AI improves learning",
+        "url": "https://arxiv.org/html/2611.19099v1"
+      },
+      {
+        "title": "AI Tutoring Enhances Student Learning Without Crowding Out Reading Effort",
+        "url": "https://docs.iza.org/dp18338.pdf"
+      },
+      {
+        "title": "AI tutoring active learning trial",
+        "url": "https://doi.org/10.1038/s41598-025-97652-6"
+      },
+      {
+        "title": "GenAI and dialogic peer feedback",
+        "url": "https://doi.org/10.1080/02602938.2026.2671207"
+      },
+      {
+        "title": "From revision to learning transfer",
+        "url": "https://www.sciencedirect.com/science/article/pii/S095947522600174X"
+      }
+    ],
+    "limitations": "Four queries executed together. Tool returned aggregate batch results; URLs shared for provenance, not attributed to an individual query or total search-hit count. Only selected assessed reports enter registry."
+  },
+  {
+    "query": "AI tutor learning materials randomized trial college Kestin 2025 study",
+    "date": "2026-12-01",
+    "purpose": "Coordinator refinement and latest direct/hybrid/unaided evidence",
+    "results": [
+      {
+        "title": "Human-centered GenAI feedback design",
+        "url": "https://link.springer.com/article/10.1186/s41239-026-00614-9"
+      },
+      {
+        "title": "Instructor-designed AI improves learning",
+        "url": "https://arxiv.org/html/2611.19099v1"
+      },
+      {
+        "title": "AI Tutoring Enhances Student Learning Without Crowding Out Reading Effort",
+        "url": "https://docs.iza.org/dp18338.pdf"
+      },
+      {
+        "title": "AI tutoring active learning trial",
+        "url": "https://doi.org/10.1038/s41598-025-97652-6"
+      },
+      {
+        "title": "GenAI and dialogic peer feedback",
+        "url": "https://doi.org/10.1080/02602938.2026.2671207"
+      },
+      {
+        "title": "From revision to learning transfer",
+        "url": "https://www.sciencedirect.com/science/article/pii/S095947522600174X"
+      }
+    ],
+    "limitations": "Four queries executed together. Tool returned aggregate batch results; URLs shared for provenance, not attributed to an individual query or total search-hit count. Only selected assessed reports enter registry."
+  },
+  {
+    "query": "generative AI collaborative peer feedback university writing randomized controlled study",
+    "date": "2026-12-01",
+    "purpose": "Coordinator refinement and latest direct/hybrid/unaided evidence",
+    "results": [
+      {
+        "title": "Human-centered GenAI feedback design",
+        "url": "https://link.springer.com/article/10.1186/s41239-026-00614-9"
+      },
+      {
+        "title": "Instructor-designed AI improves learning",
+        "url": "https://arxiv.org/html/2611.19099v1"
+      },
+      {
+        "title": "AI Tutoring Enhances Student Learning Without Crowding Out Reading Effort",
+        "url": "https://docs.iza.org/dp18338.pdf"
+      },
+      {
+        "title": "AI tutoring active learning trial",
+        "url": "https://doi.org/10.1038/s41598-025-97652-6"
+      },
+      {
+        "title": "GenAI and dialogic peer feedback",
+        "url": "https://doi.org/10.1080/02602938.2026.2671207"
+      },
+      {
+        "title": "From revision to learning transfer",
+        "url": "https://www.sciencedirect.com/science/article/pii/S095947522600174X"
+      }
+    ],
+    "limitations": "Four queries executed together. Tool returned aggregate batch results; URLs shared for provenance, not attributed to an individual query or total search-hit count. Only selected assessed reports enter registry."
+  },
+  {
+    "query": "AI self regulated learning scaffolding cognitive engagement Fan 2024 2025 randomized study",
+    "date": "2026-12-01",
+    "purpose": "Coordinator refinement and latest direct/hybrid/unaided evidence",
+    "results": [
+      {
+        "title": "Human-centered GenAI feedback design",
+        "url": "https://link.springer.com/article/10.1186/s41239-026-00614-9"
+      },
+      {
+        "title": "Instructor-designed AI improves learning",
+        "url": "https://arxiv.org/html/2611.19099v1"
+      },
+      {
+        "title": "AI Tutoring Enhances Student Learning Without Crowding Out Reading Effort",
+        "url": "https://docs.iza.org/dp18338.pdf"
+      },
+      {
+        "title": "AI tutoring active learning trial",
+        "url": "https://doi.org/10.1038/s41598-025-97652-6"
+      },
+      {
+        "title": "GenAI and dialogic peer feedback",
+        "url": "https://doi.org/10.1080/02602938.2026.2671207"
+      },
+      {
+        "title": "From revision to learning transfer",
+        "url": "https://www.sciencedirect.com/science/article/pii/S095947522600174X"
+      }
+    ],
+    "limitations": "Four queries executed together. Tool returned aggregate batch results; URLs shared for provenance, not attributed to an individual query or total search-hit count. Only selected assessed reports enter registry."
+  }
+]

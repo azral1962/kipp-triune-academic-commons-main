@@ -1,0 +1,14 @@
+{
+  "data/raw/coordinator/synthetic-fixture.json": "977680502cc3f1eaf93edb3fe42b356b0df3c985e500390c760dbb75d1dbba4e",
+  "data/raw/coordinator/synthetic-artifacts/SYN-01-c1s1.json": "da99f9738044808b8c3195731bed2f376c18b02247d7d374a85e6496faee1e28",
+  "data/raw/coordinator/synthetic-artifacts/SYN-01-c1s2.json": "b22506ad06ecefbf673a96cda2d5ff38d182b393f83bfd3dfcab91f3f73e99ec",
+  "data/raw/coordinator/synthetic-artifacts/SYN-01-c2s1.json": "eeeb487db0f9b645178af9d5d0a09b9a4f73900046ae40a59449db140a1862e4",
+  "data/raw/coordinator/synthetic-artifacts/SYN-01-c2s2.json": "a5797e32ac62a185fd2d3428d936dec0ac51a2dbac0c24287282d923cdc19de9",
+  "data/raw/coordinator/synthetic-artifacts/SYN-02-c1s1.json": "d4baa8e52749abebcbdce1ad330a22c1698c3e5a3d0a9fcda7e870166e7a20ec",
+  "data/raw/coordinator/synthetic-artifacts/SYN-02-c1s2.json": "526402670a4caecb1828a2138949d246b8cc39b5d6e0623822a085578d9a34ab",
+  "data/raw/coordinator/synthetic-artifacts/SYN-03-c1s1.json": "1b085660751851d51cb978d648f5b85c3953b41b14550fc5be2bd924809ea725",
+  "data/raw/coordinator/synthetic-artifacts/SYN-03-c1s2.json": "dd0a6d713d5003cde4f33f26a9653fc10d0665a73b745faddeaa563e66283f01",
+  "data/raw/coordinator/synthetic-artifacts/SYN-04-c1s1.json": "90e160044f2b3b59da80a39b007655c739c2b02fb5d995c44dee1287725ac942",
+  "data/raw/coordinator/synthetic-artifacts/SYN-04-c1s2.json": "2566cb7a73365702424d831bd48abbd5321fef82579e124eb2f917d11436d7fa",
+  "data/raw/coordinator/synthetic-artifacts/SYN-04-c2s1.json": "0daf65cfa17cfcf803120dea761fd4a47a79610426460c245a4d4cd14e221ce6"
+}

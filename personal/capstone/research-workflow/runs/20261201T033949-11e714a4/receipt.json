@@ -1,0 +1,24 @@
+{
+  "status": "needs_input",
+  "summary": "Preparation complete with25 passing tests and19 recorded software commands; actual human pilot awaits field readiness confirmed unavailable by user.",
+  "evidence": [
+    "iterations/iteration-001/05-execution/execution-report.md",
+    "iterations/iteration-001/05-execution/run-records.json",
+    "iterations/iteration-001/05-execution/coordination/handoff.md",
+    "iterations/iteration-001/05-execution/evidence/integration-checks.json"
+  ],
+  "checks": [
+    "All standard artifacts pass schema and placeholder validation; plan and both preparation workers current",
+    "All four input/protocol hashes unchanged",
+    "19 actual recorded commands; all expected outcomes met and every referenced log/artifact exists; negative exits retained",
+    "Final coordinator run25 tests passed on frozen code",
+    "Independent oracle, raw immutability and output/current-code hashes pass; synthetic summary makes no human-effect or feasibility claim",
+    "All 23 final-report/runbook/handoff local links resolve"
+  ],
+  "issues": [
+    "User confirmed field access/consent/staff unavailable and requested preparation only",
+    "No real participant observations or hypothesis evaluation",
+    "No CSV adapter, numerical missing-transfer bounds or field gate automation; see execution report",
+    "Kit/transfer rubric not expert-validated"
+  ]
+}

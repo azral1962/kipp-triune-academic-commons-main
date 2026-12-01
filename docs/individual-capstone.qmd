@@ -4,88 +4,108 @@ title: "Proyek Pamungkas Individual — Triune Academic Capstone"
 
 # Proyek Pamungkas Individual: Triune Academic Capstone
 
-> **Gagasan inti:** Setiap mahasiswa meng-*clone* repositori ini sebagai **Collective Intelligence (CI)**, memanfaatkan **Artificial Intelligence (AI)** sebagai intermediari, lalu menyempurnakan karyanya di ruang privat `personal/` sebagai **Personal Intelligence (PI)** untuk menghasilkan satu karya akademik individu berkualitas tinggi yang memadukan **seluruh 6 tema**.
+> **Gagasan inti:** Setiap mahasiswa meng-*clone* repositori ini sebagai **Collective Intelligence (CI)**, memanfaatkan **Artificial Intelligence (AI)** sebagai intermediari, lalu menyempurnakan karyanya di ruang privat `personal/` sebagai **Personal Intelligence (PI)** untuk menghasilkan satu tulisan ilmiah (paper HTML & PDF) dan presentasi 5 menit berbasis **TAIDA** (HTML & PDF) yang memadukan **seluruh 6 tema**. Hasil akhirnya kemudian diekspor ke folder `portfolio/UAS/` pada portal mingguan masing-masing.
+>
+> Lihat instruksi resmi UAS, peta strategi penulisan TAIDA × 5 bagian tulisan, dan ketentuan komponen tim + individual pada [Panduan UAS](uas.qmd).
 
-## 1. Arsitektur Triune di Komputer Mahasiswa
+## 1. Arsitektur Triune & Pemisahan Tempat Kerja vs. Pengumpulan
 
-Repositori ini dirancang memiliki dua ruang kerja yang terpisah secara teknis melalui `.gitignore`:
-
-| Ruang Kerja | Lokasi di Komputer Lokal | Status Git | Peran dalam Triune Intelligence |
+| Ruang Kerja | Lokasi | Status Git | Peran dalam Triune Intelligence |
 |---|---|---|---|
-| **Collective Intelligence (CI)** | `topics/`, `learning-paths/`, `templates/`, `docs/`, `ARTIFACT_REGISTER.csv` | Tersinkronisasi via GitHub | Pengetahuan, tutorial, prompt, dan kasus yang dibangun dan direview bersama oleh 12 tim |
-| **Personal Intelligence (PI)** | `personal/` | Diabaikan (`.gitignore`), tetap privat | Profil belajar pribadi, catatan bacaan, data lokal, draf 3 tahap, verifikasi mandiri, dan refleksi autentik |
-| **Artificial Intelligence (AI)** | Agen/LLM lokal atau berbasis IDE | Intermediari | Menjembatani artefak CI untuk menggenerasi draf awal (`v0.1`) dan meng-*enhance* bagian spesifik (`v0.2`) di bawah kendali manusia |
+| **Collective Intelligence (CI)** | `topics/`, `learning-paths/`, `templates/`, `docs/`, `ARTIFACT_REGISTER.csv` | Tersinkronisasi via GitHub (repo commons) | Pengetahuan, tutorial, prompt, dan kasus yang dibangun dan direview bersama oleh 12 tim |
+| **Personal Intelligence (PI)** | `personal/` di repo commons | Diabaikan (`.gitignore`), tetap privat | Profil belajar pribadi, catatan bacaan, data lokal, outline, draf 3 tahap, verifikasi mandiri, dan refleksi autentik |
+| **Artificial Intelligence (AI)** | Agen/LLM lokal atau berbasis IDE | Intermediari | Menjembatani artefak CI untuk menyusun outline, draf awal (`v0.1`), dan enhancemen spesifik (`v0.2`) di bawah kendali manusia |
+| **Portal Pengumpulan (Hasil UAS)** | `portfolio/UAS/` di portal mingguan mahasiswa (`kipp-students`) | Di-compile & di-*push* ke GitHub masing-masing | Menyimpan hasil akhir karya individual (`paper.qmd`, `presentasi.qmd`, `figures/`, `bukti/paper.pdf`, `bukti/presentasi.pdf`) dan bukti proyek tim (`01`–`04`) |
 
-**Aturan privasi:** Folder `personal/` tidak ikut ter-*commit* ke repositori publik dan tidak dirender oleh Quarto ke situs kolektif (`!personal/**` pada `_quarto.yml`). Jika Anda menemukan perbaikan umum untuk artefak bersama (misalnya memperbaiki bug tutorial atau mempertajam prompt), kontribusikan kembali ke repositori kolektif lewat Issue/PR terpisah tanpa menyertakan data pribadi.
+**Aturan privasi:** Folder `personal/` tidak ikut ter-*commit* ke repositori publik dan tidak dirender oleh Quarto ke situs kolektif (`!personal/**` pada `_quarto.yml`). Lampiran proses (`delta-triune.md`, `ai-ledger.md`, `t04-analysis.ipynb`) **tidak wajib** diunggah ke portal mingguan, namun wajib tetap tersedia di `personal/capstone/` untuk verifikasi lisan atau jika diminta penilai.
 
 ---
 
-## 2. Bentuk Karya: Kajian Ilmiah & Rekomendasi Solusi Berbasis Bukti
+## 2. Bentuk Karya: Tulisan Ilmiah 5 Bagian & Presentasi 5 Menit TAIDA
 
-Proyek pamungkas dikerjakan secara **individual**. Setiap mahasiswa memilih **satu persoalan nyata** (dari bidang studi/prodi, kehidupan akademik kampus, atau persoalan masyarakat/industri) lalu menghasilkan satu karya ilmiah terpadu berformat Quarto (`.qmd` → HTML/PDF) dan presentasi 5 menit yang secara organik memanfaatkan **keenam tema**:
+Proyek pamungkas dikerjakan secara **individual**. Setiap mahasiswa memilih **satu persoalan nyata** (dari bidang studi/prodi, kehidupan akademik kampus, atau persoalan masyarakat/industri) lalu menghasilkan:
 
-| Bab Karya Final | Tema CI yang Digunakan | Artefak Rujukan CI | Keluaran Konkret |
+1. **Paper ilmiah 5 bagian** (`karya-final-v1.0.qmd` → HTML & PDF) yang mendorong audiens melakukan aksi nyata.
+2. **Presentasi 5 menit berbasis TAIDA** (`presentasi-taida.qmd` → HTML Reveal.js & PDF).
+
+Keenam tema CI bekerja secara terintegrasi di dalam 5 bagian tulisan (pemetaan rinci langkah `(1)`–`(6)` tersedia pada [Panduan UAS](uas.qmd)):
+
+| Bagian Tulisan | Langkah TAIDA | Tema CI Utama | Keluaran Konkret |
 |---|---|---|---|
-| **Bab 1. Perumusan Masalah & Desain Keputusan** | `06` Academic Problem Solving | `K-P01`, `K-P02`, `S-P01`, `S-P02`, `P-P01`, `P-P02`, `C-P01` | *Problem framing*, akar masalah, ≥3 alternatif solusi, *decision matrix*, analisis risiko |
-| **Bab 2. Fondasi Konsep & Penguasaan Mandiri** | `01` AI for Learning | `K-L01`, `K-L02`, `S-L01`, `S-L02`, `P-L01`, `P-L02`, `C-L01` | Peta konsep teori kunci yang dikuasai secara mandiri + catatan perbaikan miskonsepsi |
-| **Bab 3. Tinjauan Pustaka & State of the Art** | `02` Literature Research | `K-R01`, `K-R02`, `S-R01`, `S-R02`, `P-R01`, `P-R02`, `C-R01` | Matriks sintesis kritis minimal 5 paper asli terverifikasi + *research gap* |
-| **Bab 4. Analisis Data & Bukti Komputasional** | `04` Coding & Data Analysis | `K-C01`, `K-C02`, `S-C01`, `S-C02`, `P-C01`, `P-C02`, `C-C01` | Notebook Python (Pandas/Matplotlib) yang dapat direproduksi + uji verifikasi kode & data |
-| **Bab 5. Komunikasi Visual & Presentasi TAIDA** | `05` Visualization & Presentation | `K-V01`, `K-V02`, `S-V01`, `S-V02`, `P-V01`, `P-V02`, `C-V01` | Diagram konseptual, grafik ilmiah akurat, 1 infografik ringkas, dan slide 5 menit berbasis **TAIDA** |
-| **Bab 6. Penulisan Ilmiah, Rekomendasi, & Integritas** | `03` Academic Writing | `K-W01`, `K-W02`, `S-W01`, `S-W02`, `P-W01`, `P-W02`, `C-W01` | Naskah ilmiah koheren, argumentatif, bersitasi sahih, beserta atribusi AI & refleksi |
+| **1. Pendahuluan** | **(1) Attention** | `06`, `03`, `05` | Audiens target, bukti masalah/peluang ($A \to B$), pertanyaan penelitian, tawaran aksi |
+| **2. Studi Literatur & Fondasi Konsep** | **(2) Attention & (3) Interest** | `06`, `01`, `02`, `03`, `05` | ≥3 pilihan aksi & *decision matrix*, konsep inti + koreksi miskonsepsi, peta konsep, matriks sintesis ≥5 paper asli terverifikasi, *research gap* |
+| **3. Metoda** | **(4) Interest** | `06`, `04`, `05`, `03` | Solusi baru & cara kerjanya, asal/izin dataset, desain pengujian & notebook Python (`t04-analysis.ipynb`) yang dapat direproduksi |
+| **4. Hasil dan Diskusi** | **(5) Desire** | `04`, `05`, `02`, `06`, `03` | Bukti nyata hasil uji/analisis, grafik ilmiah akurat (`t05-visuals-taida/`), perbandingan literatur, keterbatasan & analisis risiko |
+| **5. Kesimpulan dan Saran** | **(6) Action** | `03`, `06`, `05`, `01` | Penegasan aksi terbaik, rencana implementasi konkret, saran lanjutan (*what next*), transparansi AI, & refleksi $O_L$ |
 
 ---
 
-## 3. Alur Wajib 3 Tahap Produksi Triune
+## 3. Alur Wajib Produksi Triune (Outline → `v0.1` → `v0.2` → `v1.0` → Ekspor)
 
-Inti proyek pamungkas bukan sekadar hasil akhir, melainkan **bukti evolusi kualitas lintas tiga tahap** (`v0.1` → `v0.2` → `v1.0`):
+Inti proyek pamungkas bukan sekadar hasil akhir, melainkan **bukti evolusi kualitas lintas tahap** (`outline` → `v0.1` → `v0.2` → `v1.0`):
 
 ```mermaid
 flowchart LR
-    CI["Collective Intelligence<br/>(6 Tema, 42 Artefak, 6 Learning Paths)"] --> S1
-    P0["Brief Pribadi (A → B)<br/>personal/capstone/brief-pudal.md"] --> S1
-    S1["Tahap 1: Generasi Draft Awal<br/>CI + AI → draft-v0.1.qmd"] --> S2
+    CI["Collective Intelligence<br/>(6 Tema, 42 Artefak, 6 Learning Paths)"] --> S1A
+    P0["Tahap 0: Brief PUDAL (A → B)<br/>brief-pudal.md"] --> S1A
+    S1A["Fase 1A: Outline & Alur TAIDA<br/>outline-v0.0.md (Langkah 1–6 + Rencana Grafik)"] --> S1B
+    S1B["Fase 1B: Draft Awal<br/>Outline + CI + AI → draft-v0.1.qmd"] --> S2
     SP["Prompt & Skill Khusus per Tema<br/>(02-skills & 03-ai-prompts)"] --> S2
     S2["Tahap 2: Enhancemen Spesifik<br/>v0.1 + Prompt Khusus + AI → draft-v0.2.qmd"] --> S3
     PI["Personal Intelligence<br/>Verifikasi primer, konteks lokal, nilai & suara sendiri"] --> S3
-    S3["Tahap 3: Penyempurnaan Final<br/>karya-final-v1.0.qmd + delta-triune.md + Uji O_L"]
+    S3["Tahap 3: Final Result<br/>karya-final-v1.0.qmd + presentasi-taida.qmd"] --> S4
+    S4["Tahap 4: Ekspor ke Portal<br/>scripts/export_uas.py → portfolio/UAS/"]
 ```
 
-### Tahap 1 — Generasi Draft Awal (`CI + AI → Draft Awal v0.1`)
-1. Tetapkan persoalan pribadi, kondisi awal ($A$), target terukur ($B$), dan batasan pada `personal/capstone/brief-pudal.md`.
-2. Arahkan AI (sebagai intermediari) untuk membaca sumber daya **Collective Intelligence** di repositori lokal (`learning-paths/` dan modul `01-knowledge/` pada 6 tema) bersama `brief-pudal.md`.
-3. Minta AI menyusun **Draft Awal utuh** di `personal/capstone/stage-1-draft-awal/draft-v0.1.qmd` yang mencakup kerangka awal seluruh 6 bab.
-4. Dokumentasikan di `stage-1-log.md`:
-   - daftar berkas CI yang dibaca AI,
-   - prompt awal yang digunakan, dan
-   - **audit jujur kelemahan `v0.1`** (bagian mana yang masih generik, asumsi mentah, data/sitasi belum nyata, atau argumen masih dangkal).
+### Tahap 0 — Orientasi PUDAL (`brief-pudal.md`)
+Tetapkan kondisi awal ($A$), target terukur ($B$), audiens, Hasil Tugas ($O_T$), Hasil Belajar mandiri tanpa AI ($O_L$), asal/izin dataset, dan batasan privasi pada `personal/capstone/brief-pudal.md`.
 
-### Tahap 2 — Enhancemen Spesifik per Tema (`Draft Awal + Prompt Khusus CI + AI → Draft Khusus v0.2`)
-Bedah `draft-v0.1.qmd` satu per satu menggunakan **prompt khusus (`03-ai-prompts/`) dan prosedur (`02-skills/`) dari keenam tema** di repositori CI:
+### Tahap 1 — Outline TAIDA (`v0.0`) & Generasi Draft Awal (`v0.1`)
+1. **Fase 1A — Outline & Alur Argumen (`stage-1-draft-awal/outline-v0.0.md`):**
+   - Tentukan audiens target spesifik, pertanyaan penelitian, dan tesis aksi utama (`K-W01`, `S-W01`).
+   - Petakan alur argumen 6 langkah TAIDA `(1)`–`(6)` ke 5 bagian tulisan beserta bukti/data/paper yang dibutuhkan (`docs/uas.qmd`).
+   - Tetapkan rencana grafik/diagram (`K-V01`, `S-V01`) dan garis besar 5 slide presentasi TAIDA (`K-V02`).
+   - **Gate:** Mahasiswa menyetujui `outline-v0.0.md` sebelum AI mulai menulis draf.
+2. **Fase 1B — Generasi Draft Awal (`CI + Outline + AI → draft-v0.1.qmd`):**
+   - Arahkan AI membaca `brief-pudal.md`, `outline-v0.0.md`, `docs/uas.qmd`, `learning-paths/`, dan modul `01-knowledge/` pada 6 tema.
+   - Hasilkan **Draft Awal utuh** di `personal/capstone/stage-1-draft-awal/draft-v0.1.qmd` mengikuti struktur 5 bagian pada `templates/capstone/karya-final.qmd`.
+   - Dokumentasikan berkas CI yang dibaca, prompt aktual, dan **audit jujur kelemahan `v0.1`** pada `stage-1-log.md`.
 
-1. **Tema 06 (`P-P01`, `P-P02`, `S-P01`, `S-P02`):** Pertajam *problem framing*, akar masalah, alternatif solusi, *decision matrix*, dan mitigasi risiko → simpan di `stage-2-draft-khusus/t06-problem-decision.md`.
-2. **Tema 01 (`P-L01`, `P-L02`, `S-L01`, `S-L02`):** Gunakan *Socratic AI Tutor* dan *Penguji Pemahaman* untuk memetakan konsep kunci dan menemukan miskonsepsi Anda sendiri → `t01-concept-mastery.md`.
+### Tahap 2 — Enhancemen Spesifik per Tema (`v0.1 + Prompt Khusus CI + AI → draft-v0.2.qmd`)
+Bedah `draft-v0.1.qmd` menggunakan **prompt khusus (`03-ai-prompts/`) dan prosedur (`02-skills/`) dari keenam tema** di repositori CI:
+
+1. **Tema 06 (`P-P01`, `P-P02`, `S-P01`, `S-P02`):** Pertajam *problem framing*, akar masalah, ≥3 alternatif solusi, *decision matrix*, dan analisis risiko → `stage-2-draft-khusus/t06-problem-decision.md`.
+2. **Tema 01 (`P-L01`, `P-L02`, `S-L01`, `S-L02`):** Gunakan *Socratic AI Tutor* dan *Penguji Pemahaman* untuk memetakan konsep kunci dan menemukan miskonsepsi → `t01-concept-mastery.md`.
 3. **Tema 02 (`P-R01`, `P-R02`, `S-R01`, `S-R02`):** Gunakan *Critical Paper Reader* dan *Literature Comparison and Synthesis* untuk menyusun matriks ≥5 paper dan *research gap* → `t02-literature-matrix.md`.
 4. **Tema 04 (`P-C01`, `P-C02`, `S-C01`, `S-C02`):** Gunakan *Coding Tutor* dan *Data Analysis and Result Verification* untuk membangun dan menguji notebook Python (Pandas/Matplotlib) dengan data terbuka/sintetis berizin → `t04-analysis.ipynb`.
 5. **Tema 05 (`P-V01`, `P-V02`, `S-V01`, `S-V02`):** Gunakan *Scientific Visual Designer* dan *Academic Presentation Coach* untuk merancang diagram, grafik akurat, dan alur presentasi TAIDA → `t05-visuals-taida/`.
-6. **Tema 03 (`P-W01`, `P-W02`, `S-W01`, `S-W02`):** Gunakan *Academic Outline Coach* dan *Critical Writing Reviewer* untuk menata struktur argumen, koherensi paragraf, dan mengkritisi draf → `t03-argument-outline.md`.
+6. **Tema 03 (`P-W01`, `P-W02`, `S-W01`, `S-W02`):** Gunakan *Academic Outline Coach* dan *Critical Writing Reviewer* untuk **memeriksa draf terhadap `outline-v0.0.md`**, mengaudit koherensi klaim-vs-bukti lintas 5 bagian, dan menyiapkan kritik revisi → `t03-argument-outline.md`.
 
-Gabungkan seluruh hasil pengayaan ke `stage-2-draft-khusus/draft-v0.2.qmd` dan catat prosesnya di `stage-2-draft-khusus/stage-2-enhancement.md`.
+Gabungkan seluruh pengayaan ke `stage-2-draft-khusus/draft-v0.2.qmd` dan catat prosesnya di `stage-2-draft-khusus/stage-2-enhancement.md`.
 
-### Tahap 3 — Penyempurnaan dengan Personal Intelligence (`Draft Khusus + PI → Final Result v1.0`)
-Di tahap penentu ini, Anda mengambil kendali penuh sebagai **Natural Engine** untuk mengubah `draft-v0.2.qmd` menjadi karya akhir berkualitas tinggi `stage-3-final-result/karya-final-v1.0.qmd`:
+### Tahap 3 — Penyempurnaan dengan Personal Intelligence (`v0.2 + PI → karya-final-v1.0.qmd`)
+Di tahap penentu ini, Anda mengambil kendali penuh sebagai **Natural Engine** untuk mengubah `draft-v0.2.qmd` menjadi karya akhir `stage-3-final-result/karya-final-v1.0.qmd`:
 
-1. **Audit Epistemik & Zero Fabrication:** Buka sendiri ke-5 paper asli (verifikasi judul, penulis, tahun, DOI, metode, dan klaim), jalankan ulang seluruh sel `t04-analysis.ipynb` dari awal sampai akhir, dan cocokan angka grafik dengan output data. Hapus atau perbaiki semua halusinasi AI.
-2. **Injeksi Konteks, Nilai, & Suara Personal:** Masukkan catatan lapangan, observasi/wawancara (teranonimkan), dan pertimbangan etis dari `personal/00-personal-context/`. Tulis ulang bagian kunci dengan gaya akademik Anda sendiri.
-3. **Keputusan & Tanggung Jawab Akhir:** Tetapkan bobot *decision matrix*, nyatakan keterbatasan karya secara jujur, dan susun rekomendasi yang realistis.
-4. **Bukti Evolusi (`delta-triune.md`) & Hasil Belajar ($O_L$):**
-   - Isi tabel perbandingan **`v0.1` vs `v0.2` vs `v1.0`** pada `stage-3-final-result/delta-triune.md` untuk menunjukkan secara kasatmata lonjakan mutu di setiap tahap dan kesalahan AI yang berhasil Anda koreksi.
-   - Siapkan slide 5 menit (`presentasi-taida.qmd`) dan **uji pemahaman mandiri tanpa AI** (mampu menjelaskan konsep, kode/data, dan keputusan secara lisan tanpa membaca seluruh teks).
+1. **Audit Epistemik & Zero Fabrication:** Buka sendiri ≥5 paper asli (verifikasi judul, penulis, tahun, DOI, metode, dan klaim), jalankan ulang seluruh sel `t04-analysis.ipynb` (*Restart & Run All*), dan cocokkan angka grafik dengan output data. Hapus semua halusinasi AI dan penanda `[PERLU VERIFIKASI ...]`.
+2. **Injeksi Konteks, Nilai, & Suara Personal:** Masukkan catatan lapangan/observasi (teranonimkan) dari `personal/00-personal-context/`. Tulis ulang bagian kunci dengan gaya akademik Anda sendiri.
+3. **Keputusan & Tanggung Jawab Akhir:** Tetapkan bobot *decision matrix*, nyatakan keterbatasan dan risiko secara jujur, dan susun rekomendasi yang realistis.
+4. **Bukti Evolusi (`delta-triune.md`), `ai-ledger.md`, & Presentasi TAIDA (`presentasi-taida.qmd`):**
+   - Isi tabel perbandingan `v0.1` vs `v0.2` vs `v1.0` dan ≥3 koreksi kesalahan AI pada `delta-triune.md`.
+   - Lengkapi `evidence/ai-ledger.md` termasuk refleksi mandiri 400–600 kata tanpa AI.
+   - Siapkan slide 5 menit (`presentasi-taida.qmd`) dan **uji pemahaman mandiri tanpa AI ($O_L$)**.
+
+### Tahap 4 — Validasi, Render HTML & PDF, & Ekspor ke Portal Mingguan
+Ekspor hasil akhir dari `personal/capstone/` ke folder `portfolio/UAS/` di repositori portal mingguan mahasiswa (`kipp-students`):
+
+```bash
+python scripts/export_uas.py --portal "../kipp-students"
+```
+
+Skrip akan memeriksa kesiapan Tahap 3, merender `paper.pdf` dan `presentasi.pdf` memakai Quarto/Typst di repositori ini, menyalin `paper.qmd`, `presentasi.qmd`, `figures/`, dan PDF ke `portfolio/UAS/`, serta memperbarui `portfolio/UAS/index.qmd` tanpa menghapus bukti proyek tim (`01`–`04`). Setelah itu, jalankan `quarto render` di portal mingguan Anda, verifikasi tampilannya, dan `git push`.
 
 ---
 
 ## 4. Cara Memulai Cepat di Komputer Lokal
-
-Setelah meng-*clone* repositori resmi kelas, jalankan skrip inisialisasi dari akar repositori:
 
 ```bash
 python scripts/init_personal_capstone.py \
@@ -94,26 +114,18 @@ python scripts/init_personal_capstone.py \
   --topic "Judul Singkat Masalah Akademik Anda"
 ```
 
-Skrip akan otomatis memeriksa `.gitignore` (memastikan `personal/` tetap privat) dan membentuk seluruh folder serta templat kerja di `personal/capstone/` tanpa menimpa berkas yang sudah Anda isi sebelumnya.
-
-Untuk merender karya akhir Anda secara terpisah dari situs kolektif:
-
-```bash
-quarto render personal/capstone/stage-3-final-result/karya-final-v1.0.qmd
-quarto render personal/capstone/stage-3-final-result/presentasi-taida.qmd
-```
+Skrip akan memeriksa `.gitignore` dan membuat seluruh folder serta templat kerja di `personal/capstone/` tanpa menimpa berkas yang sudah ada.
 
 ### Workflow Agen AI Bawaan (`.agents/skills/proyek-pamungkas/`)
 
-Repositori ini juga menyediakan skill & workflow agen siap pakai di `.agents/skills/proyek-pamungkas/` yang otomatis terdeteksi di lingkungan agen AI (seperti Antigravity):
+Repositori ini menyediakan skill & workflow agen di `.agents/skills/proyek-pamungkas/`:
 
-- **`SKILL.md`:** Memandu eksekusi end-to-end Fase 0 (Orientasi PUDAL) → Fase 1 (`v0.1`) → Fase 2 (`v0.2`) → Fase 3 (`v1.0`, dengan *human-in-the-loop gate* dan aturan *Zero Fabrication*) → Fase 4 (Validasi & Render).
-- **`scripts/stage2_orchestrator.py`:** Skrip orkestrasi multi-agen untuk menjalankan Tahap 2 lintas 6 tema CI (paralel untuk Tema `06`, `01`, `02`, `04`, dilanjutkan `05` dan `03`, lalu sintesis ke `draft-v0.2.qmd`).
-- **`scripts/check_capstone.py`:** Pemeriksa otomatis kelengkapan berkas, privasi `.gitignore`, status placeholder, eksekusi notebook, dan syarat integritas tiap tahap:
-
-```bash
-python .agents/skills/proyek-pamungkas/scripts/check_capstone.py --stage all
-```
+- **`SKILL.md`:** Memandu eksekusi end-to-end Fase 0 → Fase 1A (Outline TAIDA) → Fase 1B (`v0.1`) → Fase 2 (`v0.2`) → Fase 3 (`v1.0`, *human-in-the-loop* & *Zero Fabrication*) → Fase 4 (Validasi & Ekspor ke Portal).
+- **`scripts/stage2_orchestrator.py`:** Skrip orkestrasi multi-agen untuk menjalankan Tahap 2 lintas 6 tema CI.
+- **`scripts/check_capstone.py`:** Pemeriksa otomatis kelengkapan berkas, privasi `.gitignore`, placeholder, notebook, dan syarat integritas tiap tahap:
+  ```bash
+  python .agents/skills/proyek-pamungkas/scripts/check_capstone.py --stage all
+  ```
 
 ---
 
@@ -121,18 +133,18 @@ python .agents/skills/proyek-pamungkas/scripts/check_capstone.py --stage all
 
 ### Checklist Selesai Individual
 - [ ] `brief-pudal.md` memuat kondisi awal ($A$), target terukur ($B$), dan batasan privasi.
+- [ ] `outline-v0.0.md` menetapkan audiens target, pertanyaan penelitian, alur 6 langkah TAIDA, dan rencana grafik sebelum `draft-v0.1.qmd` ditulis.
 - [ ] `draft-v0.1.qmd` dan `stage-1-log.md` mendokumentasikan pemanfaatan CI + diagnosis kelemahan awal.
 - [ ] Seluruh 6 tema diperdalam di `stage-2-draft-khusus/` memakai prompt/skill khusus CI hingga menjadi `draft-v0.2.qmd`.
-- [ ] `karya-final-v1.0.qmd` lolos verifikasi sumber primer (≥5 paper nyata), notebook berjalan bersih, dan bebas data rahasia/API key.
-- [ ] `delta-triune.md` memperlihatkan perbandingan nyata `v0.1 → v0.2 → v1.0` dan koreksi manusia atas keluaran AI.
-- [ ] `evidence/ai-ledger.md` terisi jujur sesuai pekerjaan nyata dan mencakup refleksi penguasaan mandiri tanpa AI ($O_L$).
-- [ ] `presentasi-taida.qmd` siap didemonstrasikan dalam 5 menit.
+- [ ] `karya-final-v1.0.qmd` mengikuti struktur 5 bagian ilmiah, lolos verifikasi ≥5 paper nyata, notebook berjalan bersih, dan bebas data rahasia/API key.
+- [ ] `delta-triune.md` dan `evidence/ai-ledger.md` terisi jujur di ruang kerja lokal (siap ditunjukkan bila diminta penilai; opsional untuk diekspor).
+- [ ] `paper.qmd`, `presentasi.qmd`, `bukti/paper.pdf`, dan `bukti/presentasi.pdf` berhasil diekspor ke `portfolio/UAS/` di portal mingguan, ter-*render* bersih, dan di-*push*.
 
 ### Usulan Rubrik Penilaian Proyek Pamungkas *(menunggu pengesahan dosen)*
 
 | Kriteria | Bobot | Bukti yang Dinilai |
 |---|---:|---|
-| **Kualitas Karya Final (`v1.0`) & Integrasi 6 Tema** | 30% | Ketajaman masalah, ketepatan konsep, sintesis 5 paper, notebook reproduksibel, visual akurat, dan kualitas tulisan |
+| **Kualitas Karya Final (`v1.0`) & Integrasi 6 Tema** | 30% | Ketajaman masalah, ketepatan konsep, sintesis ≥5 paper, notebook reproduksibel, visual akurat, dan kualitas tulisan 5 bagian |
 | **Lompatan Nilai 3 Tahap (`v0.1 → v0.2 → v1.0`)** | 25% | Evolusi nyata antarversi di `delta-triune.md`: pemanfaatan CI, efektivitas prompt khusus, dan penyempurnaan kritis PI |
 | **Verifikasi, Integritas AI, & Akuntabilitas** | 20% | Nol sitasi/data fiktif, kelengkapan *AI Assistance Ledger*, koreksi kesalahan AI, dan kepatuhan privasi |
 | **Penguasaan Mandiri Tanpa AI ($O_L$) & Presentasi TAIDA** | 15% | Presentasi 5 menit berbasis TAIDA dan kemampuan menjawab pertanyaan acak secara lisan tanpa AI |
@@ -145,6 +157,7 @@ python .agents/skills/proyek-pamungkas/scripts/check_capstone.py --stage all
 Seluruh templat proyek pamungkas tersedia di folder `templates/capstone/`:
 
 - [`templates/capstone/brief-pudal.md`](../templates/capstone/brief-pudal.md)
+- [`templates/capstone/outline.md`](../templates/capstone/outline.md)
 - [`templates/capstone/stage-1-log.md`](../templates/capstone/stage-1-log.md)
 - [`templates/capstone/stage-2-enhancement.md`](../templates/capstone/stage-2-enhancement.md)
 - [`templates/capstone/delta-triune.md`](../templates/capstone/delta-triune.md)

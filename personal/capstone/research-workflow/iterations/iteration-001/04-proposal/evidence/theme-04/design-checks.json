@@ -1,0 +1,31 @@
+{
+  "design_capacity_not_observed_results": {
+    "target_participants": 24,
+    "per_arm": 12,
+    "weeks": 2,
+    "actions_per_week": 2,
+    "actions_per_participant": 4,
+    "max_action_slots": 96,
+    "pre_and_post_transfer_packets": 48,
+    "packets_per_rater": 144,
+    "raters": 2,
+    "scheduled_minutes_per_week": 90,
+    "scheduled_minutes_total": 180,
+    "staff_hours_cap": 36,
+    "cash_cap_IDR": 500000,
+    "recruitment_window_days": 14
+  },
+  "checked_at_utc": "2026-12-01T00:28:20.893359+00:00",
+  "checks": [
+    "Input snapshot hashes unchanged.",
+    "No forbidden template markers in worker report.",
+    "24=12+12;4=2*2;96=24*4;48=24*2;144=96+48.",
+    "Weekly90=60cycle+10context+20baseline/post;total180=2*90.",
+    "Staff36=12facilitator+8rater1+8rater2+8analyst.",
+    "15percentagepoints of four opportunities equals0.6verified action on group mean, not a measured effect."
+  ],
+  "limitations": [
+    "No participant data, pilot, randomization, allocation sequence, bootstrap, or software simulation was executed.",
+    "Thresholds/resource figures are prospective proposed design choices; field access and funding unconfirmed."
+  ]
+}

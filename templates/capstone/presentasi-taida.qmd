@@ -1,42 +1,55 @@
 ---
 title: "{{TOPIK}}"
-subtitle: "Showcase 5 Menit (TAIDA) — Triune Academic Capstone"
+subtitle: "Presentasi 5 Menit (TAIDA) — Proyek Pamungkas UAS"
 author: "{{NAMA}} ({{NIM}})"
 date: "{{TANGGAL}}"
+lang: id
 format:
   revealjs:
     slide-number: true
     transition: fade
+    chalkboard: false
+  typst:
+    papersize: presentation-16-9
+    margin:
+      x: 1.5cm
+      y: 1.2cm
 ---
 
 ## 1. Target & Attention — Masalah Nyata
-- **Siapa pengguna yang dibantu:** [ISI]
-- **Masalah inti ($A$):** [ISI dengan data/bukti singkat]
-- **Target perubahan ($B$):** [ISI]
+
+- **Audiens target:** [ISI siapa yang ingin didorong bertindak]
+- **Masalah / peluang ($A$):** [ISI dengan data/bukti singkat]
+- **Aksi yang ditawarkan ($B$):** [ISI satu kalimat aksi konkret]
 
 ---
 
-## 2. Interest — Fondasi Konsep & Literatur
-- **Konsep kunci (Tema 01):** [ISI 1–2 poin inti]
-- **Temuan 5 paper terverifikasi & gap (Tema 02):** [ISI]
+## 2. Interest — Opsi, Konsep, & Literatur
+
+- **Pilihan aksi & trade-off (Tema 06):** [ISI ringkasan 3 alternatif & alasan pilihan]
+- **Konsep kunci & akar masalah (Tema 01):** [ISI 1–2 poin inti]
+- **Sintesis ≥5 paper terverifikasi & gap (Tema 02):** [ISI]
 
 ---
 
-## 3. Desire — Bukti Data, Visual, & Pilihan Solusi
-- **Hasil analisis data (Tema 04):** [ISI angka/pola kunci yang terverifikasi]
-- **Visual utama (Tema 05):** [Sisipkan grafik/diagram akurat]
-- **Keputusan solusi (Tema 06):** [ISI pilihan terbaik & alasan trade-off]
+## 3. Desire — Cara Kerja Solusi & Bukti Nyata
+
+- **Cara kerja solusi & metode uji (Tema 04):** [ISI mekanisme + sumber data berizin]
+- **Bukti hasil terverifikasi (Tema 04):** [ISI angka/pola kunci dari notebook]
+- **Visual utama (Tema 05):** [Sisipkan grafik/diagram akurat dari `figures/`]
 
 ---
 
 ## 4. Evolusi Triune: `v0.1` → `v0.2` → `v1.0`
+
 - **Tahap 1 (CI + AI → `v0.1`):** [ISI apa yang didapat cepat & kelemahannya]
-- **Tahap 2 (+ Prompt Khusus CI → `v0.2`):** [ISI lonjakan spesifik per tema]
+- **Tahap 2 (+ Prompt Khusus CI → `v0.2`):** [ISI lonjakan spesifik lintas tema]
 - **Tahap 3 (+ Personal Intelligence → `v1.0`):** [ISI 1 kesalahan AI yang dikoreksi + nilai tambah unik manusia]
 
 ---
 
-## 5. Action — Rekomendasi & Keterbatasan
-- **Langkah aksi pertama:** [ISI]
-- **Keterbatasan jujur:** [ISI]
-- **Pertanyaan untuk audiens / reviewer:** [ISI]
+## 5. Action — Ajakan Aksi, Keterbatasan, & What Next
+
+- **Langkah aksi pertama:** [ISI tindakan paling dekat yang bisa langsung dilakukan audiens]
+- **Keterbatasan & risiko jujur:** [ISI]
+- **What next / pertanyaan diskusi:** [ISI]

@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "proposal_version": "proposal-iteration-001-v0.1",
+  "date": "2026-12-01",
+  "status": "prospective_design_not_executed",
+  "parameter_origin": "Coordinator design choices; not literature-derived thresholds, human approval, field readiness, or validated measures.",
+  "design": {
+    "type": "two-arm parallel randomized feasibility pilot",
+    "target_population": "Volunteer year-two STI ITB students; local need unverified",
+    "target_n": 24,
+    "maximum_n": 24,
+    "participants_per_arm": 12,
+    "recruitment_window_days": 14,
+    "intervention_days": 14,
+    "cycles": 2,
+    "actions_per_cycle": 2,
+    "scheduled_slots_per_participant": 4,
+    "power_analysis": "Not performed; resource-bounded exploratory pilot, no confirmatory efficacy claim",
+    "recruitment_shortfall": "Do not start planned randomized pilot with changed N silently; document failed recruitment target and revise protocol prospectively."
+  },
+  "hypotheses": [
+    {
+      "id": "H-F",
+      "claim": "Retention, evidence ascertainment, burden, delivery balance and rating agreement satisfy prospective feasibility gates.",
+      "status": "untested"
+    },
+    {
+      "id": "H-A",
+      "claim": "Mean verified-action proportion in A exceeds B; +0.10 is a provisional signal for further investigation.",
+      "status": "untested",
+      "estimand": "mean(V_i | assigned A) - mean(V_i | assigned B), among randomized participants whose data remain permitted"
+    },
+    {
+      "id": "H-T",
+      "claim": "Transfer without AI and evidence-based revision are distinct supporting outcomes; action verification does not establish mastery.",
+      "status": "exploratory_not_noninferiority"
+    }
+  ],
+  "baselines": [
+    {
+      "id": "B",
+      "type": "concurrent_active_comparator",
+      "description": "Neutral reflection plus identical planning, monitoring, feedback and offered support; no narrative/hero instruction",
+      "minutes_per_week": 60
+    },
+    {
+      "id": "T0",
+      "type": "preallocation_measurement",
+      "description": "20-minute unaided parallel-form transfer task plus context; not an extra control arm"
+    },
+    {
+      "id": "usual_practice",
+      "type": "context_only",
+      "description": "Map existing practice voluntarily; no third arm and no causal comparison with usual practice"
+    }
+  ],
+  "intervention": {
+    "A": "Narrative reflection plus planning, evidence/feedback and revision with offered support",
+    "B": "Neutral reflection plus same other components",
+    "minutes_each_week": {
+      "reflection_planning": 10,
+      "action1": 15,
+      "feedback_support": 10,
+      "action2": 15,
+      "revision_upload": 10
+    },
+    "task_selection": "Common task family/catalogue and eligibility rules frozen before allocation; participant selects two actions before each cycle; selection/difficulty may mediate offered-package effect",
+    "support": "Equal offered slots; log availability, actual use and contributions separately",
+    "privacy": "Nonpersonal future-goal narrative permitted; no heroic quality or positive-ending grade; sharing private history optional",
+    "AI": "Same class-compliant AI rules during study activity; log use; unaided transfer for both arms",
+    "task_scope": "Two 15-minute micro-actions per week within the 60-minute cycle; no unlogged pilot homework. Routine tasks outside pilot excluded from dose; no semester-grade generalization."
+  },
+  "allocation": {
+    "ratio": "1:1",
+    "method": "Before baseline, assign balanced transfer-form order (12 per order) using concealed pre-generated order; after baseline/eligibility lock, independently permute 6 A/6 B labels within each form-order stratum; allocator separate from eligibility decision.",
+    "sequence_seed": "Record privately before allocation; do not publish sequence to recruiter",
+    "record": "Save generator, version, seed, roster hash and timestamp before outcome access",
+    "concealment": "Recruiter cannot see sequence before participant entry",
+    "blinding": "Participants/facilitator unblinded; redact narrative and arm labels for independent outcome raters; record unblinding",
+    "transfer_form_order": "Two preassigned strata: form1->form2 and form2->form1, 12 participants each; each stratum randomized6A/6B after baseline, giving6 per form order in each arm."
+  },
+  "metrics": [
+    {
+      "id": "verified_action_proportion",
+      "role": "primary",
+      "unit": "participant proportion 0..1",
+      "formula": "count(verified scheduled slots)/4",
+      "time": "Cycles 1 and 2, deadline days 7 and 14; adjudication within 48 hours of final deadline",
+      "denominator": "Four scheduled slots per randomized participant with permitted data, including uncommitted slots; retain original arm",
+      "verification": [
+        "Pre-action commitment timestamp",
+        "Locatable artifact showing action before deadline",
+        "Artifact meets frozen completion criteria, not necessarily correct solution"
+      ],
+      "statuses": [
+        "verified",
+        "observed_not_met",
+        "self_report_only",
+        "missing_evidence",
+        "unassessable",
+        "not_committed"
+      ],
+      "coding": "verified=1; other retained statuses=0 for documented-verification metric only, not proof of absent behavior",
+      "withdrawal": "Consent requiring deletion excludes participant data as missing, never zero; preserve only allocation counts if permitted"
+    },
+    {
+      "id": "delta_verified_action",
+      "role": "primary_contrast",
+      "unit": "proportion difference; multiply by 100 for percentage points",
+      "formula": "mean(participant proportions A)-mean(participant proportions B)",
+      "analysis_unit": "participant; slots are not independent participants"
+    },
+    {
+      "id": "transfer_change",
+      "role": "supporting",
+      "unit": "score 0..8; post minus pre -8..8",
+      "dimensions": [
+        "concept accuracy",
+        "evidence-based reasoning",
+        "strategy transfer",
+        "error diagnosis and revision"
+      ],
+      "anchors": "Task-specific 0,1,2 anchors and expert review required before pilot; local rubric not validated",
+      "time": "Day0 preallocation and Day15; 20 minutes each without AI or other help",
+      "missing": "No zero imputation; report complete cases and score-bound 0..8 sensitivity; not primary efficacy outcome"
+    },
+    {
+      "id": "revision_trace",
+      "role": "descriptive_supporting",
+      "unit": "per-cycle evidence-linked revision category",
+      "definition": "Retain/change/stop decision linked to task evidence; interpretation not validated redemption score"
+    },
+    {
+      "id": "retention",
+      "role": "feasibility",
+      "formula": "final-transfer attendees / randomized N in each arm; use only consent-permitted aggregate counts"
+    },
+    {
+      "id": "evidence_ascertainment",
+      "role": "feasibility",
+      "formula": "count(verified or observed_not_met) / (4*randomized N), separately per arm; aggregate counts only if permitted"
+    },
+    {
+      "id": "burden_within_cap",
+      "role": "feasibility",
+      "formula": "Participants reporting <=90 additional minutes in BOTH weeks / all participants with permitted data per arm; missing time report does not meet gate"
+    },
+    {
+      "id": "delivery_balance",
+      "role": "feasibility",
+      "definition": "Absolute A-B median scheduled-session duration <=10 minutes each week and identical offered feedback slots"
+    },
+    {
+      "id": "rating_agreement",
+      "role": "feasibility",
+      "definition": "Exact agreement before adjudication: matched statuses / jointly rated scheduled slots; matched dimension scores / jointly rated transfer dimensions. Report N and missingness. Require >=80% for each type, separately per arm."
+    }
+  ],
+  "analysis": {
+    "descriptive": [
+      "N randomized, permitted, observed and removed by arm",
+      "All slot status counts, participant distribution, mean, median, range",
+      "Chosen task difficulty, actual support/AI use, time, protocol deviations"
+    ],
+    "interval": {
+      "method": "Exploratory stratified participant percentile bootstrap",
+      "resamples": 10000,
+      "confidence": 0.95,
+      "seed": 20261201,
+      "unit": "Resample whole participants independently within each assigned arm",
+      "not_computed_if": "Fewer than two permitted participant records in either arm",
+      "limitation": "Unpowered convenience pilot; unstable intervals, no equivalence/noninferiority or population-wide efficacy conclusion"
+    },
+    "sensitivity": [
+      "Four-slot fully observed V/X participant cases, explicitly selection-limited",
+      "Within retained participants: lower documented bound V/4, upper (V+self_report_only+missing_evidence+unassessable)/4; not_committed remains unverified",
+      "For excluded withdrawn participants only when retained allocation counts are permitted: if n_r usable and k removed in arm N=n_r+k, arm mean bounds [sum(V_i)/N,(sum(V_i)+k)/N]; Delta bounds [A_low-B_high,A_high-B_low]. Never reuse deleted data. If aggregate N retention not permitted, no numerical withdrawal bounds.",
+      "Transfer missing pre/post bounded individually in 0..8; report observed pairs and uncertainty"
+    ],
+    "prohibitions": [
+      "No slot-level pseudo-replication",
+      "No unplanned subgroup significance search",
+      "No retrospective relabeling of primary metric or thresholds",
+      "No causal generalization beyond allocated offered packages and observed volunteer context"
+    ],
+    "permitted_subset_limit": "Removal due consent may create selection bias. Report permitted-subset contrast honestly; do not claim full ITT recovery from available data or bounds using disallowed counts."
+  },
+  "acceptance_criteria": [
+    {
+      "id": "F-recruitment",
+      "kind": "prerequisite",
+      "threshold": "24 enrolled within 14-day recruitment window, before randomization",
+      "failure_action": "Record infeasible recruitment; revise prospectively"
+    },
+    {
+      "id": "F-retention",
+      "kind": "feasibility",
+      "threshold": ">=0.80 final-transfer attendance per randomized arm (>=10/12)",
+      "failure_action": "Investigate attrition; no feasibility pass"
+    },
+    {
+      "id": "F-evidence",
+      "kind": "feasibility",
+      "threshold": ">=0.80 verified/observed_not_met slots per randomized arm (>=39/48)",
+      "failure_action": "Revise evidence capture; no feasibility pass"
+    },
+    {
+      "id": "F-burden",
+      "kind": "feasibility",
+      "threshold": ">=0.80 of permitted participants per arm report <=90 extra minutes in each week; missing report fails individual gate",
+      "failure_action": "Reduce load or revise"
+    },
+    {
+      "id": "F-balance",
+      "kind": "feasibility",
+      "threshold": "Absolute A-B median session-duration difference <=10 minutes in each week; offered feedback slots identical",
+      "failure_action": "Cannot isolate narrative addition; revise delivery"
+    },
+    {
+      "id": "F-raters",
+      "kind": "feasibility",
+      "threshold": "Two independent raters on all artifacts; pre-adjudication exact agreement >=0.80 for statuses and transfer dimensions separately per arm",
+      "failure_action": "Revise/calibrate rubric; adjudication alone does not restore gate"
+    },
+    {
+      "id": "S-benefit",
+      "kind": "exploratory_signal_not_efficacy_test",
+      "threshold": "Delta>=+0.10, reported with interval and all sensitivity analyses",
+      "failure_action": "No positive benefit signal; consider simpler comparator or investigation"
+    }
+  ],
+  "decision_rules": {
+    "feasible": "All F gates met with adequate data and prerequisites; does not prove effect",
+    "uncertain_signal": "S-benefit met but interval or sensitivity includes zero/harm: investigate or revise, not confirmed superiority",
+    "promising_for_larger_study": "F gates met, positive signal robust to planned uncertainty/sensitivity and no unresolved transfer/load concern; Phase07 reviews all evidence, no automatic go/no-go or field-effectiveness claim",
+    "negative_transfer": "Review adverse transfer difference and measurement; no noninferiority conclusion",
+    "no_signal": "No equivalence claim; consider narrowing/dropping narrative or changing mechanism prospectively"
+  },
+  "data_sources": [
+    {
+      "id": "roster",
+      "kind": "real_if_authorized",
+      "content": "Coded eligibility, consent scope and allocation; identity key stored separately",
+      "current_status": "not_collected"
+    },
+    {
+      "id": "slots",
+      "kind": "real_if_authorized",
+      "key": [
+        "participant_id",
+        "cycle",
+        "slot"
+      ],
+      "content": "Commitment and action dates, completion rule, redacted artifact reference, status, two original ratings and adjudication",
+      "current_status": "not_collected"
+    },
+    {
+      "id": "transfer",
+      "kind": "real_if_authorized",
+      "key": [
+        "participant_id",
+        "timepoint",
+        "rater_id",
+        "dimension"
+      ],
+      "content": "Form ID/order, score 0..2, task version, unaided conditions",
+      "current_status": "not_collected"
+    },
+    {
+      "id": "delivery",
+      "kind": "real_if_authorized",
+      "content": "Session time, support offered/used, AI use, withdrawals, deviations and burden",
+      "current_status": "not_collected"
+    },
+    {
+      "id": "synthetic_fixture",
+      "kind": "synthetic_only_if_built_in_phase05",
+      "content": "Clearly labelled invented tool-check records, stored apart from real data; no empirical hypothesis or human-feasibility result",
+      "current_status": "not_created"
+    }
+  ],
+  "procedure": [
+    "Verify local need and permission requirements before contact or data collection; revise if target mismatch.",
+    "Prepare consent text, data access/retention/deletion plan, task catalogue and parallel transfer tasks with expert-reviewed anchors; confirm actual facilitator and two raters.",
+    "Calibrate using explicitly fictional practice artifacts; freeze protocol, instructions, thresholds, seeds and hashes before real data; no external preregistration claimed.",
+    "Recruit voluntarily within 14 days, enroll 24, separate participation from grading; if target missed, revise before randomization.",
+    "Day0: consent, baseline/context10min and unaided transfer20min, then concealed 1:1 allocation; prepare balanced transfer-form order.",
+    "Days1-7: 60min activity inclusive of recording/upload/help; lock two actions before execution, evidence due day7.",
+    "Days8-14: second identical-length cycle, two new actions, evidence due day14.",
+    "Day15: unaided transfer20min and context/burden10min; verification48h for actions before deadline only.",
+    "Two independent blinded-to-arm raters assess all task artifacts and transfer dimensions; preserve raw ratings, then adjudicate.",
+    "Freeze permitted data, validate five pillars, log exclusions without altering raw data, run prespecified summaries/intervals/sensitivity, report by assigned arm.",
+    "Hand actual logs/results/deviations to Phases06-07; do not change success thresholds after inspecting outcomes."
+  ],
+  "data_validation": {
+    "schema": "Check declared field names/types, primary keys, four slot grid per retained participant, allowed status categories",
+    "missing": "Tabulate all missingness and consent-driven deletion separately; no silent zero imputation for behavior or transfer",
+    "duplicates": "Resolve duplicate submission references with logged rule, preserve raw versions; never duplicate participants as new records",
+    "ranges": "Cycle1..2, slot1..2, transfer dimensions0..2, total0..8, nonnegative duration, timestamp order",
+    "categories": "Canonical arm/status/form labels; cross-check arm against locked allocation",
+    "reproducibility": "Read-only authorized raw data, scripted transformation log, versions, seeds, hashes, run commands and exit codes; no actual runs claimed now"
+  },
+  "resource_limit": {
+    "status": "proposed_not_committed",
+    "participants_max": 24,
+    "recruitment_days_max": 14,
+    "intervention_weeks": 2,
+    "scheduled_research_minutes_per_participant_max": 180,
+    "weekly_activity_minutes": 60,
+    "measurement_context_minutes_total": 60,
+    "burden_gate_minutes_per_week": 90,
+    "staff_hours_max": 36,
+    "facilitator_hours_max": 12,
+    "raters": 2,
+    "hours_per_rater_max": 8,
+    "analyst_hours_max": 8,
+    "cash_budget_IDR_max": 500000,
+    "paid_service_requirement": "None",
+    "if_exceeded": "Stop or revise prospectively; no automatic budget extension or reuse across iterations",
+    "burden_blocks": "Week1 includes day0 and days1-7; week2 includes days8-15. Each: cycle60+context10+transfer20=90min; record actual time including excess.",
+    "scope": "Includes preparation, calibration, data capture, full scoring/adjudication, analysis, communication and archiving; 96 slot +48 transfer packages =144 per rater at maximum N; capacity unproven, test before field start."
+  },
+  "readiness": {
+    "proposal_artifacts": "prepared_validated",
+    "field_execution": "not_ready",
+    "unmet": [
+      "Local needs fit",
+      "Applicable permissions and consent process",
+      "Participant access and actual recruitment",
+      "Named available facilitator/allocator/two raters",
+      "Frozen task-specific rubric anchors, parallel tasks and materials",
+      "Private storage access, retention and deletion arrangements"
+    ],
+    "software_only_next_step": "Phase05 may build materials/validators and labelled synthetic fixtures without participants; record runs as synthetic, not human validation"
+  },
+  "failure_conditions": [
+    "Local need differs materially from proposed target problem: revise framing before pilot.",
+    "Missing permissions/consent, unavailable staff or inadequate tasks: no field start.",
+    "Recruitment24 within14days fails: planned pilot feasibility not met; revise before allocation.",
+    "Data integrity, confidentiality/consent, coercion or unwanted disclosure concerns: stop affected activity and address before proceeding.",
+    "Feasibility gate fails, material contamination or unequal delivery: diagnose and revise; no superiority claim.",
+    "Resource cap exceeded: stop or revise budget before further work.",
+    "Only synthetic data exist: empirical performance and human feasibility not assessed.",
+    "Only narrative quality/meaning changes: cannot claim action improvement or mastery."
+  ],
+  "change_control": "Archive protocol and parameter version before change; prospective changes before data distinguished from post-outcome exploratory analyses.",
+  "source_basis": {
+    "review": "phases/02-systematic-review/review.qmd",
+    "evidence_matrix": "phases/02-systematic-review/evidence-matrix.csv",
+    "foundation": "phases/03-fundamental-study/foundation-study.md",
+    "new_search_in_phase04": false
+  },
+  "results": {
+    "experiment_executed": false,
+    "participants_observed": 0,
+    "performance_results_available": false,
+    "human_mastery_assessed": false
+  },
+  "consent_gate_rule": "If randomized or anonymous aggregate denominators cannot legally be retained, affected feasibility gates are not assessable and cannot pass; do not substitute permitted-case N. All-randomized estimand not identified from permitted subset alone.",
+  "rating_coverage_rule": "All eligible existing artifacts require two independent ratings; report eligible and jointly rated pairs and missing ratings by arm/type. Any missing required rating or zero agreement denominator means no rating-gate pass."
+}

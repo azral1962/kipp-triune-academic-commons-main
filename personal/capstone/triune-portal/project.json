@@ -1,0 +1,13 @@
+{
+  "project_id": "triune-portal",
+  "title": "Belajar dan berkarya dengan Triune Intelligence melalui Portal",
+  "created_date": "2026-12-01",
+  "target_readers": "Mahasiswa tingkat dua Prodi STI",
+  "workspace": "personal/capstone/triune-portal",
+  "status": "phase01_complete",
+  "source": "input/myidea.txt",
+  "previous_project": "../research-workflow",
+  "previous_project_unchanged": true,
+  "note": "Initial framing complete; literature review has not run; no previous-project results inherited.",
+  "current_next_phase": "02"
+}

@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-01",
+  "method": "Read-only source inspection and CSV parsing; no browser, app build, API call or effectiveness study",
+  "sources": [
+    {
+      "path": "ARTIFACT_REGISTER.csv",
+      "sha256": "5ef57f56eb6bf9e438b2a3043388dc0d2edc2fd6b83ea601e611ad9531ddbfdf"
+    },
+    {
+      "path": "portal/index.html",
+      "sha256": "2a838dbc66899dade3f16f62f21652c0f860d18d02b242f1ffbb6acc54e16d3e"
+    },
+    {
+      "path": "portal/assets/app.js",
+      "sha256": "382083f4c6089bfba7033bff7db7b952325869ee64a717b54ce11fafa24a473b"
+    },
+    {
+      "path": "scripts/build_portal.py",
+      "sha256": "edac336eb1fbcfb98cf586e87c22335aaf116b0b33b746b84cf05b9691cbd902"
+    },
+    {
+      "path": "QUALITY_GATE.md",
+      "sha256": "88246374251229aa9c1a493b10d07255394ea77e31cb45407b30248f414d3c8c"
+    },
+    {
+      "path": "docs/uas.qmd",
+      "sha256": "ba437ca56c22dbd05e317269bd4899f219175df7a1a2006ef6a14381f2e6a21f"
+    }
+  ],
+  "observations": [
+    {
+      "id": "L01",
+      "source": "ARTIFACT_REGISTER.csv",
+      "location": "CSV rows and status/type/file columns",
+      "registry_entries": 42,
+      "statuses": {
+        "draft": 42
+      },
+      "types": {
+        "knowledge": 12,
+        "skills": 12,
+        "prompts": 12,
+        "cases": 6
+      },
+      "referenced_files_present": 42,
+      "limit": "Registry labels and file presence do not establish completeness, review, accuracy or usefulness of contents."
+    },
+    {
+      "id": "L02",
+      "source": "portal/assets/app.js",
+      "location": "state, renderTable, filter event listeners",
+      "finding": "Source implements keyword/theme/priority/type filtering and links to rendered artifacts.",
+      "limit": "Not a live browser test; deployed availability and usability untested."
+    },
+    {
+      "id": "L03",
+      "source": "portal/index.html",
+      "location": "sections konsep, paths, workflow, review",
+      "finding": "Interface text describes Triune roles, learning path sequence, contribution/review workflow and publication checklist.",
+      "limit": "Interface descriptions and checklist are not records of actual student participation or quality approval."
+    },
+    {
+      "id": "L04",
+      "source": "scripts/build_portal.py",
+      "location": "copy portal; read ARTIFACT_REGISTER.csv; include _site and repository snapshots",
+      "finding": "Build script assembles static portal, registry and rendered/source materials from repository.",
+      "limit": "Script read, not executed. No publication performed; no guarantee deployed snapshot equals current source."
+    },
+    {
+      "id": "L05",
+      "source": "QUALITY_GATE.md",
+      "location": "publication checklist",
+      "finding": "Checklist defines proposed checks for sources, testing, independent review, transparency and privacy.",
+      "limit": "Checklist is criteria, not proof all artifacts passed it; not yet a validated rubric for student paper/presentation outcomes."
+    },
+    {
+      "id": "L06",
+      "source": "portal/assets/app.js",
+      "location": "entire file read",
+      "finding": "The inspected frontend file presents catalogue/navigation/copy/checklist functions; no embedded LLM invocation was verified in this file.",
+      "limit": "Narrow source inspection, not proof no AI integration exists elsewhere. AI-assisted workflow must specify actual tool/agent and interface separately."
+    }
+  ],
+  "hypotheses_not_tested": [
+    "Local prevalence of student learning difficulties",
+    "Minimum artifact quality attained by portal use",
+    "Independent mastery or comparative optimality",
+    "Effects of any of four alternatives"
+  ]
+}

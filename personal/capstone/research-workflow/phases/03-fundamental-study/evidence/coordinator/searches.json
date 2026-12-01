@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-01 Asia/Jakarta",
+  "kind": "targeted conceptual lookup/independent source checks, not systematic review",
+  "queries": [
+    {
+      "id": "C01",
+      "exact_query": "Bandura 2001 social cognitive theory agentic perspective intentionality forethought self reactiveness self reflectiveness original pdf",
+      "engine": "web search tool"
+    },
+    {
+      "id": "C02",
+      "exact_query": "Zimmerman 2002 Becoming a Self-Regulated Learner overview forethought performance self reflection pdf",
+      "engine": "web search tool"
+    },
+    {
+      "id": "C03",
+      "exact_query": "McAdams McLean 2013 Narrative Identity agency communion redemption pdf Northwestern",
+      "engine": "web search tool"
+    },
+    {
+      "id": "C04",
+      "exact_query": "Bandura 2001 agentic perspective pdf stanford intentionality",
+      "engine": "web search tool"
+    },
+    {
+      "id": "C05",
+      "exact_query": "Zimmerman 2002 becoming self regulated learner pdf university",
+      "engine": "web search tool"
+    },
+    {
+      "id": "C06",
+      "exact_query": "McAdams McLean 2013 Narrative Identity pdf northwestern",
+      "engine": "web search tool"
+    },
+    {
+      "id": "C07",
+      "exact_query": "site:selfdeterminationtheory.org \"2000_RyanDeci_SDT.pdf\"",
+      "engine": "web search tool"
+    },
+    {
+      "id": "C08",
+      "exact_query": "site:sites.northwestern.edu \"Narrative Identity\" \"2013\" McLean pdf",
+      "engine": "web search tool"
+    },
+    {
+      "id": "C09",
+      "exact_query": "site:stanford.edu \"Bandura2001\" \"Agentic\" pdf",
+      "engine": "web search tool"
+    }
+  ],
+  "note": "Sources actually read/access failures recorded separately; neither total search universe nor study-selection flow inferred."
+}

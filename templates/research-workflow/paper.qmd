@@ -1,0 +1,26 @@
+---
+title: "Final Research Paper"
+version: "v1.0-final"
+format:
+  html:
+    toc: true
+  typst: default
+---
+
+## 1. Introduction
+Target readers, verified problem, A → B, question, and proposed action: [TODO]
+
+## 2. Literature Review and Conceptual Foundations
+Systematic review, alternatives, performance, foundations, and research gap: [TODO]
+
+## 3. Methods
+Review method, solution design, iterations, implementation, and evaluation: [TODO]
+
+## 4. Results and Discussion
+Actual results, baselines, literature comparison, negative findings, uncertainty, and limitations: [TODO]
+
+## 5. Conclusions and Recommendations
+Supported actions, implementation steps, risks, and further work: [TODO]
+
+## References and AI assistance disclosure
+[TODO]

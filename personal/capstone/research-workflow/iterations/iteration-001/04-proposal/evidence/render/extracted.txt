@@ -1,0 +1,280 @@
+       Menulis Kisah Hidup melalui Tindakan Belajar Berbukti
+         Proposal iterasi 001: tambahan narasi pada siklus regulasi belajar
+
+
+                                                  2026-12-01
+
+Reader problem and desired change
+Pembaca sasaran adalah mahasiswa tingkat dua STI ITB. Perspektif penulis mengusulkan agar mahasiswa
+menjadi guru dan pemimpin bagi dirinya: memilih arah pengembangan diri, menggunakan kuliah dan tugas
+secara bermakna, mempelajari cara berpikir dosen serta pelaku industri, dan menciptakan nilai sesuai aspirasi.
+Dugaan bahwa tuntutan eksternal telah menggantikan arah pribadi belum diperiksa pada populasi ini. Kritik
+terhadap prodi, industri, dan pengaruh khusus AI tidak dipakai sebagai fakta pembenar intervensi.
+Perubahan yang dituju: dari aspirasi yang belum terhubung dengan praktik menjadi pilihan arah, tindakan
+yang dapat diperiksa, penggunaan bantuan, dan revisi berdasarkan bukti. Pemeriksaan kebutuhan lokal
+mendahului pilot; bila masalah berbeda, revisi proposal sebelum uji.
+Landasan nilai tetap milik penulis: hidup sebagai kisah; agency sebagai tanggung jawab bertindak; redemption
+sebagai pembelajaran dari kegagalan menuju kebenaran; komunion sebagai kehidupan bersama orang-orang
+penting. Proposal menguji praktik yang diturunkan dari nilai itu. Tanggung jawab tidak berarti kendali atas
+seluruh keadaan; redemption tidak mensyaratkan akhir cerita positif.
+Pertanyaan: apakah tambahan refleksi kisah hidup pada siklus tujuan–tindakan–umpan balik–revisi dengan
+dukungan sebanding layak dilaksanakan dan menunjukkan sinyal manfaat pada tindakan belajar berbukti?
+Status: proposal prospektif, belum eksperimen. Sampel, durasi, budget, rubrik dan ambang adalah pilihan
+rancangan koordinator, belum tervalidasi, untuk dibekukan sebelum data. Angka itu bukan hasil literatur atau
+persetujuan penulis yang telah diberikan. Penguasaan manusia pada Fase03 juga belum dinilai.
+
+Literature and fundamental mechanism
+Review Fase02 menggunakan pencarian sistematis terbatas, bukan kajian komprehensif atau screening dua
+manusia. Keputusan berikut mengikuti batas hasil yang sudah diperiksa:
+
+ Dasar bukti                                                Adaptasi proposal
+ N01, Rogers dkk.: perubahan makna belum                    Jadikan narasi komponen yang diuji, tanpa
+ menetapkan keunggulan atas pembanding aktif atau           menganggapnya efektif terlebih dahulu.
+ perubahan belajar STI
+ N03, Dekker dkk., dan N11, Dobronyi dkk.: hasil            Tetapkan tindakan, durasi dan pembanding;
+ intervensi tujuan beragam                                  jangan menjanjikan manfaat menulis tujuan secara
+                                                            universal.
+ N04, Bellhäuser dkk.: proses harian self-report            Pisahkan catatan proses, bukti tindakan dan transfer
+ berbeda dari penguasaan                                    mandiri.
+ A01/A02, belonging       dan   mentoring    bersifat       Samakan kesempatan bantuan dan catat
+ kontekstual                                                penggunaan; cerita relasi tidak menggantikan
+                                                            dukungan nyata.
+ A03, Breines–Chen: usaha dan hasil tes berbeda             Penyelesaian proses tidak        otomatis    berarti
+                                                            peningkatan penguasaan.
+
+
+
+
+                                                        1
+Lokasi sumber primer, denominator, ketidakpastian dan batas akses tersedia pada matriks bukti. N02 yang
+observasional tidak digunakan sebagai bukti kausal pelatihan. Tidak ada pooled effect atau trial baru pada
+fase ini.
+Studi fondasi Fase03 memakai siklus persiapan–pelaksanaan–refleksi Zimmerman (2002, hlm.67–68) serta
+pembedaan otonomi dan relatedness Ryan–Deci (2000, hlm.73–74). Bandura (2001) dan McAdams–McLean
+(2013) hanya diperiksa pada abstrak asli; rubrik coding rinci naratif yang belum dibaca tidak diadopsi.
+Makna → tujuan → tindakan → bukti/umpan balik → revisi, dengan relasi sepanjang proses, adalah
+sintesis dan hipotesis proyek. Sumber tersebut tidak membuktikan paket gabungan pada STI ITB.
+Hipotesis prospektif:
+• H-F: prosedur memenuhi batas usulan retensi, ketersediaan bukti, beban, kesetaraan pelaksanaan dan mutu
+  pengukuran.
+• H-A: rata-rata proporsi tindakan terverifikasi lebih tinggi pada kelompok naratif daripada pembanding aktif.
+  Selisih +0,10 atau 10 poin persentase dipilih sebagai sinyal perencanaan, bukan batas manfaat tervalidasi.
+• H-T: transfer mandiri dan revisi strategi diperiksa terpisah; hasil tindakan tidak mewakili penguasaan. Pilot
+  tidak membuktikan noninferioritas atau kesetaraan.
+
+Proposed actions and design changes
+Dua paket yang dibandingkan
+Keduanya menjalankan dua siklus mingguan. Sebelum alokasi, fasilitator menyiapkan keluarga tugas dan
+katalog tindakan dengan tingkat kesulitan serta peluang bukti yang sebanding. Peserta memilih tugas belajar
+yang sah dalam kewajiban akademiknya, lalu dua tindakan kecil setiap minggu. Kriteria selesai dicatat sebelum
+pelaksanaan. Pilihan tindakan dapat dipengaruhi paket, sehingga estimand mencerminkan efek paket yang
+ditawarkan, bukan efek langsung narasi pada tindakan identik.
+
+ Komponen                             A: tambahan narasi                   B: pembanding aktif
+ Refleksi dan rencana, 10 menit/      Kisah singkat: arah, tantangan,      Deskripsi netral situasi, tujuan,
+ minggu                               perubahan yang mungkin dan           hambatan dan bantuan, tanpa
+                                      orang penting; hero’s journey        instruksi kisah/hero’s journey.
+                                      ditawarkan sebagai struktur. Dua     Dua tindakan dengan aturan
+                                      tindakan dengan kriteria selesai,    sama.
+                                      jadwal dan bantuan.
+ Tindakan pertama, 15 menit           Upaya tugas belajar mikro dan        Sama.
+                                      bukti menurut kriteria.
+ Feedback/bantuan, 10 menit           Periksa hasil dan gunakan slot       Sama.
+                                      masukan yang tersedia.
+ Tindakan kedua, 15 menit             Upaya     berikutnya        sesuai   Sama.
+                                      komitmen dan bukti.
+ Revisi dan unggah, 10 menit          Apa yang dipertahankan/diubah        Apa yang dipertahankan/diubah
+                                      dan mengapa; boleh mengaitkan        dan mengapa secara netral.
+                                      dengan kisah.
+
+Kegiatan terjadwal 60 menit/minggu mencakup dua tindakan mikro, bantuan, pencatatan dan unggah; tidak
+ada tugas pilot tambahan tersembunyi. Tugas rutin di luar pilot tidak diukur sebagai dosis. Pengukuran awal/
+akhir dijadwalkan terpisah. Hasil tugas mikro tidak digeneralisasi sebagai capaian kuliah satu semester. Narasi
+mengganti refleksi netral, bukan menambah waktu. Prompt dibekukan; instruksi, tawaran slot bantuan dan
+feedback setara di luar manipulasi. Catat pelaksanaan aktual dan penyimpangan; kesetaraan tidak diasumsikan
+telah tercapai.
+Agency diterjemahkan menjadi pilihan dan tindak lanjut; redemption menjadi koreksi/revisi beralasan;
+komunion menjadi akses dan penggunaan bantuan yang dipilih serta kontribusi. Ini operasionalisasi rancangan,
+
+                                                      2
+bukan instrumen tervalidasi untuk nilai penulis. Dosen/industri boleh menjadi sumber belajar; mendirikan
+usaha bukan hasil wajib dan ketersediaan mentor belum diasumsikan.
+Narasi boleh berfokus pada tujuan masa depan tanpa pengalaman sensitif. Menolak membagikan cerita tidak
+mengurangi skor tugas. Akhir positif dan kualitas keheroikan tidak dinilai. Peralihan format dicatat; analisis
+tetap menurut alokasi awal jika datanya boleh digunakan.
+AI boleh membantu kegiatan belajar sesuai aturan kelas dan aturan sama bagi kedua kelompok; penggunaannya
+dicatat. Bukti tindakan dengan AI tidak disebut hasil mandiri. Transfer diukur tanpa AI/bantuan orang lain.
+Tidak diperlukan aplikasi khusus atau langganan AI baru.
+
+Perubahan dari perspektif awal
+Sikap menulis kehidupan kini dihubungkan dengan komitmen tindakan, bukti, feedback dan revisi. Lapisan
+naratif bisa dilepas jika pembanding lebih sederhana memadai. Hambatan dukungan dicatat agar tidak
+disimpulkan sebagai kegagalan individu semata. “Kebenaran” secara operasional hanya menyangkut ketepatan
+klaim tugas dan kejujuran revisi berbukti; makna filosofis tetap terbuka bagi penulis.
+
+Alternatives and expected advantage
+Perbandingan kualitatif berikut belum memakai bobot manusia, biaya teramati atau skor efektivitas lokal.
+
+ Alternatif                                                  Pertimbangan dan trade-off
+ Praktik akademik yang berjalan                              Beban tambahan kecil; bentuk serta dukungannya
+                                                             perlu dipetakan, bukan diasumsikan buruk.
+ B: siklus belajar dan dukungan dengan refleksi netral       Lebih sederhana dan mengontrol perhatian/waktu.
+                                                             Jika memadai, tambahan naratif dapat ditinggalkan.
+ A: tambahan narasi                                          Diharapkan menghubungkan makna dan tindakan;
+                                                             manfaat tambahan serta kesesuaian format belum
+                                                             terbukti.
+ Mentoring lebih intensif                                    Mungkin lebih relevan bila masalah utama akses
+                                                             bantuan; sumber daya belum tersedia. Tidak diuji
+                                                             pada pilot ini.
+ Proyek/eksplorasi karier                                    Relevan bagi aspirasi dan penciptaan nilai, tetapi
+                                                             horizon dan kebutuhan sumber daya berbeda; bukti
+                                                             komparatif belum cukup.
+
+A dan B dipilih untuk memperjelas pertanyaan, bukan karena telah menjadi dua solusi terbaik. Pilot tidak
+memisahkan efek dukungan dari siklus belajar atau menguji seluruh alternatif. Kombinasi bernilai naratif
+adalah kandidat adaptasi lokal; novelty global belum dibuktikan.
+
+Implementation and evaluation plan
+Lingkup, alokasi dan jadwal
+Usulan pilot paralel acak menargetkan 24 sukarelawan, 12 per lengan, dua minggu/dua siklus. Sampel
+adalah batas sumber daya, bukan hasil power analysis. Rekrutmen dipisahkan dari nilai akademik. Jika target
+tidak tercapai dalam jendela 14 hari, revisi prospektif sebelum pilot terencana; jangan menambah peserta atau
+mengubah batas diam-diam.
+Sebelum kontak/pengumpulan: siapkan izin yang berlaku, materi persetujuan, petugas, tempat penyimpanan
+dan rencana masa simpan. Sesudah persetujuan, periksa kebutuhan melalui percakapan singkat sukarela; jika
+tidak sesuai, revisi framing sebelum alokasi. Fasilitator dan dua penilai, keluarga tugas serta jangkar rubrik
+harus tersedia sebelum pilot. Semua prasyarat ini belum dikonfirmasi.
+Setelah daftar peserta berkode dikunci, orang yang tidak menetapkan kelayakan membuat dua permutasi 6
+label A/6 label B menurut strata urutan bentuk transfer yang ditetapkan sebelumnya. Catat algoritme, versi dan
+
+                                                         3
+seed privat sebelum akses hasil. Perekrut tidak melihat urutan alokasi sebelum peserta masuk. Urutan bentuk
+transfer ditetapkan seimbang sebelum baseline; alokasi lengan diacak terpisah di dalam dua strata urutan
+bentuk (masing-masing 12 peserta,6A/6B), sehingga tiap lengan memiliki 6 peserta per urutan. Urutan tetap
+disembunyikan dari perekrut. Peserta/fasilitator tidak dibutakan. Penilai menerima bukti yang disunting dari
+label dan narasi; unblinding yang terjadi dicatat.
+• Pra-pilot: siapkan perangkat, kalibrasi penilai, bekukan versi protokol dan hash sebelum data. Kalibrasi
+  memakai contoh rekaan berlabel, bukan hasil peserta.
+• Hari 0: persetujuan, konteks/baseline, transfer bentuk pertama 20 menit tanpa AI, lalu alokasi.
+• Hari 1–7: siklus pertama, dua komitmen sebelum tindakan, bukti paling lambat akhir hari 7.
+• Hari 8–14: siklus kedua, dua komitmen baru sebelum tindakan, bukti paling lambat akhir hari 14.
+• Hari 15: transfer paralel 20 menit tanpa AI, laporan beban dan dukungan. Verifikasi 48 jam hanya untuk
+  bukti tindakan yang terjadi sebelum tenggat.
+Konteks dibagi 10 menit awal dan 10 menit akhir. Untuk gate beban, blok minggu 1 mencakup Hari 0 dan Hari
+1–7; blok minggu 2 mencakup Hari 8–15. Masing-masing memuat siklus 60 + konteks 10 + transfer 20 = 90
+menit, dengan waktu aktual tambahan tetap dicatat. Pengukuran/konteks tambahan maksimum 60 menit total;
+kegiatan riset terjadwal maksimum 180 menit per peserta, di luar tugas rutin. Dua bentuk transfer diurutkan
+seimbang dalam setiap lengan. Rubrik/jangkar harus disiapkan sebelum pilot, belum disebut instrumen siap
+pakai.
+
+Metrik dan analisis
+Hasil utama Vᵢ = jumlah slot tindakan terverifikasi / 4, rentang 0–1 per peserta. Slot bernilai 1 bila
+komitmen mendahului pelaksanaan, artefak memiliki lokasi/waktu, dan memenuhi kriteria selesai yang
+dibekukan. Upaya gagal bisa memenuhi bila kriteria awal memang upaya beserta hasilnya, bukan kebenaran
+jawabannya. Jangan melonggarkan kriteria sesudah melihat hasil. Empat slot terjadwal dipertahankan walau
+komitmen belum diisi; revisi tujuan tidak menghapus slot gagal.
+Status dibedakan: verified, observed_not_met, self_report_only, missing_evidence, unassessable,
+not_committed, withdrawn. Semua status tersimpan selain verified bernilai 0 hanya untuk ukuran
+dokumentasi terverifikasi. Withdrawn adalah penanda penarikan, bukan skor slot jika datanya harus
+dihapus. Data tidak ada bukan bukti perilaku tidak terjadi. Penarikan izin yang mensyaratkan penghapusan
+menghasilkan missing tingkat peserta, bukan nilai 0. Analisis menurut alokasi awal mencakup seluruh peserta
+acak yang datanya masih diizinkan; jumlah yang tidak dapat dianalisis dilaporkan per lengan.
+Estimand Δ_prop = mean(A) − mean(B) dalam proporsi; Δ_pp = 100 × Δ_prop dalam poin persentase.
+Selanjutnya Δ merujuk Δ_prop; +0,10 berarti +10 poin persentase. Unit analisis mahasiswa; empat slot bukan
+empat peserta independen. Laporkan N acak, N diizinkan, N teramati, status bukti, distribusi Vᵢ dan kesulitan
+tindakan yang dipilih.
+Hasil pendukung: transfer tanpa AI, empat dimensi 0–2 (ketepatan konsep, alasan berbukti, transfer strategi,
+diagnosis/revisi kesalahan), total 0–8; perubahan awal–akhir diperiksa terpisah. Rubrik lokal belum tervalidasi.
+Skor hilang tidak diisi 0; laporkan kasus lengkap dan sensitivitas batas 0–8. Penggunaan bantuan, AI, beban,
+serta konteks makna/relasi dicatat terpisah. Tidak mengklaim menggunakan skala psikologis tervalidasi.
+Dua penilai mengode seluruh bukti dan transfer secara independen sebelum adjudikasi. Laporkan pasangan
+yang wajib dinilai, pasangan lengkap dan penilaian hilang; penilaian wajib yang hilang atau denominator
+kosong membuat gate mutu tidak lulus, sekalipun agreement pada pasangan tersisa tinggi. Laporkan
+persetujuan tepat awal per status dan dimensi, serta selisih skor; adjudikasi tidak menggantikan reliabilitas
+awal. Satu penilai saja belum memenuhi gate mutu.
+Analisis terencana: rata-rata, median, rentang dan N; Δ serta interval persentil bootstrap 95% dengan 10.000
+resampling peserta dalam tiap lengan, seed 20261201 dibekukan sebelum data. Sampel kecil membuat
+interval eksploratori berpotensi tidak stabil. Jika kurang dari dua peserta berizin pada satu lengan, interval
+tidak dihitung. Tidak mencari subgroup signifikan atau menyimpulkan kesetaraan dari hasil null.
+Sensitivitas: kasus dengan empat status teramati; batas verifikasi untuk slot missing/self-report/unassessable
+yang tetap dipisahkan; dan skenario ekstrem kehilangan peserta hanya jika jumlah alokasi masih boleh
+
+                                                       4
+disimpan, tanpa memakai data terhapus. Tidak boleh menyamarkan seleksi kasus lengkap sebagai analisis
+utama. Rincian dan formula ada di evaluation-plan.json.
+
+Ambang prospektif usulan
+ Gate                                                     Batas dan konsekuensi
+ Rekrutmen                                                24 peserta dalam 14 hari; jika tidak tercapai, revisi
+                                                          sebelum pilot terencana.
+ Retensi                                                  Minimal 80% peserta acak per lengan mengikuti
+                                                          transfer akhir; dengan 12 berarti minimal 10.
+ Bukti dapat dinilai                                      Verified atau observed_not_met pada minimal 80%
+                                                          dari 4 × N acak per lengan. Missing tidak dianggap
+                                                          perilaku nol yang teramati; pada 48 slot diperlukan
+                                                          39.
+ Beban                                                    Minimal 80% peserta berizin per lengan melaporkan
+                                                          maksimum 90 menit/minggu tambahan; missing
+                                                          laporan tidak memenuhi gate.
+ Kesetaraan                                               Selisih median durasi sesi A–B maksimum 10 menit/
+                                                          minggu dan tawaran slot feedback sama.
+ Mutu penilaian                                           Persetujuan tepat awal minimal 80% untuk status slot
+                                                          dan minimal 80% untuk dimensi transfer, masing-
+                                                          masing per lengan; denominator pasangan dan
+                                                          missingness dilaporkan.
+ Sinyal manfaat                                           Δ minimal +0,10; wajib disertai interval dan
+                                                          sensitivitas, bukan uji konfirmatori.
+
+Semua gate kelayakan diperlukan untuk menyebut pilot layak. Jika denominator acak/agregat tidak boleh
+disimpan setelah penarikan izin, gate terkait tidak dapat dinilai dan tidak lulus; denominator tidak diganti
+peserta tersisa. Estimand seluruh randomisasi tidak teridentifikasi hanya dari subset berizin, sehingga batas
+tersebut wajib menyertai estimasi. Bila Δ≥0,10 namun interval atau sensitivitas memuat nol/kerugian, sebut
+sinyal awal dengan bukti belum konklusif: investigate atau revisi, jangan menyatakan keunggulan. Transfer
+negatif atau beban bermasalah memicu pemeriksaan, bukan klaim aman/noninferior. Fase07 menilai mutu bukti
+sebelum keputusan. Ambang ini dipilih koordinator, belum divalidasi atau diterapkan.
+Perubahan definisi/ambang sebelum data harus menyimpan versi lama, alasan dan hash baru. Perubahan
+setelah akses hasil ditandai eksploratori. Tidak ada registrasi eksternal yang diklaim telah dilakukan.
+
+Resources, risks, failure conditions, and next steps
+Batas usulan iterasi:24 peserta,14 hari rekrutmen,2 minggu intervensi; fasilitator 12 jam, dua penilai masing-
+masing 8 jam, analis 8 jam (36 jam staf); biaya tunai maksimum Rp500.000. Cap mencakup persiapan,
+kalibrasi, pengumpulan, penilaian penuh, adjudikasi, analisis, komunikasi dan arsip. Pada 24 peserta ada 96
+slot dan 48 paket transfer, sehingga setiap penilai menerima 144 paket; dry-run perangkat perlu memeriksa
+apakah cap 8 jam/penilai masuk akal. Ini alokasi rancangan, bukan ketersediaan orang/dana atau janji upah.
+Bila melebihi batas, hentikan atau revisi sebelum pelaksanaan. Batas tiga iterasi workflow tidak otomatis
+mengizinkan pengulangan pengeluaran.
+Data minimum: kode peserta, alokasi terpisah, empat slot komitmen/bukti, skor transfer dua waktu, waktu sesi,
+izin, bantuan/AI, serta penyimpangan. Nama/NIM dan cerita mentah tidak masuk analisis. Bukti disunting dari
+identitas pihak lain; raw data berizin disimpan privat. Petugas, masa simpan dan penghapusan harus dinyatakan
+dalam materi persetujuan sebelum data; belum ada data peserta.
+Risiko dan pemicu revisi:
+• Kebutuhan lokal berbeda → kembali ke framing, jangan memaksakan narasi.
+
+                                                      5
+• Kontaminasi prompt, durasi atau bantuan tidak setara → catat dan batasi interpretasi efek komponen.
+• Bukti hilang/rubrik tidak reliabel → perbaiki perangkat pada versi berikut, jangan menutupi dengan
+  adjudikasi.
+• Narasi menambah tekanan atau keterbukaan tidak dikehendaki → sediakan format nonpersonal dan
+  penghentian sukarela; periksa sebelum melanjutkan.
+• Hanya cerita berubah → laporkan sesuai konstruk, adaptasi atau lepaskan narasi.
+• Izin tidak tersedia/ditarik, integritas data bermasalah atau resource terlampaui → hentikan langkah terkait
+  dan dokumentasikan cakupan yang masih sah.
+Tanpa akses dan izin, Fase05 hanya dapat menyiapkan lembar kerja, validator dan contoh sintetis berlabel
+untuk pemeriksaan perangkat. Data sintetis tidak memenuhi H-F pada manusia, H-A atau H-T; jangan membuat
+peserta palsu atau mengklaim efektivitas. Tidak ada implementasi/eksperimen yang dijalankan pada Fase04.
+Handoff koordinator mengatur urutan berikutnya. Pada 1 Desember 2026, koordinator Codex dan worker
+AI Tema06, Tema04 serta Tema03 menyiapkan dan mengaudit rancangan, tanpa verifikasi atau persetujuan
+manusia yang diada-adakan; CI memandu prosedur, bukan bukti efektivitas. Jawaban dan refleksi manusia
+Fase03 tetap belum tersedia.
+
+Referensi dan provenance
+Rujukan empiris memakai ID yang sudah diperiksa pada Fase02; lokasi sumber primer terdapat pada matriks
+dan kartu sumber fase itu. Fondasi memakai registry Fase03 dengan dua teks lengkap dan dua abstrak asli.
+Tidak ada pencarian baru Fase04. Tema06, Tema04, dan Tema03 mencatat kontribusi serta pemeriksaan masing-
+masing. Keunggulan, novelty global dan kebutuhan lokal belum dibuktikan.
+
+
+
+
+                                                     6
+

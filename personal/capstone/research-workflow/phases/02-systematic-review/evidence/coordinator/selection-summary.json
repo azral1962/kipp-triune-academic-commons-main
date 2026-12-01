@@ -1,0 +1,35 @@
+{
+  "candidate_records_before_deduplication": 34,
+  "unique_candidate_reports": 34,
+  "duplicate_records": 0,
+  "decisions": {
+    "include": 10,
+    "context": 7,
+    "awaiting_fulltext": 16,
+    "exclude": 1
+  },
+  "core_report_ids": [
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "N05",
+    "N11",
+    "A01",
+    "A02",
+    "A03",
+    "A04"
+  ],
+  "search_queries_recorded": 39,
+  "core_outcome_rows": 21,
+  "query_executions_including_repeats": 45,
+  "adjudications": [
+    {
+      "study_id": "A05",
+      "from": "include",
+      "to": "awaiting_fulltext",
+      "reason": "Strict primary synthesis requires sufficiently accessible journal-version Methods/Results; indexed sections and older manuscript retained as access-limited candidate."
+    }
+  ],
+  "scope": "Counts of actual retained candidate reports; not all search hits or independent trials. No sample sizes or incompatible effects pooled."
+}

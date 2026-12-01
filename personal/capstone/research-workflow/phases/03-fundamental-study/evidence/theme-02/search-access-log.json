@@ -1,0 +1,217 @@
+{
+  "searched_at": "2026-12-01",
+  "scope": "Bounded foundational verification, not a systematic review redo.",
+  "queries": [
+    {
+      "search_id": "FQ01",
+      "engine": "web.run search_query",
+      "exact_query": "\"Bandura\" \"Social Cognitive Theory: An Agentic Perspective\" 2001 pdf",
+      "searched_at": "2026-12-01",
+      "timezone": "Asia/Jakarta (task context)",
+      "kind": "targeted",
+      "selected_urls": [
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.psych.52.1.1"
+      ],
+      "limitations": "Selected URLs/excerpts actually inspected or attempted; not a complete engine-return export or total hit count. Some follow-ups were batched; selection attribution follows topic, not exhaustive per-query accounting. Empty list means no source selected, not necessarily zero returned hits."
+    },
+    {
+      "search_id": "FQ02",
+      "engine": "web.run search_query",
+      "exact_query": "\"Zimmerman\" \"Becoming a Self-Regulated Learner\" 2002 pdf",
+      "searched_at": "2026-12-01",
+      "timezone": "Asia/Jakarta (task context)",
+      "kind": "targeted",
+      "selected_urls": [
+        "https://eipd.dcs.wisc.edu/non-credit/LAAS-nonDEPD/LMOWS/LMOWS_6500_Leadership/hypothesis%20readings/M4/Becoming%20a%20Self-Regulated%20Learner.pdf"
+      ],
+      "limitations": "Selected URLs/excerpts actually inspected or attempted; not a complete engine-return export or total hit count. Some follow-ups were batched; selection attribution follows topic, not exhaustive per-query accounting. Empty list means no source selected, not necessarily zero returned hits."
+    },
+    {
+      "search_id": "FQ03",
+      "engine": "web.run search_query",
+      "exact_query": "\"McAdams\" \"McLean\" \"Narrative Identity\" 2013 pdf",
+      "searched_at": "2026-12-01",
+      "timezone": "Asia/Jakarta (task context)",
+      "kind": "targeted",
+      "selected_urls": [
+        "https://journals.sagepub.com/doi/full/10.1177/0963721413475622"
+      ],
+      "limitations": "Selected URLs/excerpts actually inspected or attempted; not a complete engine-return export or total hit count. Some follow-ups were batched; selection attribution follows topic, not exhaustive per-query accounting. Empty list means no source selected, not necessarily zero returned hits."
+    },
+    {
+      "search_id": "FQ04",
+      "engine": "web.run search_query",
+      "exact_query": "\"Ryan\" \"Deci\" 2000 self determination relatedness pdf",
+      "searched_at": "2026-12-01",
+      "timezone": "Asia/Jakarta (task context)",
+      "kind": "targeted",
+      "selected_urls": [
+        "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf"
+      ],
+      "limitations": "Selected URLs/excerpts actually inspected or attempted; not a complete engine-return export or total hit count. Some follow-ups were batched; selection attribution follows topic, not exhaustive per-query accounting. Empty list means no source selected, not necessarily zero returned hits."
+    },
+    {
+      "search_id": "FT01",
+      "engine": "web.run search_query",
+      "exact_query": "\"Becoming a Self-Regulated Learner\" site:edu pdf",
+      "searched_at": "2026-12-01",
+      "timezone": "Asia/Jakarta (task context)",
+      "kind": "targeted",
+      "selected_urls": [
+        "https://eipd.dcs.wisc.edu/non-credit/LAAS-nonDEPD/LMOWS/LMOWS_6500_Leadership/hypothesis%20readings/M4/Becoming%20a%20Self-Regulated%20Learner.pdf"
+      ],
+      "limitations": "Selected URLs/excerpts actually inspected or attempted; not a complete engine-return export or total hit count. Some follow-ups were batched; selection attribution follows topic, not exhaustive per-query accounting. Empty list means no source selected, not necessarily zero returned hits."
+    },
+    {
+      "search_id": "FT02",
+      "engine": "web.run search_query",
+      "exact_query": "\"Narrative Identity\" \"McAdams\" \"2013\" site:northwestern.edu pdf",
+      "searched_at": "2026-12-01",
+      "timezone": "Asia/Jakarta (task context)",
+      "kind": "targeted",
+      "selected_urls": [
+        "https://sites.northwestern.edu/studyoflivesresearchgroup/publications/"
+      ],
+      "limitations": "Selected URLs/excerpts actually inspected or attempted; not a complete engine-return export or total hit count. Some follow-ups were batched; selection attribution follows topic, not exhaustive per-query accounting. Empty list means no source selected, not necessarily zero returned hits."
+    },
+    {
+      "search_id": "FT03",
+      "engine": "web.run search_query",
+      "exact_query": "\"Bandura\" \"2001\" \"agentic\" site:stanford.edu pdf",
+      "searched_at": "2026-12-01",
+      "timezone": "Asia/Jakarta (task context)",
+      "kind": "targeted",
+      "selected_urls": [],
+      "limitations": "Selected URLs/excerpts actually inspected or attempted; not a complete engine-return export or total hit count. Some follow-ups were batched; selection attribution follows topic, not exhaustive per-query accounting. Empty list means no source selected, not necessarily zero returned hits."
+    },
+    {
+      "search_id": "FT04",
+      "engine": "web.run search_query",
+      "exact_query": "\"McAdams\" \"McLean\" \"2013\" \"Narrative Identity\" filetype:pdf -site:sagepub.com",
+      "searched_at": "2026-12-01",
+      "timezone": "Asia/Jakarta (task context)",
+      "kind": "targeted",
+      "selected_urls": [
+        "https://is.muni.cz/el/1421/podzim2013/PSB_443/um/5__Oct_29__Narrative_Identity.pdf"
+      ],
+      "limitations": "Selected URLs/excerpts actually inspected or attempted; not a complete engine-return export or total hit count. Some follow-ups were batched; selection attribution follows topic, not exhaustive per-query accounting. Empty list means no source selected, not necessarily zero returned hits."
+    },
+    {
+      "search_id": "FT05",
+      "engine": "web.run search_query",
+      "exact_query": "\"Bandura2001\" \"Agentic\" pdf Stanford",
+      "searched_at": "2026-12-01",
+      "timezone": "Asia/Jakarta (task context)",
+      "kind": "targeted",
+      "selected_urls": [
+        "https://www.uky.edu/~eushe2/Bandura/Bandura2001ARPr.pdf"
+      ],
+      "limitations": "Selected URLs/excerpts actually inspected or attempted; not a complete engine-return export or total hit count. Some follow-ups were batched; selection attribution follows topic, not exhaustive per-query accounting. Empty list means no source selected, not necessarily zero returned hits."
+    },
+    {
+      "search_id": "FT06",
+      "engine": "web.run search_query",
+      "exact_query": "\"McAdams McLean\" \"2013\" \"Narrative Identity\" pdf agency communion redemption",
+      "searched_at": "2026-12-01",
+      "timezone": "Asia/Jakarta (task context)",
+      "kind": "targeted",
+      "selected_urls": [
+        "https://is.muni.cz/el/phil/podzim2013/PSB_443/um/5__Oct_29__Narrative_Identity.pdf",
+        "https://www.psychologicalscience.org/journals/current-directions/0963721413475622/"
+      ],
+      "limitations": "Selected URLs/excerpts actually inspected or attempted; not a complete engine-return export or total hit count. Some follow-ups were batched; selection attribution follows topic, not exhaustive per-query accounting. Empty list means no source selected, not necessarily zero returned hits."
+    },
+    {
+      "search_id": "FT07",
+      "engine": "web.run search_query",
+      "exact_query": "site:is.muni.cz \"Narrative_Identity.pdf\" \"Agency\" \"Communion\" \"Redemption\"",
+      "searched_at": "2026-12-01",
+      "timezone": "Asia/Jakarta (task context)",
+      "kind": "targeted",
+      "selected_urls": [],
+      "limitations": "Selected URLs/excerpts actually inspected or attempted; not a complete engine-return export or total hit count. Some follow-ups were batched; selection attribution follows topic, not exhaustive per-query accounting. Empty list means no source selected, not necessarily zero returned hits."
+    },
+    {
+      "search_id": "FT08",
+      "engine": "web.run search_query",
+      "exact_query": "site:is.muni.cz \"Narrative_Identity.pdf\" \"Table 1\" \"234\"",
+      "searched_at": "2026-12-01",
+      "timezone": "Asia/Jakarta (task context)",
+      "kind": "targeted",
+      "selected_urls": [],
+      "limitations": "Selected URLs/excerpts actually inspected or attempted; not a complete engine-return export or total hit count. Some follow-ups were batched; selection attribution follows topic, not exhaustive per-query accounting. Empty list means no source selected, not necessarily zero returned hits."
+    },
+    {
+      "search_id": "FT09",
+      "engine": "web.run search_query",
+      "exact_query": "\"Ryan\" \"Deci\" \"2000\" \"10.1037/0003-066X.55.1.68\"",
+      "searched_at": "2026-12-01",
+      "timezone": "Asia/Jakarta (task context)",
+      "kind": "targeted",
+      "selected_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+        "https://doi.org/10.1037/0003-066X.55.1.68?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      "limitations": "Selected URLs/excerpts actually inspected or attempted; not a complete engine-return export or total hit count. Some follow-ups were batched; selection attribution follows topic, not exhaustive per-query accounting. Empty list means no source selected, not necessarily zero returned hits."
+    }
+  ],
+  "access_log": [
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev.psych.52.1.1",
+      "result": "Publisher abstract read; PDF endpoint redirects to same subscription page."
+    },
+    {
+      "url": "https://www.uky.edu/~eushe2/Bandura/Bandura2001ARPr.pdf",
+      "result": "Repeated web fetch timeout400."
+    },
+    {
+      "url": "https://moodle4.cs.huji.ac.il/hu14/pluginfile.php/179670/mod_resource/content/1/Bandura_2001.pdf",
+      "result": "403."
+    },
+    {
+      "url": "https://ssrlsig.org/wp-content/uploads/2018/01/bandura-2001-social-cognitive-theory-an-agentic-perspective.pdf",
+      "result": "27-page scan; parser extracted copyright only; substantive pages not read."
+    },
+    {
+      "url": "https://eipd.dcs.wisc.edu/non-credit/LAAS-nonDEPD/LMOWS/LMOWS_6500_Leadership/hypothesis%20readings/M4/Becoming%20a%20Self-Regulated%20Learner.pdf",
+      "result": "Full seven-page original text read."
+    },
+    {
+      "url": "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf",
+      "result": "Full eleven-page original text read; targeted reinspection pp73–74."
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/full/10.1177/0963721413475622",
+      "result": "Publisher restricted to abstract; no fulltext claim."
+    },
+    {
+      "url": "https://www.psychologicalscience.org/journals/current-directions/0963721413475622/",
+      "result": "Original journal association abstract read."
+    },
+    {
+      "url": "https://is.muni.cz/el/1421/podzim2013/PSB_443/um/5__Oct_29__Narrative_Identity.pdf",
+      "result": "Repeated timeout400; search-index original excerpts surfaced; not full reading."
+    },
+    {
+      "url": "https://is.muni.cz/el/phil/podzim2013/PSB_443/um/5__Oct_29__Narrative_Identity.pdf",
+      "result": "Alternative institutional path timeout400."
+    },
+    {
+      "url": "https://sites.northwestern.edu/studyoflivesresearchgroup/publications/",
+      "result": "502; indexed metadata only."
+    },
+    {
+      "url": "https://wp.wwu.edu/katemclean/recent-publications/",
+      "result": "502."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+      "result": "Indexed official metadata excerpt checked; not full article source."
+    }
+  ],
+  "limitations": [
+    "Date follows explicit user Asia/Jakarta context; search crawl timestamps are not study dates.",
+    "Secondary search results were encountered but not used as conceptual evidence.",
+    "No broad correction/retraction database audit performed; no absence-of-correction claim."
+  ]
+}

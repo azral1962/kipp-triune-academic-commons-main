@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-01",
+  "status": "pass",
+  "checks": [
+    "Five input and earlier-phase hashes unchanged",
+    "All standard integration outputs pass runner artifact validation",
+    "All 20 local Markdown links resolve",
+    "Exactly three unanswered questions; actual human participation remains not_started and unassessed",
+    "Four foundational sources have DOI, claim locations, access limits, and source cards",
+    "HTML and PDF renders succeeded; all five A4 PDF page images visually inspected without clipping, overlap, or broken tables"
+  ],
+  "local_links": [
+    {
+      "document": "phases/03-fundamental-study/foundation-study.md",
+      "target": "../02-systematic-review/review.qmd"
+    },
+    {
+      "document": "phases/03-fundamental-study/foundation-study.md",
+      "target": "../../input/perspective.md"
+    },
+    {
+      "document": "phases/03-fundamental-study/foundation-study.md",
+      "target": "evidence/theme-02/foundational-sources.json"
+    },
+    {
+      "document": "phases/03-fundamental-study/foundation-study.md",
+      "target": "evidence/theme-02/search-access-log.json"
+    },
+    {
+      "document": "phases/03-fundamental-study/foundation-study.md",
+      "target": "coordination/handoff.md"
+    },
+    {
+      "document": "phases/03-fundamental-study/foundation-study.md",
+      "target": "learning-check.md"
+    },
+    {
+      "document": "phases/03-fundamental-study/foundation-study.md",
+      "target": "workers/theme-01.md"
+    },
+    {
+      "document": "phases/03-fundamental-study/foundation-study.md",
+      "target": "workers/theme-02.md"
+    },
+    {
+      "document": "phases/03-fundamental-study/foundation-study.md",
+      "target": "evidence/coordinator/source-checks.json"
+    },
+    {
+      "document": "phases/03-fundamental-study/learning-check.md",
+      "target": "foundation-study.md"
+    },
+    {
+      "document": "phases/03-fundamental-study/learning-check.md",
+      "target": "evidence/human-learning-status.json"
+    },
+    {
+      "document": "phases/03-fundamental-study/workers/theme-01.md",
+      "target": "../../02-systematic-review/review.qmd"
+    },
+    {
+      "document": "phases/03-fundamental-study/workers/theme-02.md",
+      "target": "../evidence/theme-02/foundational-sources.json"
+    },
+    {
+      "document": "phases/03-fundamental-study/workers/theme-02.md",
+      "target": "../sources/theme-02/F01.md"
+    },
+    {
+      "document": "phases/03-fundamental-study/workers/theme-02.md",
+      "target": "../sources/theme-02/F02.md"
+    },
+    {
+      "document": "phases/03-fundamental-study/workers/theme-02.md",
+      "target": "../sources/theme-02/F03.md"
+    },
+    {
+      "document": "phases/03-fundamental-study/workers/theme-02.md",
+      "target": "../sources/theme-02/F04.md"
+    },
+    {
+      "document": "phases/03-fundamental-study/workers/theme-02.md",
+      "target": "../../02-systematic-review/review.qmd"
+    },
+    {
+      "document": "phases/03-fundamental-study/workers/theme-02.md",
+      "target": "../../02-systematic-review/coordination/handoff.md"
+    },
+    {
+      "document": "phases/03-fundamental-study/workers/theme-02.md",
+      "target": "../evidence/theme-02/search-access-log.json"
+    }
+  ],
+  "artifact_hashes": {
+    "foundation-study.md": "c5eb8266bda7c87f4a852a34120ab32054ac822bba1b017235d87ef8b481198a",
+    "foundation-study.html": "ddd938dcc04d799864e2a741163133abfdc24fb9cae06f976eea04d62786a44f",
+    "foundation-study.pdf": "c9ac713ec212f178d18cab21464213e429f69e7a9c1d200d3b25ce13dfa13705",
+    "learning-check.md": "99ecf355d252883fda75bff228007568d2e0644471bbbae1ff4ec5ceccf76d64",
+    "handoff.md": "dce83332a67b89779ee68ae466c589521e80ce06cbfb4245d9a9be5846356804"
+  },
+  "pdf_visual_review": {
+    "pages": 5,
+    "status": "pass"
+  },
+  "scientific_limits": [
+    "Two sources verified only at original abstract scope",
+    "Combined mechanism is reviewer synthesis and untested design hypothesis",
+    "No human learning responses, assessment, or new experiment"
+  ]
+}

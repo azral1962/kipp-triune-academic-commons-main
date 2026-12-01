@@ -1,0 +1,49 @@
+{
+  "checked_at": "2026-11-30T23:33:45.240361+00:00",
+  "phase": "01",
+  "iteration": 1,
+  "result": "passed",
+  "checks": [
+    "All five phase deliverables exist and contain no forbidden template markers.",
+    "All seven brief requirements are filled.",
+    "Original perspective.md and myidea.txt match pre-delegation SHA-256 and byte snapshots.",
+    "Original reader population and three narrative principles retained.",
+    "Research question, two framings, alternatives, six empirical claim records, and evidence gaps present.",
+    "Both final worker reports independently read by parent coordinator.",
+    "All local Markdown links in integrated brief and handoff resolve.",
+    "Runner prerequisites for integrate are satisfied."
+  ],
+  "local_links_checked": [
+    {
+      "document": "phases/01-initial-perspective/brief.md",
+      "target": "../../input/perspective.md"
+    },
+    {
+      "document": "phases/01-initial-perspective/brief.md",
+      "target": "../../input/myidea.txt"
+    },
+    {
+      "document": "phases/01-initial-perspective/brief.md",
+      "target": "workers/theme-06.md"
+    },
+    {
+      "document": "phases/01-initial-perspective/brief.md",
+      "target": "workers/theme-03.md"
+    },
+    {
+      "document": "phases/01-initial-perspective/brief.md",
+      "target": "coordination/plan.md"
+    },
+    {
+      "document": "phases/01-initial-perspective/brief.md",
+      "target": "coordination/handoff.md"
+    },
+    {
+      "document": "phases/01-initial-perspective/coordination/handoff.md",
+      "target": "../brief.md"
+    }
+  ],
+  "limitations": [
+    "No independent primary-source, empirical, participant, or human-mastery verification performed."
+  ]
+}

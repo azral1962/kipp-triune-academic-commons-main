@@ -1,0 +1,35 @@
+{
+  "label": "independent-output-checks",
+  "command": "python -X utf8 personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/coordinator/check_outputs.py",
+  "argv": [
+    "python",
+    "-X",
+    "utf8",
+    "personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/coordinator/check_outputs.py"
+  ],
+  "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+  "timestamp": "2026-12-01T03:36:42.514099+00:00",
+  "completed_at": "2026-12-01T03:36:42.640761+00:00",
+  "elapsed_seconds": 0.126669,
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "expectation_met": true,
+  "data_kind": "synthetic",
+  "purpose": "software checks only; no human observations or efficacy assessment",
+  "artifacts": [
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033642-independent-output-checks-f53420/stdout.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033642-independent-output-checks-f53420/stderr.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/output-checks.json"
+  ],
+  "artifact_hashes": {
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033642-independent-output-checks-f53420/stdout.log": "ce2542ba2a9ce880808cbc279765ac5fc767829540e47dab0276669b3e6809a3",
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033642-independent-output-checks-f53420/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iterations/iteration-001/05-execution/evidence/coordinator/output-checks.json": "6d686562a89b3f7649e178b3bfac38faf3fb2d6e20395c4f5ff84ea0cdfdeea0"
+  },
+  "missing_declared_artifacts": [],
+  "environment": {
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Python314\\python.exe",
+    "platform": "Windows-10-10.0.19045-SP0"
+  }
+}

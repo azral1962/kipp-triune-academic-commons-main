@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "tasks": {
+    "phases/01-initial-perspective/plan": {
+      "status": "complete",
+      "summary": "Planned Triune Portal framing with two independent theme assignments and read-only portal source inspection.",
+      "evidence": [
+        "phases/01-initial-perspective/coordination/plan.md",
+        "phases/01-initial-perspective/evidence/input-hashes.json"
+      ],
+      "checks": [
+        "Confirmed active new workspace and empty task state; read Phase01 task contracts; recorded current inputs and old-project preservation hashes."
+      ],
+      "issues": [
+        "Local need, minimum quality and comparative optimality unverified; alternatives3/4 need operational distinction."
+      ],
+      "updated_at": "2026-12-01T04:00:34.483719+00:00",
+      "run_dir": "runs/20261201T040034-59555f33",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8"
+      },
+      "outputs": {
+        "phases/01-initial-perspective/coordination/plan.md": "e2f2a3ba40cc7c70b12979dc2f2ca6fb59b67f9c482b44f4ddafabad10f7bbdb"
+      }
+    },
+    "phases/01-initial-perspective/theme-06": {
+      "status": "complete",
+      "summary": "Tema06 prepared bounded framing report; coordinator read entire output and reconciled it into the brief.",
+      "evidence": [
+        "phases/01-initial-perspective/workers/theme-06.md"
+      ],
+      "checks": [
+        "Read full worker report; checked four alternatives, persistent PI role, provisional3/4 distinction, artifact-versus-mastery outcomes, and no invented findings or old-project parameters."
+      ],
+      "issues": [
+        "Local need, operational contrast, minimum quality and optimality remain unverified."
+      ],
+      "updated_at": "2026-12-01T04:03:32.639861+00:00",
+      "run_dir": "runs/20261201T040332-5093f999",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/01-initial-perspective/coordination/plan.md": "e2f2a3ba40cc7c70b12979dc2f2ca6fb59b67f9c482b44f4ddafabad10f7bbdb"
+      },
+      "outputs": {
+        "phases/01-initial-perspective/workers/theme-06.md": "d18f5b1a00fbc7a96e126c9148d7c98847584bcf497fddc45f3889d37eb4501a"
+      }
+    },
+    "phases/01-initial-perspective/theme-03": {
+      "status": "complete",
+      "summary": "Tema03 prepared bounded framing report; coordinator read entire output and reconciled it into the brief.",
+      "evidence": [
+        "phases/01-initial-perspective/workers/theme-03.md"
+      ],
+      "checks": [
+        "Read full worker report; checked four alternatives, persistent PI role, provisional3/4 distinction, artifact-versus-mastery outcomes, and no invented findings or old-project parameters."
+      ],
+      "issues": [
+        "Local need, operational contrast, minimum quality and optimality remain unverified."
+      ],
+      "updated_at": "2026-12-01T04:03:32.682876+00:00",
+      "run_dir": "runs/20261201T040332-ae264145",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/01-initial-perspective/coordination/plan.md": "e2f2a3ba40cc7c70b12979dc2f2ca6fb59b67f9c482b44f4ddafabad10f7bbdb"
+      },
+      "outputs": {
+        "phases/01-initial-perspective/workers/theme-03.md": "c82b27b141d4455028590ca833bf9ad8a06c25e817f2ecf2312d60ebf477fcdc"
+      }
+    },
+    "phases/01-initial-perspective/integrate": {
+      "status": "complete",
+      "summary": "Triune Portal framing integrated and validated; brief ready for literature study without effectiveness claims.",
+      "evidence": [
+        "phases/01-initial-perspective/brief.md",
+        "phases/01-initial-perspective/coordination/handoff.md",
+        "phases/01-initial-perspective/evidence/portal-source-inventory.json",
+        "phases/01-initial-perspective/evidence/integration-checks.json"
+      ],
+      "checks": [
+        "Plan and two workers current; brief and handoff pass artifact validation",
+        "New-project input and selected old-project hashes unchanged",
+        "Verified42 registry drafts and42 referenced files; six inspected source hashes unchanged; no runtime or content-quality inference",
+        "Four alternatives and persistent PI role retained; provisional3/4 distinction and artifact/mastery separation present",
+        "All 6 local links resolve; full worker reports read and reconciled"
+      ],
+      "issues": [
+        "No literature review, local needs data or effectiveness results",
+        "No runtime/usability verification; static source inspection only",
+        "Alternative3/4 contrast, minimum quality and optimality remain provisional",
+        "No human mastery, sample, consent or old-project results invented"
+      ],
+      "updated_at": "2026-12-01T04:04:36.239657+00:00",
+      "run_dir": "runs/20261201T040436-678bebf5",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/01-initial-perspective/workers/theme-06.md": "d18f5b1a00fbc7a96e126c9148d7c98847584bcf497fddc45f3889d37eb4501a",
+        "phases/01-initial-perspective/workers/theme-03.md": "c82b27b141d4455028590ca833bf9ad8a06c25e817f2ecf2312d60ebf477fcdc"
+      },
+      "outputs": {
+        "phases/01-initial-perspective/brief.md": "da5c28778a767d0e8f5c0978e929651e750f701a34aad18397609f22c40ea0a7",
+        "phases/01-initial-perspective/coordination/handoff.md": "f78ed7a239aa81f5b8facfc79b4f8a94d3b8b8a7c4087df3d642159f31480e98"
+      }
+    },
+    "phases/02-systematic-review/plan": {
+      "status": "complete",
+      "summary": "Prospectively scoped two-strand limited systematic search and evidence audit for Triune Portal.",
+      "evidence": [
+        "phases/02-systematic-review/review-protocol.md",
+        "phases/02-systematic-review/coordination/plan.md"
+      ],
+      "checks": [
+        "Verified Phase01 current completion, read handoff/task contracts, recorded input hashes, and defined eligibility/extraction before search."
+      ],
+      "issues": [
+        "No independent human screening or comprehensive database search; literature may not match four alternatives directly."
+      ],
+      "updated_at": "2026-12-01T04:06:38.858314+00:00",
+      "run_dir": "runs/20261201T040638-d11eb999",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/01-initial-perspective/brief.md": "da5c28778a767d0e8f5c0978e929651e750f701a34aad18397609f22c40ea0a7"
+      },
+      "outputs": {
+        "phases/02-systematic-review/coordination/plan.md": "207bd55b94d7887975e60a95d7cc266c50f833dbc8f49be9a04462e6970e9ab9"
+      }
+    }
+  }
+}

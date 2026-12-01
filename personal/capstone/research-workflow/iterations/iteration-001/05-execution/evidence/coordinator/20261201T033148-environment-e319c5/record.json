@@ -1,0 +1,33 @@
+{
+  "label": "environment",
+  "command": "python -X utf8 --version",
+  "argv": [
+    "python",
+    "-X",
+    "utf8",
+    "--version"
+  ],
+  "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+  "timestamp": "2026-12-01T03:31:48.854560+00:00",
+  "completed_at": "2026-12-01T03:31:48.872624+00:00",
+  "elapsed_seconds": 0.018072,
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "expectation_met": true,
+  "data_kind": "synthetic",
+  "purpose": "software checks only; no human observations or efficacy assessment",
+  "artifacts": [
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033148-environment-e319c5/stdout.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033148-environment-e319c5/stderr.log"
+  ],
+  "artifact_hashes": {
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033148-environment-e319c5/stdout.log": "af5e1687e041a2cd8181e7a214ee103c7bdf12b2376ee17b5103fb23fe833c67",
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033148-environment-e319c5/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "missing_declared_artifacts": [],
+  "environment": {
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Python314\\python.exe",
+    "platform": "Windows-10-10.0.19045-SP0"
+  }
+}

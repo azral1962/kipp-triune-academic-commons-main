@@ -1,0 +1,594 @@
+{
+  "schema_version": 1,
+  "data_kind": "synthetic",
+  "provenance": {
+    "purpose": "SYNTHETIC SOFTWARE CHECK ONLY; four fictional coded cases,not participants",
+    "generator": "pilot_pipeline.py build_fixture",
+    "created_at_utc": "2026-12-01T03:34:38.830811+00:00",
+    "timeline": "All action timestamps below are invented test values,not field observations"
+  },
+  "aggregate_counts_permitted": true,
+  "allocation_counts": {
+    "A": 2,
+    "B": 2
+  },
+  "participants": [
+    {
+      "participant_id": "SYN-01",
+      "assigned_arm": "A",
+      "consent_status": "permitted",
+      "form_order": [
+        "form-1",
+        "form-2"
+      ]
+    },
+    {
+      "participant_id": "SYN-02",
+      "assigned_arm": "A",
+      "consent_status": "permitted",
+      "form_order": [
+        "form-2",
+        "form-1"
+      ]
+    },
+    {
+      "participant_id": "SYN-03",
+      "assigned_arm": "B",
+      "consent_status": "permitted",
+      "form_order": [
+        "form-1",
+        "form-2"
+      ]
+    },
+    {
+      "participant_id": "SYN-04",
+      "assigned_arm": "B",
+      "consent_status": "permitted",
+      "form_order": [
+        "form-2",
+        "form-1"
+      ]
+    }
+  ],
+  "slots": [
+    {
+      "participant_id": "SYN-01",
+      "cycle": 1,
+      "slot": 1,
+      "status": "verified",
+      "commitment_at": "2026-01-01T08:00:00+00:00",
+      "deadline": "2026-01-07T08:00:00+00:00",
+      "required_components": [
+        "attempt",
+        "evidence_link"
+      ],
+      "artifact": {
+        "path": "synthetic-artifacts/SYN-01-c1s1.json",
+        "sha256": "da99f9738044808b8c3195731bed2f376c18b02247d7d374a85e6496faee1e28"
+      },
+      "ratings": {
+        "rater-1": "verified",
+        "rater-2": "verified"
+      },
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-01",
+      "cycle": 1,
+      "slot": 2,
+      "status": "verified",
+      "commitment_at": "2026-01-01T08:00:00+00:00",
+      "deadline": "2026-01-07T08:00:00+00:00",
+      "required_components": [
+        "attempt",
+        "evidence_link"
+      ],
+      "artifact": {
+        "path": "synthetic-artifacts/SYN-01-c1s2.json",
+        "sha256": "b22506ad06ecefbf673a96cda2d5ff38d182b393f83bfd3dfcab91f3f73e99ec"
+      },
+      "ratings": {
+        "rater-1": "verified",
+        "rater-2": "verified"
+      },
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-01",
+      "cycle": 2,
+      "slot": 1,
+      "status": "verified",
+      "commitment_at": "2026-01-08T08:00:00+00:00",
+      "deadline": "2026-01-14T08:00:00+00:00",
+      "required_components": [
+        "attempt",
+        "evidence_link"
+      ],
+      "artifact": {
+        "path": "synthetic-artifacts/SYN-01-c2s1.json",
+        "sha256": "eeeb487db0f9b645178af9d5d0a09b9a4f73900046ae40a59449db140a1862e4"
+      },
+      "ratings": {
+        "rater-1": "verified",
+        "rater-2": "verified"
+      },
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-01",
+      "cycle": 2,
+      "slot": 2,
+      "status": "verified",
+      "commitment_at": "2026-01-08T08:00:00+00:00",
+      "deadline": "2026-01-14T08:00:00+00:00",
+      "required_components": [
+        "attempt",
+        "evidence_link"
+      ],
+      "artifact": {
+        "path": "synthetic-artifacts/SYN-01-c2s2.json",
+        "sha256": "a5797e32ac62a185fd2d3428d936dec0ac51a2dbac0c24287282d923cdc19de9"
+      },
+      "ratings": {
+        "rater-1": "verified",
+        "rater-2": "verified"
+      },
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-02",
+      "cycle": 1,
+      "slot": 1,
+      "status": "verified",
+      "commitment_at": "2026-01-01T08:00:00+00:00",
+      "deadline": "2026-01-07T08:00:00+00:00",
+      "required_components": [
+        "attempt",
+        "evidence_link"
+      ],
+      "artifact": {
+        "path": "synthetic-artifacts/SYN-02-c1s1.json",
+        "sha256": "d4baa8e52749abebcbdce1ad330a22c1698c3e5a3d0a9fcda7e870166e7a20ec"
+      },
+      "ratings": {
+        "rater-1": "verified",
+        "rater-2": "verified"
+      },
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-02",
+      "cycle": 1,
+      "slot": 2,
+      "status": "observed_not_met",
+      "commitment_at": "2026-01-01T08:00:00+00:00",
+      "deadline": "2026-01-07T08:00:00+00:00",
+      "required_components": [
+        "attempt",
+        "evidence_link"
+      ],
+      "artifact": {
+        "path": "synthetic-artifacts/SYN-02-c1s2.json",
+        "sha256": "526402670a4caecb1828a2138949d246b8cc39b5d6e0623822a085578d9a34ab"
+      },
+      "ratings": {
+        "rater-1": "observed_not_met",
+        "rater-2": "observed_not_met"
+      },
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-02",
+      "cycle": 2,
+      "slot": 1,
+      "status": "self_report_only",
+      "commitment_at": "2026-01-08T08:00:00+00:00",
+      "deadline": "2026-01-14T08:00:00+00:00",
+      "required_components": [
+        "attempt",
+        "evidence_link"
+      ],
+      "artifact": null,
+      "ratings": {
+        "rater-1": "self_report_only",
+        "rater-2": "self_report_only"
+      },
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-02",
+      "cycle": 2,
+      "slot": 2,
+      "status": "missing_evidence",
+      "commitment_at": "2026-01-08T08:00:00+00:00",
+      "deadline": "2026-01-14T08:00:00+00:00",
+      "required_components": [
+        "attempt",
+        "evidence_link"
+      ],
+      "artifact": null,
+      "ratings": {
+        "rater-1": "missing_evidence",
+        "rater-2": "missing_evidence"
+      },
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-03",
+      "cycle": 1,
+      "slot": 1,
+      "status": "verified",
+      "commitment_at": "2026-01-01T08:00:00+00:00",
+      "deadline": "2026-01-07T08:00:00+00:00",
+      "required_components": [
+        "attempt",
+        "evidence_link"
+      ],
+      "artifact": {
+        "path": "synthetic-artifacts/SYN-03-c1s1.json",
+        "sha256": "1b085660751851d51cb978d648f5b85c3953b41b14550fc5be2bd924809ea725"
+      },
+      "ratings": {
+        "rater-1": "verified",
+        "rater-2": "verified"
+      },
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-03",
+      "cycle": 1,
+      "slot": 2,
+      "status": "verified",
+      "commitment_at": "2026-01-01T08:00:00+00:00",
+      "deadline": "2026-01-07T08:00:00+00:00",
+      "required_components": [
+        "attempt",
+        "evidence_link"
+      ],
+      "artifact": {
+        "path": "synthetic-artifacts/SYN-03-c1s2.json",
+        "sha256": "dd0a6d713d5003cde4f33f26a9653fc10d0665a73b745faddeaa563e66283f01"
+      },
+      "ratings": {
+        "rater-1": "verified",
+        "rater-2": "verified"
+      },
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-03",
+      "cycle": 2,
+      "slot": 1,
+      "status": "unassessable",
+      "commitment_at": "2026-01-08T08:00:00+00:00",
+      "deadline": "2026-01-14T08:00:00+00:00",
+      "required_components": [
+        "attempt",
+        "evidence_link"
+      ],
+      "artifact": null,
+      "ratings": {
+        "rater-1": "unassessable",
+        "rater-2": "unassessable"
+      },
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-03",
+      "cycle": 2,
+      "slot": 2,
+      "status": "not_committed",
+      "commitment_at": null,
+      "deadline": "2026-01-14T08:00:00+00:00",
+      "required_components": [
+        "attempt",
+        "evidence_link"
+      ],
+      "artifact": null,
+      "ratings": {
+        "rater-1": "not_committed",
+        "rater-2": "not_committed"
+      },
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-04",
+      "cycle": 1,
+      "slot": 1,
+      "status": "verified",
+      "commitment_at": "2026-01-01T08:00:00+00:00",
+      "deadline": "2026-01-07T08:00:00+00:00",
+      "required_components": [
+        "attempt",
+        "evidence_link"
+      ],
+      "artifact": {
+        "path": "synthetic-artifacts/SYN-04-c1s1.json",
+        "sha256": "90e160044f2b3b59da80a39b007655c739c2b02fb5d995c44dee1287725ac942"
+      },
+      "ratings": {
+        "rater-1": "verified",
+        "rater-2": "verified"
+      },
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-04",
+      "cycle": 1,
+      "slot": 2,
+      "status": "observed_not_met",
+      "commitment_at": "2026-01-01T08:00:00+00:00",
+      "deadline": "2026-01-07T08:00:00+00:00",
+      "required_components": [
+        "attempt",
+        "evidence_link"
+      ],
+      "artifact": {
+        "path": "synthetic-artifacts/SYN-04-c1s2.json",
+        "sha256": "2566cb7a73365702424d831bd48abbd5321fef82579e124eb2f917d11436d7fa"
+      },
+      "ratings": {
+        "rater-1": "observed_not_met",
+        "rater-2": "observed_not_met"
+      },
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-04",
+      "cycle": 2,
+      "slot": 1,
+      "status": "observed_not_met",
+      "commitment_at": "2026-01-08T08:00:00+00:00",
+      "deadline": "2026-01-14T08:00:00+00:00",
+      "required_components": [
+        "attempt",
+        "evidence_link"
+      ],
+      "artifact": {
+        "path": "synthetic-artifacts/SYN-04-c2s1.json",
+        "sha256": "0daf65cfa17cfcf803120dea761fd4a47a79610426460c245a4d4cd14e221ce6"
+      },
+      "ratings": {
+        "rater-1": "observed_not_met",
+        "rater-2": "observed_not_met"
+      },
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-04",
+      "cycle": 2,
+      "slot": 2,
+      "status": "missing_evidence",
+      "commitment_at": "2026-01-08T08:00:00+00:00",
+      "deadline": "2026-01-14T08:00:00+00:00",
+      "required_components": [
+        "attempt",
+        "evidence_link"
+      ],
+      "artifact": null,
+      "ratings": {
+        "rater-1": "missing_evidence",
+        "rater-2": "missing_evidence"
+      },
+      "adjudication_reason": ""
+    }
+  ],
+  "transfers": [
+    {
+      "participant_id": "SYN-01",
+      "timepoint": "pre",
+      "form_id": "form-1",
+      "unaided": true,
+      "ratings": {
+        "rater-1": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rater-2": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "scores": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-01",
+      "timepoint": "post",
+      "form_id": "form-2",
+      "unaided": true,
+      "ratings": {
+        "rater-1": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "rater-2": [
+          1,
+          2,
+          1,
+          1
+        ]
+      },
+      "scores": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-02",
+      "timepoint": "pre",
+      "form_id": "form-2",
+      "unaided": true,
+      "ratings": {
+        "rater-1": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rater-2": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "scores": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-02",
+      "timepoint": "post",
+      "form_id": "form-1",
+      "unaided": true,
+      "ratings": {
+        "rater-1": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "rater-2": [
+          1,
+          2,
+          1,
+          1
+        ]
+      },
+      "scores": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-03",
+      "timepoint": "pre",
+      "form_id": "form-1",
+      "unaided": true,
+      "ratings": {
+        "rater-1": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rater-2": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "scores": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-03",
+      "timepoint": "post",
+      "form_id": "form-2",
+      "unaided": true,
+      "ratings": {
+        "rater-1": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "rater-2": [
+          1,
+          2,
+          1,
+          1
+        ]
+      },
+      "scores": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-04",
+      "timepoint": "pre",
+      "form_id": "form-2",
+      "unaided": true,
+      "ratings": {
+        "rater-1": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rater-2": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "scores": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "adjudication_reason": ""
+    },
+    {
+      "participant_id": "SYN-04",
+      "timepoint": "post",
+      "form_id": "form-1",
+      "unaided": true,
+      "ratings": {
+        "rater-1": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "rater-2": [
+          1,
+          2,
+          1,
+          1
+        ]
+      },
+      "scores": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "adjudication_reason": ""
+    }
+  ]
+}

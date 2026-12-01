@@ -1,0 +1,215 @@
+{
+  "audited_at_utc": "2026-12-01T00:00:50.931621+00:00",
+  "python": "3.14.3",
+  "inputs_sha256": {
+    "evidence/coordinator/consolidated-studies.json": "8537a2499f07cd70580de11b1d9ed05c5b3c8d5124c00dbf123051286fc4cccf"
+  },
+  "recorded_candidate_rows": 34,
+  "decisions_before_deduplication": {
+    "awaiting_fulltext": 16,
+    "context": 7,
+    "exclude": 1,
+    "include": 10
+  },
+  "unique_paper_keys_all_candidates": 34,
+  "included_candidate_rows": 10,
+  "unique_included_papers": 10,
+  "included_paper_groups": {
+    "10.1037/pspa0000341": [
+      "N01"
+    ],
+    "10.1111/jopy.70000": [
+      "N02"
+    ],
+    "10.1080/19345747.2023.2231440": [
+      "N03"
+    ],
+    "10.3389/fpsyg.2023.1125873": [
+      "N04"
+    ],
+    "10.53761/yagmw078": [
+      "N05"
+    ],
+    "10.1080/19345747.2018.1517849": [
+      "N11"
+    ],
+    "10.1126/science.ade4420": [
+      "A01"
+    ],
+    "10.1038/s41467-022-34508-x": [
+      "A02"
+    ],
+    "10.1177/0146167212445599": [
+      "A03"
+    ],
+    "10.1111/geer.12199": [
+      "A04"
+    ]
+  },
+  "duplicate_dois": {},
+  "duplicate_titles": {},
+  "duplicate_ids": {},
+  "metric_families_by_included_candidate": {
+    "N01": [
+      "meaning_or_wellbeing"
+    ],
+    "N02": [
+      "selfesteem_or_confidence"
+    ],
+    "N03": [
+      "academic_grades_or_credits"
+    ],
+    "N04": [
+      "self_regulation_processes"
+    ],
+    "N05": [
+      "statement_quality_or_alignment"
+    ],
+    "N11": [
+      "academic_grades_or_credits"
+    ],
+    "A01": [
+      "retention_or_completion",
+      "belonging_or_relationships"
+    ],
+    "A02": [
+      "selfesteem_or_confidence"
+    ],
+    "A03": [
+      "selfesteem_or_confidence",
+      "observed_action_or_learning"
+    ],
+    "A04": [
+      "academic_grades_or_credits"
+    ]
+  },
+  "denominator_notes": [
+    {
+      "study_id": "N01",
+      "recorded_sample_fields": {
+        "study5": 381,
+        "study6": 449,
+        "study8": 267
+      },
+      "instruction": "Preserve distinct recruitment, outcome, cohort, and analysis denominators; do not sum them."
+    },
+    {
+      "study_id": "N02",
+      "recorded_sample_fields": {
+        "trait": 281,
+        "daily": 199,
+        "momentary": 217
+      },
+      "instruction": "Preserve distinct recruitment, outcome, cohort, and analysis denominators; do not sum them."
+    },
+    {
+      "study_id": "N03",
+      "recorded_sample_fields": {
+        "total": 1134,
+        "treatment": 571,
+        "control": 563
+      },
+      "instruction": "Preserve distinct recruitment, outcome, cohort, and analysis denominators; do not sum them."
+    },
+    {
+      "study_id": "N04",
+      "recorded_sample_fields": {
+        "randomized": 256,
+        "analyzed": 194,
+        "feedback": 98,
+        "diary_only": 96
+      },
+      "instruction": "Preserve distinct recruitment, outcome, cohort, and analysis denominators; do not sum them."
+    },
+    {
+      "study_id": "N05",
+      "recorded_sample_fields": {
+        "abstract_reported": 4576,
+        "method_march": 1357,
+        "method_september": 3181,
+        "method_sum": 4538
+      },
+      "instruction": "Preserve distinct recruitment, outcome, cohort, and analysis denominators; do not sum them."
+    },
+    {
+      "study_id": "N11",
+      "recorded_sample_fields": {
+        "registered": 1505,
+        "baseline_consent": 1492,
+        "registration_table_n": 1493
+      },
+      "instruction": "Preserve distinct recruitment, outcome, cohort, and analysis denominators; do not sum them."
+    },
+    {
+      "study_id": "A01",
+      "recorded_sample_fields": {
+        "intent_to_treat": 26911,
+        "institutions": 22
+      },
+      "instruction": "Preserve distinct recruitment, outcome, cohort, and analysis denominators; do not sum them."
+    },
+    {
+      "study_id": "A02",
+      "recorded_sample_fields": {
+        "total": 150,
+        "female_mentor": 52,
+        "male_mentor": 51,
+        "no_mentor": 47
+      },
+      "instruction": "Preserve distinct recruitment, outcome, cohort, and analysis denominators; do not sum them."
+    },
+    {
+      "study_id": "A03",
+      "recorded_sample_fields": {
+        "recruited_exp3": 103,
+        "excluded_nonfluent_English": 17,
+        "analyzed_exp3": 86
+      },
+      "instruction": "Preserve distinct recruitment, outcome, cohort, and analysis denominators; do not sum them."
+    },
+    {
+      "study_id": "A04",
+      "recorded_sample_fields": {
+        "targeted": "nearly2100",
+        "survey1": 1134,
+        "final_exam_observations": 2076
+      },
+      "instruction": "Preserve distinct recruitment, outcome, cohort, and analysis denominators; do not sum them."
+    }
+  ],
+  "issues": [],
+  "interpretation_limits": [
+    "Counts concern recorded candidates only, not all web search results.",
+    "A multi-experiment paper is counted once; overlapping samples are not added.",
+    "Keyword metric families are triage hints requiring human/analyst inspection.",
+    "No standardized effects, pooled effects, or cross-metric ranking calculated.",
+    "Structural audit is not independent verification of source truth or scientific validity."
+  ],
+  "final_table_audit": {
+    "checks": {
+      "screening_rows_equal_unique_candidates": true,
+      "screening_ids_unique": true,
+      "screening_decisions_match_json": true,
+      "core_ids_match_summary": true,
+      "matrix_contains_exactly_core_ids": true,
+      "matrix_has_source_location_for_every_row": true,
+      "search_rows_match_summary": true,
+      "outcome_rows_match_summary": true,
+      "json_included_count_matches_summary": true,
+      "query_executions_match_summary": true
+    },
+    "passed": true,
+    "table_row_counts": {
+      "search-log.csv": 39,
+      "screening.csv": 34,
+      "evidence-matrix.csv": 21
+    },
+    "query_executions_including_repeats": 45,
+    "sha256": {
+      "search-log.csv": "256904131d636d474756e915f23bf637d56b311a90b826a6edc11ae9d4f788d0",
+      "screening.csv": "e61e698b6e79d2010652a7b9615133be14f37f279a6dac5391ff3fd4896155dd",
+      "evidence-matrix.csv": "4ef697381c02d107c85759e7352fc6d6b1e41f6ff002781cbe38190edb6b3a60"
+    },
+    "note": "Consistency of recorded review files only; not all search results and not independent human screening."
+  }
+}

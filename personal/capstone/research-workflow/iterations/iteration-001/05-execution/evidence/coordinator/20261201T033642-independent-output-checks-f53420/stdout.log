@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "data_kind": "synthetic",
+  "empirical_effect_assessed": false,
+  "checks": [
+    "Independent fictional-case oracle: proportions1,.25,.5,.25; contrast.25=25pp; unknown-status bounds[0,.5]. Test values only.",
+    "Participant bootstrap10000 reproducible; final summary provenance matches frozen code.",
+    "Original synthetic fixture and artifact hashes unchanged after all checks.",
+    "All11 manual CSV forms contain only headers and no participant rows."
+  ]
+}

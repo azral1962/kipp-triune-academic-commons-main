@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "summary": "Tema06 completed software/material preparation only; coordinator inspected report and actual evidence.",
+  "evidence": [
+    "iterations/iteration-001/05-execution/workers/theme-06.md",
+    "iterations/iteration-001/05-execution/evidence/theme-06/fidelity-checks.json"
+  ],
+  "checks": [
+    "Read entire kit and static fidelity report; verified11 CSV files have headers only, dose60/180 and four final transfer dimensions.",
+    "Distinguished static worker review from actual runtime checks and expert/human validation."
+  ],
+  "issues": [
+    "Human pilot not_ready; completion applies only to scoped preparation."
+  ]
+}

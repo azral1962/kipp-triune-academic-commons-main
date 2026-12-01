@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-01",
+  "status": "pass",
+  "checks": [
+    "Plan and all three worker tasks current; integration artifacts pass runner schema/placeholder checks",
+    "All seven source/input hashes unchanged",
+    "Arithmetic and QMD/JSON parameters consistent:24/12,4slots,60min cycles/180total,36staff-hours,IDR500000,80% integers10/12 and39/48,10000 participant-bootstrap resamples",
+    "Reviewed proportion/percentage-point units, separate transfer, missingness and consent no-pass rule, full-rating coverage, and explicit worker-recommendation adjudication",
+    "All 9 local Markdown links resolve",
+    "HTML and PDF rendered successfully; all six PDF page images visually inspected: readable tables, no clipped/overlapping text or missing glyphs",
+    "No field observations, experiments, or synthetic effect analysis created; human learning remains not_started/unassessed"
+  ],
+  "local_links": [
+    {
+      "document": "iterations/iteration-001/04-proposal/proposal.qmd",
+      "target": "../../../input/perspective.md"
+    },
+    {
+      "document": "iterations/iteration-001/04-proposal/proposal.qmd",
+      "target": "../../../phases/02-systematic-review/review.qmd"
+    },
+    {
+      "document": "iterations/iteration-001/04-proposal/proposal.qmd",
+      "target": "../../../phases/02-systematic-review/evidence-matrix.csv"
+    },
+    {
+      "document": "iterations/iteration-001/04-proposal/proposal.qmd",
+      "target": "../../../phases/03-fundamental-study/foundation-study.md"
+    },
+    {
+      "document": "iterations/iteration-001/04-proposal/proposal.qmd",
+      "target": "evaluation-plan.json"
+    },
+    {
+      "document": "iterations/iteration-001/04-proposal/proposal.qmd",
+      "target": "coordination/handoff.md"
+    },
+    {
+      "document": "iterations/iteration-001/04-proposal/proposal.qmd",
+      "target": "workers/theme-06.md"
+    },
+    {
+      "document": "iterations/iteration-001/04-proposal/proposal.qmd",
+      "target": "workers/theme-04.md"
+    },
+    {
+      "document": "iterations/iteration-001/04-proposal/proposal.qmd",
+      "target": "workers/theme-03.md"
+    }
+  ],
+  "artifact_hashes": {
+    "iterations/iteration-001/04-proposal/proposal.qmd": "8ac99cb417605cd3ac7e69ad1b14130a4ae857bd8a92fab297ba52a69328e94b",
+    "iterations/iteration-001/04-proposal/proposal.html": "6c5fb41c9363cc3e631fe3c333b9c9dd69325b4c879c7a42964d916a3d1efc36",
+    "iterations/iteration-001/04-proposal/proposal.pdf": "6e82ad18f439c0f370c97f3b719e5480b849baac9068b2986ff53807d56efc69",
+    "iterations/iteration-001/04-proposal/evaluation-plan.json": "fb60e7c2482e4cb6b9dcb65fdc06892ff0dfa620c9b944d6788c69e6555ea3c2",
+    "iterations/iteration-001/04-proposal/coordination/handoff.md": "7a18585a31286326be44c3d472b368d1e7184bcdd480fab6f3fd73299ad6dc62"
+  },
+  "pdf_visual_review": {
+    "pages": 6,
+    "status": "pass",
+    "method": "Coordinator inspected all rendered page images"
+  },
+  "validation_notes": [
+    "Initial exact-string check required a whitespace correction in validator; no document-content defect."
+  ],
+  "limits": [
+    "Design parameters unvalidated; pilot unpowered",
+    "Field readiness not established; no recruitment or experimental results",
+    "Worker recommendations differ; final decisions recorded in handoff",
+    "Human understanding not assessed"
+  ]
+}

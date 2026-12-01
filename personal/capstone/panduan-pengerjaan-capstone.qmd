@@ -1,0 +1,270 @@
+---
+title: "Panduan Pengerjaan Tugas Capstone"
+subtitle: "Dari gagasan awal, kajian dan pengujian sampai paper serta presentasi"
+date: "2026-12-01"
+lang: id
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    embed-resources: true
+execute:
+  enabled: false
+---
+
+## Mulai dari sini
+
+Capstone adalah pekerjaan individual untuk menjawab satu persoalan nyata dan menawarkan aksi yang dapat dipertanggungjawabkan kepada pembaca tertentu. Hasil akhirnya berupa **paper ilmiah lima bagian dalam HTML dan PDF** serta **lima slide presentasi TAIDA, lima menit, dalam HTML dan PDF**. Keberhasilan menyusun dokumen berbeda dari keberhasilan solusi dan penguasaan pribadi.
+
+Gunakan panduan ini sebagai urutan kerja. Ketentuan tugas mengikuti [petunjuk UAS](../../docs/uas.qmd) dan [panduan individual](../../docs/individual-capstone.qmd). Alur riset sembilan fase di sini mengoperasionalkan proses penelitian yang telah disepakati; ia perlu dipadukan dengan dokumentasi evolusi tugas resmi.
+
+**Untuk proyek yang sedang berjalan:** Fase 1–4 selesai sebagai artefak. Persiapan Fase 5 telah menghasilkan kit, formulir dan perangkat dengan 25 tes lulus menggunakan data sintetis; pilot manusia belum berjalan. Pengguna memilih melanjutkan persiapan karena akses peserta dan pelaksana belum tersedia. Langkah terdekat ada di bagian [Posisi proyek ini](#posisi-proyek-ini), bukan menginisialisasi ulang workspace.
+
+Jika baru memulai ide, lakukan empat hal:
+
+1. Tentukan siapa pembacanya dan keputusan apa yang dapat mereka ambil.
+2. Jelaskan masalah yang Anda duga, perubahan A→B, aksi solusi, alternatif, dan alasan memilihnya.
+3. Tandai mana nilai/prioritas pribadi, mana observasi, dan mana dugaan yang masih perlu diperiksa.
+4. Simpan sebagai perspective.md, lalu mulai Fase 1. Jangan menyimpulkan solusi terbaik sebelum membandingkan bukti.
+
+## Apa yang harus dikumpulkan
+
+### Paper lima bagian
+
+| Bagian | Pertanyaan yang harus terjawab | Bukti kerja |
+|---|---|---|
+| Pendahuluan |Siapa pembacanya, apa masalah atau peluangnya, dan aksi apa yang ditawarkan?|Konteks yang diperiksa, A→B, pertanyaan dan ruang lingkup.|
+| Studi Literatur dan Fondasi Konsep |Apa pilihan aksi, konsep dasar, bukti sebelumnya, dan celah yang masih terbuka?|Sintesis minimal 5 paper asli yang diverifikasi manusia, alternatif, matriks literatur dan alasan rancangan.|
+| Metoda |Apa yang dilakukan, mengapa, dan bagaimana bukti diperoleh?|Protokol, asal/izin data, implementasi, pembanding, metrik dan prosedur yang dapat dijalankan ulang.|
+| Hasil dan Diskusi |Apa hasil aktual, seberapa pasti, dan apa batasnya?|Data/output nyata sesuai jenis pengujian, grafik berunit, perbandingan, temuan negatif dan ancaman validitas.|
+| Kesimpulan dan Saran |Aksi apa yang layak disarankan berdasarkan hasil tersebut?|Rekomendasi bersyarat, keterbatasan dan langkah berikutnya. Jika bukti belum cukup, jangan menyebut solusi unggul.|
+
+Lima paper adalah minimum tugas, bukan alasan menghentikan pencarian sistematis. Membaca abstrak saja tidak sama dengan memeriksa metode dan hasil artikel penuh. Catat bagian yang benar-benar dibaca.
+
+### Lima slide TAIDA
+
+1. **Target dan Attention:** pembaca, persoalan A dan perubahan B.
+2. **Interest:** konsep, sintesis literatur dan pertanyaan yang masih terbuka.
+3. **Desire:** solusi, bukti aktual, perbandingan dan trade-off.
+4. **Evolusi Triune:** perubahan kualitas v0.1→v0.2→v1.0 dan koreksi manusia yang benar-benar terjadi.
+5. **Action:** langkah pertama yang dapat dilakukan, batas dan tindak lanjut.
+
+Total durasi300 detik. Perkiraan durasi dari agen bukan bukti latihan presentasi; lakukan rehearsal sendiri dan catat waktu aktual.
+
+## Pembagian kerja manusia, CI dan AI
+
+**Mahasiswa** memilih persoalan, memeriksa kebutuhan, menetapkan nilai/prioritas, membaca sumber asli, memeriksa hasil, mengambil keputusan akhir dan bertanggung jawab atas klaim. Jawaban pemahaman, koreksi yang ditemukan sendiri, serta refleksi pribadi tidak diisi oleh agen.
+
+**Collective Intelligence** menyediakan pengetahuan, prosedur, prompt dan contoh enam tema. **AI** membantu mencari, menyusun, mengimplementasikan, mengaudit dan mengintegrasikan sesuai kompetensi itu. Koordinator membagi pekerjaan, memeriksa dependensi, merekonsiliasi hasil dan menentukan apakah artefak siap dilanjutkan. Laporan worker tetap harus diperiksa terhadap sumber atau eksekusi aktual.
+
+| Tema | Kapan dipakai | Contoh instruksi yang dapat disalin |
+|---|---|---|
+|06 Problem Solving|Framing, alternatif, proposal dan keputusan|“Gunakan P-P01/P-P02. Pisahkan observasi dan dugaan; bandingkan alternatif serta risiko. Jangan menetapkan bobot atau pemenang atas nama saya.”|
+|02 Literature Research|Review, sumber fondasi dan pembandingan|“Gunakan P-R01/P-R02. Ekstrak desain, pembanding, hasil, lokasi dan keterbatasan sumber yang tersedia. Laporkan teks yang tidak dapat dibaca.”|
+|01 Learning|Studi konsep dan pemeriksaan pemahaman|“Gunakan P-L01/P-L02. Tanyakan satu hal per giliran; siapkan tiga soal tanpa jawaban dan tunggu respons serta confidence saya.”|
+|04 Coding & Data|Implementasi, eksperimen dan verifikasi hitungan|“Gunakan P-C01/P-C02. Jalankan kode, simpan perintah/output dan uji batas. Bedakan data nyata, sintetis dan simulasi.”|
+|03 Academic Writing|Outline, jejak klaim dan revisi|“Gunakan P-W01/P-W02. Petakan klaim ke bukti, periksa loncatan logika, dan audit draf terhadap outline.”|
+|05 Visualization & Presentation|Grafik, visual dan slide|“Gunakan P-V01/P-V02. Tampilkan satuan, sumber dan ketidakpastian; susun lima slide TAIDA dari hasil yang benar-benar tersedia.”|
+
+Sebelum mengerjakan, agen membaca berkas K/S/P tema terkait, bukan hanya namanya. Pemetaan dan prompt lengkap tersedia pada [.agents/skills/proyek-pamungkas/references/theme-agent-capabilities.md](../../.agents/skills/proyek-pamungkas/references/theme-agent-capabilities.md). Artefak CI berstatus draft memandu pekerjaan; status itu tidak membuktikan efektivitas metodenya.
+
+## Siapkan ruang kerja
+
+Semua pekerjaan pribadi disimpan di personal/capstone/, yang diabaikan Git dan dikecualikan dari render situs kolektif. Jangan menyalin raw data, identitas atau API key ke folder publik.
+
+```text
+personal/capstone/
+  panduan-pengerjaan-capstone.qmd
+  research-workflow/
+    input/perspective.md
+    phases/01-initial-perspective/
+    phases/02-systematic-review/
+    phases/03-fundamental-study/
+    iterations/iteration-001/04-proposal/
+    iterations/iteration-001/05-execution/
+    iterations/iteration-001/06-performance/
+    iterations/iteration-001/07-decision/
+    phases/08-final-paper/
+    phases/09-presentation/
+    workflow.json
+    state.json
+    runs/
+```
+
+Setiap fase memiliki coordination/plan.md, workers/theme-NN.md, prompts/, evidence/ dan coordination/handoff.md. Proposal–keputusan disimpan per iterasi, sehingga hasil negatif dan versi sebelumnya tidak hilang. Runner mengelola state.json; jangan mengubah statusnya secara manual untuk melewati prasyarat.
+
+Jika struktur berkas tugas resmi belum ada, initializer berikut dapat membuat berkas yang belum tersedia. Ganti nilai contoh dengan identitas dan topik Anda sendiri; jalankan tanpa --force agar pekerjaan yang sudah ada tetap dipertahankan. Ini berbeda dari inisialisasi workspace riset.
+
+```powershell
+python scripts/init_personal_capstone.py --name "Nama Anda" --nim "NIM Anda" --topic "Topik Anda"
+```
+
+Untuk workspace riset baru saja:
+
+```powershell
+python scripts/research_workflow.py init --max-iterations 3
+```
+
+Untuk workspace yang sudah ada:
+
+```powershell
+python scripts/research_workflow.py status
+```
+
+Perintah dijalankan dari akar repositori. input/perspective-template.md pada proyek ini menyimpan pola untuk ide berikutnya. Gunakan workspace baru yang juga privat untuk proyek berbeda; jangan menimpa perspective proyek yang masih berjalan.
+
+## Jalankan sembilan fase
+
+### Fase 1 — pertajam perspektif awal
+
+Baca perspective dan buat brief: pembaca, kewenangan aksi, masalah A, sasaran B, aksi, alternatif, alasan preferensi, asumsi dan bukti yang dapat mengubah pandangan Anda. Periksa apakah masalah sudah mengandaikan solusi kesukaan.
+
+**Keluaran:** phases/01-initial-perspective/brief.md dan handoff. **Siap lanjut jika:** opini, nilai dan fakta dibedakan serta pertanyaan kajian terarah. Kebutuhan yang belum diamati tetap ditandai belum terverifikasi.
+
+### Fase 2 — kaji literatur dan pilihan solusi
+
+Bandingkan minimal tiga pilihan aksi yang sungguh berbeda, termasuk praktik berjalan bila relevan. Koordinator menetapkan protokol, pertanyaan, cakupan, query, kriteria inklusi/eksklusi, ekstraksi serta batas akses. Worker mencari sumber asli, mencatat screening, mengekstrak hasil berlokasi dan menyintesis menurut konsep/hasil.
+
+**Keluaran:** review-protocol.md, search-log.csv, screening.csv, evidence-matrix.csv, review.qmd. **Siap lanjut jika:** pencarian aktual dan batasnya tercatat; hasil, rekomendasi penulis dan interpretasi reviewer dibedakan. Jangan menggabungkan skala, populasi, denominator atau kohort yang tidak sebanding.
+
+### Fase 3 — pelajari fondasi yang menentukan rancangan
+
+Pilih satu subjek yang dapat mengubah keputusan solusi. Buat definisi, mekanisme, asumsi, batas dan implikasi desain dari sumber terverifikasi. Setelah belajar, tutup bahan dan kerjakan soal batas konsep, diagnosis kesalahan serta transfer tanpa AI; sertakan confidence.
+
+**Keluaran:** foundation-study.md dan learning-check.md. **Siap lanjut sebagai bahan:** studi selesai dan ketidakpastian konsep jelas. **Bukti belajar pribadi:** hanya muncul setelah respons manusia benar-benar diberikan dan dievaluasi; receipt agen tidak menggantikannya.
+
+### Fase 4 — susun proposal yang dapat diuji
+
+Adaptasi solusi awal dari review/fondasi. Tetapkan komponen, pembanding, hipotesis, satu hasil utama, hasil pendukung, unit analisis, denominator, penanganan missing, ketidakpastian, ambang, prosedur, data/izin, resource cap dan kondisi gagal.
+
+**Keluaran:** proposal.qmd dan evaluation-plan.json di iterasi aktif. **Siap lanjut jika:** rencana konsisten dan prospektif. Bedakan pilihan desain dari angka literatur; tetapkan kriteria promising sebelum melihat hasil, bukan setelah hasil diketahui.
+
+### Fase 5 — bangun dan jalankan
+
+Periksa kesiapan nyata, implementasikan perangkat dan tes, jalankan prosedur yang tersedia serta simpan raw data berizin, versi, perintah, waktu, exitcode, stdout/stderr dan artefak. Catat deviasi tanpa menghapus rencana lama.
+
+**Keluaran:** kode, data berprovenance, execution-report.md, run-records.json. **Jika akses peserta belum ada:** persiapan dan fixture sintetis dapat menguji perangkat, tetapi bukan Hasil manusia. Tetapkan scope software-only dan catat pilot belum berjalan. Tes lulus tidak membuktikan solusi efektif.
+
+### Fase 6 — nilai kinerja
+
+Gunakan hasil aktual untuk menghitung metrik yang telah ditetapkan, membandingkan baseline, memeriksa kelengkapan/ketidakpastian dan menjelaskan kegagalan. Bedakan kesalahan implementasi, kegagalan mekanisme dan evaluasi tidak memadai.
+
+**Keluaran:** performance.qmd dan metrics.csv. **Siap lanjut jika:** angka dapat ditelusuri ke run, unit serta jenis data jelas. Data sintetis hanya mendukung penilaian software, bukan dampak peserta. Jika belum ada hasil lapangan, jangan mengarang pengujian empiris lengkap.
+
+### Fase 7 — putuskan dan revisi
+
+Pilih proceed, revise, investigate atau stop dengan alasan dan bukti. Hasil null tidak membuktikan kesetaraan. Hasil tidak pasti dapat memerlukan pemeriksaan tambahan; hasil buruk tidak disembunyikan dengan mengganti ukuran sukses.
+
+**Keluaran:** decision.md dan decision.json. Jika revise/investigate, tentukan kembali ke Fase 2,3 atau4 dan buat iterasi baru. Jika mencapai batas iterasi, tinjau keputusan/resource; jangan membuat hasil positif. Hanya proceed yang memadai untuk membuka sintesis akhir melalui runner, dan itu tetap bukan bukti efektivitas universal.
+
+### Fase 8 — sintesis paper akhir
+
+Gabungkan review, fondasi, metode, iterasi, hasil aktual serta keterbatasan ke lima bagian paper. Gunakan claim-evidence.csv untuk melacak klaim ke sumber atau run. Jangan menyalin seluruh laporan kerja menjadi bab yang berulang.
+
+**Keluaran:** paper.qmd, claim-evidence.csv serta HTML/PDF. **Siap lanjut jika:** klaim sesuai bukti, sitasi terverifikasi, angka konsisten dan batas inferensi dipertahankan. Rekonsiliasi dengan versi resmi capstone sebelum pengumpulan.
+
+### Fase 9 — presentasi dan latihan
+
+Pilih satu pesan utama dan satu aksi audiens. Buat lima slide TAIDA, cue, waktu rencana serta pertanyaan kritis. Latih sendiri, ukur durasi dan uji kemampuan menjelaskan tanpa AI.
+
+**Keluaran:** slides.qmd, rehearsal.md serta HTML Reveal.js/PDF. Bahan slide boleh selesai saat latihan manusia masih pending, tetapi jangan menyatakan rehearsal atau penguasaan sudah terjadi.
+
+## Tiga cara mengerjakan setiap fase
+
+### Manual
+
+Urutannya **plan → worker tema yang ditetapkan → integrate**. Baca kontrak tugas di workflow-spec.json atau prompt aktual. Isi file keluaran lalu periksa sumber dan artefaknya. Simpan receipt dengan tepat lima field: status, summary, evidence, checks, issues. Status hanya complete, needs_input atau failed; evidence dan checks harus menyatakan pekerjaan aktual.
+
+Contoh registrasi untuk tugas plan Fase 1 yang memang telah dikerjakan, dengan receipt yang dibuat sendiri:
+
+```powershell
+python scripts/research_workflow.py accept --phase 01 --task plan --receipt personal/capstone/research-workflow/input/manual-receipt.json
+```
+
+Jangan memakai contoh itu untuk meluluskan tugas yang belum dikerjakan. Mengedit file saja belum memperbarui status runner.
+
+### Berbasis prompt
+
+```powershell
+python scripts/research_workflow.py prompt --phase 04 --task plan
+python scripts/research_workflow.py prompt --phase 04 --task theme-06
+```
+
+Prompt memuat input, CI, batas kerja dan output yang harus dibuat. Salin ke agen yang memiliki akses file. Bila agen tidak dapat mengakses sumber, berikan bahan atau catat keterbatasannya. Koordinator mengaudit hasil dan mengintegrasikannya, bukan sekadar menerima pesan “selesai”.
+
+### Agentic Python
+
+```python
+from scripts.research_workflow import Workflow
+
+workflow = Workflow("personal/capstone/research-workflow")
+result = workflow.run_phase("04", backend="codex")
+print(result)
+```
+
+Backend default memerlukan Codex CLI dan akses yang berfungsi. Adapter Python/command lain mengikuti kontrak job/receipt yang sama; lihat [panduan runner](../../.agents/skills/proyek-pamungkas/references/research-workflow.md). Gunakan satu runner per workspace. Jangan menjalankan seluruh fase otomatis ketika tugas masih memerlukan keputusan, izin, data manusia atau akses eksternal yang belum tersedia.
+
+## Padukan dengan versi tugas resmi
+
+**Sembilan fase riset berbeda dari tahap produksi tugas.** Fase 4 riset berarti proposal, sedangkan Tahap 4 tugas resmi berarti ekspor. Jangan menandai gate resmi selesai hanya karena nomor fase mirip.
+
+| Jejak produksi tugas | Bukti yang harus disimpan |
+|---|---|
+|Orientasi PUDAL|brief-pudal.md dengan A→B, hasil tugas dan hasil belajar tanpa AI, sumber/izin data.|
+|Outline v0.0|stage-1-draft-awal/outline-v0.0.md: audiens, pertanyaan, alur TAIDA, bukti dan rencana grafik; ditinjau mahasiswa sebelum draft.|
+|Draft awal v0.1|draft-v0.1.qmd dan stage-1-log.md: penggunaan CI dan diagnosis kelemahan yang benar-benar terjadi.|
+|Enhancement v0.2|stage-2-draft-khusus/: kontribusi enam tema, notebook/visual dan draft-v0.2.qmd.|
+|Final v1.0|stage-3-final-result/: karya-final-v1.0.qmd, presentasi-taida.qmd, delta-triune.md dan evidence/ai-ledger.md.|
+
+Hasil riset memasok isi versi-versi tersebut. Pertahankan waktu dan riwayat aktual; jangan membuat v0.1/v0.2 palsu setelah karya final atau mengaku melakukan revisi yang tidak terjadi. Notebook/hasil eksekusi juga harus sesuai bukti yang sungguh ada, bukan sekadar disalin namanya.
+
+Pada penyempurnaan pribadi, buka sendiri minimal 5 paper asli, cocokkan metode/hasil yang dikutip, jalankan ulang notebook dari awal, dan jelaskan keputusan tanpa AI. Ketentuan tugas meminta minimal 3 koreksi kesalahan AI nyata dan refleksi mandiri 400–600 kata; dokumentasikan temuan Anda sendiri, jangan meminta agen menciptakannya.
+
+## Periksa dan kumpulkan
+
+Checklist sebelum pengumpulan:
+
+- Paper lima bagian serta lima slide TAIDA tersedia dalam HTML/PDF dan terbaca bersih.
+- Sumber, angka, grafik, denominator, jenis data dan klaim hasil dapat diperiksa.
+- Evolusi versi, atribusi AI, koreksi nyata dan refleksi pribadi tersimpan.
+- Bukti penguasaan/latihan manusia belum diganti receipt agen atau jawaban buatan.
+- Data privat dan lampiran proses tetap lokal kecuali memang diperlukan serta sah dibagikan.
+
+Pemeriksaan dari akar repositori:
+
+```powershell
+python scripts/research_workflow.py status
+python .agents/skills/proyek-pamungkas/scripts/check_capstone.py --stage all
+```
+
+Keduanya memeriksa hal berbeda. Checker bukan verifikasi independen kebenaran ilmiah. Pastikan berkas hasil sembilan fase sudah diadaptasi ke layout yang diharapkan checker/exporter, dengan path visual benar.
+
+Setelah karya dan prasyarat nyata siap, arahkan exporter ke repositori portal mingguan Anda. Contoh berikut memakai nama lokasi contoh, bukan portal yang telah ditemukan pada proyek ini:
+
+```powershell
+python scripts/export_uas.py --portal "../kipp-students" --dry-run
+python scripts/export_uas.py --portal "../kipp-students"
+```
+
+Periksa paper.qmd, presentasi.qmd, figures/ serta bukti/paper.pdf dan bukti/presentasi.pdf pada portfolio/UAS/. Render dan periksa portal sebelum commit/push yang Anda lakukan secara sadar. Bukti komponen tim pada halaman01–04 tetap diperlukan sesuai tugas; tulisan individual tidak otomatis menggantikannya. Panduan ini tidak mengekspor atau memublikasikan apa pun.
+
+## Posisi proyek ini
+
+Snapshot 1 Desember 2026:
+
+| Bagian | Status yang benar |
+|---|---|
+|Perspektif, review dan fondasi|Artefak Fase 1–3 selesai; jawaban belajar pribadi masih belum diberikan.|
+|Proposal|Fase 4 selesai sebagai rancangan prospektif; parameter masih pilihan desain belum tervalidasi.|
+|Persiapan eksekusi|Kit,11 formulir kosong, pipeline dan 25 tes akhir selesai;19 perintah software aktual direkam.|
+|Pilot dan evaluasi empiris|Belum dilakukan; Fase 5 integrasi needs_input untuk pelaksanaan lapangan, Fase 6–9 belum dijalankan.|
+
+Langkah yang bisa dilakukan sekarang:
+
+1. Baca [RUNBOOK Fase 5](research-workflow/iterations/iteration-001/05-execution/RUNBOOK.md) dan [pilot kit](research-workflow/iterations/iteration-001/05-execution/sources/theme-06/pilot-kit.md).
+2. Jalankan contoh perangkat sesuai RUNBOOK; data contoh tetap synthetic dan terpisah dari peserta.
+3. Tinjau kebutuhan lokal, tugas dan jangkar bersama pihak yang benar-benar tersedia; lengkapi fitur perangkat yang masih belum ada sebelum data manusia.
+4. Ketika akses, proses persetujuan, staf dan tata kelola tersedia, bekukan kesiapan/protokol prospektif lalu jalankan pilot. Jika kebutuhan berbeda, revisi proposal dahulu.
+5. Kerjakan [tiga soal fondasi](research-workflow/phases/03-fundamental-study/learning-check.md) sendiri untuk membangun bukti hasil belajar, sambil pekerjaan lain dipersiapkan.
+
+[Laporan eksekusi](research-workflow/iterations/iteration-001/05-execution/execution-report.md) dan [handoff](research-workflow/iterations/iteration-001/05-execution/coordination/handoff.md) menyimpan hasil serta batas terkini. Snapshot panduan tidak menggantikan status dinamis runner setelah proyek dilanjutkan.

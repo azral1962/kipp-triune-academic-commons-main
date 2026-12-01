@@ -1,0 +1,48 @@
+[
+  {
+    "study_id": "C-M01",
+    "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+    "authors": "Page et al.",
+    "year": 2021,
+    "doi": "10.1136/bmj.n71",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005924/",
+    "access": "full_text",
+    "decision": "context",
+    "reason": "Methodological reporting guidance, not empirical domain intervention.",
+    "design": "reporting guideline",
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": "Used for transparency of search and selection reporting; not a conduct-quality certification.",
+    "limitations": "Not used to classify review as comprehensive or to assess bias.",
+    "quality": "Original guideline available in PMC.",
+    "recommendations": "Coordinator uses transparent reporting elements without claiming full PRISMA compliance.",
+    "source_locations": [
+      "Scope of PRISMA2020, paragraphs after Box1."
+    ]
+  },
+  {
+    "study_id": "C-A01",
+    "title": "A Brief Group Social-Belonging Intervention to Improve Mental-Health and Academic Outcomes in BIPOC and First-Generation-to-College Students",
+    "authors": "Sheets and Young",
+    "year": 2024,
+    "doi": "10.1177/21677026231220060",
+    "url": "https://journals.sagepub.com/doi/10.1177/21677026231220060",
+    "access": "abstract_only",
+    "decision": "awaiting_fulltext",
+    "reason": "Publisher abstract inspected during correction-search followup; no Methods/Results fulltext assessment. Not core evidence.",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": "Abstract-only; no deep extraction.",
+    "quality": "Not assessed.",
+    "recommendations": null,
+    "source_locations": [
+      "Publisher abstract."
+    ]
+  }
+]

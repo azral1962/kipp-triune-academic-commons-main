@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "summary": "Worker AI Tema 06 menyelesaikan laporan framing Fase 01; hasil telah dibaca koordinator.",
+  "evidence": [
+    "input/perspective.md",
+    "input/myidea.txt",
+    "phases/01-initial-perspective/coordination/plan.md",
+    "phases/01-initial-perspective/workers/theme-06.md",
+    "phases/01-initial-perspective/evidence/input-hashes.json"
+  ],
+  "checks": [
+    "Worker melaporkan membaca enam sumber K/S/P tema, prompt aktual, input, referensi kapabilitas, dan docs/uas.qmd.",
+    "Koordinator membaca laporan final dan memeriksa konsistensi gagasan dengan input.",
+    "Pemeriksaan lokal: keenam ID CI tersedia, prinsip penulis serta sasaran STI ITB dipertahankan, dan tidak ada placeholder terlarang.",
+    "Hash SHA-256 kedua input cocok dengan snapshot sebelum delegasi."
+  ],
+  "issues": [
+    "Kondisi mahasiswa, relevansi AI, sebab masalah, dan efektivitas solusi belum diverifikasi.",
+    "Baseline, instrumen, bobot dan ambang keberhasilan belum dipilih.",
+    "Status complete menyatakan analisis framing selesai, bukan persetujuan penulis atau validasi ilmiah."
+  ]
+}

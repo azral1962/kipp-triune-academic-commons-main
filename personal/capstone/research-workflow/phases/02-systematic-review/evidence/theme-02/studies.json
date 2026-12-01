@@ -1,0 +1,720 @@
+[
+  {
+    "study_id": "N01",
+    "title": "Seeing Your Life Story as a Hero’s Journey Increases Meaning in Life",
+    "authors": [
+      "Benjamin A. Rogers",
+      "Herrison Chicas",
+      "John Michael Kelly",
+      "Emily Kubin",
+      "Michael S. Christian",
+      "Frank J. Kachanoff",
+      "Jonah Berger",
+      "Curtis Puryear",
+      "Dan P. McAdams",
+      "Kurt Gray"
+    ],
+    "year": 2023,
+    "doi": "10.1037/pspa0000341",
+    "url": "https://static1.squarespace.com/static/5e57f82eb306fc38c7637f33/t/64f22a0e9b657d6785502f5f/1693592079431/Hero%27s%2BJourney%2BPaper.pdf",
+    "access": "Original article PDF; methods/results/discussion inspected; DOI publisher redirect blocked",
+    "decision": "include",
+    "reason": "Direct test of narrative framing; indirect population relevance",
+    "design": "Eight-study article; detailed extraction Studies5,6,8 randomized writing comparisons",
+    "population": "American adults, mostly online; not an academic intervention",
+    "sample": {
+      "study5": 381,
+      "study6": 449,
+      "study8": 267
+    },
+    "comparator": "Control writing; Study6 additionally random-order element reflection and heroic episodes",
+    "outcomes": [
+      {
+        "metric": "Study5 meaning in life",
+        "value": 0.22,
+        "unit": "Cohen d",
+        "uncertainty": "p=.031; CI not extracted",
+        "source_location": "Study5 Results, manuscript p15, PDF index15, lines1314–1318"
+      },
+      {
+        "metric": "Study6 restorying vs random prompts",
+        "value": 0.094,
+        "unit": "p",
+        "uncertainty": "not significant",
+        "source_location": "Study6 Results p16, lines1481–1486"
+      },
+      {
+        "metric": "Study6 restorying vs heroic episodes",
+        "value": 0.14,
+        "unit": "p",
+        "uncertainty": "not significant",
+        "source_location": "Study6 Results p16, lines1481–1486"
+      },
+      {
+        "metric": "Study6 factorial interaction",
+        "value": 0.914,
+        "unit": "p",
+        "uncertainty": "no interaction",
+        "source_location": "Study6 Results p16, lines1465–1474"
+      },
+      {
+        "metric": "Study8 coded planned coping total condition effect",
+        "value": 0.45,
+        "unit": "p",
+        "uncertainty": "not significant; plans not observed behavior",
+        "source_location": "Study8 Results p19, lines1682–1715"
+      }
+    ],
+    "findings": "Short-term meaning benefit versus control; superiority over active alternatives and academic benefit not established.",
+    "limitations": [
+      "All samples US; cultural transfer untested",
+      "Self-report/short-term outcomes; no student grades"
+    ],
+    "quality": "Randomized/preregistered components, attention exclusions; observer-coded plans do not establish real later behavior.",
+    "recommendations": {
+      "author": "Further cross-cultural and longitudinal testing.",
+      "reviewer_inference": "Retain narrative framing as optional hypothesis; test incremental benefit against active planning/reflection."
+    },
+    "source_locations": [
+      "Title/DOI PDF p0–1",
+      "Studies5–6 pp14–17",
+      "Study8 pp18–19",
+      "Limitations pp20–21"
+    ],
+    "correction_retraction_check": "No dedicated database clearance; no correction/retraction notice observed in inspected text."
+  },
+  {
+    "study_id": "N02",
+    "title": "Narrative Agency and Communion as Predictors of Trait and State Self-Esteem Dynamics",
+    "authors": [
+      "Guðrún R. Guðmundsdóttir",
+      "Elisabeth L. de Moor",
+      "Anne K. Reitz"
+    ],
+    "year": 2026,
+    "online_year": 2025,
+    "doi": "10.1111/jopy.70000",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jopy.70000",
+    "access": "Publisher full text Methods/Results/Discussion inspected",
+    "decision": "include",
+    "reason": "Direct constructs; university-to-work sample, observational",
+    "design": "Five-wave longitudinal narrative coding and experience sampling over24months",
+    "population": "Dutch master's students approaching graduation",
+    "sample": {
+      "trait": 281,
+      "daily": 199,
+      "momentary": 217
+    },
+    "comparator": "Observed individual differences; no randomized narrative training",
+    "outcomes": [
+      {
+        "metric": "Agency vs daily self-esteem instability preregistered",
+        "value": -0.06,
+        "unit": "MELS eta coefficient",
+        "uncertainty": "95%BCI[-.13,.00], nonsignificant by preregistered criterion",
+        "source_location": "Results3.3"
+      },
+      {
+        "metric": "Agency vs daily instability exploratory combined waves",
+        "value": -0.07,
+        "unit": "MELS eta coefficient",
+        "uncertainty": "95%BCI[-.12,-.01]",
+        "source_location": "Results3.3"
+      }
+    ],
+    "findings": "Narrative agency/communion associated with initial self-esteem; no supported trait-change prediction; communion instability effects unsupported.",
+    "limitations": [
+      "Observational: no causal training effect",
+      "Low power/uncertain estimates; selected graduating Dutch sample"
+    ],
+    "quality": "Preregistered analysis distinguished from exploratory; outcome-specific samples and attrition reported.",
+    "recommendations": {
+      "author": "Replicate tentative agency result and distinguish trait/state timescales.",
+      "reviewer_inference": "Do not equate narrative coding with improved self-leadership or learning."
+    },
+    "source_locations": [
+      "Methods2.1–2.2",
+      "Results3.2–3.4",
+      "Conclusion5",
+      "Publisher citation:2026; first online20June2025"
+    ],
+    "correction_retraction_check": "Publisher page inspected; no dedicated retraction database search."
+  },
+  {
+    "study_id": "N03",
+    "title": "Reflective Goal-setting Improves Academic Performance in Teacher and Business Education: A Large-scale Field Experiment",
+    "authors": [
+      "Izaak Dekker",
+      "Michaéla Schippers",
+      "Erik Van Schooten"
+    ],
+    "year": 2024,
+    "online_year": 2023,
+    "doi": "10.1080/19345747.2023.2231440",
+    "url": "https://pure.hva.nl/ws/portalfiles/portal/48093023/Reflective_Goal-setting_Improves_Academic_Performance_in_Teacher_and_Business_Education_A_Large-scale_Field_Experiment_1_.pdf",
+    "access": "Institutional version-of-record PDF; method/results/discussion inspected; publisher403",
+    "decision": "include",
+    "reason": "Active-control student RCT; genuine nonheroic alternative",
+    "design": "Student-level randomized field experiment2018–19",
+    "population": "Dutch first-year teacher/business education;13programmes",
+    "sample": {
+      "total": 1134,
+      "treatment": 571,
+      "control": 563
+    },
+    "comparator": "Online personality/vocational questionnaires and positive-past writing",
+    "outcomes": [
+      {
+        "metric": "First-year course credits treatment difference",
+        "value": 2.7,
+        "unit": "ECTS",
+        "uncertainty": "95%CI[.22,5.19],p<.05",
+        "source_location": "Results p574/Table4 p576 (PDF indices15,17)"
+      },
+      {
+        "metric": "Dropout relative risk reduction",
+        "value": 15.17,
+        "unit": "percent relative reduction",
+        "uncertainty": "95%CI[1.00,27.31]",
+        "source_location": "Results p577 (PDF index18)"
+      }
+    ],
+    "findings": "Credits/dropout improved; measured SRL,resilience,grit,engagement,well-being effects unsupported.",
+    "limitations": [
+      "One Dutch applied university; engineering/medical faculties declined",
+      "Mechanisms remain unclear; supervised delivery differs from autonomous personal reflection"
+    ],
+    "quality": "Randomized active-control administrative outcomes; mixed outcome pattern and implementation limits.",
+    "recommendations": {
+      "author": "Careful implementation and follow-up; investigate mechanisms.",
+      "reviewer_inference": "Use goal-action plans as active comparator; never claim academic gains imply all mechanisms improved."
+    },
+    "source_locations": [
+      "Method pp568–570",
+      "Tables3–5 pp575–578",
+      "Discussion/conclusion pp580–583"
+    ],
+    "correction_retraction_check": "Version-of-record metadata checked; no separate correction/retraction database search."
+  },
+  {
+    "study_id": "N04",
+    "title": "Daily automated feedback enhances self-regulated learning: a longitudinal randomized field experiment",
+    "authors": [
+      "Henrik Bellhäuser",
+      "Charlotte Dignath",
+      "Maria Theobald"
+    ],
+    "year": 2023,
+    "doi": "10.3389/fpsyg.2023.1125873",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1125873/full",
+    "access": "Publisher full text Method/Results/Discussion inspected",
+    "decision": "include",
+    "reason": "Active diary comparator and feedback-loop mechanism",
+    "design": "Randomized36-day diary field study; analysis restricted to questionnaire/diary completers",
+    "population": "German university students across disciplines; mean age22.21",
+    "sample": {
+      "randomized": 256,
+      "analyzed": 194,
+      "feedback": 98,
+      "diary_only": 96
+    },
+    "comparator": "Learning diary without adaptive feedback",
+    "outcomes": [
+      {
+        "metric": "Daily planning adjusted group coefficient",
+        "value": 0.24,
+        "unit": "regression b, source response scale",
+        "uncertainty": "SE=.11,p<.05",
+        "source_location": "Results3.1 Table6"
+      },
+      {
+        "metric": "Daily schedule-adherence adjusted group coefficient",
+        "value": 0.4,
+        "unit": "regression b, source response scale",
+        "uncertainty": "SE=.17,p<.05",
+        "source_location": "Results3.1 Table6"
+      }
+    ],
+    "findings": "Several daily self-reported SRL processes improved; motivation,effort,procrastination and trait pre-post feedback effects unsupported.",
+    "limitations": [
+      "Postrandomization participation exclusion; analyzed194of256",
+      "No objective grades validation or no-diary control"
+    ],
+    "quality": "Preregistered randomized feedback contrast; self-report outcomes and attrition constrain transfer.",
+    "recommendations": {
+      "author": "Study objective outcomes and no-diary control.",
+      "reviewer_inference": "Link reflection to actionable feedback; do not present self-report gains as verified mastery."
+    },
+    "source_locations": [
+      "Method2.1",
+      "Results3.1 Tables5–6",
+      "Discussion4.3"
+    ],
+    "correction_retraction_check": "Publisher text/updates section inspected; dedicated correction search not performed."
+  },
+  {
+    "study_id": "N05",
+    "title": "Crafting life purpose statements using ikigai framework among first-semester students in Malaysia",
+    "authors": [
+      "Lok Boon Thian",
+      "Naveen Raman",
+      "Jolene Chong",
+      "Chee Meng Chin"
+    ],
+    "year": 2026,
+    "doi": "10.53761/yagmw078",
+    "url": "https://open-publishing.org/journals/index.php/jutlp/article/download/2417/1263",
+    "access": "Publisher PDF Method/Results/Discussion inspected",
+    "decision": "include",
+    "reason": "Asian higher-education contextual evidence; descriptive only",
+    "design": "Descriptive analysis of written purpose statements from two cohorts during six-week module",
+    "population": "First-semester students at private Malaysian university;22disciplines",
+    "sample": {
+      "abstract_reported": 4576,
+      "method_march": 1357,
+      "method_september": 3181,
+      "method_sum": 4538
+    },
+    "comparator": "No randomized or untreated comparator; voluntary vs graded cohorts",
+    "outcomes": [
+      {
+        "metric": "Satisfactory purpose-statement completeness",
+        "value": 79,
+        "unit": "percent reported",
+        "uncertainty": "No CI reported; rubric-based; denominator inconsistency",
+        "source_location": "Results Table3 p8 (PDF index8)"
+      },
+      {
+        "metric": "Statement–discipline alignment",
+        "value": 69,
+        "unit": "percent reported",
+        "uncertainty": "No CI reported; descriptive",
+        "source_location": "Results/Discussion pp10–11"
+      }
+    ],
+    "findings": "Demonstrates statement production, not improvement in grades,behavior,or well-being.",
+    "limitations": [
+      "Abstract4576 differs from Methods1357+3181=4538",
+      "No causal comparator; voluntary/graded cohorts; no academic-outcome test"
+    ],
+    "quality": "Large contextual sample; denominator inconsistency and rubric/selection limit interpretation.",
+    "recommendations": {
+      "author": "Consider curricular purpose exploration and study later engagement/outcomes.",
+      "reviewer_inference": "Useful adaptation example; do not infer STI efficacy or behavioral change from well-written statements."
+    },
+    "source_locations": [
+      "Method pp5–7",
+      "Table3 p8",
+      "Discussion/limitations pp11–12"
+    ],
+    "correction_retraction_check": "Landing page and PDF inspected; publication date differs (landing25May vs PDF7May2026); no formal correction found/checked."
+  },
+  {
+    "study_id": "N11",
+    "title": "Goal Setting, Academic Reminders, and College Success: A Large-Scale Field Experiment",
+    "authors": [
+      "Christopher R. Dobronyi",
+      "Philip Oreopoulos",
+      "Uros Petronijevic"
+    ],
+    "year": 2019,
+    "doi": "10.1080/19345747.2018.1517849",
+    "url": "https://oreopoulos.faculty.economics.utoronto.ca/wp-content/uploads/2020/05/dobronyi-et-al-goal-setting-academic-reminders-and-college-success-jree-2019.pdf",
+    "access": "Author institutional original PDF Method/Results/Discussion inspected",
+    "decision": "include",
+    "reason": "Large randomized null result challenges universal goal-setting advantage",
+    "design": "Randomized goal-setting or abbreviated goals+mindset; reminder subrandomization;two-year administrative follow-up",
+    "population": "Introductory economics students at University of Toronto Mississauga",
+    "sample": {
+      "registered": 1505,
+      "baseline_consent": 1492,
+      "registration_table_n": 1493
+    },
+    "comparator": "Control exercise; reminders vs no reminders among treated",
+    "outcomes": [
+      {
+        "metric": "2014–15 all grades pooled treatment effect",
+        "value": -0.229,
+        "unit": "grade-scale points",
+        "uncertainty": "SE=.661; no significant overall benefit",
+        "source_location": "Table4 p50 (PDF index13)"
+      },
+      {
+        "metric": "Next-year registration pooled treatment effect",
+        "value": -0.024,
+        "unit": "probability difference",
+        "uncertainty": "SE=.019",
+        "source_location": "Table4 p50 (PDF index13)"
+      }
+    ],
+    "findings": "No robust benefit for grades,credits,or persistence across treatments.",
+    "limitations": [
+      "Single Canadian commuter campus; intervention differs from small earlier trials",
+      "Methods baseline1492 vs Table4 registration1493 not reconciled; grade-observation Ns are not participants"
+    ],
+    "quality": "Randomization and administrative outcomes support null evidence; context/delivery differences matter.",
+    "recommendations": {
+      "author": "Further identify conditions/mechanisms under which goal interventions work.",
+      "reviewer_inference": "Do not promise academic improvement from a one-off writing exercise; test locally."
+    },
+    "source_locations": [
+      "Methods p43 (PDF index6)",
+      "Results Table4 p50",
+      "Heterogeneity pp51+",
+      "Conclusion"
+    ],
+    "correction_retraction_check": "Original PDF metadata checked; no dedicated correction/retraction database search."
+  },
+  {
+    "study_id": "N06",
+    "title": "Life Crafting as a Way to Find Purpose and Meaning in Life",
+    "authors": [
+      "Michaéla C. Schippers",
+      "Niklas Ziegler"
+    ],
+    "year": 2019,
+    "doi": "10.3389/fpsyg.2019.02778",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02778/full",
+    "access": "fulltext",
+    "decision": "context",
+    "reason": "Publisher labels REVIEW article; conceptual framework, not new efficacy trial",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": [
+      "Not eligible for core quantitative extraction with present access or article type"
+    ],
+    "quality": "Not assessed in depth",
+    "recommendations": {
+      "author": null,
+      "reviewer_inference": null
+    },
+    "source_locations": [
+      "Metadata/abstract or article-type location described in access/reason"
+    ],
+    "correction_retraction_check": "Not established; no clearance claimed"
+  },
+  {
+    "study_id": "N07",
+    "title": "Setting, elaborating, and reflecting on personal goals improves academic performance",
+    "authors": [
+      "Dominique Morisano",
+      "Jacob B. Hirsh",
+      "Jordan B. Peterson",
+      "Robert O. Pihl",
+      "Bruce M. Shore"
+    ],
+    "year": 2010,
+    "doi": "10.1037/a0018478",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20230067/",
+    "access": "abstract",
+    "decision": "awaiting_fulltext",
+    "reason": "Metadata/abstract verified; institutional PDF404 and APA DOI redirect blocked",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": [
+      "Not eligible for core quantitative extraction with present access or article type"
+    ],
+    "quality": "Not assessed in depth",
+    "recommendations": {
+      "author": null,
+      "reviewer_inference": null
+    },
+    "source_locations": [
+      "Metadata/abstract or article-type location described in access/reason"
+    ],
+    "correction_retraction_check": "Not established; no clearance claimed"
+  },
+  {
+    "study_id": "N08",
+    "title": "Reading, Writing, Arithmetic…and Redemption: Relations among academic redemptive stories, authenticity, and life satisfaction",
+    "authors": [
+      "William L. Dunlop",
+      "Daniel I. Lee",
+      "Nicole Harake",
+      "Dulce Wilkinson Westberg",
+      "Richard W. Robins"
+    ],
+    "year": 2022,
+    "doi": "10.1016/j.jrp.2021.104181",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0092656621001185",
+    "access": "abstract",
+    "decision": "awaiting_fulltext",
+    "reason": "Publisher search abstract only; direct fetch403",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": [
+      "Not eligible for core quantitative extraction with present access or article type"
+    ],
+    "quality": "Not assessed in depth",
+    "recommendations": {
+      "author": null,
+      "reviewer_inference": null
+    },
+    "source_locations": [
+      "Metadata/abstract or article-type location described in access/reason"
+    ],
+    "correction_retraction_check": "Not established; no clearance claimed"
+  },
+  {
+    "study_id": "N09",
+    "title": "Redemption in a single low point story longitudinally predicts well-being: The incremental validity of life story elements",
+    "authors": [
+      "Keith S. Cox",
+      "Kathrin J. Hanek",
+      "Abigail L. Cassario"
+    ],
+    "year": 2019,
+    "doi": "10.1111/jopy.12452",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jopy.12452",
+    "access": "abstract",
+    "decision": "awaiting_fulltext",
+    "reason": "Publisher abstract plus references; full Methods/Results not available in retrieved page",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": [
+      "Not eligible for core quantitative extraction with present access or article type"
+    ],
+    "quality": "Not assessed in depth",
+    "recommendations": {
+      "author": null,
+      "reviewer_inference": null
+    },
+    "source_locations": [
+      "Metadata/abstract or article-type location described in access/reason"
+    ],
+    "correction_retraction_check": "Not established; no clearance claimed"
+  },
+  {
+    "study_id": "N10",
+    "title": "A scalable goal-setting intervention closes both the gender and ethnic minority achievement gap",
+    "authors": [
+      "Michaéla C. Schippers",
+      "Ad W. A. Scheepers",
+      "Jordan B. Peterson"
+    ],
+    "year": 2015,
+    "doi": "10.1057/palcomms.2015.14",
+    "url": "https://www.nature.com/articles/palcomms201514",
+    "access": "limited cached excerpts",
+    "decision": "awaiting_fulltext",
+    "reason": "Publisher metadata/search excerpts; full article/PDF redirects blocked",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": [
+      "Not eligible for core quantitative extraction with present access or article type"
+    ],
+    "quality": "Not assessed in depth",
+    "recommendations": {
+      "author": null,
+      "reviewer_inference": null
+    },
+    "source_locations": [
+      "Metadata/abstract or article-type location described in access/reason"
+    ],
+    "correction_retraction_check": "Not established; no clearance claimed"
+  },
+  {
+    "study_id": "N12",
+    "title": "The good life in cultural context: Examining Asian young adults’ psychological well-being and narratives of negative experiences",
+    "authors": null,
+    "year": 2023,
+    "doi": null,
+    "url": "https://www.sciencedirect.com/science/article/pii/S0092656622000952",
+    "access": "search excerpt",
+    "decision": "awaiting_fulltext",
+    "reason": "Serious contextual candidate from search; full metadata and text not verified in bounded time",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": [
+      "Not eligible for core quantitative extraction with present access or article type"
+    ],
+    "quality": "Not assessed in depth",
+    "recommendations": {
+      "author": null,
+      "reviewer_inference": null
+    },
+    "source_locations": [
+      "Metadata/abstract or article-type location described in access/reason"
+    ],
+    "correction_retraction_check": "Not established; no clearance claimed"
+  },
+  {
+    "study_id": "N13",
+    "title": "Enhancing goal attainment in higher education with a scripted conversational agent: Effects of monitoring and reflection support in digital learning",
+    "authors": [
+      "Gabrielle Martins van Jaarsveld",
+      "Jacqueline Wong",
+      "Martine Baars",
+      "Marcus Specht",
+      "Fred Paas"
+    ],
+    "year": 2025,
+    "doi": "10.1016/j.compedu.2025.105441",
+    "url": "https://research-portal.uu.nl/en/publications/enhancing-goal-attainment-in-higher-education-with-a-scripted-con/",
+    "access": "abstract",
+    "decision": "awaiting_fulltext",
+    "reason": "Institutional metadata/abstract verified; original PDF403",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": [
+      "Not eligible for core quantitative extraction with present access or article type"
+    ],
+    "quality": "Not assessed in depth",
+    "recommendations": {
+      "author": null,
+      "reviewer_inference": null
+    },
+    "source_locations": [
+      "Metadata/abstract or article-type location described in access/reason"
+    ],
+    "correction_retraction_check": "Not established; no clearance claimed"
+  },
+  {
+    "study_id": "N14",
+    "title": "The Emergence of Redemptive Storytelling During Adolescence",
+    "authors": null,
+    "year": 2026,
+    "doi": "10.1111/sode.70108",
+    "url": "https://doi.org/10.1111/sode.70108",
+    "access": "publisher search excerpt",
+    "decision": "context",
+    "reason": "Publisher search labels REVIEW; no new dataset; primary-study extraction not applicable",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": [
+      "Not eligible for core quantitative extraction with present access or article type"
+    ],
+    "quality": "Not assessed in depth",
+    "recommendations": {
+      "author": null,
+      "reviewer_inference": null
+    },
+    "source_locations": [
+      "Metadata/abstract or article-type location described in access/reason"
+    ],
+    "correction_retraction_check": "Not established; no clearance claimed"
+  },
+  {
+    "study_id": "N15",
+    "title": "Promoting self-directed learning skills in a first-year problem-based university program with a self-development intervention",
+    "authors": null,
+    "year": 2023,
+    "doi": "10.1080/14623943.2023.2264195",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/14623943.2023.2264195",
+    "access": "search excerpt",
+    "decision": "awaiting_fulltext",
+    "reason": "Serious student RCT candidate from search; authors/full Methods/Results not verified within bounded follow-up",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": [
+      "Not eligible for core quantitative extraction with present access or article type"
+    ],
+    "quality": "Not assessed in depth",
+    "recommendations": {
+      "author": null,
+      "reviewer_inference": null
+    },
+    "source_locations": [
+      "Metadata/abstract or article-type location described in access/reason"
+    ],
+    "correction_retraction_check": "Not established; no clearance claimed"
+  },
+  {
+    "study_id": "N16",
+    "title": "Life Crafting and Self-Determination: An Intervention to Help Emerging Adults Create an Authentic and Meaningful Life",
+    "authors": [
+      "Andrew D. Napier",
+      "Gavin R. Slemp",
+      "Dianne A. Vella-Brodrick"
+    ],
+    "year": 2024,
+    "doi": "10.1177/21676968241252196",
+    "url": "https://journals.sagepub.com/doi/10.1177/21676968241252196",
+    "access": "publisher fulltext",
+    "decision": "context",
+    "reason": "Publisher labels Review article; proposed intervention, not demonstrated efficacy",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": [
+      "Not eligible for core quantitative extraction with present access or article type"
+    ],
+    "quality": "Not assessed in depth",
+    "recommendations": {
+      "author": null,
+      "reviewer_inference": null
+    },
+    "source_locations": [
+      "Metadata/abstract or article-type location described in access/reason"
+    ],
+    "correction_retraction_check": "Not established; no clearance claimed"
+  },
+  {
+    "study_id": "N17",
+    "title": "Optimizing Students’ Mental Health and Academic Performance: AI-Enhanced Life Crafting",
+    "authors": null,
+    "year": 2020,
+    "doi": "10.3389/fpsyg.2020.01063",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.01063/full",
+    "access": "publisher search excerpt",
+    "decision": "context",
+    "reason": "Narrative review/proposal; not evidence that an AI life-crafting chatbot works",
+    "design": null,
+    "population": null,
+    "sample": null,
+    "comparator": null,
+    "outcomes": [],
+    "findings": null,
+    "limitations": [
+      "Not eligible for core quantitative extraction with present access or article type"
+    ],
+    "quality": "Not assessed in depth",
+    "recommendations": {
+      "author": null,
+      "reviewer_inference": null
+    },
+    "source_locations": [
+      "Metadata/abstract or article-type location described in access/reason"
+    ],
+    "correction_retraction_check": "Not established; no clearance claimed"
+  }
+]

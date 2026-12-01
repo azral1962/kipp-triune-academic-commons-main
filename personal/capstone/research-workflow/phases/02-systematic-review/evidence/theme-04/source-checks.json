@@ -1,0 +1,163 @@
+{
+  "scope": "Independent spot-checks of original source text; not a full replication or formal risk-of-bias assessment",
+  "checks": [
+    {
+      "source": "Rogers et al. (2023), doi:10.1037/pspa0000341",
+      "url": "https://static1.squarespace.com/static/5e57f82eb306fc38c7637f33/t/64f22a0e9b657d6785502f5f/1693592079431/Hero%27s%2BJourney%2BPaper.pdf",
+      "location": "Study 5 Methods and Results, printed pp.14–15",
+      "verified": {
+        "opt_in_n": 450,
+        "next_day_n": 384,
+        "final_n": 381,
+        "meaning_effect_d": 0.22,
+        "meaning_p": 0.031,
+        "HJS_manipulation_d": 0.27
+      },
+      "interpretation": "Meaning outcome and manipulation check must not be interchanged. Next-day recruitment/followup structure is not evidence of lasting intervention impact."
+    },
+    {
+      "source": "Rogers et al. (2023)",
+      "location": "Study 6 Results, printed pp.16–17",
+      "verified": {
+        "element_main_effect_p": 0.027,
+        "frame_main_effect_p": 0.014,
+        "interaction_p": 0.914,
+        "restorying_vs_random_prompts_p": 0.094,
+        "restorying_vs_heroic_episodes_p": 0.14
+      },
+      "interpretation": "Factorial main effects do not establish superiority in nonsignificant active-comparator contrasts or a synergistic interaction."
+    },
+    {
+      "source": "Rogers et al. (2023)",
+      "location": "Study 8 Measures and Results, printed pp.18–19",
+      "verified": {
+        "final_n": 267,
+        "coded_coping_total_effect_p": 0.45
+      },
+      "interpretation": "Coded proposed coping solutions differ from observed behavior. The significant indirect path does not replace the nonsignificant total effect."
+    }
+  ],
+  "alternative_study_checks": [
+    {
+      "study_id": "A01",
+      "doi": "10.1126/science.ade4420",
+      "url": "https://www.gregorywalton.com/uploads/4/9/4/4/49448111/waltonetal2023.pdf",
+      "location": "Main paper, conditional-effect results, printed p.4",
+      "verified": {
+        "total_intent_to_treat_n": 26911,
+        "medium_high_affordance_subgroup_n": 22833,
+        "conditional_effect_percentage_points": 1.1,
+        "probability_scale_SE": 0.005,
+        "p": 0.04
+      },
+      "interpretation": "Conditional subgroup effect is not an overall effect. Parsed interval is inconsistent with point estimate; no corrected interval was guessed. Parent checks the indexed correction separately."
+    },
+    {
+      "study_id": "A02",
+      "doi": "10.1038/s41467-022-34508-x",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9652302/",
+      "location": "Results:confidence and STEM vs engineering degree completion",
+      "verified": {
+        "confidence_trajectory_contrast_B": 0.14,
+        "confidence_SE": 0.06,
+        "confidence_p": 0.01,
+        "engineering_degree_contrast_p": 0.174,
+        "STEM_degree_contrast_p": 0.043
+      },
+      "interpretation": "Same 150-person cohort as Dennehy2017; do not count independent replication. Graduation endpoints differ."
+    },
+    {
+      "study_id": "A03",
+      "doi": "10.1177/0146167212445599",
+      "url": "https://self-compassion.org/wp-content/uploads/publications/selfimp.motivation.pdf",
+      "location": "Experiment3, printed pp.5–6/PDF pp.6–7",
+      "verified": {
+        "recruited_n": 103,
+        "analyzed_n": 86,
+        "study_time_seconds_SC_SE_control": [
+          306.5,
+          229.9,
+          203.2
+        ],
+        "SC_vs_selfesteem_p": 0.085,
+        "second_test_p": ">.6"
+      },
+      "interpretation": "Observed study time differs from performance. Active self-esteem contrast was not conventionally significant."
+    },
+    {
+      "study_id": "A04",
+      "doi": "10.1111/geer.12199",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/geer.12199",
+      "location": "Table4: intention-to-treat effects",
+      "verified": {
+        "outcome_observations": 2076,
+        "combined_final_exam_SD": -0.02,
+        "final_exam_SE": 0.05,
+        "T2_midtermII_SD": -0.15,
+        "T2_midtermII_SE": 0.07
+      },
+      "interpretation": "Final exam, final grade, and separate midterms are different endpoints. Survey uptake is not the administrative-outcome denominator."
+    }
+  ],
+  "additional_narrative_study_checks": [
+    {
+      "study_id": "N03",
+      "doi": "10.1080/19345747.2023.2231440",
+      "url": "https://pure.hva.nl/ws/portalfiles/portal/48093023/Reflective_Goal-setting_Improves_Academic_Performance_in_Teacher_and_Business_Education_A_Large-scale_Field_Experiment_1_.pdf",
+      "location": "Results printedpp574,577;OpenResearchStatements583",
+      "verified": {
+        "credits_difference": 2.7,
+        "credits_95CI": [
+          0.22,
+          5.19
+        ],
+        "dropout_relative_reduction_percent": 15.17
+      },
+      "interpretation": "Relative risk reduction is not percentage points. No preregistration; data/code/materials not publicly available according to paper."
+    },
+    {
+      "study_id": "N04",
+      "doi": "10.3389/fpsyg.2023.1125873",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1125873/full",
+      "location": "Method2.1,2.5,2.6;ResultsTable6",
+      "verified": {
+        "randomized": 256,
+        "analyzed": 194,
+        "planning_b": 0.24,
+        "planning_SE": 0.11,
+        "adherence_b": 0.4,
+        "adherence_SE": 0.17
+      },
+      "interpretation": "Postrandomization eligibility and self-report constrain inference; grades not analyzed due missingness and incomparability."
+    },
+    {
+      "study_id": "N05",
+      "doi": "10.53761/yagmw078",
+      "url": "https://open-publishing.org/journals/index.php/jutlp/article/download/2417/1263",
+      "location": "Abstract;Methods PDFp7",
+      "verified": {
+        "abstract_n": 4576,
+        "methods_cohort1": 1357,
+        "methods_cohort2": 3181,
+        "methods_sum_computed": 4538
+      },
+      "interpretation": "Source denominator inconsistency retained, not silently repaired. Descriptive statement completeness is not causal academic improvement."
+    },
+    {
+      "study_id": "N11",
+      "doi": "10.1080/19345747.2018.1517849",
+      "url": "https://oreopoulos.faculty.economics.utoronto.ca/wp-content/uploads/2020/05/dobronyi-et-al-goal-setting-academic-reminders-and-college-success-jree-2019.pdf",
+      "location": "Methods printedp43;Table4p50",
+      "verified": {
+        "baseline_n": 1492,
+        "all_grades_observations": 6671,
+        "registration_observations": 1493,
+        "pooled_grade_coefficient": -0.229,
+        "grade_SE": 0.661,
+        "registration_coefficient": -0.024,
+        "registration_SE": 0.019
+      },
+      "interpretation": "Course-student grade records differ from unique students; baseline/table difference retained."
+    }
+  ]
+}

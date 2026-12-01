@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-01",
+  "files": {
+    "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+    "input/myidea.txt": "0a45960e19c4b36154cf98992e4d90214621eabb85e6c404932b1bcf84e9ed74",
+    "workflow.json": "cc46155f860742f1fbb457ce1bbe9a3a44cd2af1f483791da53065913d3666d7"
+  },
+  "previous_project": {
+    "personal\\capstone\\research-workflow\\state.json": "51d4722ac359f7a56a44001e2981c8bb52d06a80777b5bcbaa1fbb6fd41e553d",
+    "personal\\capstone\\research-workflow\\input\\perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb"
+  }
+}

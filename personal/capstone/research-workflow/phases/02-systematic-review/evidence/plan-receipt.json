@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "summary": "Protokol operasional dan pembagian kerja Fase02 disusun sebelum pencarian.",
+  "evidence": [
+    "phases/02-systematic-review/coordination/plan.md",
+    "phases/02-systematic-review/evidence/input-hashes.json",
+    "phases/01-initial-perspective/brief.md"
+  ],
+  "checks": [
+    "Fase01 lengkap dan hash input tersedia.",
+    "Menetapkan dua belas query awal, kriteria, sumber akses dan batas klaim sebelum pencarian.",
+    "Membaca panduan skill dan artefak K-R02/P-R01/P-R02 untuk protokol sumber."
+  ],
+  "issues": [
+    "Akses basis data berlangganan tidak diasumsikan tersedia; cakupan pencarian aktual wajib dilaporkan."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "summary": "Prepared foundational study, three unanswered learning questions, and proposal handoff; human learning unassessed.",
+  "evidence": [
+    "phases/03-fundamental-study/foundation-study.md",
+    "phases/03-fundamental-study/learning-check.md",
+    "phases/03-fundamental-study/coordination/handoff.md",
+    "phases/03-fundamental-study/evidence/integration-checks.json",
+    "phases/03-fundamental-study/foundation-study.html",
+    "phases/03-fundamental-study/foundation-study.pdf"
+  ],
+  "checks": [
+    "Five input and earlier-phase hashes unchanged",
+    "All standard integration outputs pass runner artifact validation",
+    "All 20 local Markdown links resolve",
+    "Exactly three unanswered questions; actual human participation remains not_started and unassessed",
+    "Four foundational sources have DOI, claim locations, access limits, and source cards",
+    "HTML and PDF renders succeeded; all five A4 PDF page images visually inspected without clipping, overlap, or broken tables"
+  ],
+  "issues": [
+    "Two sources verified only at original abstract scope",
+    "Combined mechanism is reviewer synthesis and untested design hypothesis",
+    "No human learning responses, assessment, or new experiment"
+  ]
+}

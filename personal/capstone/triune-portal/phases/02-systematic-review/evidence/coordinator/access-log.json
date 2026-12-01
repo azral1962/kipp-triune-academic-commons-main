@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-01",
+  "accesses": [
+    {
+      "url": "https://doi.org/10.1038/s41598-025-97652-6",
+      "outcome": "Nature identity redirect500; no body read"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-025-97652-6.pdf",
+      "outcome": "Nature identity redirect500; no body read"
+    },
+    {
+      "url": "https://arxiv.org/html/2406.10162v1",
+      "outcome": "Unrelated reward-tampering article opened through mistaken identifier; not used as a relevant study or evidence"
+    },
+    {
+      "url": "https://www.cmu.edu/teaching/gaitar/gaitaratscale/feedbackpartner.html",
+      "outcome": "Institutional original report methods/results read"
+    },
+    {
+      "url": "https://celt.miamioh.edu/index.php/JECT/article/view/1305",
+      "outcome": "Publication metadata/abstract read"
+    },
+    {
+      "url": "https://celt.miamioh.edu/index.php/JECT/article/view/1305/1239",
+      "outcome": "PDF redirects to login; full publication not read"
+    }
+  ]
+}

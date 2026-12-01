@@ -1,0 +1,30 @@
+[
+  {
+    "command": [
+      "C:\\Users\\Armein Z. R. Langi\\AppData\\Local\\Programs\\Quarto\\bin\\quarto.EXE",
+      "render",
+      "review.qmd",
+      "--to",
+      "html",
+      "--output",
+      "review.html"
+    ],
+    "returncode": 0,
+    "output": "review.html",
+    "exists": true
+  },
+  {
+    "command": [
+      "C:\\Users\\Armein Z. R. Langi\\AppData\\Local\\Programs\\Quarto\\bin\\quarto.EXE",
+      "render",
+      "review.qmd",
+      "--to",
+      "typst",
+      "--output",
+      "review.pdf"
+    ],
+    "returncode": 0,
+    "output": "review.pdf",
+    "exists": true
+  }
+]

@@ -1,0 +1,195 @@
+{
+  "actual_audit_logged_at_utc": "2026-12-01T04:11:39.802271+00:00",
+  "method": "Known original URLs opened via web; targeted find/open and PDF screenshot calls. No discovery search_query calls.",
+  "search_queries": [],
+  "audit_search_query_count": 0,
+  "discovery_count_contribution": 0,
+  "source_count": 9,
+  "checks": [
+    {
+      "id": "R01",
+      "url": "https://link.springer.com/article/10.1186/s41239-026-00614-9",
+      "access": "Publisher original full HTML opened",
+      "location": "Results four-dimension gain/conceptual/transfer; Limitations; Setting/Participants",
+      "verdict": "Record direction supported; superiority of hybrid over reflective not established",
+      "findings": [
+        "Initial1248 vs analytic1176 from48 section clusters; do not count clusters as students.",
+        "Hybrid-reflective not significant for gain, conceptual learning and delayed AI-free transfer; reflective-direct conceptual contrast also not significant.",
+        "Training/time/evaluative-workload differs: package-level interpretation, no isolated CI effect."
+      ],
+      "numeric_checked": {
+        "initial_n": 1248,
+        "analytic_n": 1176,
+        "sections": 48
+      }
+    },
+    {
+      "id": "R02",
+      "url": "https://arxiv.org/html/2611.19099v1",
+      "access": "Original arXiv v1 HTML opened; not peer-reviewed confirmation",
+      "location": "Results learning/engagement; Methods Analysis sample",
+      "verdict": "Coefficients and different denominators confirmed",
+      "findings": [
+        "7200 headline population differs from experimental learning4768 in44class-terms and historical-inclusive student-level9202 in101class-terms; no independent unique-participant sum.",
+        "Learning and engagement are different constructs even when both expressed in within-class SD.",
+        "Knowledge-sharing platform not independently randomized."
+      ],
+      "numeric_checked": {
+        "learning_b": 0.32,
+        "learning_se": 0.13,
+        "learning_p": 0.019,
+        "learning_ci": [
+          0.06,
+          0.59
+        ],
+        "engagement_b": -0.07,
+        "engagement_ci": [
+          -0.35,
+          0.2
+        ]
+      }
+    },
+    {
+      "id": "R03",
+      "url": "https://docs.iza.org/dp18338.pdf",
+      "access": "Original IZA discussion-paper PDF opened; Table1 screenshot requested plus parsed text",
+      "location": "PDF index12/printed11 Table1; PDF index11 body and footnote5; abstract",
+      "verdict": "Preserve abstract/body significance discrepancy; use Table1 p=.066",
+      "findings": [
+        "Any-AI .227(SE.106); unrestricted .337(.116), restricted .132(.122); N334.",
+        "Equality p=.066 is above .05; abstract wording must not become conventional5% significance.",
+        "Footnote5 percentages are relative, not percentage-point changes; immediate test is not delayed transfer."
+      ],
+      "numeric_checked": {
+        "any_ai_b": 0.227,
+        "unrestricted_b": 0.337,
+        "restricted_b": 0.132,
+        "equality_p": 0.066,
+        "n": 334
+      }
+    },
+    {
+      "id": "A01",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2422633122",
+      "access": "PNAS original HTML/Table1 opened; find calls temporarily failed, direct open succeeded",
+      "location": "Main Results/Table1",
+      "verdict": "Numeric extraction supported; repeated-session and unit cautions required",
+      "findings": [
+        "Table1 normalized performance outof1; coefficients are not SD.",
+        "2848 observations pool student sessions, not2848 unique students; high-school setting indirect for universitySTI.",
+        "Tutor unaided null does not establish equivalence or positive learning gain; percentage relative to control differs from percentage points."
+      ],
+      "numeric_checked": {
+        "practice_base_b": 0.137,
+        "practice_base_se": 0.031,
+        "practice_tutor_b": 0.361,
+        "practice_tutor_se": 0.032,
+        "exam_base_b": -0.054,
+        "exam_base_se": 0.022,
+        "exam_tutor_b": -0.004,
+        "exam_tutor_se": 0.013,
+        "observations": 2848
+      }
+    },
+    {
+      "id": "A04",
+      "url": "https://ttim.phbern.ch/wp-content/uploads/2025/02/Brit-J-Educational-Tech-2024-Fan-Beware-of-metacognitive-laziness-Effects-of-generative-artificial-intelligence-on.pdf",
+      "access": "Original article PDF on institutional host opened; Methods/Table3/Appendix checked",
+      "location": "Printed8 Methods; printed15 learning results; printed17 Table3; printed39 AppendixA1",
+      "verdict": "Outcome results supported; CN/CL denominator discrepancy unresolved",
+      "findings": [
+        "Methods CN30/CL27 but AppendixA1 CN27/CL30; total117 unchanged. Do not silently swap labels or recompute pooled effect.",
+        "AI-minus-CN essay gain1.970 (Table3 prints opposite contrast −1.970), adjustedp.037.",
+        "Postknowledgep.438 and transferp.996 do not prove equivalence; assisted essay benefit is distinct."
+      ],
+      "numeric_checked": {
+        "total_n": 117,
+        "essay_ai_minus_cn": 1.97,
+        "essay_adjusted_p": 0.037,
+        "knowledge_post_p": 0.438,
+        "transfer_p": 0.996
+      }
+    },
+    {
+      "id": "A03",
+      "url": "https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1.pdf",
+      "access": "Author-hosted original March2,2023 working-paper PDF opened; explicitly not peer reviewed",
+      "location": "Cover; §2.2 printed3; Fig1 printed4",
+      "verdict": "Preprint figures supported; keep separate from final publication metadata",
+      "findings": [
+        "444 college-educated professionals in this version. Do not transplant final-publication453 into preprint extraction or double-count versions.",
+        "Assisted job-writing productivity, not student unaided mastery.",
+        "Time reduction10min/37% relative to control27min; grade effect .45SD. p=.000 printed by authors is rounded, not mathematically zero."
+      ],
+      "numeric_checked": {
+        "preprint_n": 444,
+        "minutes_reduction": 10,
+        "relative_percent_reduction": 37,
+        "control_minutes": 27,
+        "quality_sd": 0.45
+      }
+    },
+    {
+      "id": "R04",
+      "url": "https://www.cmu.edu/teaching/gaitar/gaitaratscale/feedbackpartner.html",
+      "access": "Original institutional research summary opened; not full journal body",
+      "location": "Study Participants; Findings/Takeaways",
+      "verdict": "Context status appropriate; count discrepancy and untested recommendation confirmed",
+      "findings": [
+        "Reported424 but condition103+97+105+120=425; unresolved.",
+        "Course-assigned quasi-experiment; repeated revision differs across conditions.",
+        "No added giver benefit observed; peer-plus-AI sequence explicitly proposed but not included in study.",
+        "Do not present recommendation as tested hybrid benefit or delayed unaided transfer."
+      ],
+      "numeric_checked": {
+        "reported_n": 424,
+        "sum_arm_n": 425
+      }
+    },
+    {
+      "id": "C02",
+      "url": "https://www.isetl.org/ijtlhe/pdf/IJTLHE3386.pdf",
+      "access": "Original journal PDF opened",
+      "location": "Table2 PDF index5; Results All Students index6",
+      "verdict": "Means and DFW proportions supported; observational inference only",
+      "findings": [
+        "DFW10.87% vs8.19%: difference−2.68percentagepoints, not relative−2.68%.",
+        "Grade2.806 vs3.048, SE.011 each, measured0–4; not same scale as normalized rubric or SD.",
+        "Historical cohorts/time confounding; access to OER does not isolate collaborative contribution."
+      ],
+      "numeric_checked": {
+        "dfw_non_oer_percent": 10.87,
+        "dfw_oer_percent": 8.19,
+        "dfw_difference_percentage_points": -2.68,
+        "grade_non_oer": 2.806,
+        "grade_oer": 3.048
+      }
+    },
+    {
+      "id": "C03",
+      "url": "https://arxiv.org/html/2602.16820v1",
+      "access": "Original arXivv1 HTML opened; CHI DOI displayed but publisher body not inspected by auditor",
+      "location": "Abstract; §5/5.6; §6.1.1Table3 and §6.1.2Table4",
+      "verdict": "Reported estimates supported; access-version status remains explicit",
+      "findings": [
+        "354students versus1366essays, not1366 people; within-student counterbalanced assignments.",
+        "Revision condition b.05 on rubric proportion and d.50 are two representations, not two independent outcomes to pool.",
+        "Learning condition−.007,p.31: null not equivalence; do not infer unaided test restrictions not verified."
+      ],
+      "numeric_checked": {
+        "students": 354,
+        "essays": 1366,
+        "revision_b": 0.05,
+        "revision_d": 0.5,
+        "learning_b": -0.007,
+        "learning_p": 0.31
+      }
+    }
+  ],
+  "scope_limits": [
+    "Spotchecks not full independent re-extraction of all records.",
+    "No formal RoB2/GRADE or exhaustive correction/retraction search. No retraction/correction notice encountered in selected passages; this is not evidence of absence.",
+    "Machine checks do not prove semantic correctness.",
+    "No record from former project inherited; all listed originals opened again for this review."
+  ]
+}

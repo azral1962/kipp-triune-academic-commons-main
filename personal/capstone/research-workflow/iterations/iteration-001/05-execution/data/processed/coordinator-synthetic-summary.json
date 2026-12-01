@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "data_kind": "synthetic",
+  "purpose": "SYNTHETIC SOFTWARE CHECK ONLY; four fictional coded cases,not participants",
+  "empirical_effect_assessed": false,
+  "human_mastery_assessed": false,
+  "field_feasibility": {
+    "assessed": false,
+    "reason": "Software-only summary does not verify human prerequisites, delivery, burden or field gates."
+  },
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "participant_records": 4,
+    "slot_records": 16,
+    "transfer_records": 8,
+    "scope": "File/provenance contract only; artifact contents and ratings do not independently establish human truth/readiness."
+  },
+  "participants": [
+    {
+      "participant_id": "SYN-01",
+      "assigned_arm": "A",
+      "verified_action_proportion": 1.0,
+      "documented_lower": 1.0,
+      "unknown_action_upper": 1.0,
+      "statuses": {
+        "verified": 4
+      }
+    },
+    {
+      "participant_id": "SYN-02",
+      "assigned_arm": "A",
+      "verified_action_proportion": 0.25,
+      "documented_lower": 0.25,
+      "unknown_action_upper": 0.75,
+      "statuses": {
+        "verified": 1,
+        "observed_not_met": 1,
+        "self_report_only": 1,
+        "missing_evidence": 1
+      }
+    },
+    {
+      "participant_id": "SYN-03",
+      "assigned_arm": "B",
+      "verified_action_proportion": 0.5,
+      "documented_lower": 0.5,
+      "unknown_action_upper": 0.75,
+      "statuses": {
+        "verified": 2,
+        "unassessable": 1,
+        "not_committed": 1
+      }
+    },
+    {
+      "participant_id": "SYN-04",
+      "assigned_arm": "B",
+      "verified_action_proportion": 0.25,
+      "documented_lower": 0.25,
+      "unknown_action_upper": 0.5,
+      "statuses": {
+        "verified": 1,
+        "observed_not_met": 2,
+        "missing_evidence": 1
+      }
+    }
+  ],
+  "arms": {
+    "A": {
+      "permitted_n": 2,
+      "mean_verified_action_proportion": 0.625,
+      "median": 0.625,
+      "range": [
+        0.25,
+        1.0
+      ],
+      "statuses": {
+        "verified": 5,
+        "observed_not_met": 1,
+        "self_report_only": 1,
+        "missing_evidence": 1
+      },
+      "ascertainment_retained": 0.75,
+      "unknown_action_mean_upper": 0.875
+    },
+    "B": {
+      "permitted_n": 2,
+      "mean_verified_action_proportion": 0.375,
+      "median": 0.375,
+      "range": [
+        0.25,
+        0.5
+      ],
+      "statuses": {
+        "verified": 3,
+        "unassessable": 1,
+        "not_committed": 1,
+        "observed_not_met": 2,
+        "missing_evidence": 1
+      },
+      "ascertainment_retained": 0.625,
+      "unknown_action_mean_upper": 0.625
+    }
+  },
+  "delta_verified_action_proportion": 0.25,
+  "delta_percentage_points": 25.0,
+  "bootstrap": {
+    "computed": true,
+    "method": "participant-stratified percentile bootstrap",
+    "resamples": 10000,
+    "seed": 20261201,
+    "confidence": 0.95,
+    "interval": [
+      -0.25,
+      0.75
+    ],
+    "limitation": "Exploratory; synthetic demonstration is not an empirical intervention effect."
+  },
+  "retained_unknown_status_delta_bounds": [
+    0.0,
+    0.5
+  ],
+  "fully_observed_participant_means": {
+    "A": {
+      "n": 1,
+      "mean": 1.0
+    },
+    "B": {
+      "n": 0,
+      "mean": null
+    }
+  },
+  "withdrawal_sensitivity": {
+    "computed": true,
+    "arm_mean_bounds": {
+      "A": [
+        0.625,
+        0.625
+      ],
+      "B": [
+        0.375,
+        0.375
+      ]
+    },
+    "delta_bounds": [
+      0.25,
+      0.25
+    ],
+    "scope": "Withdrawn-only sensitivity per protocol; retained unknown-status bounds reported separately; deleted data never reused."
+  },
+  "transfer": {
+    "A": {
+      "pre": [
+        4,
+        4
+      ],
+      "post": [
+        5,
+        5
+      ],
+      "paired_changes": [
+        1,
+        1
+      ],
+      "expected_records": 4,
+      "existing_records": 4,
+      "missing_records": 0,
+      "expected_dimension_pairs": 16,
+      "eligible_dimension_pairs": 16,
+      "jointly_rated_dimensions": 16,
+      "matched_dimensions": 16,
+      "missing_usable_pre_scores": 0,
+      "missing_usable_post_scores": 0,
+      "mean_pre": 4,
+      "mean_post": 5,
+      "mean_paired_change": 1
+    },
+    "B": {
+      "pre": [
+        4,
+        4
+      ],
+      "post": [
+        5,
+        5
+      ],
+      "paired_changes": [
+        1,
+        1
+      ],
+      "expected_records": 4,
+      "existing_records": 4,
+      "missing_records": 0,
+      "expected_dimension_pairs": 16,
+      "eligible_dimension_pairs": 16,
+      "jointly_rated_dimensions": 16,
+      "matched_dimensions": 16,
+      "missing_usable_pre_scores": 0,
+      "missing_usable_post_scores": 0,
+      "mean_pre": 4,
+      "mean_post": 5,
+      "mean_paired_change": 1
+    }
+  },
+  "slot_rating_counts": {
+    "A": {
+      "scheduled": 8,
+      "jointly_rated": 8,
+      "matched": 8,
+      "eligible_existing_artifacts": 6,
+      "existing_artifacts_with_two_ratings": 6
+    },
+    "B": {
+      "scheduled": 8,
+      "jointly_rated": 8,
+      "matched": 8,
+      "eligible_existing_artifacts": 5,
+      "existing_artifacts_with_two_ratings": 5
+    }
+  },
+  "unsupported": [
+    "No automatic human feasibility/benefit gate decision",
+    "No field recruitment/allocation or readiness approval",
+    "No CSV form adapter or semantic verification of task truth",
+    "No expert validation of transfer forms",
+    "No numerical score-bound sensitivity for missing transfer pairs implemented; report missing/pair denominators explicitly"
+  ],
+  "interpretation": "Synthetic outputs test calculations/provenance only. Missing verification is not evidence that behavior did not occur. Permitted-subset contrast is not recovered full ITT after deletion.",
+  "provenance": {
+    "input_path": "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\coordinator\\synthetic-fixture.json",
+    "input_sha256": "977680502cc3f1eaf93edb3fe42b356b0df3c985e500390c760dbb75d1dbba4e",
+    "protocol_path": "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json",
+    "protocol_sha256": "fb60e7c2482e4cb6b9dcb65fdc06892ff0dfa620c9b944d6788c69e6555ea3c2",
+    "code_sha256": "1bb62566a1c9c14e0ed01a99c2d03bf7e1da54ad489821d27b912500a86e5873",
+    "python": "3.14.3",
+    "run_at_utc": "2026-12-01T03:35:02.654792+00:00"
+  }
+}

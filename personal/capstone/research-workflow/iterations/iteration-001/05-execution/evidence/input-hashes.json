@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-01",
+  "files": {
+    "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+    "iterations/iteration-001/04-proposal/proposal.qmd": "8ac99cb417605cd3ac7e69ad1b14130a4ae857bd8a92fab297ba52a69328e94b",
+    "iterations/iteration-001/04-proposal/evaluation-plan.json": "fb60e7c2482e4cb6b9dcb65fdc06892ff0dfa620c9b944d6788c69e6555ea3c2",
+    "iterations/iteration-001/04-proposal/coordination/handoff.md": "7a18585a31286326be44c3d472b368d1e7184bcdd480fab6f3fd73299ad6dc62"
+  }
+}

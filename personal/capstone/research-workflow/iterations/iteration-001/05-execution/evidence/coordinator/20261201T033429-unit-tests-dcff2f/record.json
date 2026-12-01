@@ -1,0 +1,40 @@
+{
+  "label": "unit-tests",
+  "command": "python -X utf8 -m unittest discover -s personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04 -p test_pilot_pipeline.py -v",
+  "argv": [
+    "python",
+    "-X",
+    "utf8",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04",
+    "-p",
+    "test_pilot_pipeline.py",
+    "-v"
+  ],
+  "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+  "timestamp": "2026-12-01T03:34:29.942343+00:00",
+  "completed_at": "2026-12-01T03:34:36.795717+00:00",
+  "elapsed_seconds": 6.853376,
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "expectation_met": true,
+  "data_kind": "synthetic",
+  "purpose": "software checks only; no human observations or efficacy assessment",
+  "artifacts": [
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-unit-tests-dcff2f/stdout.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-unit-tests-dcff2f/stderr.log"
+  ],
+  "artifact_hashes": {
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-unit-tests-dcff2f/stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-unit-tests-dcff2f/stderr.log": "4df98d7549d8fcd170533b4260511b8924d5c297f276476871f6840d2def9d4f"
+  },
+  "missing_declared_artifacts": [],
+  "environment": {
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Python314\\python.exe",
+    "platform": "Windows-10-10.0.19045-SP0"
+  }
+}

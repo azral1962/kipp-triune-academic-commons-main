@@ -1,0 +1,494 @@
+{
+  "studies": [
+    {
+      "id": "A01",
+      "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+      "authors": [
+        "Hamsa Bastani",
+        "Osbert Bastani",
+        "Alp Sungu",
+        "Haosen Ge",
+        "Özge Kabakcı",
+        "Rei Mariman"
+      ],
+      "year": 2025,
+      "doi": "10.1073/pnas.2422633122",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2422633122",
+      "status": "core",
+      "access": "Publisher full methods/results; updated article; affiliation correction notice opened",
+      "design": "Classroom-randomized field experiment; classroom-clustered SE",
+      "population": "Turkey, grades9–11 mathematics",
+      "n": "Nearly1000 students; mainTable1=2848 student-session observations, NOT unique persons",
+      "intervention": "GPT-4 base; tutor with teacher solutions/errors/hints and no direct answers",
+      "comparator": "Books/notes, no devices",
+      "outcomes": [
+        {
+          "name": "Assisted practice, base/control",
+          "unit": "normalized grade0–1",
+          "time": "4 same-session practice periods",
+          "result": "β=0.137; controlmean0.284",
+          "uncertainty": "clusterSE0.031;p<.01",
+          "location": "MainResultsTable1 col1"
+        },
+        {
+          "name": "Assisted practice, tutor/control",
+          "unit": "normalized grade0–1",
+          "time": "same",
+          "result": "β=0.361",
+          "uncertainty": "clusterSE0.032;p<.01",
+          "location": "Table1 col1"
+        },
+        {
+          "name": "Unaided exam, base/control",
+          "unit": "normalized grade0–1",
+          "time": "closed-book/laptop, immediately after practice",
+          "result": "β=-0.054; controlmean0.321",
+          "uncertainty": "clusterSE0.022;p<.05",
+          "location": "Table1 col2"
+        },
+        {
+          "name": "Unaided exam, tutor/control",
+          "unit": "normalized grade0–1",
+          "time": "same",
+          "result": "β=-0.004",
+          "uncertainty": "clusterSE0.013;not significant",
+          "location": "Table1 col2"
+        }
+      ],
+      "limitations": [
+        "Single school/math; immediate near-transfer, not delayed mastery.",
+        "Honors excluded; teacher material preparation labor-intensive."
+      ],
+      "implication": "Reviewer: separate aided performance and unaided learning; guarded tutor null is not equivalence.",
+      "source_locations": [
+        "https://www.pnas.org/doi/10.1073/pnas.2422633122 — ExperimentalDesign; MainResultsTable1; Discussion",
+        "https://www.pnas.org/doi/10.1073/pnas.2518204122 — affiliation correction"
+      ],
+      "paperstatus": "PNAS published, corrected affiliation",
+      "author_recommendation": "Thoughtful safeguards preserving learning; Discussion."
+    },
+    {
+      "id": "A02",
+      "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+      "authors": [
+        "Greg Kestin",
+        "Kelly Miller",
+        "Anna Klales",
+        "Timothy Milbourne",
+        "Gregorio Ponti"
+      ],
+      "year": 2025,
+      "doi": "10.1038/s41598-025-97652-6",
+      "url": "https://www.nature.com/articles/s41598-025-97652-6",
+      "status": "awaiting_fulltext",
+      "access": "Metadata/abstract/search snippets only; Nature HTML/PDF idp redirect500; PMC recaptcha",
+      "design": "not_available: full methods inaccessible",
+      "population": "College physics (metadata only)",
+      "n": "not_available",
+      "intervention": "AI tutor (abstract only)",
+      "comparator": "Active-learning class (abstract only)",
+      "outcomes": [],
+      "limitations": [
+        "Methods/results not adequately accessed; no numerical effectiveness extraction."
+      ],
+      "implication": "Reassess full original before core inclusion.",
+      "source_locations": [
+        "https://pubmed.ncbi.nlm.nih.gov/40537565/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/"
+      ],
+      "paperstatus": "ScientificReports published; access unresolved",
+      "author_recommendation": "not_available"
+    },
+    {
+      "id": "A03",
+      "title": "Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence",
+      "authors": [
+        "Shakked Noy",
+        "Whitney Zhang"
+      ],
+      "year": 2023,
+      "doi": "not_available for extracted March2 working-paper version",
+      "url": "https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1.pdf",
+      "status": "core_preprint",
+      "access": "MIT original March2 PDF methods/results; Science final abstract separately checked",
+      "design": "Preregistered randomized online writing experiment",
+      "population": "College-educated professionals; indirect educational evidence",
+      "n": "444 in extracted version; finalScience abstract453 is a different version, not merged",
+      "intervention": "ChatGPT signup/training between two writing tasks",
+      "comparator": "Same tasks without encouragement; some control AI use",
+      "outcomes": [
+        {
+          "name": "Task time",
+          "unit": "minutes and relative percent",
+          "time": "second occupational writing task",
+          "result": "-10minutes (-37%) versus control27minutes",
+          "uncertainty": "reported p=0.000; exactp/CI not_available",
+          "location": "§2.2 Productivity, printedp3"
+        },
+        {
+          "name": "Rated writing output",
+          "unit": "SD evaluator grade",
+          "time": "second task, AI allowed",
+          "result": "β=+0.45SD",
+          "uncertainty": "reported p=0.000; CI not_available",
+          "location": "§2.2 Productivity, printedp3"
+        }
+      ],
+      "limitations": [
+        "March preprint superseded by Science; final fulltext inaccessible.",
+        "Control contamination; attrition5%control/10%treatment; not unaided skill test."
+      ],
+      "implication": "Reviewer: artifact productivity evidence cannot establish learning.",
+      "source_locations": [
+        "https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1.pdf — pp2–4, §2.2",
+        "https://www.science.org/doi/10.1126/science.adh2586 — final metadata/abstract453"
+      ],
+      "paperstatus": "Extracted preprint, March2; linked finalDOI10.1126/science.adh2586 exists",
+      "author_recommendation": "not_available"
+    },
+    {
+      "id": "A04",
+      "title": "Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance",
+      "authors": [
+        "Yizhou Fan",
+        "Luzhen Tang",
+        "Huixiao Le",
+        "Kejie Shen",
+        "Shufang Tan",
+        "Yueying Zhao",
+        "Yuan Shen",
+        "Xinyu Li",
+        "Dragan Gašević"
+      ],
+      "year": 2025,
+      "doi": "10.1111/bjet.13544",
+      "url": "https://ttim.phbern.ch/wp-content/uploads/2025/02/Brit-J-Educational-Tech-2024-Fan-Beware-of-metacognitive-laziness-Effects-of-generative-artificial-intelligence-on.pdf",
+      "status": "core",
+      "access": "Published original42-page PDF, institutional mirror; DOI publisher metadata",
+      "design": "Randomized four-group laboratory reading/writing/revision",
+      "population": "University students, ChineseL1/EnglishL2",
+      "n": "117; MethodsCN30/AI35/HE25/CL27 versus AppendixA1 CN27/AI35/HE25/CL30; unresolved",
+      "intervention": "GPT-4 during one-hour revision after two-hour reading/writing",
+      "comparator": "No-support CN; humanexpert HE; checklist CL",
+      "outcomes": [
+        {
+          "name": "Essay gain AI minus CN",
+          "unit": "rubric points",
+          "time": "revision end",
+          "result": "difference1.970",
+          "uncertainty": "Tukey-adjustedp=.037;CI not_available",
+          "location": "printedp15/Table3"
+        },
+        {
+          "name": "Knowledge posttest across groups",
+          "unit": "knowledge-test score",
+          "time": "posttask within one day",
+          "result": "F=.913; no significant difference",
+          "uncertainty": "p=.438;η²=.030",
+          "location": "printedp15/RQ3Dimension2"
+        },
+        {
+          "name": "Knowledge transfer across groups",
+          "unit": "transfer-test score",
+          "time": "posttask within one day",
+          "result": "F=.019; no significant difference",
+          "uncertainty": "p=.996;η²=.000",
+          "location": "printedp15/RQ3Dimension3"
+        }
+      ],
+      "limitations": [
+        "Single lab task; test Ns vary (AppendixA2/A3).",
+        "CN/CL arm-count inconsistency; posttest no-tool enforcement not explicitly verified."
+      ],
+      "implication": "Reviewer: separate essay improvement from knowledge/transfer; null not equivalence.",
+      "source_locations": [
+        "https://ttim.phbern.ch/wp-content/uploads/2025/02/Brit-J-Educational-Tech-2024-Fan-Beware-of-metacognitive-laziness-Effects-of-generative-artificial-intelligence-on.pdf — printedpp8–11,15,39–42",
+        "https://bera-journals.onlinelibrary.wiley.com/doi/10.1111/bjet.13544"
+      ],
+      "paperstatus": "Published BJET2025 issue; originalPDF2024online version",
+      "author_recommendation": "PractitionerNotes: active metacognitive engagement; multi-task/context testing."
+    },
+    {
+      "id": "A05",
+      "title": "Empowering ChatGPT with guidance mechanism in blended learning: effect of self-regulated learning, higher-order thinking skills, and knowledge construction",
+      "authors": [
+        "Hsin-Yu Lee",
+        "Pei-Hua Chen",
+        "Wei-Sheng Wang",
+        "Yueh-Min Huang",
+        "Ting-Ting Wu"
+      ],
+      "year": 2024,
+      "doi": "10.1186/s41239-024-00447-4",
+      "url": "https://link.springer.com/content/pdf/10.1186/s41239-024-00447-4.pdf",
+      "status": "core",
+      "access": "Publisher full HTML/PDF, methods and Tables12/13",
+      "design": "Individually randomized convenience sample; ANCOVA",
+      "population": "First-year Taiwan university chemistry",
+      "n": "61:TG31/CG30",
+      "intervention": "GCLA initial solution→hints→revision, learning logs",
+      "comparator": "StandardChatGPT iOS; both same instructor/materials",
+      "outcomes": [
+        {
+          "name": "Chemistry posttest",
+          "unit": "0–100 points",
+          "time": "Week10 postcourse",
+          "result": "TG79.7(SD6.77);CG74.7(SD8.55)",
+          "uncertainty": "ANCOVAF6.10;p=.017;partialη²=.100;CI not_available",
+          "location": "PDFprintedp19 Tables12/13"
+        },
+        {
+          "name": "Chemistry delayed test",
+          "unit": "0–100 points",
+          "time": "Unresolved: MethodsWeek15 vs Results2weeks post",
+          "result": "TG75.9(SD6.36);CG69.3(SD6.94)",
+          "uncertainty": "ANCOVAF8.20;p=.006;partialη²=.124;CI not_available",
+          "location": "PDFprintedp19 Tables12/13"
+        }
+      ],
+      "limitations": [
+        "Delay inconsistent (Week15 vs2weeks); motivation prose labels contradict displayed direction.",
+        "SRL/HOTS are Likertselfreport; test no-AI enforcement not explicitly verified."
+      ],
+      "implication": "Reviewer: guided package is candidate mechanism, not isolated PI effect or Portal evidence.",
+      "source_locations": [
+        "https://link.springer.com/content/pdf/10.1186/s41239-024-00447-4.pdf — Methods/InstructionMethodology; pp18–19/Tables12–13",
+        "https://link.springer.com/article/10.1186/s41239-024-00447-4"
+      ],
+      "paperstatus": "Published IJETHE21:16",
+      "author_recommendation": "Discussion: investigate guided use and other contexts."
+    },
+    {
+      "id": "A06",
+      "title": "ChatGPT as a cognitive crutch: Evidence from a randomized controlled trial on knowledge retention",
+      "authors": [
+        "André Barcaui"
+      ],
+      "year": 2025,
+      "doi": "10.1016/j.ssaho.2025.102287",
+      "url": "https://www.csueastbay.edu/writing/files/docs/chat-gpt-as-cognitive-crutch.pdf",
+      "status": "core",
+      "access": "Original published PDF, university mirror; publisherDOI403",
+      "design": "Individual RCT; complete-case retention analysis",
+      "population": "Brazil business undergraduates",
+      "n": "120randomized60/60;85follow-up43AI/42traditional",
+      "intervention": "Unrestricted ChatGPT study preparing10min presentation",
+      "comparator": "Traditional resources; AI nonuse unmonitored",
+      "outcomes": [
+        {
+          "name": "Delayed retention",
+          "unit": "0–10 score,20MCQ rescaled",
+          "time": "45days postlearning, individual proctored",
+          "result": "AI5.75(SD1.5);traditional6.85(SD1.7)",
+          "uncertainty": "t(83)=-3.19;p=.002;d=.68,95%CI[.24,1.12] favors traditional",
+          "location": "PDFp6 Table2;Methods§8.5–8.6"
+        }
+      ],
+      "limitations": [
+        "Attrition35/120; convenience sample; completecases may bias.",
+        "No presentation-quality assessment; one delayed endpoint cannot identify forgetting slope."
+      ],
+      "implication": "Reviewer: monitor delayed learning separately; no universal AI-harm claim.",
+      "source_locations": [
+        "https://www.csueastbay.edu/writing/files/docs/chat-gpt-as-cognitive-crutch.pdf — pp4–7,Table2;§8.2–8.6"
+      ],
+      "paperstatus": "Published SSHOpen12:102287; available2025-11-29",
+      "author_recommendation": "Scaffolding and future replication; Discussion."
+    },
+    {
+      "id": "A07",
+      "title": "Experimental Evidence on the Learning Impact of Generative AI",
+      "authors": [
+        "Zara Contractor",
+        "Germán Reyes"
+      ],
+      "year": 2026,
+      "doi": "10.48550/arXiv.2607.08849",
+      "url": "https://arxiv.org/pdf/2607.08849",
+      "status": "core_preprint",
+      "access": "Original October2026 latestPDF100pages; AugustHTMLversion discarded for extraction",
+      "design": "Proctored randomized AI access, two sessions; ITT with selected controls",
+      "population": "Middlebury undergraduates",
+      "n": "211session1;205session2;testN210/205;essayN207/198",
+      "intervention": "AIallowed during unfamiliar-topic learning/writing",
+      "comparator": "Traditionalresources; both tested without AI/resources",
+      "outcomes": [
+        {
+          "name": "Immediate unaided test",
+          "unit": "fractioncorrect0–1",
+          "time": "session1 after learning",
+          "result": "ITT+.072;control.563",
+          "uncertainty": "robustSE.031;p=.021",
+          "location": "PDFp39 Table4;§4.2 p16"
+        },
+        {
+          "name": "Delayed unaided test",
+          "unit": "fractioncorrect0–1",
+          "time": "approximately1week",
+          "result": "ITT+.039;control.500",
+          "uncertainty": "robustSE.021;p=.068",
+          "location": "PDFp39 Table4;§4.2"
+        },
+        {
+          "name": "Assisted essay overall quality",
+          "unit": "0–10 graderaverage",
+          "time": "session1",
+          "result": "ITT+.453",
+          "uncertainty": "SE.200;p=.024",
+          "location": "PDFp40 Table5PanelC;§4.3"
+        },
+        {
+          "name": "Unaided essay overall quality",
+          "unit": "0–10 graderaverage",
+          "time": "session2",
+          "result": "ITT+.327",
+          "uncertainty": "SE.188;p=.083",
+          "location": "PDFp40 Table5PanelC;§4.3"
+        }
+      ],
+      "limitations": [
+        "Preprint; single selectivecollege; some session1 test rule violations.",
+        "Use-mode augmentation/automation is observational postallocation, not randomized mechanism."
+      ],
+      "implication": "Reviewer: preserve positive and imprecise unaided results; do not blend versions.",
+      "source_locations": [
+        "https://arxiv.org/pdf/2607.08849 — October2026 pp7–11,16–19,39–40",
+        "https://arxiv.org/html/2607.08849v1 — AugustHTML corrupt numeric substitutions; not extracted"
+      ],
+      "paperstatus": "Preprint, PDFtitleOctober2026; not peerreviewed",
+      "author_recommendation": "not_available"
+    },
+    {
+      "id": "A08",
+      "title": "Enhancing School Students’ Self-Regulated Learning through Generative AI Support: A Randomized Controlled Trial",
+      "authors": [
+        "Tim Fütterer",
+        "Lisa Bardach",
+        "Jochen Kuhn",
+        "Stefan Daniel Keller",
+        "Peter Gerjets"
+      ],
+      "year": 2026,
+      "doi": "10.1007/s10648-026-10133-8",
+      "url": "https://link.springer.com/article/10.1007/s10648-026-10133-8",
+      "status": "core",
+      "access": "Publisher full methods/results",
+      "design": "Individual randomization; preregistered repeated-measures mixed models",
+      "population": "Germany grades7–9, physics/English",
+      "n": "371;130missingT2(35%)",
+      "intervention": "Utilityvalue or cognitive-strategy prompts with GPT-4o",
+      "comparator": "Minimalpedagogy GPT; ALLconditions withholdanswers and share curriculum/tasks/solutions",
+      "outcomes": [
+        {
+          "name": "Domainknowledge intervention/control change",
+          "unit": "condition×time mixedmodel interaction",
+          "time": "post fourlearning sessions; six sessions incltests",
+          "result": "χ²(1)=1.28; no significant advantage",
+          "uncertainty": "p=.257;CI not_available",
+          "location": "ResultsRQ2/Domain-SpecificKnowledge"
+        },
+        {
+          "name": "Utilityvalue strategy comparison",
+          "unit": "mixedmodel coefficient",
+          "time": "pre/post",
+          "result": "UV vs cognitive prompting trajectory β=-.50; UV vs control not significant",
+          "uncertainty": "SE.11;p<.001 for UV/cognitive only",
+          "location": "ResultsRQ1/PerceivedUtilityValue"
+        }
+      ],
+      "limitations": [
+        "35%postmissing; three-item knowledge measure; secondaryschool indirect.",
+        "Shared guardrails means comparator is not unrestricted consumerAI."
+      ],
+      "implication": "Reviewer: explicit scaffolds need testing; do not presume integration always wins.",
+      "source_locations": [
+        "https://link.springer.com/article/10.1007/s10648-026-10133-8 — MethodSample/StudyDesign/CommonDesignFeatures;ResultsRQ1/RQ2"
+      ],
+      "paperstatus": "Published EducationalPsychologyReview38:42;2026-04-14",
+      "author_recommendation": "Conclusion: further improve cognitive strategy support."
+    },
+    {
+      "id": "A09",
+      "title": "AI Tutoring Enhances Student Learning Without Crowding Out Reading Effort",
+      "authors": [
+        "Mira Fischer",
+        "Holger A. Rau",
+        "Rainer Michael Rilke"
+      ],
+      "year": 2025,
+      "doi": "not_available",
+      "url": "https://docs.iza.org/dp18338.pdf",
+      "status": "exclude",
+      "access": "Original full PDF read; cross-strand duplicate",
+      "design": "not_available in this record; see R03",
+      "population": "not_available; see R03",
+      "n": "not_available; see R03",
+      "intervention": "not_available; see R03",
+      "comparator": "not_available; see R03",
+      "outcomes": [],
+      "limitations": [
+        "Duplicate coordinatorR03; must not count an independent report/cohort."
+      ],
+      "implication": "Integrate R03 once, not A09 effects.",
+      "source_locations": [
+        "https://docs.iza.org/dp18338.pdf — Methods/Table1; coordinatorR03"
+      ],
+      "paperstatus": "IZA18338 discussionpaper",
+      "author_recommendation": "not_available"
+    },
+    {
+      "id": "A10",
+      "title": "Generative AI Can Harm Learning: A Simulated Randomized Controlled Trial",
+      "authors": [
+        "Jared Donohue"
+      ],
+      "year": 2024,
+      "doi": "not_available",
+      "url": "https://jdonohue44.github.io/Simulated-RCT-Generative-AI-Can-Harm-Learning/",
+      "status": "exclude",
+      "access": "Original project page opened, updatedMarch2026",
+      "design": "Simulation/reanalysis, not independent field trial",
+      "population": "not_available",
+      "n": "not_available",
+      "intervention": "not_available",
+      "comparator": "not_available",
+      "outcomes": [],
+      "limitations": [
+        "Not independent empirical learning study; overlaps Bastani."
+      ],
+      "implication": "Exclude from effectiveness count.",
+      "source_locations": [
+        "ExecutiveSummary;DatasetCreation;LimitationsOfSimulatedReplication"
+      ],
+      "paperstatus": "Project report, not journal trial",
+      "author_recommendation": "not_available"
+    },
+    {
+      "id": "A11",
+      "title": "Learning Cannot Be Delegated: Why the Division of Cognitive Work Between Learners and Generative AI Should Shift Over Time",
+      "authors": [
+        "Montathar Faraon"
+      ],
+      "year": 2026,
+      "doi": "10.1007/s11528-026-01240-y",
+      "url": "https://link.springer.com/article/10.1007/s11528-026-01240-y",
+      "status": "context",
+      "access": "Publisher abstract/type inspected",
+      "design": "Critical review, not original intervention",
+      "population": "not_available",
+      "n": "not_available",
+      "intervention": "not_available",
+      "comparator": "not_available",
+      "outcomes": [],
+      "limitations": [
+        "Not primary-effect evidence; no numerical results imported."
+      ],
+      "implication": "Context only; synthesis grounded in original records above.",
+      "source_locations": [
+        "PublisherAbstract,2026-11-23"
+      ],
+      "paperstatus": "TechTrends critical review",
+      "author_recommendation": "not_available"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-12-01T00:06:00.807811+00:00",
+  "result": "passed",
+  "phase": "02",
+  "iteration": 1,
+  "checks": [
+    "Six integration outputs pass required file/template/schema checks.",
+    "Input and Phase01 upstream hashes unchanged.",
+    "Final CSV fingerprints match independent audit.",
+    "Selection34=10+7+16+1;21outcome rows;39queryrecords represent45executions.",
+    "Local Markdown links resolve.",
+    "HTML and PDF rendered successfully using local Quarto and workspace-local child-process cache.",
+    "PDF six A4 pages rendered by Poppler; all pages visually reviewed across initial/final pass.",
+    "Main evidence table moved to one page and font adjusted to avoid split rows.",
+    "HTML DOI links and PDF representative text checked."
+  ],
+  "rendering_note": "Initial project-only output-dir flag and user-cache access failed; corrected to standalone render with child-only LOCALAPPDATA/DENO_DIR inside private workspace. No persistent user environment changed.",
+  "local_links_checked": 14,
+  "artifacts_sha256": {
+    "review.qmd": "854e7261c4b4ad6abd125c46f45c78ca1c0dcf0ade8a2d36856b63625ae03931",
+    "review.pdf": "26231d9621fa7882d29f9b03d6f5e46a30be3038d83a3cacd4e9681cdef310c4",
+    "review.html": "10388db7b4c890e8aa490558fdc0e9b9f3c1f55d296aa39be3504740667a656c",
+    "review-protocol.md": "bacdada1a91f308f65d4089b974e875850ca8a138616aaf5fe7df53bd5ce874f",
+    "search-log.csv": "256904131d636d474756e915f23bf637d56b311a90b826a6edc11ae9d4f788d0",
+    "screening.csv": "e61e698b6e79d2010652a7b9615133be14f37f279a6dac5391ff3fd4896155dd",
+    "evidence-matrix.csv": "4ef697381c02d107c85759e7352fc6d6b1e41f6ff002781cbe38190edb6b3a60"
+  },
+  "limits": [
+    "Bounded systematic search, not comprehensive review.",
+    "AI extraction/audit, not independent human screening or verification.",
+    "No empirical execution or local STIITB inference; Phase03 not run."
+  ]
+}

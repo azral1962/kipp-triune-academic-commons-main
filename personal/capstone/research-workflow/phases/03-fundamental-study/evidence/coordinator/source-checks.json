@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-12-01T00:10:52.557797+00:00",
+  "scope": "Independent coordinator source spotchecks, not new efficacy research",
+  "checks": [
+    {
+      "source": "Bandura2001",
+      "doi": "10.1146/annurev.psych.52.1.1",
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev.psych.52.1.1",
+      "access": "publisher metadata and abstract",
+      "locations": [
+        "Abstract"
+      ],
+      "verified": "Personal,proxy,collective agency and sociostructural embeddedness described in author abstract.",
+      "limit": "SSRL27page scannedcopy parser could not extract body; no fullbody read claim from that file."
+    },
+    {
+      "source": "Zimmerman2002",
+      "doi": "10.1207/s15430421tip4102_2",
+      "url": "https://eipd.dcs.wisc.edu/non-credit/LAAS-nonDEPD/LMOWS/LMOWS_6500_Leadership/hypothesis%20readings/M4/Becoming%20a%20Self-Regulated%20Learner.pdf",
+      "access": "original article institutional PDF",
+      "locations": [
+        "printed65–68",
+        "Figure1printed67"
+      ],
+      "verified": "Cyclical forethought/performance/selfreflection; planning,observation,evaluation and adaptive strategy change.",
+      "limit": "Theoretical overview; no new trial of combined life-story intervention."
+    },
+    {
+      "source": "RyanDeci2000",
+      "doi": "10.1037/0003-066X.55.1.68",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf",
+      "access": "original author-site PDF",
+      "locations": [
+        "printed68",
+        "printed73–74"
+      ],
+      "verified": "Autonomy,competence,relatedness; internalization; autonomy expressly distinguished from independence/individualism.",
+      "limit": "Theory/review argument,not direct STIITB intervention evidence."
+    },
+    {
+      "source": "McAdamsMcLean2013",
+      "doi": "10.1177/0963721413475622",
+      "url": "https://www.psychologicalscience.org/journals/current-directions/0963721413475622/",
+      "access": "Original journal-association abstract",
+      "locations": [
+        "Abstract"
+      ],
+      "verified": "Basic definition of narrativeidentity and explicit causal/cultural research limitations inspected.",
+      "limit": "Body/Table1 coding definitions not verified."
+    }
+  ],
+  "access_failures": [
+    {
+      "url": "https://is.muni.cz/el/phil/podzim2013/PSB_443/um/5__Oct_29__Narrative_Identity.pdf",
+      "result": "Tool timeout on two opens; no claim of reading fulltext from this source by coordinator."
+    }
+  ]
+}

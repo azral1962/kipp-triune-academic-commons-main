@@ -1,0 +1,147 @@
+{
+  "sources": [
+    {
+      "source_id": "F01",
+      "title": "Social Cognitive Theory: An Agentic Perspective",
+      "authors": [
+        "Albert Bandura"
+      ],
+      "year": 2001,
+      "doi": "10.1146/annurev.psych.52.1.1",
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev.psych.52.1.1",
+      "access": "Original publisher abstract and bibliographic metadata read; full article not read.",
+      "type": "theoretical review; not a new intervention trial",
+      "located_concepts": [
+        {
+          "concept": "Agentic capacities",
+          "paraphrase": "Intentionality, forethought, self-regulation, and self-reflection are agentic capacities.",
+          "source_location": "Publisher abstract; article pp1–26, specific body pages not verified."
+        },
+        {
+          "concept": "Social embeddedness",
+          "paraphrase": "Personal agency operates within social structures; people both produce and are shaped by social systems.",
+          "source_location": "Publisher abstract."
+        },
+        {
+          "concept": "Modes",
+          "paraphrase": "Direct personal, proxy, and collective agency are distinguished.",
+          "source_location": "Publisher abstract."
+        }
+      ],
+      "limits": [
+        "Abstract-scoped verification only; UKY PDF timeout, HUJI403, SSRL scan not text-readable.",
+        "Reviewer implication: responsibility for chosen action does not entail total control over conditions or outcomes."
+      ],
+      "usable": true,
+      "verification_status": "verified_original_abstract_scoped"
+    },
+    {
+      "source_id": "F02",
+      "title": "Becoming a Self-Regulated Learner: An Overview",
+      "authors": [
+        "Barry J. Zimmerman"
+      ],
+      "year": 2002,
+      "doi": "10.1207/s15430421tip4102_2",
+      "url": "https://eipd.dcs.wisc.edu/non-credit/LAAS-nonDEPD/LMOWS/LMOWS_6500_Leadership/hypothesis%20readings/M4/Becoming%20a%20Self-Regulated%20Learner.pdf",
+      "access": "Original seven-page article text read from University of Wisconsin institutional PDF.",
+      "type": "theoretical overview/review; not a new intervention trial",
+      "located_concepts": [
+        {
+          "concept": "SRL",
+          "paraphrase": "Self-direction includes goal-oriented thoughts, feelings and behavior; it is not an ability or isolated skill.",
+          "source_location": "Printed p65."
+        },
+        {
+          "concept": "Cyclical model",
+          "paraphrase": "Forethought, performance, and self-reflection form a cycle; reflection can change subsequent planning.",
+          "source_location": "Fig1 p67; discussion pp67–68."
+        },
+        {
+          "concept": "Self-efficacy",
+          "paraphrase": "Belief in learning capability is one motivational component of forethought, rather than the whole SRL process.",
+          "source_location": "Printed p68."
+        },
+        {
+          "concept": "Adaptive revision and help-seeking",
+          "paraphrase": "Adaptive reactions modify ineffective methods; regulated learning can draw on other people.",
+          "source_location": "Printed p68; pp69–70 social support/help-seeking."
+        }
+      ],
+      "limits": [
+        "Model organizes process; does not establish efficacy of the proposed narrative package.",
+        "Narrative agency is not measured by this theoretical overview."
+      ],
+      "usable": true,
+      "verification_status": "verified_original_fulltext"
+    },
+    {
+      "source_id": "F03",
+      "title": "Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being",
+      "authors": [
+        "Richard M. Ryan",
+        "Edward L. Deci"
+      ],
+      "year": 2000,
+      "doi": "10.1037/0003-066X.55.1.68",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf",
+      "access": "Original eleven-page author/research-organization PDF read; DOI checked against PubMed and APA indexed record.",
+      "type": "theoretical research synthesis; not a new intervention trial",
+      "located_concepts": [
+        {
+          "concept": "Relatedness",
+          "paraphrase": "Relatedness concerns felt belonging and connection with others.",
+          "source_location": "Printed p73, section Facilitating Integration of Extrinsic Motivation."
+        },
+        {
+          "concept": "Internalization",
+          "paraphrase": "Supports for relatedness and competence facilitate internalization; autonomy support also matters for integration.",
+          "source_location": "Printed pp73–74."
+        },
+        {
+          "concept": "Autonomy",
+          "paraphrase": "Volition can accompany dependent or independent action; autonomy is not independence or detachment.",
+          "source_location": "Printed p74."
+        }
+      ],
+      "limits": [
+        "Communion as narrative content, felt relatedness, actual support, and institutional opportunity require distinct operational measures (reviewer distinction).",
+        "Theory does not verify that a specific peer arrangement or STI intervention will satisfy needs."
+      ],
+      "usable": true,
+      "verification_status": "verified_original_fulltext"
+    },
+    {
+      "source_id": "F04",
+      "title": "Narrative Identity",
+      "authors": [
+        "Dan P. McAdams",
+        "Kate C. McLean"
+      ],
+      "year": 2013,
+      "doi": "10.1177/0963721413475622",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/0963721413475622",
+      "access": "Original publisher abstract and journal-association abstract read. Institutional full PDF timed out repeatedly; indexed original excerpts are supplementary only.",
+      "type": "conceptual review; not a new intervention trial",
+      "located_concepts": [
+        {
+          "concept": "Narrative identity",
+          "paraphrase": "An evolving internalized life story joins reconstructed past with imagined future, giving unity and purpose.",
+          "source_location": "Original abstract, p233; SAGE/APS abstract."
+        },
+        {
+          "concept": "Adaptation associations and causality",
+          "paraphrase": "The abstract describes associations with adaptation and explicitly identifies causal disentangling and cultural context as future challenges.",
+          "source_location": "Original abstract, p233."
+        }
+      ],
+      "limits": [
+        "Table1 definitions/body pages for narrative agency, redemption, and communion were not directly read; do not cite guessed page locations.",
+        "Redemption as a chosen interpretive stance cannot guarantee future success (reviewer logic, not verified source quotation).",
+        "No evidence here that life is literally a story or that a hero's-journey format is obligatory."
+      ],
+      "usable": true,
+      "verification_status": "verified_original_abstract_scoped; body_awaiting_access"
+    }
+  ]
+}

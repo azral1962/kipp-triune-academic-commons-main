@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-01",
+  "status": "pass",
+  "checks": [
+    "Nine research phases present",
+    "Markdown code fences paired",
+    "Final standalone HTML rendered successfully",
+    "All 34 HTML links/anchors resolve",
+    "Runner and exporter options checked using actual local --help; no init/export/publish executed",
+    "Course requirements checked against docs/uas.qmd and docs/individual-capstone.qmd",
+    "Phase05 software preparation vs unexecuted human pilot explicitly distinguished"
+  ],
+  "sha256": {
+    "panduan-pengerjaan-capstone.qmd": "9a8e5879680c37755b0bd7263310ee2a596b720f35a397ac1c37ac80f20b90ba",
+    "panduan-pengerjaan-capstone.html": "52d2aef26435f41a5559ea8bdea90411d6f792c2fd3a1ca5c6c0d492fae95cf5"
+  }
+}

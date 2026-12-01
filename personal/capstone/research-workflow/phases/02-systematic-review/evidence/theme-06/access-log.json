@@ -1,0 +1,63 @@
+[
+  {
+    "url": "https://www.gregorywalton.com/uploads/4/9/4/4/49448111/waltonetal2023.pdf",
+    "status": "full_text_read",
+    "locations": "pp1–6; DOI metadata in main/end matter"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39265033/",
+    "status": "correction_index_read",
+    "note": "2024erratum DOI10.1126/science.ads9718"
+  },
+  {
+    "url": "https://www.science.org/doi/10.1126/science.ads9718",
+    "status": "403",
+    "note": "Exact journal correction text not read"
+  },
+  {
+    "url": "https://www.nature.com/articles/s41467-022-34508-x",
+    "status": "redirect_unavailable",
+    "alternative": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9652302/"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9652302/",
+    "status": "full_text_read",
+    "locations": "Methods/Results/Table2"
+  },
+  {
+    "url": "https://self-compassion.org/wp-content/uploads/publications/selfimp.motivation.pdf",
+    "status": "original_onlinefirst_pdf_read",
+    "locations": "Exp3 Method/Results,PDFpp6–7;GeneralDiscussion"
+  },
+  {
+    "url": "https://journals.sagepub.com/doi/10.1177/0146167212445599",
+    "status": "publisher_metadata_and_abstract_read",
+    "note": "Title,authors,year,DOI matched original PDF"
+  },
+  {
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/geer.12199",
+    "status": "publisher_full_text_read",
+    "locations": "Sections2–6,Tables1–4"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9251909/",
+    "status": "browser_challenge",
+    "note": "Original full-text sections readable in search output;direct open challenged"
+  },
+  {
+    "url": "https://www.sciencedirect.com/science/article/pii/S0927537122001075",
+    "status": "direct403_indexed_original_sections_read",
+    "locations": "Original publisher sections2.3,3.1,3.3,4,5 via search results;no numeric effects from older manuscript substituted"
+  },
+  {
+    "url": "https://www.ifo.de/sites/default/files/events/2021/ee21_Nagler.pdf",
+    "status": "institutional_original_manuscript_full_text_read",
+    "locations": "pp2–3;2021version clearly distinguished from2022journal"
+  },
+  {
+    "url": "https://assets-eu.researchsquare.com/files/rs-5660898/v1/11ba88f3-f1a8-4409-8a02-fc713ecd0051.pdf?c=1741244950",
+    "status": "preprint_full_text_read",
+    "locations": "Methods pp8–9;Discussionpp6–7",
+    "note": "Not verified peer-reviewed;context only"
+  }
+]

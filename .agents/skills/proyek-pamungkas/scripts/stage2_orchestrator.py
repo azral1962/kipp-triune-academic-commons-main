@@ -20,6 +20,7 @@ selected_themes = set(args.get("themes", ["06", "01", "02", "04", "05", "03"]))
 root = Path(WORKSPACES[0]) if WORKSPACES else Path.cwd()
 cpath = root / capstone_dir
 brief_path = f"{capstone_dir}/brief-pudal.md"
+outline_path = f"{capstone_dir}/stage-1-draft-awal/outline-v0.0.md"
 v01_path = f"{capstone_dir}/stage-1-draft-awal/draft-v0.1.qmd"
 s1_log_path = f"{capstone_dir}/stage-1-draft-awal/stage-1-log.md"
 stage2_dir = f"{capstone_dir}/stage-2-draft-khusus"
@@ -131,7 +132,9 @@ def build_theme_prompt(spec: dict, extra_context: str = "") -> str:
     return f"""Peran: Spesialis Enhancemen Tahap 2 (Tema {spec['code']} — {spec['name']}) pada proyek KIPP Triune Academic Commons.
 
 Berkas yang WAJIB dibaca terlebih dahulu:
+- docs/uas.qmd
 - {brief_path}
+- {outline_path} (bila ada)
 - {v01_path}
 - {s1_log_path}
 - Konteks pribadi yang relevan di {context_dir}/ (bila ada)
@@ -212,10 +215,11 @@ if "03" in selected_themes:
             "topics/03-academic-writing/03-ai-prompts/03-03-02-p-w02.qmd",
         ],
         "instructions": (
-            f"Baca seluruh hasil pengayaan yang sudah terbentuk di {stage2_dir}/ "
-            "(t06, t01, t02, t04, t05). Susun outline argumentatif terpadu lintas 6 bab, "
-            "audit koherensi klaim-vs-bukti, tandai klaim berlebihan atau sitasi yang belum "
-            "terverifikasi, dan siapkan rencana revisi serta draf atribusi AI COPE di berkas target."
+            f"Baca {outline_path} (bila ada) dan seluruh hasil pengayaan yang sudah terbentuk di {stage2_dir}/ "
+            "(t06, t01, t02, t04, t05). Periksa kesesuaian draf terhadap outline TAIDA 6 langkah dan struktur "
+            "5 bagian ilmiah pada docs/uas.qmd (Pendahuluan, Studi Literatur & Fondasi Konsep, Metoda, "
+            "Hasil & Diskusi, Kesimpulan & Saran), audit koherensi klaim-vs-bukti, tandai klaim berlebihan "
+            "atau sitasi yang belum terverifikasi, dan siapkan rencana revisi serta draf atribusi AI di berkas target."
         ),
     }
     res03 = await agent(
@@ -242,7 +246,7 @@ Tugas Anda:
    - t03-argument-outline.md
 2. Gabungkan seluruh pengayaan tersebut menjadi naskah terpadu di {stage2_dir}/draft-v0.2.qmd:
    - Pastikan YAML frontmatter memakai `version: "v0.2-enhanced"`.
-   - Pertahankan struktur 6 bab sesuai templates/capstone/karya-final.qmd.
+   - Pertahankan struktur 5 bagian ilmiah (Pendahuluan, Studi Literatur & Fondasi Konsep, Metoda, Hasil & Diskusi, Kesimpulan & Saran) dan alur 6 langkah TAIDA sesuai templates/capstone/karya-final.qmd dan docs/uas.qmd.
    - Jangan menghilangkan penanda `[PERLU VERIFIKASI MANUSIA]` atau `[PERLU VERIFIKASI PRIMER]` yang masih wajib dicek di Tahap 3.
 3. Lengkapi {stage2_dir}/stage-2-enhancement.md dengan ringkasan peningkatan nyata dari v0.1 ke v0.2 untuk tiap tema dan daftar hal yang harus diverifikasi Personal Intelligence di Tahap 3.
 4. Tambahkan baris log Tahap 2 pada tabel AI Assistance Ledger di {ledger_path} tanpa menghapus catatan sebelumnya dan tanpa mengisi refleksi pribadi mahasiswa (bagian 3).

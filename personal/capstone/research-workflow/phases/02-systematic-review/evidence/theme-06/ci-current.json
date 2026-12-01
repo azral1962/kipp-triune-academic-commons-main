@@ -1,0 +1,38 @@
+[
+  {
+    "path": "topics/06-academic-problem-solving/01-knowledge/06-01-01-k-p01.qmd",
+    "sha256": "49ffe1664336a316c7e2d7bed5ed8e18704c4811563dd2627637d8c7fb208306",
+    "id": "K-P01",
+    "status": "draft"
+  },
+  {
+    "path": "topics/06-academic-problem-solving/01-knowledge/06-01-02-k-p02.qmd",
+    "sha256": "2a182028ad282299ef4c0fc422c15d117b2be61a8d47cc0578e34c4b37002a25",
+    "id": "K-P02",
+    "status": "draft"
+  },
+  {
+    "path": "topics/06-academic-problem-solving/02-skills/06-02-01-s-p01.qmd",
+    "sha256": "64f945bbcf8fc4855bc8841fd8b9518263684fb4d2ec49905302d6ed758e40ae",
+    "id": "S-P01",
+    "status": "draft"
+  },
+  {
+    "path": "topics/06-academic-problem-solving/02-skills/06-02-02-s-p02.qmd",
+    "sha256": "42529b88917b7420c5baecd66d84db1f5dd09fffc6d13b793c87b454fbcd8105",
+    "id": "S-P02",
+    "status": "draft"
+  },
+  {
+    "path": "topics/06-academic-problem-solving/03-ai-prompts/06-03-01-p-p01.qmd",
+    "sha256": "8e26d442304f6df3af35d5521fde271883630997f6025c6b0738f146cf74a4dd",
+    "id": "P-P01",
+    "status": "draft"
+  },
+  {
+    "path": "topics/06-academic-problem-solving/03-ai-prompts/06-03-02-p-p02.qmd",
+    "sha256": "7ee0214cce8cf7ccfd4205eaf2c3de3291723a6adfd7482674244e3dc0050d6b",
+    "id": "P-P02",
+    "status": "draft"
+  }
+]

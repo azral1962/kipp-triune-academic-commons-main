@@ -11,6 +11,6 @@ venv/
 .DS_Store
 _public/
 
-personal/
+
 /.quarto/
 **/*.quarto_ipynb

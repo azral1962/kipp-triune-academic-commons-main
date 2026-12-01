@@ -1,0 +1,243 @@
+[
+  {
+    "search_id": "Q07",
+    "engine": "web.run search_query",
+    "exact_query": "\"social belonging\" college randomized trial 2023",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "planned",
+    "returned_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/37141344/"
+    ],
+    "limitations": "Queries issued in batches of three; returned URLs are relevance-screened URLs actually reviewed in tool output, not an exhaustive export or database result count."
+  },
+  {
+    "search_id": "Q08",
+    "engine": "web.run search_query",
+    "exact_query": "\"mentoring\" university students randomized trial academic outcomes",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "planned",
+    "returned_urls": [
+      "https://www.nature.com/articles/s41467-022-34508-x",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9251909/",
+      "https://pubmed.ncbi.nlm.nih.gov/24267940/",
+      "https://run.unl.pt/entities/publication/0b67a61c-0098-4bf2-b4e2-ee8b30984be4"
+    ],
+    "limitations": "Queries issued in batches of three; returned URLs are relevance-screened URLs actually reviewed in tool output, not an exhaustive export or database result count."
+  },
+  {
+    "search_id": "Q09",
+    "engine": "web.run search_query",
+    "exact_query": "\"self compassion\" \"self improvement\" failure experiments Breines Chen",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "planned",
+    "returned_urls": [
+      "https://journals.sagepub.com/doi/10.1177/0146167212445599",
+      "https://self-compassion.org/wp-content/uploads/publications/selfimp.motivation.pdf"
+    ],
+    "limitations": "Queries issued in batches of three; returned URLs are relevance-screened URLs actually reviewed in tool output, not an exhaustive export or database result count."
+  },
+  {
+    "search_id": "Q10",
+    "engine": "web.run search_query",
+    "exact_query": "\"learning from failure\" university students randomized reflection",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "planned",
+    "returned_urls": [
+      "https://doi.org/10.1007/S10459-020-10013-Y",
+      "https://www.sciencedirect.com/science/article/pii/S0959475226000708",
+      "https://journals.sagepub.com/doi/10.1177/0956797619881133",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9508915/"
+    ],
+    "limitations": "Queries issued in batches of three; returned URLs are relevance-screened URLs actually reviewed in tool output, not an exhaustive export or database result count."
+  },
+  {
+    "search_id": "Q11",
+    "engine": "web.run search_query",
+    "exact_query": "\"life story\" \"hero journey\" replication intervention students",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "planned",
+    "returned_urls": [
+      "https://en.wikipedia.org/wiki/Hero%27s_journey"
+    ],
+    "limitations": "Queries issued in batches of three; returned URLs are relevance-screened URLs actually reviewed in tool output, not an exhaustive export or database result count."
+  },
+  {
+    "search_id": "Q12",
+    "engine": "web.run search_query",
+    "exact_query": "\"goal setting\" \"university\" \"null\" randomized trial",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "planned",
+    "returned_urls": [
+      "https://onlinelibrary.wiley.com/doi/full/10.1111/geer.12199",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0272775722001042",
+      "https://www.jmir.org/2026/1/e88884/"
+    ],
+    "limitations": "Queries issued in batches of three; returned URLs are relevance-screened URLs actually reviewed in tool output, not an exhaustive export or database result count."
+  },
+  {
+    "search_id": "Q07-T01",
+    "engine": "web.run search_query",
+    "exact_query": "\"Where and with whom\" Walton 2023 pdf belonging 26,911 correction",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://www.gregorywalton.com/uploads/4/9/4/4/49448111/waltonetal2023.pdf"
+    ],
+    "limitations": "Targeted full-text/metadata follow-up; primary sources only used for evidence. Q11 repeat found no new eligible replication within this bounded search; not evidence of global absence."
+  },
+  {
+    "search_id": "Q10-T01",
+    "engine": "web.run search_query",
+    "exact_query": "\"Turning Failures into Opportunities\" \"Unexpected\" full text",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://www.researchgate.net/publication/387216835_Turning_Failures_into_Opportunities_Unexpected_Outcomes_of_a_Failure-Reframing_Intervention"
+    ],
+    "limitations": "Targeted full-text/metadata follow-up; primary sources only used for evidence. Q11 repeat found no new eligible replication within this bounded search; not evidence of global absence."
+  },
+  {
+    "search_id": "Q12-T01",
+    "engine": "web.run search_query",
+    "exact_query": "\"Goal Setting, Information, and Goal Revision\" pdf van Lent",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://onlinelibrary.wiley.com/doi/abs/10.1111/geer.12199"
+    ],
+    "limitations": "Targeted full-text/metadata follow-up; primary sources only used for evidence. Q11 repeat found no new eligible replication within this bounded search; not evidence of global absence."
+  },
+  {
+    "search_id": "Q09-T01",
+    "engine": "web.run search_query",
+    "exact_query": "Breines Chen 2012 self compassion self improvement motivation Berkeley pdf",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://self-compassion.org/wp-content/uploads/publications/selfimp.motivation.pdf"
+    ],
+    "limitations": "Targeted full-text/metadata follow-up; primary sources only used for evidence. Q11 repeat found no new eligible replication within this bounded search; not evidence of global absence."
+  },
+  {
+    "search_id": "Q10-T02",
+    "engine": "web.run search_query",
+    "exact_query": "\"Turning Failures into Opportunities\" DOI",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://assets-eu.researchsquare.com/files/rs-5660898/v1/11ba88f3-f1a8-4409-8a02-fc713ecd0051.pdf?c=1741244950"
+    ],
+    "limitations": "Targeted full-text/metadata follow-up; primary sources only used for evidence. Q11 repeat found no new eligible replication within this bounded search; not evidence of global absence."
+  },
+  {
+    "search_id": "Q08-T01",
+    "engine": "web.run search_query",
+    "exact_query": "\"Female peer mentors early in college\" PMC",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9652302/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5468611/"
+    ],
+    "limitations": "Targeted full-text/metadata follow-up; primary sources only used for evidence. Q11 repeat found no new eligible replication within this bounded search; not evidence of global absence."
+  },
+  {
+    "search_id": "Q07-T02",
+    "engine": "web.run search_query",
+    "exact_query": "\"science.ads9718\" correction belonging Walton",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/39265033/"
+    ],
+    "limitations": "Targeted full-text/metadata follow-up; primary sources only used for evidence. Q11 repeat found no new eligible replication within this bounded search; not evidence of global absence."
+  },
+  {
+    "search_id": "Q10-T03",
+    "engine": "web.run search_query",
+    "exact_query": "\"Exploring why we learn from productive failure\" PMC",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://doi.org/10.1007/S10459-020-10013-Y"
+    ],
+    "limitations": "Targeted full-text/metadata follow-up; primary sources only used for evidence. Q11 repeat found no new eligible replication within this bounded search; not evidence of global absence."
+  },
+  {
+    "search_id": "Q08-T02",
+    "engine": "web.run search_query",
+    "exact_query": "\"Can peer mentoring improve online teaching effectiveness\" full text authors DOI",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://www.ifo.de/sites/default/files/events/2021/ee21_Nagler.pdf",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0927537122001075"
+    ],
+    "limitations": "Targeted full-text/metadata follow-up; primary sources only used for evidence. Q11 repeat found no new eligible replication within this bounded search; not evidence of global absence."
+  },
+  {
+    "search_id": "Q10-T04",
+    "engine": "web.run search_query",
+    "exact_query": "\"Not Learning From Failure\" Eskreis Fishbach pdf uchicago",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://faculty.chicagobooth.edu/ayelet-fishbach/research",
+      "https://www.lib.uchicago.edu/research/help/bibliographies/busfac/fishbach/"
+    ],
+    "limitations": "Targeted full-text/metadata follow-up; primary sources only used for evidence. Q11 repeat found no new eligible replication within this bounded search; not evidence of global absence."
+  },
+  {
+    "search_id": "Q08-T03",
+    "engine": "web.run search_query",
+    "exact_query": "\"Can peer mentoring improve online teaching effectiveness\" \"10.1016\"",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S0927537122001075",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0927537122001075"
+    ],
+    "limitations": "Targeted full-text/metadata follow-up; primary sources only used for evidence. Q11 repeat found no new eligible replication within this bounded search; not evidence of global absence."
+  },
+  {
+    "search_id": "Q10-T05",
+    "engine": "web.run search_query",
+    "exact_query": "\"Turning Failures into Opportunities\" \"2025\" journal",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://www.researchgate.net/profile/Xiaolu-Zhang-17"
+    ],
+    "limitations": "Targeted full-text/metadata follow-up; primary sources only used for evidence. Q11 repeat found no new eligible replication within this bounded search; not evidence of global absence."
+  },
+  {
+    "search_id": "Q11-T01",
+    "engine": "web.run search_query",
+    "exact_query": "\"life story\" \"hero journey\" replication intervention students",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://en.wikipedia.org/wiki/Hero%27s_journey"
+    ],
+    "limitations": "Targeted full-text/metadata follow-up; primary sources only used for evidence. Q11 repeat found no new eligible replication within this bounded search; not evidence of global absence."
+  }
+]

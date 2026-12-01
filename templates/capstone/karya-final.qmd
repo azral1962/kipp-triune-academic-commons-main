@@ -1,8 +1,9 @@
 ---
 title: "{{TOPIK}}"
-subtitle: "Proyek Pamungkas Individual — Triune Academic Capstone"
+subtitle: "Proyek Pamungkas Individual — Triune Academic Capstone (UAS)"
 author: "{{NAMA}} ({{NIM}})"
 date: "{{TANGGAL}}"
+lang: id
 version: "v0.1-draft"
 ai_usage: "Belum final; lengkapi sesuai AI Assistance Ledger sebelum diserahkan"
 format:
@@ -10,61 +11,56 @@ format:
     toc: true
     number-sections: true
     code-copy: true
+  typst:
+    toc: true
+    section-numbering: 1.1.a
 ---
 
-> **Penanda versi berkas:** Ubah `version` di YAML sesuai tahap: `v0.1-draft` (Tahap 1: CI + AI), `v0.2-enhanced` (Tahap 2: + Prompt Khusus CI), atau `v1.0-final` (Tahap 3: Penyempurnaan Personal Intelligence).
+> **Penanda versi berkas:** Ubah `version` di YAML sesuai tahap: `v0.1-draft` (Tahap 1: CI + AI), `v0.2-enhanced` (Tahap 2: + Prompt Khusus CI), atau `v1.0-final` (Tahap 3: Penyempurnaan Personal Intelligence). Hapus kotak catatan ini sebelum ekspor akhir ke portal.
 
-## Ringkasan Eksekutif (TAIDA)
-- **Target:** [ISI siapa audiens dan perubahan yang dituju]
-- **Attention:** [ISI persoalan nyata yang mendesak]
-- **Interest:** [ISI mengapa pendekatan berbasis bukti ini relevan]
-- **Desire:** [ISI manfaat realistis yang didukung data & literatur]
-- **Action:** [ISI rekomendasi langkah konkret dan indikator keberhasilan]
+## Ringkasan Eksekutif (TAIDA) {.unnumbered}
+
+- **Target:** [ISI siapa audiens spesifik dan perubahan yang dituju]
+- **Attention:** [ISI persoalan/peluang nyata yang mendesak bagi audiens]
+- **Interest:** [ISI landasan ilmiah, akar masalah, dan cara kerja solusi yang ditawarkan]
+- **Desire:** [ISI bukti nyata keberhasilan yang didukung data & literatur terverifikasi]
+- **Action:** [ISI rekomendasi langkah konkret pertama dan indikator keberhasilan]
 
 ---
 
-## 1. Perumusan Masalah & Desain Keputusan *(Tema 06 — Academic Problem Solving)*
+## 1. Pendahuluan
 
-### 1.1 Konteks dan Bukti Masalah (*Perceive*)
-[ISI latar belakang masalah nyata, pengamatan lokal, dan definisi kondisi awal $A$ → tujuan $B$.]
+### 1.1 Konteks, Audiens Target, dan Masalah Nyata *(Langkah 1 — Attention; Tema 06, 03, 05)*
+[ISI siapa audiens target, bukti konteks/pengamatan lokal, definisi kondisi awal ($A$) menuju sasaran terukur ($B$), serta mengapa masalah/peluang ini mendesak untuk segera ditangani.]
 
-### 1.2 Analisis Akar Masalah
-[ISI pemetaan akar penyebab, asumsi, dan batasan ruang lingkup.]
+### 1.2 Pertanyaan Penelitian dan Tawaran Aksi
+[ISI 1–2 pertanyaan utama yang dijawab tulisan ini, diikuti pernyataan ringkas mengenai aksi solusi yang diusulkan kepada pembaca serta batasan ruang lingkup karya.]
 
-### 1.3 Alternatif Solusi, Decision Matrix, dan Risiko (*Decide*)
+---
+
+## 2. Studi Literatur dan Fondasi Konsep
+
+### 2.1 Pilihan Aksi yang Ada dan Evaluasi Alternatif *(Langkah 2 — Attention; Tema 06, 02, 03, 05)*
+[ISI perbandingan minimal 3 alternatif aksi yang sudah ada beserta kelebihan dan kekurangannya sebelum memilih solusi terbaik.]
+
 | Kriteria | Bobot | Alternatif 1 | Alternatif 2 | Alternatif 3 |
 |---|---:|---:|---:|---:|
 | [ISI kriteria 1] | [ISI] | [ISI] | [ISI] | [ISI] |
 | [ISI kriteria 2] | [ISI] | [ISI] | [ISI] | [ISI] |
 | **Total Skor** | **100%** | **[ISI]** | **[ISI]** | **[ISI]** |
 
-[ISI justifikasi keputusan akhir, risiko utama, dan strategi mitigasi.]
+### 2.2 Konsep Ilmiah, Akar Masalah, dan Koreksi Miskonsepsi *(Langkah 3 — Interest; Tema 01, 06, 05)*
+[ISI penjelasan konsep inti dengan bahasa sendiri, pemetaan akar masalah, serta minimal 2 miskonsepsi umum/pribadi yang berhasil diluruskan.]
 
----
-
-## 2. Fondasi Konsep & Pemetaan Pengetahuan *(Tema 01 — AI for Learning)*
-
-### 2.1 Konsep Inti dan Hubungan Antarkonsep (*Understand*)
-[ISI penjelasan konsep utama dengan bahasa sendiri beserta batas keberlakuannya.]
-
-### 2.2 Peta Konsep
 ```mermaid
 flowchart TD
-    A["Konsep Inti"] --> B["Komponen 1"]
+    A["Akar Masalah / Konsep Inti"] --> B["Komponen 1"]
     A --> C["Komponen 2"]
 ```
 
-### 2.3 Miskonsepsi yang Diperbaiki
-[ISI minimal 2 miskonsepsi umum (atau miskonsepsi awal pribadi) yang berhasil diluruskan.]
+### 2.3 Sintesis Literatur (≥5 Paper Terverifikasi) dan Research Gap *(Langkah 3 — Interest; Tema 02, 03)*
+[ISI strategi penelusuran (kata kunci, basis data, kriteria inklusi/eksklusi) lalu sajikan matriks sintesis minimal 5 paper asli yang benar-benar dibaca dan diverifikasi.]
 
----
-
-## 3. Tinjauan Pustaka & State of the Art *(Tema 02 — Literature Research)*
-
-### 3.1 Strategi Penelusuran dan Seleksi Sumber
-[ISI kata kunci, basis data ilmiah, kriteria inklusi/eksklusi, dan jumlah paper yang diseleksi.]
-
-### 3.2 Matriks Sintesis 5 Paper Terverifikasi
 | Paper | Fokus / Masalah | Metode | Temuan Utama | Keterbatasan | Relevansi pada Karya Ini |
 |---|---|---|---|---|---|
 | [Penulis, Tahun] | [ISI] | [ISI] | [ISI] | [ISI] | [ISI] |
@@ -73,52 +69,55 @@ flowchart TD
 | [Penulis, Tahun] | [ISI] | [ISI] | [ISI] | [ISI] | [ISI] |
 | [Penulis, Tahun] | [ISI] | [ISI] | [ISI] | [ISI] | [ISI] |
 
-### 3.3 Identifikasi Research Gap
-[ISI celah penelitian atau celah praktik yang dijawab oleh karya ini.]
+**Research Gap:** [ISI celah penelitian atau celah praktik yang dijawab oleh solusi yang Anda usulkan.]
 
 ---
 
-## 4. Analisis Data & Bukti Komputasional *(Tema 04 — Coding & Data Analysis)*
+## 3. Metoda
 
-### 4.1 Asal, Izin, dan Deskripsi Dataset
-[ISI sumber dataset, lisensi/izin pemakaian, struktur variabel, dan langkah pembersihan data.]
+### 3.1 Rancangan Solusi dan Cara Kerja *(Langkah 4 — Interest; Tema 06, 04, 05, 03)*
+[ISI uraian solusi baru yang ditawarkan, mekanisme atau alur cara kerjanya (sertakan diagram bila relevan), serta alasan mengapa rancangan ini menjawab akar masalah dan *research gap*.]
 
-### 4.2 Metodologi Analisis & Reproduksibilitas (*Act*)
-[ISI ringkasan langkah analisis pada `../stage-2-draft-khusus/t04-analysis.ipynb` beserta cara menjalankan ulang.]
-
-### 4.3 Hasil Utama dan Verifikasi Kode
-[ISI angka kunci, uji kewajaran/validasi hasil, serta batasan interpretasi data.]
+### 3.2 Desain Perolehan Bukti, Data, dan Pengujian *(Langkah 4 — Interest; Tema 04, 06)*
+- **Asal, izin, dan deskripsi dataset:** [ISI sumber dataset terbuka/sintetis/berizin, struktur variabel, dan langkah pembersihan data.]
+- **Prosedur analisis / prototipe & reproduksibilitas:** [ISI langkah analisis atau pengujian pada `../stage-2-draft-khusus/t04-analysis.ipynb` beserta uji kewajaran (*assertion*/validasi) yang dijalankan.]
 
 ---
 
-## 5. Komunikasi Visual & Sintesis Solusi *(Tema 05 — Visualization & Presentation)*
+## 4. Hasil dan Diskusi
 
-### 5.1 Grafik Ilmiah / Diagram Kunci
-[ISI tautan gambar grafik/infografik dari `../stage-2-draft-khusus/t05-visuals-taida/` beserta *caption* dan pembacaan angka kunci.]
+### 4.1 Bukti Nyata Hasil Pengujian dan Analisis *(Langkah 5 — Desire; Tema 04, 05)*
+[ISI angka kunci dan temuan nyata dari eksekusi notebook/pengujian. Pastikan tidak ada angka rekaan dan seluruh hasil konsisten dengan output `t04-analysis.ipynb`.]
 
-### 5.2 Rancangan Penyajian 5 Menit (TAIDA)
-[ISI ringkasan pesan inti untuk audiens; tautkan ke `presentasi-taida.qmd`.]
+[Sisipkan grafik/diagram ilmiah dari `../stage-2-draft-khusus/t05-visuals-taida/` (saat ekspor ke portal, simpan di `figures/`) lengkap dengan satuan, sumber data, skala sumbu yang jujur, dan *caption* pembacaan angka kunci.]
 
----
-
-## 6. Pembahasan, Rekomendasi, & Evaluasi *(Tema 03 — Academic Writing)*
-
-### 6.1 Sintesis Argumen dan Keterbatasan (*Learn*)
-[ISI pembahasan yang mengaitkan literatur, hasil analisis data, dan pilihan solusi secara jujur termasuk keterbatasan.]
-
-### 6.2 Rencana Implementasi dan Indikator Keberhasilan
-[ISI langkah aksi konkret, penanggung jawab, estimasi waktu/sumber daya, dan indikator evaluasi.]
+### 4.2 Pembahasan, Keterbatasan, dan Analisis Risiko *(Langkah 5 — Desire; Tema 02, 06, 03)*
+- **Perbandingan dengan literatur:** [ISI bagaimana hasil ini mendukung, memperluas, atau berbeda dari temuan ≥5 paper di Bab 2.]
+- **Keterbatasan karya:** [ISI batas cakupan data, asumsi metode, atau kondisi di mana solusi mungkin tidak optimal.]
+- **Risiko implementasi dan mitigasi:** [ISI risiko utama saat aksi dijalankan dan cara mengantisipasinya.]
 
 ---
 
-## Daftar Pustaka Terverifikasi
+## 5. Kesimpulan dan Saran
+
+### 5.1 Penegasan Solusi Terbaik dan Rencana Aksi *(Langkah 6 — Action; Tema 03, 06, 05)*
+[ISI ringkasan jawaban atas pertanyaan penelitian, mengapa aksi ini merupakan pilihan terbaik bagi audiens target, langkah aksi pertama yang konkret, penanggung jawab, serta indikator keberhasilan yang terukur.]
+
+### 5.2 Saran Lanjutan (*What Next*) dan Refleksi Pembelajaran *(Tema 01, 03)*
+[ISI saran pengembangan lanjutan bagi pembaca/peneliti berikutnya serta ringkasan singkat peningkatan kompetensi mandiri ($O_L$) yang dicapai.]
+
+---
+
+## Daftar Pustaka Terverifikasi {.unnumbered}
+
 1. [ISI sitasi lengkap + DOI/URL yang sudah dibuka dan dicek langsung]
 2. [ISI]
 3. [ISI]
 4. [ISI]
 5. [ISI]
 
-## Pernyataan Transparansi AI & Evolusi Triune
+## Pernyataan Transparansi AI & Evolusi Triune {.unnumbered}
+
 - **Peran Collective Intelligence (`v0.1`):** [ISI]
 - **Peran Prompt Khusus AI (`v0.2`):** [ISI]
-- **Peran Personal Intelligence (`v1.0`):** [ISI; rujuk `delta-triune.md` dan `../evidence/ai-ledger.md`]
+- **Peran Personal Intelligence (`v1.0`):** [ISI; rujuk `delta-triune.md` dan `../evidence/ai-ledger.md` di ruang kerja lokal]

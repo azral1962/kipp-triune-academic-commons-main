@@ -1,0 +1,13 @@
+{
+  "data_kind": "synthetic",
+  "purpose": "Fictional tool-check artifact,not student work",
+  "participant_id": "SYN-02",
+  "cycle": 1,
+  "slot": 1,
+  "action_started_at": "2026-01-01T08:01:00+00:00",
+  "action_completed_at": "2026-01-01T09:00:00+00:00",
+  "completed_components": [
+    "attempt",
+    "evidence_link"
+  ]
+}

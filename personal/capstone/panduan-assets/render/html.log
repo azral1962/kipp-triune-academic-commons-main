@@ -1,0 +1,23 @@
+
+pandoc --output panduan-pengerjaan-capstone.html
+  to: html
+  standalone: true
+  embed-resources: true
+  section-divs: true
+  html-math-method: mathjax
+  wrap: none
+  default-image-extension: png
+  toc: true
+  toc-depth: 2
+  
+metadata
+  document-css: false
+  link-citations: true
+  date-format: long
+  lang: id
+  title: Panduan Pengerjaan Tugas Capstone
+  subtitle: Dari gagasan awal, kajian dan pengujian sampai paper serta presentasi
+  date: '2026-12-01'
+  
+Output created: panduan-pengerjaan-capstone.html
+

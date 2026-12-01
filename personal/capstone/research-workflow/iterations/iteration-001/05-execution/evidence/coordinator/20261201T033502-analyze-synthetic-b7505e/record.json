@@ -1,0 +1,44 @@
+{
+  "label": "analyze-synthetic",
+  "command": "python -X utf8 personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py analyze --input personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json --protocol personal/capstone/research-workflow/iterations/iteration-001/04-proposal/evaluation-plan.json --output personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/processed/coordinator-synthetic-summary.json --mode synthetic",
+  "argv": [
+    "python",
+    "-X",
+    "utf8",
+    "personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py",
+    "analyze",
+    "--input",
+    "personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json",
+    "--protocol",
+    "personal/capstone/research-workflow/iterations/iteration-001/04-proposal/evaluation-plan.json",
+    "--output",
+    "personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/processed/coordinator-synthetic-summary.json",
+    "--mode",
+    "synthetic"
+  ],
+  "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+  "timestamp": "2026-12-01T03:35:02.050831+00:00",
+  "completed_at": "2026-12-01T03:35:02.681921+00:00",
+  "elapsed_seconds": 0.631105,
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "expectation_met": true,
+  "data_kind": "synthetic",
+  "purpose": "software checks only; no human observations or efficacy assessment",
+  "artifacts": [
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033502-analyze-synthetic-b7505e/stdout.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033502-analyze-synthetic-b7505e/stderr.log",
+    "iterations/iteration-001/05-execution/data/processed/coordinator-synthetic-summary.json"
+  ],
+  "artifact_hashes": {
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033502-analyze-synthetic-b7505e/stdout.log": "df3e88fc3a6ab2ed266313221583f2b83c2996e5d592d066596d4edef0381c63",
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033502-analyze-synthetic-b7505e/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iterations/iteration-001/05-execution/data/processed/coordinator-synthetic-summary.json": "61b291580a16b028e6fc9f5fba9b09eb690cca73e2c969aaaf768fec410d3807"
+  },
+  "missing_declared_artifacts": [],
+  "environment": {
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Python314\\python.exe",
+    "platform": "Windows-10-10.0.19045-SP0"
+  }
+}

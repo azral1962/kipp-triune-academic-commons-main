@@ -1,0 +1,7 @@
+{
+  "output": "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\synthetic-summary-v2.json",
+  "data_kind": "synthetic",
+  "empirical_effect_assessed": false,
+  "bootstrap_resamples": 10000,
+  "field_feasibility_assessed": false
+}

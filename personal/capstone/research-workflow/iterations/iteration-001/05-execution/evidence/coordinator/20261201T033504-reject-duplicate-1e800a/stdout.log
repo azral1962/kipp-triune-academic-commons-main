@@ -1,0 +1,11 @@
+{
+  "valid": false,
+  "errors": [
+    "duplicate slot:('SYN-01', 1, 1)"
+  ],
+  "warnings": [],
+  "participant_records": 4,
+  "slot_records": 17,
+  "transfer_records": 8,
+  "scope": "File/provenance contract only; artifact contents and ratings do not independently establish human truth/readiness."
+}

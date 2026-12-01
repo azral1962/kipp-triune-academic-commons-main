@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "summary": "Tema04 menyelesaikan audit ekstraksi, spotcheck primer sembilan paper dan rekonsiliasi CSVfinal.",
+  "evidence": [
+    "phases/02-systematic-review/workers/theme-04.md",
+    "phases/02-systematic-review/code/theme-04/audit_evidence.py",
+    "phases/02-systematic-review/evidence/theme-04/final-reconciliation.json",
+    "phases/02-systematic-review/evidence/theme-04/source-checks.json"
+  ],
+  "checks": [
+    "Koordinator membaca laporan dan rekonsiliasi final.",
+    "Pemeriksaan konsistensi final JSON/CSV lulus;10inti/34kandidat/21outcome/39rekamanquery.",
+    "Sumberchecks membedakan efek aktif/null, endpoint, denominator, dan konteks."
+  ],
+  "issues": [
+    "N02 belum diverifikasi primer secara independen oleh auditor kedua.",
+    "Tidak ada meta-analisis, replikasi data artikel, penilaian risiko bias formal, atau screening manusia independen."
+  ]
+}

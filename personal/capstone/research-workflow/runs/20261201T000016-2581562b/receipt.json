@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "summary": "Worker Tema02 menyelesaikan pencarian terencana, ekstraksi sumber primer, dan laporan; koordinator membaca laporan serta registry.",
+  "evidence": [
+    "phases/02-systematic-review/workers/theme-02.md",
+    "phases/02-systematic-review/evidence/theme-02/studies.json",
+    "phases/02-systematic-review/evidence/theme-02/searches.json"
+  ],
+  "checks": [
+    "Koordinator membaca laporan worker final dan seluruh metadata/ekstraksi studi.",
+    "Memeriksa keunikan ID dan jumlah registry aktual.",
+    "Keterbatasan akses, sumber hanya abstrak, dan perbedaan kausal/asosiatif dicatat.",
+    "Tidak ada placeholder terlarang pada laporan."
+  ],
+  "issues": [
+    "Tidak ada screening manusia independen atau bukti lokal STIITB.",
+    "Tugas worker selesai bukan validasi solusi; adjudikasi akses koordinator dapat mengubah pilihan inti."
+  ]
+}

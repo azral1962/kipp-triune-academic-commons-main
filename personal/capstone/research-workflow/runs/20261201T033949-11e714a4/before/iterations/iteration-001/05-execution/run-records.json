@@ -1,0 +1,690 @@
+{
+  "schema_version": 1,
+  "scope": "software_only_preparation",
+  "field_pilot_status": "not_started",
+  "overall_phase_status": "needs_input",
+  "real_participants_observed": 0,
+  "note": "Expected exit2 rejects invalid data or unready real mode; those are successful negative software checks. Synthetic arithmetic is not an intervention result. Historical24-test and final25-test runs retained.",
+  "runs": [
+    {
+      "label": "environment",
+      "command": "python -X utf8 --version",
+      "argv": [
+        "python",
+        "-X",
+        "utf8",
+        "--version"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:31:48.854560+00:00",
+      "completed_at": "2026-12-01T03:31:48.872624+00:00",
+      "elapsed_seconds": 0.018072,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expectation_met": true,
+      "data_kind": "synthetic",
+      "purpose": "software checks only; no human observations or efficacy assessment",
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033148-environment-e319c5/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033148-environment-e319c5/stderr.log"
+      ],
+      "artifact_hashes": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033148-environment-e319c5/stdout.log": "af5e1687e041a2cd8181e7a214ee103c7bdf12b2376ee17b5103fb23fe833c67",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033148-environment-e319c5/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "missing_declared_artifacts": [],
+      "environment": {
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+        "executable": "C:\\Python314\\python.exe",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "origin": "coordinator",
+      "source_record": "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033148-environment-e319c5/record.json"
+    },
+    {
+      "label": "fixture",
+      "command": "python -X utf8 personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py fixture --output personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json",
+      "argv": [
+        "python",
+        "-X",
+        "utf8",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py",
+        "fixture",
+        "--output",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:34:29.936543+00:00",
+      "completed_at": "2026-12-01T03:34:30.443557+00:00",
+      "elapsed_seconds": 0.507033,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expectation_met": true,
+      "data_kind": "synthetic",
+      "purpose": "software checks only; no human observations or efficacy assessment",
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-fixture-544e8a/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-fixture-544e8a/stderr.log",
+        "iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json"
+      ],
+      "artifact_hashes": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-fixture-544e8a/stdout.log": "8f95fbf369b9c64b208f3ab6625fd423ef1906c5c683a78c40031cc7938475be",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-fixture-544e8a/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json": "977680502cc3f1eaf93edb3fe42b356b0df3c985e500390c760dbb75d1dbba4e"
+      },
+      "missing_declared_artifacts": [],
+      "environment": {
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+        "executable": "C:\\Python314\\python.exe",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "origin": "coordinator",
+      "source_record": "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-fixture-544e8a/record.json"
+    },
+    {
+      "label": "unit-tests",
+      "command": "python -X utf8 -m unittest discover -s personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04 -p test_pilot_pipeline.py -v",
+      "argv": [
+        "python",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04",
+        "-p",
+        "test_pilot_pipeline.py",
+        "-v"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:34:29.942343+00:00",
+      "completed_at": "2026-12-01T03:34:36.795717+00:00",
+      "elapsed_seconds": 6.853376,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expectation_met": true,
+      "data_kind": "synthetic",
+      "purpose": "software checks only; no human observations or efficacy assessment",
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-unit-tests-dcff2f/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-unit-tests-dcff2f/stderr.log"
+      ],
+      "artifact_hashes": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-unit-tests-dcff2f/stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-unit-tests-dcff2f/stderr.log": "4df98d7549d8fcd170533b4260511b8924d5c297f276476871f6840d2def9d4f"
+      },
+      "missing_declared_artifacts": [],
+      "environment": {
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+        "executable": "C:\\Python314\\python.exe",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "origin": "coordinator",
+      "source_record": "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033429-unit-tests-dcff2f/record.json"
+    },
+    {
+      "command": "C:\\Python314\\python.exe -m unittest discover -s C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04 -p test_pilot_pipeline.py -v",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04",
+        "-p",
+        "test_pilot_pipeline.py",
+        "-v"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:34:32.060334+00:00",
+      "completed_at": "2026-12-01T03:34:38.478636+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expectation_met": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/theme-04/tests.stdout.txt",
+        "iterations/iteration-001/05-execution/evidence/theme-04/tests.stderr.txt"
+      ],
+      "data_kind": "synthetic",
+      "origin": "theme-04",
+      "source_record": "iterations/iteration-001/05-execution/evidence/theme-04/run-events.json",
+      "source_event_index": 0,
+      "label": "tests",
+      "purpose": "Software-only checks; no human pilot"
+    },
+    {
+      "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py fixture --output C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "fixture",
+        "--output",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:34:38.481283+00:00",
+      "completed_at": "2026-12-01T03:34:38.909049+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expectation_met": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/theme-04/fixture.stdout.txt",
+        "iterations/iteration-001/05-execution/evidence/theme-04/fixture.stderr.txt"
+      ],
+      "data_kind": "synthetic",
+      "origin": "theme-04",
+      "source_record": "iterations/iteration-001/05-execution/evidence/theme-04/run-events.json",
+      "source_event_index": 1,
+      "label": "fixture",
+      "purpose": "Software-only checks; no human pilot"
+    },
+    {
+      "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py validate --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json --protocol C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "validate",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json",
+        "--protocol",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:34:38.911594+00:00",
+      "completed_at": "2026-12-01T03:34:39.226372+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expectation_met": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/theme-04/validate.stdout.txt",
+        "iterations/iteration-001/05-execution/evidence/theme-04/validate.stderr.txt"
+      ],
+      "data_kind": "synthetic",
+      "origin": "theme-04",
+      "source_record": "iterations/iteration-001/05-execution/evidence/theme-04/run-events.json",
+      "source_event_index": 2,
+      "label": "validate",
+      "purpose": "Software-only checks; no human pilot"
+    },
+    {
+      "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py analyze --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json --protocol C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json --output C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\synthetic-summary.json",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "analyze",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json",
+        "--protocol",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json",
+        "--output",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\synthetic-summary.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:34:39.228368+00:00",
+      "completed_at": "2026-12-01T03:34:39.731214+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expectation_met": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/theme-04/analyze.stdout.txt",
+        "iterations/iteration-001/05-execution/evidence/theme-04/analyze.stderr.txt"
+      ],
+      "data_kind": "synthetic",
+      "origin": "theme-04",
+      "source_record": "iterations/iteration-001/05-execution/evidence/theme-04/run-events.json",
+      "source_event_index": 3,
+      "label": "analyze",
+      "purpose": "Software-only checks; no human pilot"
+    },
+    {
+      "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py analyze --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json --protocol C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json --mode real --output C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\forbidden-real.json",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "analyze",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json",
+        "--protocol",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json",
+        "--mode",
+        "real",
+        "--output",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\forbidden-real.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:34:39.732793+00:00",
+      "completed_at": "2026-12-01T03:34:39.984810+00:00",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "expectation_met": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/theme-04/negative-real.stdout.txt",
+        "iterations/iteration-001/05-execution/evidence/theme-04/negative-real.stderr.txt"
+      ],
+      "data_kind": "synthetic",
+      "origin": "theme-04",
+      "source_record": "iterations/iteration-001/05-execution/evidence/theme-04/run-events.json",
+      "source_event_index": 4,
+      "label": "negative-real",
+      "purpose": "Software-only checks; no human pilot"
+    },
+    {
+      "label": "reject-real-mode",
+      "command": "python -X utf8 personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py validate --input personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json --protocol personal/capstone/research-workflow/iterations/iteration-001/04-proposal/evaluation-plan.json --mode real",
+      "argv": [
+        "python",
+        "-X",
+        "utf8",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py",
+        "validate",
+        "--input",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json",
+        "--protocol",
+        "personal/capstone/research-workflow/iterations/iteration-001/04-proposal/evaluation-plan.json",
+        "--mode",
+        "real"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:35:01.111158+00:00",
+      "completed_at": "2026-12-01T03:35:01.374258+00:00",
+      "elapsed_seconds": 0.263107,
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "expectation_met": true,
+      "data_kind": "synthetic",
+      "purpose": "software checks only; no human observations or efficacy assessment",
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033501-reject-real-mode-32ee62/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033501-reject-real-mode-32ee62/stderr.log"
+      ],
+      "artifact_hashes": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033501-reject-real-mode-32ee62/stdout.log": "a1eee834b2e9a21ed5ceae8cb018d89418deaa3a0b526fa2317e9371ff292779",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033501-reject-real-mode-32ee62/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "missing_declared_artifacts": [],
+      "environment": {
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+        "executable": "C:\\Python314\\python.exe",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "origin": "coordinator",
+      "source_record": "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033501-reject-real-mode-32ee62/record.json"
+    },
+    {
+      "label": "analyze-synthetic",
+      "command": "python -X utf8 personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py analyze --input personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json --protocol personal/capstone/research-workflow/iterations/iteration-001/04-proposal/evaluation-plan.json --output personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/processed/coordinator-synthetic-summary.json --mode synthetic",
+      "argv": [
+        "python",
+        "-X",
+        "utf8",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py",
+        "analyze",
+        "--input",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json",
+        "--protocol",
+        "personal/capstone/research-workflow/iterations/iteration-001/04-proposal/evaluation-plan.json",
+        "--output",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/processed/coordinator-synthetic-summary.json",
+        "--mode",
+        "synthetic"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:35:02.050831+00:00",
+      "completed_at": "2026-12-01T03:35:02.681921+00:00",
+      "elapsed_seconds": 0.631105,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expectation_met": true,
+      "data_kind": "synthetic",
+      "purpose": "software checks only; no human observations or efficacy assessment",
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033502-analyze-synthetic-b7505e/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033502-analyze-synthetic-b7505e/stderr.log",
+        "iterations/iteration-001/05-execution/data/processed/coordinator-synthetic-summary.json"
+      ],
+      "artifact_hashes": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033502-analyze-synthetic-b7505e/stdout.log": "df3e88fc3a6ab2ed266313221583f2b83c2996e5d592d066596d4edef0381c63",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033502-analyze-synthetic-b7505e/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "iterations/iteration-001/05-execution/data/processed/coordinator-synthetic-summary.json": "61b291580a16b028e6fc9f5fba9b09eb690cca73e2c969aaaf768fec410d3807"
+      },
+      "missing_declared_artifacts": [],
+      "environment": {
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+        "executable": "C:\\Python314\\python.exe",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "origin": "coordinator",
+      "source_record": "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033502-analyze-synthetic-b7505e/record.json"
+    },
+    {
+      "label": "valid-fixture",
+      "command": "python -X utf8 personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py validate --input personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json --protocol personal/capstone/research-workflow/iterations/iteration-001/04-proposal/evaluation-plan.json --mode synthetic",
+      "argv": [
+        "python",
+        "-X",
+        "utf8",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py",
+        "validate",
+        "--input",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json",
+        "--protocol",
+        "personal/capstone/research-workflow/iterations/iteration-001/04-proposal/evaluation-plan.json",
+        "--mode",
+        "synthetic"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:35:03.182087+00:00",
+      "completed_at": "2026-12-01T03:35:03.444551+00:00",
+      "elapsed_seconds": 0.262451,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expectation_met": true,
+      "data_kind": "synthetic",
+      "purpose": "software checks only; no human observations or efficacy assessment",
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033503-valid-fixture-09ed44/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033503-valid-fixture-09ed44/stderr.log"
+      ],
+      "artifact_hashes": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033503-valid-fixture-09ed44/stdout.log": "b7ec31acbcab415626030154c1803ff394af75f53059303f4d43d4e57f64b0f8",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033503-valid-fixture-09ed44/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "missing_declared_artifacts": [],
+      "environment": {
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+        "executable": "C:\\Python314\\python.exe",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "origin": "coordinator",
+      "source_record": "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033503-valid-fixture-09ed44/record.json"
+    },
+    {
+      "label": "reject-duplicate",
+      "command": "python -X utf8 personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py validate --input personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/invalid-duplicate.json --protocol personal/capstone/research-workflow/iterations/iteration-001/04-proposal/evaluation-plan.json --mode synthetic",
+      "argv": [
+        "python",
+        "-X",
+        "utf8",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py",
+        "validate",
+        "--input",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/invalid-duplicate.json",
+        "--protocol",
+        "personal/capstone/research-workflow/iterations/iteration-001/04-proposal/evaluation-plan.json",
+        "--mode",
+        "synthetic"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:35:04.176361+00:00",
+      "completed_at": "2026-12-01T03:35:04.408503+00:00",
+      "elapsed_seconds": 0.232145,
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "expectation_met": true,
+      "data_kind": "synthetic",
+      "purpose": "software checks only; no human observations or efficacy assessment",
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033504-reject-duplicate-1e800a/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033504-reject-duplicate-1e800a/stderr.log"
+      ],
+      "artifact_hashes": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033504-reject-duplicate-1e800a/stdout.log": "73b8bfd9b994f2125373eb6df3beaf0a23c22e195c7442f827c78f4d244596f8",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033504-reject-duplicate-1e800a/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "missing_declared_artifacts": [],
+      "environment": {
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+        "executable": "C:\\Python314\\python.exe",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "origin": "coordinator",
+      "source_record": "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033504-reject-duplicate-1e800a/record.json"
+    },
+    {
+      "command": "C:\\Python314\\python.exe -m unittest discover -s C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04 -p test_pilot_pipeline.py -v",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04",
+        "-p",
+        "test_pilot_pipeline.py",
+        "-v"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:35:14.405664+00:00",
+      "completed_at": "2026-12-01T03:35:18.320599+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expectation_met": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/theme-04/final-tests.stdout.txt",
+        "iterations/iteration-001/05-execution/evidence/theme-04/final-tests.stderr.txt"
+      ],
+      "data_kind": "synthetic",
+      "origin": "theme-04",
+      "source_record": "iterations/iteration-001/05-execution/evidence/theme-04/run-events.json",
+      "source_event_index": 5,
+      "label": "final-tests",
+      "purpose": "Software-only checks; no human pilot"
+    },
+    {
+      "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py validate --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json --protocol C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "validate",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json",
+        "--protocol",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:35:18.324091+00:00",
+      "completed_at": "2026-12-01T03:35:18.602851+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expectation_met": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/theme-04/final-validate.stdout.txt",
+        "iterations/iteration-001/05-execution/evidence/theme-04/final-validate.stderr.txt"
+      ],
+      "data_kind": "synthetic",
+      "origin": "theme-04",
+      "source_record": "iterations/iteration-001/05-execution/evidence/theme-04/run-events.json",
+      "source_event_index": 6,
+      "label": "final-validate",
+      "purpose": "Software-only checks; no human pilot"
+    },
+    {
+      "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py analyze --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json --protocol C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json --output C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\synthetic-summary-v2.json",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "analyze",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json",
+        "--protocol",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json",
+        "--output",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\synthetic-summary-v2.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:35:18.604584+00:00",
+      "completed_at": "2026-12-01T03:35:19.036849+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expectation_met": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/theme-04/final-analyze.stdout.txt",
+        "iterations/iteration-001/05-execution/evidence/theme-04/final-analyze.stderr.txt"
+      ],
+      "data_kind": "synthetic",
+      "origin": "theme-04",
+      "source_record": "iterations/iteration-001/05-execution/evidence/theme-04/run-events.json",
+      "source_event_index": 7,
+      "label": "final-analyze",
+      "purpose": "Software-only checks; no human pilot"
+    },
+    {
+      "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py analyze --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json --protocol C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json --mode real --output C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\forbidden-real.json",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "analyze",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json",
+        "--protocol",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json",
+        "--mode",
+        "real",
+        "--output",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\forbidden-real.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:35:19.038290+00:00",
+      "completed_at": "2026-12-01T03:35:19.238250+00:00",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "expectation_met": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/theme-04/final-negative-real.stdout.txt",
+        "iterations/iteration-001/05-execution/evidence/theme-04/final-negative-real.stderr.txt"
+      ],
+      "data_kind": "synthetic",
+      "origin": "theme-04",
+      "source_record": "iterations/iteration-001/05-execution/evidence/theme-04/run-events.json",
+      "source_event_index": 8,
+      "label": "final-negative-real",
+      "purpose": "Software-only checks; no human pilot"
+    },
+    {
+      "label": "final-analyze",
+      "command": "python -X utf8 personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py analyze --input personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json --protocol personal/capstone/research-workflow/iterations/iteration-001/04-proposal/evaluation-plan.json --output personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/processed/coordinator-synthetic-summary-v2.json --mode synthetic",
+      "argv": [
+        "python",
+        "-X",
+        "utf8",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py",
+        "analyze",
+        "--input",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/synthetic-fixture.json",
+        "--protocol",
+        "personal/capstone/research-workflow/iterations/iteration-001/04-proposal/evaluation-plan.json",
+        "--output",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/processed/coordinator-synthetic-summary-v2.json",
+        "--mode",
+        "synthetic"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:35:47.969025+00:00",
+      "completed_at": "2026-12-01T03:35:48.413081+00:00",
+      "elapsed_seconds": 0.444057,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expectation_met": true,
+      "data_kind": "synthetic",
+      "purpose": "software checks only; no human observations or efficacy assessment",
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033547-final-analyze-5f4734/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033547-final-analyze-5f4734/stderr.log",
+        "iterations/iteration-001/05-execution/data/processed/coordinator-synthetic-summary-v2.json"
+      ],
+      "artifact_hashes": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033547-final-analyze-5f4734/stdout.log": "2376e617deb02f98fd6805007b1d533256734d1de877db0972576423e42399c9",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033547-final-analyze-5f4734/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "iterations/iteration-001/05-execution/data/processed/coordinator-synthetic-summary-v2.json": "fec6a642a5d170823c409d854a375508ddcde8adec9bb7901a42093f0babb60f"
+      },
+      "missing_declared_artifacts": [],
+      "environment": {
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+        "executable": "C:\\Python314\\python.exe",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "origin": "coordinator",
+      "source_record": "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033547-final-analyze-5f4734/record.json"
+    },
+    {
+      "label": "final-unit-tests",
+      "command": "python -X utf8 -m unittest discover -s personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04 -p test_pilot_pipeline.py -v",
+      "argv": [
+        "python",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04",
+        "-p",
+        "test_pilot_pipeline.py",
+        "-v"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:35:48.683912+00:00",
+      "completed_at": "2026-12-01T03:35:51.656861+00:00",
+      "elapsed_seconds": 2.97295,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expectation_met": true,
+      "data_kind": "synthetic",
+      "purpose": "software checks only; no human observations or efficacy assessment",
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033548-final-unit-tests-01040b/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033548-final-unit-tests-01040b/stderr.log"
+      ],
+      "artifact_hashes": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033548-final-unit-tests-01040b/stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033548-final-unit-tests-01040b/stderr.log": "f2854c7ced18a4fb606a1627e7abb32129924a407d25aa14e0cd63717124cc2f"
+      },
+      "missing_declared_artifacts": [],
+      "environment": {
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+        "executable": "C:\\Python314\\python.exe",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "origin": "coordinator",
+      "source_record": "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033548-final-unit-tests-01040b/record.json"
+    },
+    {
+      "label": "independent-output-checks",
+      "command": "python -X utf8 personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/coordinator/check_outputs.py",
+      "argv": [
+        "python",
+        "-X",
+        "utf8",
+        "personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/coordinator/check_outputs.py"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "timestamp": "2026-12-01T03:36:42.514099+00:00",
+      "completed_at": "2026-12-01T03:36:42.640761+00:00",
+      "elapsed_seconds": 0.126669,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expectation_met": true,
+      "data_kind": "synthetic",
+      "purpose": "software checks only; no human observations or efficacy assessment",
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033642-independent-output-checks-f53420/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033642-independent-output-checks-f53420/stderr.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/output-checks.json"
+      ],
+      "artifact_hashes": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033642-independent-output-checks-f53420/stdout.log": "ce2542ba2a9ce880808cbc279765ac5fc767829540e47dab0276669b3e6809a3",
+        "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033642-independent-output-checks-f53420/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "iterations/iteration-001/05-execution/evidence/coordinator/output-checks.json": "6d686562a89b3f7649e178b3bfac38faf3fb2d6e20395c4f5ff84ea0cdfdeea0"
+      },
+      "missing_declared_artifacts": [],
+      "environment": {
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+        "executable": "C:\\Python314\\python.exe",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "origin": "coordinator",
+      "source_record": "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033642-independent-output-checks-f53420/record.json"
+    }
+  ]
+}

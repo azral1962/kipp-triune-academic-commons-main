@@ -1,0 +1,225 @@
+                  Dari Kisah Hidup Menuju Tindakan Belajar
+              Studi fondasi identitas naratif, agency, dan regulasi belajar
+
+
+                                                 2026-12-01
+
+Subject selection and consequential design decision
+Subjek fundamental: hubungan identitas/pemaknaan naratif dengan regulasi belajar — bagaimana arah
+pribadi diterjemahkan menjadi tujuan dan tindakan, diperiksa menggunakan bukti atau umpan balik, lalu
+direvisi dalam konteks relasional.
+Subjek ini dipilih karena dapat mengubah keputusan rancangan: apa fungsi kisah hidup, proses belajar
+mana yang perlu didukung, apa yang dapat menjadi pembanding, dan hasil apa yang perlu diukur. Studi ini
+melanjutkan review Fase 02, yang belum membuktikan keunggulan hero’s journey atas pembanding aktif untuk
+tindakan akademik atau penguasaan mahasiswa STI ITB.
+Tesis kerja studi fondasi ini ialah bahwa pemaknaan, pengaturan tindakan, dan dukungan perlu
+dihubungkan secara eksplisit serta diperiksa secara terpisah. Ini kesimpulan konseptual koordinator,
+bukan efektivitas suatu paket yang sudah diuji.
+Lingkupnya adalah studi konsep terarah. Tidak dilakukan review sistematis baru, pengumpulan peserta,
+eksperimen, atau pengisian refleksi pribadi penulis. Sumber tambahan berupa teori dan tinjauan konseptual;
+sumber tersebut tidak menambah jumlah trial empiris Fase 02.
+
+Definitions and verified references
+Posisi penulis dan jenis sumber
+Landasan nilai penulis tetap: hidup sebagai kisah, dan kita mengambil peran sebagai penulis kisah
+hidup sendiri. Agency menekankan tanggung jawab, redemption menempatkan kegagalan dalam perjalanan
+menuju kebenaran, dan komunion menekankan kehidupan bersama orang-orang penting. Gagasan ini berasal
+dari perspektif penulis, bukan disimpulkan sebagai hasil penelitian psikologi.
+Empat sumber fondasi diverifikasi dengan tingkat akses berikut:
+
+ ID dan sumber                       Akses yang benar-benar tersedia         Fungsi dan batas
+ F01 — Bandura, 2001                 Abstrak     asli       dan   metadata   Agency dan konteks sosial; tubuh
+                                     penerbit                                artikel belum dibaca.
+ F02 — Zimmerman, 2002               Teks artikel asli pada repositori       Model proses regulasi belajar;
+                                     universitas                             bukan uji paket naratif.
+ F03 — Ryan dan Deci, 2000           Teks asli pada situs organisasi         Motivasi,       otonomi,      dan
+                                     penelitian penulis                      relatedness;      bukan      bukti
+                                                                             efektivitas rancangan STI.
+ F04 — McAdams dan McLean, Abstrak              asli    penerbit/asosiasi    Definisi      identitas naratif;
+ 2013                      jurnal                                            tabel pengodean rinci belum
+                                                                             diverifikasi.
+
+Registry berlokasi dan log kegagalan akses tersedia pada foundational-sources.json dan search-access-log.json.
+Membaca abstrak tidak disebut pembacaan seluruh artikel. Tidak ada kutipan atau nomor halaman tubuh artikel
+yang ditebak.
+
+
+
+                                                        1
+Konstruk yang perlu dibedakan
+ Konstruk                            Penggunaan pada studi ini            Yang tidak      dapat   langsung
+                                                                          disimpulkan
+ Identitas naratif                   Cerita diri yang berkembang, Cerita yang koheren bukan bukti
+                                     menghubungkan masa lalu yang bahwa semua tafsir faktual benar
+                                     direkonstruksi dan masa depan atau perilaku berubah.
+                                     yang dibayangkan; definisi dasar
+                                     F04, abstrak.
+ Agency                              Prinsip nilai penulis; F01           Tanggung jawab praktis tidak
+                                     membedakan kapasitas bertindak       digunakan sebagai ukuran kendali
+                                     secara personal, melalui orang       atas semua hasil.
+                                     lain, dan kolektif di dalam
+                                     struktur sosial.
+ Agency dalam cerita                 Representasi diri sebagai pelaku     Tidak otomatis sama dengan
+                                     dalam kisah; di sini merupakan       kapasitas bertindak aktual atau
+                                     pembedaan kerja reviewer.            skor pengodean yang tervalidasi.
+ Regulasi belajar / SRL              Pengarahan pikiran, perasaan, Bukan sekadar niat, banyaknya
+                                     dan perilaku menuju tujuan serta aktivitas,    atau  kemampuan
+                                     penyesuaian proses; F02, hlm. 65– bekerja sendirian.
+                                     68.
+ Metakognisi                         Kesadaran dan pengetahuan            Belum     mencakup      seluruh
+                                     tentang proses berpikir, yang        motivasi, pelaksanaan strategi,
+                                     relevan bagi monitoring dan          dan kondisi pendukung SRL.
+                                     evaluasi.
+ Self-efficacy                       Keyakinan atas kemampuan Rasa      yakin     bukan    hasil
+                                     menjalankan tugas tertentu; penguasaan yang diperagakan.
+                                     komponen motivasional pada F02.
+ Komunion                            Nilai penulis tentang berbagi        Bukan otomatis skor relatedness,
+                                     hidup, dukungan, dan kontribusi      belonging, atau jumlah orang
+                                     timbal balik.                        dalam jaringan.
+ Relatedness                         Dalam SDT, rasa terhubung dan        Merasa terhubung berbeda dari
+                                     menjadi bagian; F03, hlm. 73.        tersedianya atau digunakannya
+                                                                          bantuan tertentu.
+ Redemption                          Sikap     penulis     memaknai       Bukan jaminan semua kegagalan
+                                     kegagalan     sebagai    proses      menghasilkan hasil positif atau
+                                     perjalanan menuju kebenaran.         alasan mengabaikan koreksi.
+
+Definisi pengodean rinci agency, redemption, dan communion dalam tabel F04 belum dibaca langsung. Karena
+itu, studi ini tidak mengklaim memakai rubrik atau instrumen naratif tersebut. Penjabaran praktik pada bagian
+berikut adalah pilihan operasional reviewer yang masih perlu diteliti dan diperiksa penulis.
+
+Pengarahan diri dan lingkungan
+F01 menempatkan agency dalam pengaruh sosial; F03 secara eksplisit membedakan otonomi sebagai volisi
+dari kemandirian atau keterpisahan (hlm. 74). Implikasi bagi gagasan penulis: menjadi penulis kisah hidup
+sendiri dapat melibatkan penggunaan bantuan yang dipilih serta penghayatan alasan pribadi di balik kewajiban
+akademik. Memegang arah tidak mengharuskan menolak semua tuntutan eksternal.
+Cara mahasiswa memakai kurikulum, dosen, dan industri tetap menjadi pertanyaan konteks, bukan bukti
+bahwa ketiganya sudah gagal. Akses informasi yang melimpah juga belum menjawab fungsi kelas sebagai
+tempat praktik, keteladanan, dan umpan balik.
+
+                                                     2
+Mechanism, assumptions, and boundary conditions
+Model sumber dan sintesis proyek
+Dalam model siklis F02, forethought → performance → self-reflection menghubungkan persiapan,
+pelaksanaan, dan peninjauan yang memengaruhi siklus berikutnya (Gambar 1 dan pembahasan, hlm. 67–68).
+Reaksi adaptif dapat mencakup penggantian strategi yang tidak efektif. Pemanfaatan bantuan tetap kompatibel
+dengan proses tersebut.
+Urutan kerja proyek berikut adalah sintesis reviewer dan hipotesis rancangan. Ia tidak diatribusikan
+sebagai keseluruhan model Zimmerman, Bandura, Ryan–Deci, atau McAdams–McLean, dan belum diuji
+sebagai paket gabungan:
+Makna → tujuan → tindakan → bukti/umpan balik → revisi, dengan dukungan dan kontribusi
+relasional sepanjang proses.
+
+ Hubungan hipotetis                   Pertanyaan rancangan                Jejak yang dapat diperiksa kelak
+ Makna → tujuan                       Apa alasan pribadi memilih arah, Alasan nilai serta kriteria tugas
+                                      dan sasaran apa yang dapat dicatat terpisah.
+                                      dikerjakan?
+ Tujuan → tindakan                    Strategi, sumber daya,        dan   Rencana dan tindakan         yang
+                                      bantuan apa yang dipilih?           benar-benar terjadi.
+ Tindakan → bukti/umpan balik         Bagaimana hasil dibandingkan        Hasil pekerjaan, pemeriksaan
+                                      dengan kriteria yang relevan?       mandiri, atau masukan berlokasi.
+ Umpan balik → revisi                 Apa yang dipertahankan, diubah, Alasan perubahan dan langkah
+                                      atau dihentikan berdasarkan berikutnya.
+                                      bukti?
+ Relasi menyertai siklus              Bantuan apa tersedia, dipilih, Jejak yang disepakati dengan
+                                      dan digunakan; kontribusi apa menjaga privasi pihak terkait.
+                                      diberikan?
+
+Narasi mungkin membantu mahasiswa memaknai hubungan ini, tetapi manfaat tambahannya di atas
+perencanaan, perhatian, feedback, dan dukungan yang setara masih hipotesis. Sumber konseptual menjelaskan
+kemungkinan hubungan; bukti uji tetap merujuk Fase 02 beserta hasil tidak signifikan, batas self-report, serta
+perbedaan populasi yang telah dicatat di sana.
+
+Ilustrasi rekaan, bukan data lapangan
+Seorang mahasiswa ingin menciptakan layanan informasi yang berguna bagi komunitasnya, tetapi kesulitan
+menjelaskan kebutuhan pengguna. Sebagai ilustrasi praktik, ia dapat menghubungkan tujuan dengan nilai
+pribadi, menetapkan tugas analisis kebutuhan, mencoba sendiri, memeriksa hasil menggunakan kriteria,
+meminta masukan, dan merevisi cara kerja. Catatan kisah hidup dapat membantu menempatkan pengalaman
+itu dalam arah yang diinginkannya.
+Ilustrasi tersebut tidak mengasumsikan mahasiswa nyata sudah melakukan atau berhasil dalam kegiatan ini.
+Cerita, penyelesaian tugas dengan bantuan AI, dan kemampuan menerapkan pemahaman secara mandiri harus
+diperiksa sebagai hasil yang berbeda. Meniru cara dosen atau pemimpin usaha berpikir juga memerlukan proses
+latihan dan bukti transfer, bukan sekadar pengamatan.
+
+Asumsi dan kondisi yang dapat menggagalkan hubungan
+• Mahasiswa dapat belum memiliki tujuan jelas; eksplorasi arah perlu mendapat tempat sebelum tuntutan
+  konsistensi tindakan.
+• Narasi dapat memberi makna tanpa memperbaiki strategi atau penguasaan. Jalur makna → tindakan tidak
+  diasumsikan otomatis.
+• Revisi yang tepat dapat berarti mengganti tujuan, mencari bantuan, atau menghentikan strategi; keteguhan
+  tidak dipakai sebagai ukuran tunggal keberhasilan.
+
+                                                      3
+• Dukungan dapat terbatas atau tidak sesuai. Menulis tentang relasi tidak menggantikan kesempatan nyata
+  untuk meminta bantuan.
+• Format heroik dapat tidak cocok bagi sebagian pembaca. Rancangan perlu membedakan nilai yang ingin
+  dipelihara dari kewajiban memakai satu format cerita.
+• Kisah yang jujur dapat memuat pengalaman yang belum selesai. Redemption tidak dioperasionalkan sebagai
+  kewajiban mengarang akhir positif.
+Butir ini merupakan batas analitis dan kebutuhan rancangan, bukan hasil penelitian lokal baru. Tidak ada
+prevalensi atau besar efek yang dihitung pada Fase 03.
+
+Implications for solution design and unresolved questions
+Keputusan rancangan yang menjadi lebih jelas
+1. Pisahkan lapisan nilai, proses, dan hasil. Prinsip penulis mengarahkan alasan bertindak; proses
+   menghubungkan pilihan dengan umpan balik; hasil memerlukan bukti yang sesuai.
+2. Jelaskan tambahan narasi secara spesifik. Kandidat pembanding aktif memuat perencanaan,
+   monitoring, refleksi, serta akses dukungan yang sebanding tanpa format hero’s journey. Manfaat tambahan
+   narasi menjadi pertanyaan yang dapat diuji.
+3. Periksa tindakan dan penguasaan secara terpisah. Kandidat jejak tindakan dan tugas transfer mandiri
+   tidak diganti oleh kelancaran tulisan, rasa bermakna, atau keyakinan saja. Instrumen dan rubriknya belum
+   dipilih.
+4. Perjelas fungsi dukungan. Cerita tentang orang penting, pengalaman merasa terhubung, ketersediaan
+   bantuan, dan penggunaan bantuan perlu dibedakan. Partisipasi relasional tidak otomatis mengharuskan
+   pembukaan kisah pribadi.
+5. Pertahankan kemungkinan revisi gagasan. Hasil setara dengan pembanding lebih sederhana, beban
+   tidak layak, atau ketidakcocokan konteks dapat mengubah solusi.
+Ini kandidat keputusan untuk proposal, belum desain yang dilaksanakan atau solusi yang dinyatakan terbaik.
+Durasi, jumlah peserta, bobot, ambang, ukuran hasil utama, serta akses data tidak ditetapkan tanpa rancangan
+berikutnya.
+
+Makna “kebenaran” yang masih terbuka
+Untuk memperjelas redemption, koordinator membedakan tiga kemungkinan penggunaan: ketepatan
+pemahaman faktual; kejujuran memeriksa keyakinan terhadap bukti; dan kejernihan nilai atau arah hidup.
+Ketiganya dapat berhubungan, tetapi memerlukan dasar penilaian berbeda. Penulis belum memilih definisi
+operasional atau hubungan antarmakna tersebut. Studi tidak mengganti “kebenaran” dengan skor makna hidup,
+nilai kuliah, atau satu indikator psikologi.
+
+Handoff ke proposal
+Fase 04 dapat menyusun proposal yang memisahkan komponen narasi, siklus belajar, dan dukungan;
+menimbang alternatif; memilih satu hasil utama; serta menetapkan cara memeriksa manfaat tambahan dan
+beban. Pemeriksaan kebutuhan lokal, perizinan, akses peserta, dan kualitas ukuran tetap perlu dirancang.
+Rincian terdapat di handoff koordinator. Fase 04 belum dijalankan.
+
+Status belajar manusia dan cara menggunakan bahan
+Bahan studi selesai disusun; penguasaan pribadi belum dinilai. Sesi tutor, jawaban mandiri, skor
+confidence, dan refleksi manusia belum tersedia. Learning check menyediakan tepat tiga soal tanpa kunci untuk
+batas konsep, diagnosis kesalahan, dan transfer.
+Setelah membaca, penulis dapat menutup bahan dan menjawab dengan bahasa sendiri. Tutor baru memeriksa
+respons yang benar-benar diberikan; tidak mengisi jawaban atau menyatakan kelulusan atas nama penulis.
+Untuk sesi Sokratik, gunakan P-L01 dengan satu pertanyaan terarah per giliran dan batas bantuan awalnya.
+Untuk evaluasi formatif, gunakan P-L02 sesudah respons serta confidence diterima. Penyelesaian artefak fase
+berbeda dari bukti hasil belajar mandiri.
+
+
+
+                                                     4
+Referensi dan provenance
+• F01. Bandura, A. (2001). Social Cognitive Theory: An Agentic Perspective. Annual Review of Psychology, 52,
+  1–26. DOI. Pemakaian dibatasi abstrak asli.
+• F02. Zimmerman, B. J. (2002). Becoming a Self-Regulated Learner: An Overview. Theory Into Practice. DOI.
+  Teks asli lengkap diperiksa.
+• F03. Ryan, R. M., & Deci, E. L. (2000). Self-Determination Theory and the Facilitation of Intrinsic Motivation,
+  Social Development, and Well-Being. American Psychologist, 55, 68–78. DOI. Teks asli lengkap diperiksa.
+• F04. McAdams, D. P., & McLean, K. C. (2013). Narrative Identity. Current Directions in Psychological Science,
+  22, 233–238. DOI. Pemakaian dibatasi abstrak asli.
+Worker Tema 01 menyiapkan struktur pembelajaran dan soal; worker Tema 02 memverifikasi sumber;
+koordinator AI mengintegrasikan serta memeriksa lokasi kunci. Pencarian tambahan bersifat terarah, bukan
+kajian sistematis baru. Sumber CI memandu kerja dan tidak dipakai sebagai bukti baru efektivitas solusi.
+Pemeriksaan koordinator membedakan teks lengkap, abstrak, dan kegagalan akses. Tidak ada verifikasi primer
+atau penguasaan oleh penulis manusia yang diklaim telah berlangsung.
+
+
+
+
+                                                       5
+

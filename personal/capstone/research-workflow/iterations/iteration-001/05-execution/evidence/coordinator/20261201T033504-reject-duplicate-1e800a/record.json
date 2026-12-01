@@ -1,0 +1,40 @@
+{
+  "label": "reject-duplicate",
+  "command": "python -X utf8 personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py validate --input personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/invalid-duplicate.json --protocol personal/capstone/research-workflow/iterations/iteration-001/04-proposal/evaluation-plan.json --mode synthetic",
+  "argv": [
+    "python",
+    "-X",
+    "utf8",
+    "personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py",
+    "validate",
+    "--input",
+    "personal/capstone/research-workflow/iterations/iteration-001/05-execution/data/raw/coordinator/invalid-duplicate.json",
+    "--protocol",
+    "personal/capstone/research-workflow/iterations/iteration-001/04-proposal/evaluation-plan.json",
+    "--mode",
+    "synthetic"
+  ],
+  "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+  "timestamp": "2026-12-01T03:35:04.176361+00:00",
+  "completed_at": "2026-12-01T03:35:04.408503+00:00",
+  "elapsed_seconds": 0.232145,
+  "exit_code": 2,
+  "expected_exit_code": 2,
+  "expectation_met": true,
+  "data_kind": "synthetic",
+  "purpose": "software checks only; no human observations or efficacy assessment",
+  "artifacts": [
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033504-reject-duplicate-1e800a/stdout.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033504-reject-duplicate-1e800a/stderr.log"
+  ],
+  "artifact_hashes": {
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033504-reject-duplicate-1e800a/stdout.log": "73b8bfd9b994f2125373eb6df3beaf0a23c22e195c7442f827c78f4d244596f8",
+    "iterations/iteration-001/05-execution/evidence/coordinator/20261201T033504-reject-duplicate-1e800a/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "missing_declared_artifacts": [],
+  "environment": {
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Python314\\python.exe",
+    "platform": "Windows-10-10.0.19045-SP0"
+  }
+}

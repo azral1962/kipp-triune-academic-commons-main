@@ -1,0 +1,16 @@
+{
+  "scope": "triune-portal Phase01 framing only",
+  "checks": [
+    "two neutral framings present",
+    "four alternatives retain PI",
+    "artifact quality distinct from unaided competence",
+    "no unresolved template markers",
+    "no prior-project construct imported"
+  ],
+  "word_count": 1076,
+  "input_hashes": {
+    "input/myidea.txt": "0a45960e19c4b36154cf98992e4d90214621eabb85e6c404932b1bcf84e9ed74",
+    "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8"
+  },
+  "output_sha256": "d18f5b1a00fbc7a96e126c9148d7c98847584bcf497fddc45f3889d37eb4501a"
+}

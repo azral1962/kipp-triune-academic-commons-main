@@ -1,0 +1,201 @@
+{
+  "studies": [
+    {
+      "id": "R01",
+      "title": "Human-centered GenAI feedback design in higher education: a multisite experiment on direct, reflective, and hybrid approaches to scientific argumentation",
+      "authors": [
+        "Huseyin Ates"
+      ],
+      "year": 2026,
+      "doi": "10.1186/s41239-026-00614-9",
+      "url": "https://link.springer.com/article/10.1186/s41239-026-00614-9",
+      "status": "core",
+      "access": "Original publisher full method/results/discussion; exact table coefficients not extracted",
+      "design": "Section-cluster randomized multisite longitudinal;48 sections",
+      "population": "First-year university science;4 universities",
+      "n": "1248 initial;1176 analytic;1102 per-protocol sensitivity",
+      "intervention": "Reflective AI feedback or hybrid self-evaluation+peer+AI across3cycles/10weeks",
+      "comparator": "Peer-only and direct-AI feedback; groups not equal-duration",
+      "outcomes": [
+        {
+          "name": "Immediate argument-quality gain",
+          "unit": "Common4-dimension rubric gain",
+          "time": "Across3revision cycles",
+          "result": "Reflective/hybrid exceed direct AI; hybrid-reflective contrast not significant",
+          "uncertainty": "Numerical pairwise estimates not extracted; author-reported adjusted direction",
+          "location": "Results effects on four-dimension argument-quality gain; Table3 discussion"
+        },
+        {
+          "name": "Conceptual learning",
+          "unit": "Post-test",
+          "time": "Post intervention",
+          "result": "Hybrid exceeds direct AI; reflective-direct contrast not significant",
+          "uncertainty": "Detailed coefficients not extracted",
+          "location": "Results effects on conceptual learning; Table4 discussion"
+        },
+        {
+          "name": "Delayed AI-free transfer",
+          "unit": "AI-free task",
+          "time": "Delayed post-test",
+          "result": "Reflective/hybrid exceed direct AI; hybrid-reflective not significant",
+          "uncertainty": "Numerical coefficients not extracted",
+          "location": "Results delayed AI-free transfer; Table4 discussion"
+        }
+      ],
+      "limitations": [
+        "Additional time/training/evaluative workload confounded with package",
+        "Consent/attrition selection; not localSTI",
+        "Peer-comment quality not independently scored",
+        "Preregistration stated by author, OSF record not independently verified"
+      ],
+      "implication": "A reflective simpler alternative must remain; source does not establish Triune Portal or intrinsic hybrid superiority.",
+      "source_locations": [
+        "Method:Design/Participants/Instructional tasks",
+        "Results:Preliminary analyses and outcome sections",
+        "Limitations paragraphs1–4"
+      ]
+    },
+    {
+      "id": "R02",
+      "title": "Instructor-designed AI improves learning in a randomized trial across 19 universities",
+      "authors": [
+        "Jun Li",
+        "Robert Bray",
+        "Sebastien Martin",
+        "et al."
+      ],
+      "year": 2026,
+      "doi": "not_available",
+      "url": "https://arxiv.org/html/2611.19099v1",
+      "status": "core_preprint",
+      "access": "Original arXiv2611.19099v1,14Nov2026 full Methods/Results",
+      "design": "Course-level randomized phased adoption; difference-in-differences with historical terms",
+      "population": "Undergraduate/graduate appliedSTEM;19universities",
+      "n": "7200 overall; learning experimental sample44class-terms/4768enrolled; student-level including history9202observations as reported, not unique total",
+      "intervention": "Instructor-designed contextual AI innovations plus technical support/knowledge-sharing platform",
+      "comparator": "One-term-delayed innovations; classes vary in intervention",
+      "outcomes": [
+        {
+          "name": "AI-free learning",
+          "unit": "Within-class SD",
+          "time": "Full academic terms",
+          "result": "Student-level effect0.32",
+          "uncertainty": "SE0.13;p=.019;95%CI[.06,.59]",
+          "location": "Results instructor-designed AI improved learning"
+        },
+        {
+          "name": "Engagement",
+          "unit": "Within-class SD heterogeneous measures",
+          "time": "Academic terms",
+          "result": "Student-level effect-0.07",
+          "uncertainty": "95%CI[-.35,.20];p=.60",
+          "location": "Results no detectable effect on engagement/satisfaction"
+        }
+      ],
+      "limitations": [
+        "Preprintv1, not peer-reviewed confirmation",
+        "Outcome-specific exclusions; AI-free filter not preregistered",
+        "OLS and class-level specifications not preregistered; noncompliance treatment differs",
+        "Consent selection; historical/experimental denominators differ",
+        "No isolated effect of knowledge-sharing platform or CI"
+      ],
+      "implication": "Contextual instructor design is relevant, but neither a commons causal effect nor exact4alternative comparison.",
+      "source_locations": [
+        "Results learning/engagement",
+        "Methods Participants,Outcome metrics,Analysis sample",
+        "Empirical specification and preregistration deviations"
+      ]
+    },
+    {
+      "id": "R03",
+      "title": "AI Tutoring Enhances Student Learning Without Crowding Out Reading Effort",
+      "authors": [
+        "Mira Fischer",
+        "Holger A. Rau",
+        "Rainer Michael Rilke"
+      ],
+      "year": 2025,
+      "doi": "not_available",
+      "url": "https://docs.iza.org/dp18338.pdf",
+      "status": "core_preprint",
+      "access": "Original IZA DP18338 December2025 fullPDF; preliminary discussion paper",
+      "design": "Individual randomized lab field experiment; common25min preparation then unaided10min test",
+      "population": "University students, Berlin",
+      "n": "336started;2cheating exclusions;334analyzed(control112/unrestricted102/restricted120)",
+      "intervention": "GPT4/RAGcourse-material tutor unrestricted or first10min reading-only restriction",
+      "comparator": "Textbook-only study",
+      "outcomes": [
+        {
+          "name": "Unaided test score anyAI vs control",
+          "unit": "Standardized test score",
+          "time": "Immediately after25min preparation",
+          "result": "OLS0.227",
+          "uncertainty": "RobustSE0.106;tablep<.05",
+          "location": "PDFprintedp11,Table1col1"
+        },
+        {
+          "name": "Unrestricted and restricted vs control",
+          "unit": "Standardized test score",
+          "time": "Immediate unaided test",
+          "result": "Unrestricted0.337; restricted0.132",
+          "uncertainty": "SE0.116/0.122 respectively; equality F-testp=.066",
+          "location": "PDFprintedp11,Table1col2"
+        }
+      ],
+      "limitations": [
+        "Short incentivized economics labtask; no delayed assessment",
+        "Preliminary discussion paper",
+        "Two exclusions after assignment; narrower university sample",
+        "Abstractcalls unrestricted difference significant; Table1p=.066 does not meet conventional5% level",
+        "Grounded materials are not proof of collaborative commons effect"
+      ],
+      "implication": "Do not assume imposing an initial AI delay improves learning; contextual design and actual unaided outcomes matter.",
+      "source_locations": [
+        "PDFprintedpp4–6:Design/Treatments/Sample",
+        "PDFprintedp11:Table1",
+        "PDFprintedp10footnote5 relative percentages not percentage points"
+      ]
+    },
+    {
+      "id": "R04",
+      "title": "Impact of Using Generative AI as a Feedback Partner on Students Writing Quality",
+      "authors": [
+        "Laura Ochs Pottmeyer",
+        "Chad Hershock",
+        "Danielle Zawodny Wetzel",
+        "Zach Mineroff"
+      ],
+      "year": 2026,
+      "doi": "not_available",
+      "url": "https://celt.miamioh.edu/index.php/JECT/article/view/1305",
+      "status": "context",
+      "access": "Publisher abstract/metadata; full article PDF login-blocked. Original institutional research summary methods/results accessible at https://www.cmu.edu/teaching/gaitar/gaitaratscale/feedbackpartner.html",
+      "design": "Institutional summary: course-assigned quasi-experiment4conditions",
+      "population": "First-year university writing",
+      "n": "Institutional page says424, listed condition counts103+97+105+120=425; publisher says approximately420; unreconciled",
+      "intervention": "AI feedback with review-giving or repeated feedback",
+      "comparator": "Peer feedback or AI feedback receiving only",
+      "outcomes": [
+        {
+          "name": "Givers gain under AI feedback",
+          "unit": "Revision rubric gain",
+          "time": "Draft1to2",
+          "result": "Institutional report did not find added benefit of giving feedback; combined peer+AI sequence proposed but not tested",
+          "uncertainty": "Full journal methods/results unavailable; not main effectiveness evidence",
+          "location": "Institutional report Findings/Takeaways, publisher abstract"
+        }
+      ],
+      "limitations": [
+        "Context only; full published body blocked",
+        "N424 vs listed425 unresolved",
+        "Revision is not independent delayed transfer",
+        "Mixed additional revision opportunities; no tested hybrid sequence"
+      ],
+      "implication": "Do not assume contribution or a peer+AI combination always adds benefit; test actual components.",
+      "source_locations": [
+        "CMU report Study Participants, Experimental Conditions, Findings, Takeaways",
+        "JECT metadata Published6April2026 and abstract"
+      ]
+    }
+  ]
+}

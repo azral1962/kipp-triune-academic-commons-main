@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "current_iteration": 1,
+  "max_iterations": 3,
+  "created_at": "2026-12-01T03:57:08.642949+00:00",
+  "spec": "workflow-spec.json",
+  "backend": "codex",
+  "note": "Task completion is not independent scientific acceptance."
+}

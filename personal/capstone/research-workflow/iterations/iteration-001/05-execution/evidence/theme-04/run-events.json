@@ -1,0 +1,216 @@
+{
+  "scope": "Actual software commands only; fixture and calculations synthetic; no human pilot",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "win32",
+  "commands": [
+    {
+      "name": "tests",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04",
+        "-p",
+        "test_pilot_pipeline.py",
+        "-v"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "started_at_utc": "2026-12-01T03:34:32.060334+00:00",
+      "finished_at_utc": "2026-12-01T03:34:38.478636+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "stdout_path": "evidence\\theme-04\\tests.stdout.txt",
+      "stderr_path": "evidence\\theme-04\\tests.stderr.txt"
+    },
+    {
+      "name": "fixture",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "fixture",
+        "--output",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "started_at_utc": "2026-12-01T03:34:38.481283+00:00",
+      "finished_at_utc": "2026-12-01T03:34:38.909049+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "stdout_path": "evidence\\theme-04\\fixture.stdout.txt",
+      "stderr_path": "evidence\\theme-04\\fixture.stderr.txt"
+    },
+    {
+      "name": "validate",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "validate",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json",
+        "--protocol",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "started_at_utc": "2026-12-01T03:34:38.911594+00:00",
+      "finished_at_utc": "2026-12-01T03:34:39.226372+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "stdout_path": "evidence\\theme-04\\validate.stdout.txt",
+      "stderr_path": "evidence\\theme-04\\validate.stderr.txt"
+    },
+    {
+      "name": "analyze",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "analyze",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json",
+        "--protocol",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json",
+        "--output",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\synthetic-summary.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "started_at_utc": "2026-12-01T03:34:39.228368+00:00",
+      "finished_at_utc": "2026-12-01T03:34:39.731214+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "stdout_path": "evidence\\theme-04\\analyze.stdout.txt",
+      "stderr_path": "evidence\\theme-04\\analyze.stderr.txt"
+    },
+    {
+      "name": "negative-real",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "analyze",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json",
+        "--protocol",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json",
+        "--mode",
+        "real",
+        "--output",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\forbidden-real.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "started_at_utc": "2026-12-01T03:34:39.732793+00:00",
+      "finished_at_utc": "2026-12-01T03:34:39.984810+00:00",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "passed": true,
+      "stdout_path": "evidence\\theme-04\\negative-real.stdout.txt",
+      "stderr_path": "evidence\\theme-04\\negative-real.stderr.txt"
+    },
+    {
+      "name": "final-tests",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04",
+        "-p",
+        "test_pilot_pipeline.py",
+        "-v"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "started_at_utc": "2026-12-01T03:35:14.405664+00:00",
+      "finished_at_utc": "2026-12-01T03:35:18.320599+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "stdout_path": "evidence\\theme-04\\final-tests.stdout.txt",
+      "stderr_path": "evidence\\theme-04\\final-tests.stderr.txt"
+    },
+    {
+      "name": "final-validate",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "validate",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json",
+        "--protocol",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "started_at_utc": "2026-12-01T03:35:18.324091+00:00",
+      "finished_at_utc": "2026-12-01T03:35:18.602851+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "stdout_path": "evidence\\theme-04\\final-validate.stdout.txt",
+      "stderr_path": "evidence\\theme-04\\final-validate.stderr.txt"
+    },
+    {
+      "name": "final-analyze",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "analyze",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json",
+        "--protocol",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json",
+        "--output",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\synthetic-summary-v2.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "started_at_utc": "2026-12-01T03:35:18.604584+00:00",
+      "finished_at_utc": "2026-12-01T03:35:19.036849+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "stdout_path": "evidence\\theme-04\\final-analyze.stdout.txt",
+      "stderr_path": "evidence\\theme-04\\final-analyze.stderr.txt"
+    },
+    {
+      "name": "final-negative-real",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "analyze",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json",
+        "--protocol",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json",
+        "--mode",
+        "real",
+        "--output",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\forbidden-real.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "started_at_utc": "2026-12-01T03:35:19.038290+00:00",
+      "finished_at_utc": "2026-12-01T03:35:19.238250+00:00",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "passed": true,
+      "stdout_path": "evidence\\theme-04\\final-negative-real.stdout.txt",
+      "stderr_path": "evidence\\theme-04\\final-negative-real.stderr.txt"
+    }
+  ],
+  "sha256": {
+    "personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py": "b9a489a9724ed9d32cc2b3ca4294c4a2ab59b5cfedd7ddb5b06a3999cbae08e3",
+    "personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\test_pilot_pipeline.py": "5dc74caeab6457182d9469a97f339846a1046b4b00f0b5e3b243f4d6b1a73276",
+    "personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json": "3d652091d5fc2d9e9aa3b14b3906bd3fe76cfcebb6ddc2925474053dddbf095c",
+    "personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json": "fb60e7c2482e4cb6b9dcb65fdc06892ff0dfa620c9b944d6788c69e6555ea3c2",
+    "personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\synthetic-summary-v2.json": "8f70f36ee940a60d28a7e81c65bfe63588a3b8f346b82472c70e702033554477"
+  },
+  "forbidden_real_output_exists": false,
+  "historical_hashes_before_final_schema_guard": {
+    "personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py": "1bb62566a1c9c14e0ed01a99c2d03bf7e1da54ad489821d27b912500a86e5873",
+    "personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\code\\theme-04\\test_pilot_pipeline.py": "4f920d87952b2efd241260d3a9291a55b64e3ea0854ded416de55feaa206fbbc",
+    "personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\data\\raw\\theme-04\\synthetic-fixture.json": "3d652091d5fc2d9e9aa3b14b3906bd3fe76cfcebb6ddc2925474053dddbf095c",
+    "personal\\capstone\\research-workflow\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json": "fb60e7c2482e4cb6b9dcb65fdc06892ff0dfa620c9b944d6788c69e6555ea3c2",
+    "personal\\capstone\\research-workflow\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\synthetic-summary.json": "41ab5ec18f1903d935f006de49487423a3c493dff3776e384a6a46d444391999"
+  }
+}

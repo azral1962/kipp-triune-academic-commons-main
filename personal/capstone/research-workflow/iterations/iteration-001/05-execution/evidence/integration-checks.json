@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-01",
+  "preparation_status": "pass",
+  "field_execution": "not_ready",
+  "overall_phase_status": "needs_input",
+  "checks": [
+    "All standard artifacts pass schema and placeholder validation; plan and both preparation workers current",
+    "All four input/protocol hashes unchanged",
+    "19 actual recorded commands; all expected outcomes met and every referenced log/artifact exists; negative exits retained",
+    "Final coordinator run25 tests passed on frozen code",
+    "Independent oracle, raw immutability and output/current-code hashes pass; synthetic summary makes no human-effect or feasibility claim",
+    "All 23 final-report/runbook/handoff local links resolve"
+  ],
+  "limits": [
+    "User confirmed field access/consent/staff unavailable and requested preparation only",
+    "No real participant observations or hypothesis evaluation",
+    "No CSV adapter, numerical missing-transfer bounds or field gate automation; see execution report",
+    "Kit/transfer rubric not expert-validated"
+  ],
+  "artifact_hashes": {
+    "iterations/iteration-001/05-execution/execution-report.md": "8512293fab2fe1a59e44027d3e779b735791865724b0d62b1d6665c4301765f5",
+    "iterations/iteration-001/05-execution/run-records.json": "3b407f284a366382718135c92e5a6554aa6632d40e00207f6cae0a44fc14fb2a",
+    "iterations/iteration-001/05-execution/coordination/handoff.md": "7e8d17a72ddf040611c4d99126472021d06813b9ae39373f6d42886cd780cb14",
+    "iterations/iteration-001/05-execution/RUNBOOK.md": "c9fbdac96cf6eca739241a378e30a760717659e3bab07d7562e070c2ecfe644a",
+    "iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py": "b9a489a9724ed9d32cc2b3ca4294c4a2ab59b5cfedd7ddb5b06a3999cbae08e3",
+    "iterations/iteration-001/05-execution/code/theme-04/test_pilot_pipeline.py": "5dc74caeab6457182d9469a97f339846a1046b4b00f0b5e3b243f4d6b1a73276"
+  }
+}

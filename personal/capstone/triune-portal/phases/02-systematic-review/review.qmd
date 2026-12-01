@@ -1,0 +1,25 @@
+---
+title: "Systematic Literature Review"
+format: [html, typst]
+---
+
+## Introduction and review questions
+[TODO]
+
+## Review methods
+Protocol, databases, dates, exact search strings, eligibility, screening, extraction, and quality assessment: [TODO]
+
+## Search and selection results
+[TODO]
+
+## Existing solutions, mechanisms, and performance
+[TODO]
+
+## Evidence synthesis, limitations, and candidate gaps
+[TODO]
+
+## Implications for the original hypothetical solution
+Separate demonstrated findings, recommendations, and new hypotheses: [TODO]
+
+## References
+[TODO]

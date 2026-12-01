@@ -1,0 +1,27 @@
+---
+title: "Research Presentation"
+format:
+  revealjs:
+    slide-number: true
+    title-slide: false
+  typst: default
+---
+
+## Target and Attention
+Readers, problem A, and desired B: [TODO]
+
+::: notes
+Speaking cues and estimated seconds: [TODO]
+:::
+
+## Interest
+Fundamental concept, literature, and gap: [TODO]
+
+## Desire
+Solution, actual evidence, and trade-offs: [TODO]
+
+## Triune Evolution
+Authentic versions and human corrections to AI output: [TODO]
+
+## Action
+First action, limitations, and next steps: [TODO]

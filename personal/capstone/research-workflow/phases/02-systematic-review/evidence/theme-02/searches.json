@@ -1,0 +1,403 @@
+[
+  {
+    "search_id": "NQ01",
+    "engine": "web.run search_query (web search; not named scholarly database)",
+    "exact_query": "\"hero's journey\" \"meaning in life\" study",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "planned",
+    "execution_count": 2,
+    "returned_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/36972106/",
+      "https://static1.squarespace.com/static/5e57f82eb306fc38c7637f33/t/64f22a0e9b657d6785502f5f/1693592079431/Hero%27s%2BJourney%2BPaper.pdf#page=9",
+      "https://www.lifescience.net/publications/246266/seeing-your-life-story-as-a-heros-journey-increase/",
+      "https://visualize.jove.com/36972106-seeing-your-life-story-as-a-heros-journey-increases-meaning-in-life",
+      "https://www.ethicalpsychology.com/2023/03/seeing-your-life-story-as-heros-journey.html?m=1",
+      "https://www.growkudos.com/publications/10.1037%25252Fpspa0000341/reader",
+      "https://www.scientificamerican.com/article/to-lead-a-meaningful-life-become-your-own-hero/",
+      "https://ethnos.app/works/6207658",
+      "https://www.researchgate.net/profile/Ben-Rogers-18/publication/367377960_Seeing_your_life_story_as_a_Hero%27s_Journey_increases_meaning_in_life/links/63e1a5c0af870646abe658aa/Seeing-Your-Life-Story-as-a-Heros-Journey-Increases-Meaning-in-Life.pdf#page=22",
+      "https://www.psypost.org/the-heros-journey-new-psychology-research-reveals-a-pathway-to-greater-life-meaning/",
+      "https://cincipsych.com/research",
+      "https://www.researchgate.net/publication/367377960_Seeing_your_life_story_as_a_Hero%27s_Journey_increases_meaning_in_life",
+      "https://www.ablesci.com/scholar/paper?id=rnPxG91pE",
+      "https://www.researchgate.net/publication/322543378_The_Nature_of_Narrative_Coherence_An_Empirical_Approach",
+      "https://www.researchgate.net/profile/Ben-Rogers-18/publication/367377960_Seeing_your_life_story_as_a_Hero%27s_Journey_increases_meaning_in_life/links/63e1a5c0af870646abe658aa/Seeing-Your-Life-Story-as-a-Heros-Journey-Increases-Meaning-in-Life.pdf#page=34",
+      "https://www.mountsinai.org/files/MSHealth/Assets/HS/Newsroom/Road-Resilience/HS-R2R-Life-Hero%27s-Journey.pdf#page=15",
+      "https://static1.squarespace.com/static/53d29678e4b04e06965e9423/t/69273c0154477b4646f6ce5e/1764178945488/well-being-chatbots-manuscript-09.25.25.pdf#page=12",
+      "https://www.scheller.gatech.edu/directory/faculty/chicas/herrison-chicas-vita.pdf#page=1",
+      "https://en.wikipedia.org/wiki/Hero%27s_journey",
+      "https://www.youtube.com/watch?v=ztjvsybZPe0",
+      "https://www.youtube.com/watch?v=5RvgWMIC9f4"
+    ],
+    "returned_urls_actually_inspected": [
+      "https://pubmed.ncbi.nlm.nih.gov/36972106/",
+      "https://static1.squarespace.com/static/5e57f82eb306fc38c7637f33/t/64f22a0e9b657d6785502f5f/1693592079431/Hero%27s%2BJourney%2BPaper.pdf#page=9"
+    ],
+    "limitations": "First reconnaissance used three-query batch; repeated individually to retain query-specific returned URL list. Counts describe surfaced URLs, not all index hits. Search excerpts inspected, selected primary originals opened separately; not every returned URL opened.",
+    "records": [
+      "N01"
+    ]
+  },
+  {
+    "search_id": "NQ02",
+    "engine": "web.run search_query (web search; not named scholarly database)",
+    "exact_query": "\"narrative identity\" agency communion redemption university students empirical",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "planned",
+    "execution_count": 2,
+    "returned_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/40542484/",
+      "https://onlinelibrary.wiley.com/doi/10.1111/jopy.70000",
+      "https://onlinelibrary.wiley.com/doi/full/10.1111/jopy.70000",
+      "https://vbn.aau.dk/ws/portalfiles/portal/513451718/Dunlop_et_al._2022_IJRLR_Vol._9_Issue_1.pdf#page=8",
+      "https://vbn.aau.dk/en/publications/motivational-and-affective-themes-in-the-life-stories-of-underser/",
+      "https://www.tandfonline.com/doi/abs/10.1080/15283488.2021.1957896",
+      "https://ejecs.org/index.php/JECS/article/view/2628?articlesBySimilarityPage=42",
+      "https://www.sciencedirect.com/science/article/pii/S0092656622000952",
+      "https://pubmed.ncbi.nlm.nih.gov/31648106/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988344/pdf/#page=1",
+      "https://vbn.aau.dk/files/513451718/Dunlop_et_al._2022_IJRLR_Vol._9_Issue_1.pdf#page=3",
+      "https://pure.hud.ac.uk/ws/files/18158763/Agency_and_Communion_in_the_rehabilitation_reedited_version_1_.pdf#page=2",
+      "https://cris.maastrichtuniversity.nl/en/publications/narrative-agency-and-communion-as-predictors-of-trait-and-state-s/",
+      "https://research.tilburguniversity.edu/en/publications/narrative-agency-and-communion-as-predictors-of-trait-and-state-s/",
+      "https://doi.org/10.1080/15298868.2021.1895301",
+      "https://vbn.aau.dk/ws/portalfiles/portal/513451718/Dunlop_et_al._2022_IJRLR_Vol._9_Issue_1.pdf#page=6",
+      "https://pure.au.dk/portal/files/266060133/Narrative_Identity_s_Nomological_Network_Published_PDF_2021.pdf#page=17",
+      "https://en.wikipedia.org/wiki/Narrative_identity"
+    ],
+    "returned_urls_actually_inspected": [
+      "https://pubmed.ncbi.nlm.nih.gov/40542484/",
+      "https://onlinelibrary.wiley.com/doi/10.1111/jopy.70000",
+      "https://onlinelibrary.wiley.com/doi/full/10.1111/jopy.70000",
+      "https://www.sciencedirect.com/science/article/pii/S0092656622000952",
+      "https://cris.maastrichtuniversity.nl/en/publications/narrative-agency-and-communion-as-predictors-of-trait-and-state-s/",
+      "https://research.tilburguniversity.edu/en/publications/narrative-agency-and-communion-as-predictors-of-trait-and-state-s/"
+    ],
+    "limitations": "First reconnaissance used three-query batch; repeated individually to retain query-specific returned URL list. Counts describe surfaced URLs, not all index hits. Search excerpts inspected, selected primary originals opened separately; not every returned URL opened.",
+    "records": [
+      "N02",
+      "N12"
+    ]
+  },
+  {
+    "search_id": "NQ03",
+    "engine": "web.run search_query (web search; not named scholarly database)",
+    "exact_query": "\"redemptive\" \"life stories\" \"well-being\" students",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "planned",
+    "execution_count": 2,
+    "returned_urls": [
+      "https://doi.org/10.1111/sode.70108",
+      "https://eric.ed.gov/?id=EJ1469588&q=336%2B",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0092656621001185",
+      "https://pubmed.ncbi.nlm.nih.gov/30637752/",
+      "https://repository.act.ac.rw/server/api/core/bitstreams/dfffe065-b312-4ab2-b09c-9b5ab75d617c/content#page=50",
+      "https://doi.org/10.1080/15427609.2006.9683363",
+      "https://digitalcommons.wayne.edu/mpq/vol70/iss3/9/",
+      "https://vbn.aau.dk/ws/portalfiles/portal/513451718/Dunlop_et_al._2022_IJRLR_Vol._9_Issue_1.pdf#page=8",
+      "https://www.sciencedirect.com/science/article/pii/S0092656621000155",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12382990/",
+      "https://sites.utexas.edu/psyhonors18/honors-2023-home/2023-guptaabstract/",
+      "https://www.collectionscanada.gc.ca/obj/thesescanada/vol2/OSTCB/TC-OSTCB-3954.pdf#page=16",
+      "https://discover.hsls.pitt.edu/vivisimo/cgi-bin/query-meta?action=list&id=N5181&sec=1780873287&sw=%7CUniversity+Students%7C&v%3Afile=viv_2TEwpe&v%3Aframe=list&v%3Astate=root%7CN5181",
+      "https://sites.utexas.edu/psyhonors18/wp-content/uploads/sites/4481/2023/12/NeerulGupta_HonorsThesis2023.pdf#page=4",
+      "https://discover.hsls.pitt.edu/vivisimo/cgi-bin/query-meta?action=list&id=N3283&sec=1781412932&sw=%7CCommunity-led%7CPostpartum%7CHow+Students%E2%80%99+College%7C&v%3Afile=viv_ZDstN2&v%3Aframe=list&v%3Astate=%28root-0-999%28N3355%29%28N3380%29%28N3693%29%29%7CN3283",
+      "https://www.transformativeself.org/_files/ugd/b6fe38_010acea65b354b41a0b7be3ca2aedada.pdf#page=4",
+      "https://pure.hud.ac.uk/ws/files/69723998/HARRIS_THESIS.pdf#page=34",
+      "https://www.northwestern.edu/magazine/winter2005/feature/redemption_print.html",
+      "https://www.youtube.com/watch?v=lqfinLHBMtU",
+      "https://en.wikipedia.org/wiki/Narrative_identity",
+      "https://en.wikipedia.org/wiki/Dan_P._McAdams"
+    ],
+    "returned_urls_actually_inspected": [
+      "https://doi.org/10.1111/sode.70108",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0092656621001185",
+      "https://pubmed.ncbi.nlm.nih.gov/30637752/"
+    ],
+    "limitations": "First reconnaissance used three-query batch; repeated individually to retain query-specific returned URL list. Counts describe surfaced URLs, not all index hits. Search excerpts inspected, selected primary originals opened separately; not every returned URL opened.",
+    "records": [
+      "N08",
+      "N09",
+      "N14"
+    ]
+  },
+  {
+    "search_id": "NQ04",
+    "engine": "web.run search_query (web search; not named scholarly database)",
+    "exact_query": "\"goal setting\" university students randomized academic performance Morisano",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "planned",
+    "execution_count": 2,
+    "returned_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/20230067/",
+      "https://www.erim.eur.nl/fileadmin/user_upload/Morisano_et_al.__2010__-_Setting__elaborating__and_reflecting_on_personal_goals_improves_academic_performance.pdf#page=1",
+      "https://www.tandfonline.com/doi/full/10.1080/19345747.2018.1517849",
+      "https://www.nber.org/system/files/working_papers/w23738/w23738.pdf#page=2",
+      "https://oreopoulos.faculty.economics.utoronto.ca/wp-content/uploads/2020/05/dobronyi-et-al-goal-setting-academic-reminders-and-college-success-jree-2019.pdf#page=2",
+      "https://www.nber.org/papers/w23738",
+      "https://eric.ed.gov/?id=EJ1212132",
+      "https://onlinelibrary.wiley.com/doi/full/10.1111/geer.12199",
+      "https://irs.princeton.edu/sites/g/files/toruqf276/files/event/uploads/Oreopoulos%20%20Petronijevic%20January%202017.pdf#page=9",
+      "https://openurl.ebsco.com/contentitem/doi%3A10.1080/19345747.2018.1517849?id=ebsco%3Adoi%3A10.1080%2F19345747.2018.1517849&sid=ebsco%3Aplink%3Acrawler",
+      "https://www.tandfonline.com/doi/abs/10.1080/19345747.2018.1517849",
+      "https://www.erim.eur.nl/fileadmin/user_upload/Morisano_et_al.__2010__-_Setting__elaborating__and_reflecting_on_personal_goals_improves_academic_performance.pdf#page=6",
+      "https://bpb-us-e1.wpmucdn.com/websites.uta.edu/dist/1/4994/files/2021/07/Appendix_B-Intervention-Literature.xls_.pdf#page=6",
+      "https://www.scilit.com/scholars/019f267bd0c57279bc6251b1bf2505bf",
+      "https://ies.ed.gov/ncee/wwc/Study/81535",
+      "https://www.sciencedirect.com/science/article/pii/S0272775724000888",
+      "https://causalclaims.trfetzer.com/paper/w23738.html",
+      "https://ies.ed.gov/ncee/wwc/study/90267",
+      "https://en.wikipedia.org/wiki/Goal_setting",
+      "https://es.wikipedia.org/wiki/Establecimiento_de_objetivos"
+    ],
+    "returned_urls_actually_inspected": [
+      "https://pubmed.ncbi.nlm.nih.gov/20230067/",
+      "https://www.erim.eur.nl/fileadmin/user_upload/Morisano_et_al.__2010__-_Setting__elaborating__and_reflecting_on_personal_goals_improves_academic_performance.pdf#page=1",
+      "https://www.tandfonline.com/doi/full/10.1080/19345747.2018.1517849",
+      "https://oreopoulos.faculty.economics.utoronto.ca/wp-content/uploads/2020/05/dobronyi-et-al-goal-setting-academic-reminders-and-college-success-jree-2019.pdf#page=2"
+    ],
+    "limitations": "First reconnaissance used three-query batch; repeated individually to retain query-specific returned URL list. Counts describe surfaced URLs, not all index hits. Search excerpts inspected, selected primary originals opened separately; not every returned URL opened.",
+    "records": [
+      "N03",
+      "N07",
+      "N10",
+      "N11"
+    ]
+  },
+  {
+    "search_id": "NQ05",
+    "engine": "web.run search_query (web search; not named scholarly database)",
+    "exact_query": "\"self-regulated learning\" university students randomized intervention reflection",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "planned",
+    "execution_count": 2,
+    "returned_urls": [
+      "https://www.tandfonline.com/doi/full/10.1080/14623943.2023.2264195",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10233063/",
+      "https://research-portal.uu.nl/files/270628621/1-s2.0-S036013152500209X-main.pdf#page=1",
+      "https://doi.org/10.1080/14623943.2023.2264195?trk=article-ssr-frontend-pulse_little-text-block",
+      "https://research-portal.uu.nl/en/publications/enhancing-goal-attainment-in-higher-education-with-a-scripted-con/",
+      "https://pubmed.ncbi.nlm.nih.gov/16238871/",
+      "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1125873/full",
+      "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003204924",
+      "https://ora.ox.ac.uk/objects/uuid%3A2e8b74b0-3e06-4759-a0de-25b7be1ec221",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0959475207000953",
+      "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1125873/full?trk=article-ssr-frontend-pulse_little-text-block",
+      "https://www.sciencedirect.com/science/article/pii/S1041608019300408",
+      "https://www.uni-trier.de/fileadmin/fb1/prof/PSY/SUK/1-s2.0-S1096751622000288-main.pdf#page=3",
+      "https://open.metu.edu.tr/handle/11511/22839",
+      "https://jscholarship.library.jhu.edu/server/api/core/bitstreams/61bcacf6-31b7-4bc3-b37e-69810e4e9ea2/content#page=99",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10233063/pdf/#page=8",
+      "https://www.pedocs.de/volltexte/2025/32952/pdf/The_Int_and_High_Edu_2022_Theobald_u.a._How_am_I_going_and_where_to_next.pdf#page=3",
+      "https://tuprints.ulb.tu-darmstadt.de/bitstreams/adf66377-eb99-4b63-85f6-6e4a3a9738b6/download#page=96",
+      "https://www.youtube.com/watch?v=pjPLYVxiV1s",
+      "https://www.youtube.com/watch?v=DaOQ3-7gDEQ"
+    ],
+    "returned_urls_actually_inspected": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10233063/",
+      "https://research-portal.uu.nl/files/270628621/1-s2.0-S036013152500209X-main.pdf#page=1",
+      "https://research-portal.uu.nl/en/publications/enhancing-goal-attainment-in-higher-education-with-a-scripted-con/",
+      "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1125873/full"
+    ],
+    "limitations": "First reconnaissance used three-query batch; repeated individually to retain query-specific returned URL list. Counts describe surfaced URLs, not all index hits. Search excerpts inspected, selected primary originals opened separately; not every returned URL opened.",
+    "records": [
+      "N04",
+      "N13",
+      "N15"
+    ]
+  },
+  {
+    "search_id": "NQ06",
+    "engine": "web.run search_query (web search; not named scholarly database)",
+    "exact_query": "\"life crafting\" university students intervention goal setting academic",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "planned",
+    "execution_count": 2,
+    "returned_urls": [
+      "https://www.rotterdamuas.com/research/projects-and-publications/urban-talent/social-inclusion2/goalsetting/results/",
+      "https://www.rotterdamuas.com/research/projects-and-publications/urban-talent/social-inclusion2/goalsetting/project/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6923189/",
+      "https://open-publishing.org/journals/index.php/jutlp/article/view/2417",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10701914/",
+      "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02778/full",
+      "https://www.rsm.nl/fileadmin/Faculty-Research/Departments/PhD_programme/PT-PhD_TOPIC_2_M.C._Schippers_2025.pdf#page=2",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7286028/",
+      "https://pubmed.ncbi.nlm.nih.gov/31920827/",
+      "https://journals.sagepub.com/doi/10.1177/21676968241252196",
+      "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/3ea5ad52-aca7-45bb-aec2-733399f6c451/content#page=3",
+      "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.01063/full",
+      "https://ggia.berkeley.edu/practice/practice_as_pdf/life_crafting?printPractice=Y",
+      "https://pure.tue.nl/ws/portalfiles/portal/303573146/Master_Thesis_Deniz_Yildirim.pdf#page=9",
+      "https://repub.eur.nl/pub/123042/Repub-123042-OA.pdf#page=8",
+      "https://doi.org/10.3389%2Ffpsyg.2023.1271188",
+      "https://pure.eur.nl/files/180292580/Engaging_students_with_the_SDGs.pdf#page=9",
+      "https://research.hva.nl/files/45520831/WEB_INH_OMS_Academic_Thriving_1221615446_1_.pdf#page=79"
+    ],
+    "returned_urls_actually_inspected": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6923189/",
+      "https://open-publishing.org/journals/index.php/jutlp/article/view/2417",
+      "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02778/full",
+      "https://journals.sagepub.com/doi/10.1177/21676968241252196",
+      "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/3ea5ad52-aca7-45bb-aec2-733399f6c451/content#page=3",
+      "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.01063/full"
+    ],
+    "limitations": "First reconnaissance used three-query batch; repeated individually to retain query-specific returned URL list. Counts describe surfaced URLs, not all index hits. Search excerpts inspected, selected primary originals opened separately; not every returned URL opened.",
+    "records": [
+      "N05",
+      "N06",
+      "N16",
+      "N17"
+    ]
+  },
+  {
+    "search_id": "NT01",
+    "engine": "web.run search_query",
+    "exact_query": "\"Seeing Your Life Story\" \"Rogers\" pdf site:wharton.upenn.edu",
+    "seached_at": "2026-12-01",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [],
+    "returned_urls_actually_inspected": [],
+    "limitations": "Batched targeted follow-up; lists selected inspected primary URLs only, not full returned-results count. Empty list means no primary full text selected from that subquery.",
+    "records": [
+      "N01"
+    ]
+  },
+  {
+    "search_id": "NT02",
+    "engine": "web.run search_query",
+    "exact_query": "\"Seeing your life story as a Hero\" pdf site:unc.edu",
+    "seached_at": "2026-12-01",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [],
+    "returned_urls_actually_inspected": [],
+    "limitations": "Batched targeted follow-up; lists selected inspected primary URLs only, not full returned-results count. Empty list means no primary full text selected from that subquery.",
+    "records": [
+      "N01"
+    ]
+  },
+  {
+    "search_id": "NT03",
+    "engine": "web.run search_query",
+    "exact_query": "\"Narrative Agency and Communion\" \"70000\" authors",
+    "seached_at": "2026-12-01",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://onlinelibrary.wiley.com/doi/full/10.1111/jopy.70000",
+      "https://cris.maastrichtuniversity.nl/en/publications/narrative-agency-and-communion-as-predictors-of-trait-and-state-s/"
+    ],
+    "returned_urls_actually_inspected": [
+      "https://onlinelibrary.wiley.com/doi/full/10.1111/jopy.70000",
+      "https://cris.maastrichtuniversity.nl/en/publications/narrative-agency-and-communion-as-predictors-of-trait-and-state-s/"
+    ],
+    "limitations": "Batched targeted follow-up; lists selected inspected primary URLs only, not full returned-results count. Empty list means no primary full text selected from that subquery.",
+    "records": [
+      "N02"
+    ]
+  },
+  {
+    "search_id": "NT04",
+    "engine": "web.run search_query",
+    "exact_query": "\"Morisano\" \"2010\" \"a0018478\" pdf",
+    "seached_at": "2026-12-01",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://www.erim.eur.nl/fileadmin/user_upload/Morisano_et_al.__2010__-_Setting__elaborating__and_reflecting_on_personal_goals_improves_academic_performance.pdf"
+    ],
+    "returned_urls_actually_inspected": [
+      "https://www.erim.eur.nl/fileadmin/user_upload/Morisano_et_al.__2010__-_Setting__elaborating__and_reflecting_on_personal_goals_improves_academic_performance.pdf"
+    ],
+    "limitations": "Batched targeted follow-up; lists selected inspected primary URLs only, not full returned-results count. Empty list means no primary full text selected from that subquery.",
+    "records": [
+      "N07"
+    ]
+  },
+  {
+    "search_id": "NT05",
+    "engine": "web.run search_query",
+    "exact_query": "\"Life Crafting\" Schippers Scheepers Peterson 2015 2019 academic performance pdf",
+    "seached_at": "2026-12-01",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://www.nature.com/articles/palcomms201514",
+      "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02778/full"
+    ],
+    "returned_urls_actually_inspected": [
+      "https://www.nature.com/articles/palcomms201514",
+      "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02778/full"
+    ],
+    "limitations": "Batched targeted follow-up; lists selected inspected primary URLs only, not full returned-results count. Empty list means no primary full text selected from that subquery.",
+    "records": [
+      "N10",
+      "N06"
+    ]
+  },
+  {
+    "search_id": "NT06",
+    "engine": "web.run search_query",
+    "exact_query": "\"A scalable goal-setting intervention closes\" full text PMC",
+    "seached_at": "2026-12-01",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://www.nature.com/articles/palcomms201514"
+    ],
+    "returned_urls_actually_inspected": [
+      "https://www.nature.com/articles/palcomms201514"
+    ],
+    "limitations": "Batched targeted follow-up; lists selected inspected primary URLs only, not full returned-results count. Empty list means no primary full text selected from that subquery.",
+    "records": [
+      "N10"
+    ]
+  },
+  {
+    "search_id": "NT07",
+    "engine": "web.run search_query",
+    "exact_query": "\"Setting, Elaborating, and Reflecting\" filetype:pdf -site:scribd.com -site:erim.eur.nl",
+    "seached_at": "2026-12-01",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [],
+    "returned_urls_actually_inspected": [],
+    "limitations": "Batched targeted follow-up; lists selected inspected primary URLs only, not full returned-results count. Empty list means no primary full text selected from that subquery.",
+    "records": [
+      "N07"
+    ]
+  },
+  {
+    "search_id": "NT08",
+    "engine": "web.run search_query",
+    "exact_query": "\"Reflective Goal-setting Improves Academic Performance\" Dekker Schippers 2023",
+    "seached_at": "2026-12-01",
+    "searched_at": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "kind": "targeted",
+    "returned_urls": [
+      "https://pure.hva.nl/ws/portalfiles/portal/48093023/Reflective_Goal-setting_Improves_Academic_Performance_in_Teacher_and_Business_Education_A_Large-scale_Field_Experiment_1_.pdf"
+    ],
+    "returned_urls_actually_inspected": [
+      "https://pure.hva.nl/ws/portalfiles/portal/48093023/Reflective_Goal-setting_Improves_Academic_Performance_in_Teacher_and_Business_Education_A_Large-scale_Field_Experiment_1_.pdf"
+    ],
+    "limitations": "Batched targeted follow-up; lists selected inspected primary URLs only, not full returned-results count. Empty list means no primary full text selected from that subquery.",
+    "records": [
+      "N03"
+    ]
+  }
+]

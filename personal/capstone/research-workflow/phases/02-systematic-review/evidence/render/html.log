@@ -1,0 +1,22 @@
+
+pandoc --output review.html
+  to: html
+  standalone: true
+  embed-resources: true
+  section-divs: true
+  html-math-method: mathjax
+  wrap: none
+  default-image-extension: png
+  toc: true
+  
+metadata
+  document-css: false
+  link-citations: true
+  date-format: long
+  lang: id
+  title: Kisah Hidup, Pengarahan Belajar, dan Dukungan Relasional
+  subtitle: Tinjauan bukti terstruktur dengan pencarian sistematis terbatas
+  date: '2026-12-01'
+  
+Output created: review.html
+

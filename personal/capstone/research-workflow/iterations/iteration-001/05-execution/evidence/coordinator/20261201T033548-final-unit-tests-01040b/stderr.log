@@ -1,0 +1,30 @@
+test_aggregate_permission_absent_suppresses_withdrawal_bounds (test_pilot_pipeline.PipelineTests.test_aggregate_permission_absent_suppresses_withdrawal_bounds) ... ok
+test_artifact_identity_refused_even_with_matching_hash (test_pilot_pipeline.PipelineTests.test_artifact_identity_refused_even_with_matching_hash) ... ok
+test_bootstrap_reproducible_10000_participant_resamples (test_pilot_pipeline.PipelineTests.test_bootstrap_reproducible_10000_participant_resamples) ... ok
+test_cli_no_raw_overwrite_and_real_refusal (test_pilot_pipeline.PipelineTests.test_cli_no_raw_overwrite_and_real_refusal) ... ok
+test_completion_components_refused (test_pilot_pipeline.PipelineTests.test_completion_components_refused) ... ok
+test_counts_below_retained_refused (test_pilot_pipeline.PipelineTests.test_counts_below_retained_refused) ... ok
+test_cycle_and_scores_domain_refused (test_pilot_pipeline.PipelineTests.test_cycle_and_scores_domain_refused) ... ok
+test_deleted_individualized_roster_refused (test_pilot_pipeline.PipelineTests.test_deleted_individualized_roster_refused) ... ok
+test_duplicate_participant_and_slot_refused (test_pilot_pipeline.PipelineTests.test_duplicate_participant_and_slot_refused) ... ok
+test_empty_roster_refused (test_pilot_pipeline.PipelineTests.test_empty_roster_refused) ... ok
+test_fixture_and_primary_arithmetic_raw_immutable (test_pilot_pipeline.PipelineTests.test_fixture_and_primary_arithmetic_raw_immutable) ... ok
+test_fixture_refuses_overwrite (test_pilot_pipeline.PipelineTests.test_fixture_refuses_overwrite) ... ok
+test_hash_tampering_refused (test_pilot_pipeline.PipelineTests.test_hash_tampering_refused) ... ok
+test_invalid_form_orders_refuse_without_crashing (test_pilot_pipeline.PipelineTests.test_invalid_form_orders_refuse_without_crashing) ... ok
+test_late_action_refused_even_with_matching_hash (test_pilot_pipeline.PipelineTests.test_late_action_refused_even_with_matching_hash) ... ok
+test_malformed_unhashable_schema_refused_without_crashing (test_pilot_pipeline.PipelineTests.test_malformed_unhashable_schema_refused_without_crashing) ... ok
+test_missing_statuses_preserved_not_behavior_zero (test_pilot_pipeline.PipelineTests.test_missing_statuses_preserved_not_behavior_zero) ... ok
+test_path_escape_refused (test_pilot_pipeline.PipelineTests.test_path_escape_refused) ... ok
+test_precommitment_start_refused (test_pilot_pipeline.PipelineTests.test_precommitment_start_refused) ... ok
+test_rater_disagreement_requires_recorded_adjudication (test_pilot_pipeline.PipelineTests.test_rater_disagreement_requires_recorded_adjudication) ... ok
+test_real_readiness_refused_even_with_real_label (test_pilot_pipeline.PipelineTests.test_real_readiness_refused_even_with_real_label) ... ok
+test_transfer_independent_and_missing_row_denominator (test_pilot_pipeline.PipelineTests.test_transfer_independent_and_missing_row_denominator) ... ok
+test_unaided_missing_scores_excluded_not_zero (test_pilot_pipeline.PipelineTests.test_unaided_missing_scores_excluded_not_zero) ... ok
+test_verified_without_artifact_or_two_ratings_refused (test_pilot_pipeline.PipelineTests.test_verified_without_artifact_or_two_ratings_refused) ... ok
+test_withdrawal_aggregate_only_bounds_and_bootstrap_minimum (test_pilot_pipeline.PipelineTests.test_withdrawal_aggregate_only_bounds_and_bootstrap_minimum) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 2.709s
+
+OK

@@ -1,0 +1,712 @@
+{
+  "schema_version": 1,
+  "tasks": {
+    "phases/01-initial-perspective/plan": {
+      "status": "complete",
+      "summary": "Rencana koordinasi Fase 01 disusun dari input asli dan kontrak sembilan fase.",
+      "evidence": [
+        "input/perspective.md",
+        "input/myidea.txt",
+        "phases/01-initial-perspective/coordination/plan.md",
+        "phases/01-initial-perspective/evidence/input-hashes.json"
+      ],
+      "checks": [
+        "Memeriksa state awal: belum ada tugas yang selesai.",
+        "Membaca panduan skill, referensi kapabilitas, panduan runner, dan docs/uas.qmd.",
+        "Menyimpan salinan byte input dan hash SHA-256 sebelum worker mulai.",
+        "Membatasi eksekusi pada framing Fase 01 dan dua worker yang ditetapkan workflow."
+      ],
+      "issues": [
+        "Klaim empiris pada input belum diverifikasi; ini bukan penghalang penyusunan brief hipotesis."
+      ],
+      "updated_at": "2026-11-30T23:28:19.611254+00:00",
+      "run_dir": "runs/20261130T232819-463c16af",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb"
+      },
+      "outputs": {
+        "phases/01-initial-perspective/coordination/plan.md": "47bd32e394cfa7355ff1ce8b3b3dd1a57bdaaf35c4ccb97401ab41d10af94d93"
+      }
+    },
+    "phases/01-initial-perspective/theme-06": {
+      "status": "complete",
+      "summary": "Worker AI Tema 06 menyelesaikan laporan framing Fase 01; hasil telah dibaca koordinator.",
+      "evidence": [
+        "input/perspective.md",
+        "input/myidea.txt",
+        "phases/01-initial-perspective/coordination/plan.md",
+        "phases/01-initial-perspective/workers/theme-06.md",
+        "phases/01-initial-perspective/evidence/input-hashes.json"
+      ],
+      "checks": [
+        "Worker melaporkan membaca enam sumber K/S/P tema, prompt aktual, input, referensi kapabilitas, dan docs/uas.qmd.",
+        "Koordinator membaca laporan final dan memeriksa konsistensi gagasan dengan input.",
+        "Pemeriksaan lokal: keenam ID CI tersedia, prinsip penulis serta sasaran STI ITB dipertahankan, dan tidak ada placeholder terlarang.",
+        "Hash SHA-256 kedua input cocok dengan snapshot sebelum delegasi."
+      ],
+      "issues": [
+        "Kondisi mahasiswa, relevansi AI, sebab masalah, dan efektivitas solusi belum diverifikasi.",
+        "Baseline, instrumen, bobot dan ambang keberhasilan belum dipilih.",
+        "Status complete menyatakan analisis framing selesai, bukan persetujuan penulis atau validasi ilmiah."
+      ],
+      "updated_at": "2026-11-30T23:32:06.231919+00:00",
+      "run_dir": "runs/20261130T233206-842056d9",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/01-initial-perspective/coordination/plan.md": "47bd32e394cfa7355ff1ce8b3b3dd1a57bdaaf35c4ccb97401ab41d10af94d93"
+      },
+      "outputs": {
+        "phases/01-initial-perspective/workers/theme-06.md": "3ea719fb07d08275410e1ff5bddfaf6a315b3892bf91709dac286c2b146fb3e9"
+      }
+    },
+    "phases/01-initial-perspective/theme-03": {
+      "status": "complete",
+      "summary": "Worker AI Tema 03 menyelesaikan laporan framing Fase 01; hasil telah dibaca koordinator.",
+      "evidence": [
+        "input/perspective.md",
+        "input/myidea.txt",
+        "phases/01-initial-perspective/coordination/plan.md",
+        "phases/01-initial-perspective/workers/theme-03.md",
+        "phases/01-initial-perspective/evidence/input-hashes.json"
+      ],
+      "checks": [
+        "Worker melaporkan membaca enam sumber K/S/P tema, prompt aktual, input, referensi kapabilitas, dan docs/uas.qmd.",
+        "Koordinator membaca laporan final dan memeriksa konsistensi gagasan dengan input.",
+        "Pemeriksaan lokal: keenam ID CI tersedia, prinsip penulis serta sasaran STI ITB dipertahankan, dan tidak ada placeholder terlarang.",
+        "Hash SHA-256 kedua input cocok dengan snapshot sebelum delegasi."
+      ],
+      "issues": [
+        "Kondisi mahasiswa, relevansi AI, sebab masalah, dan efektivitas solusi belum diverifikasi.",
+        "Baseline, instrumen, bobot dan ambang keberhasilan belum dipilih.",
+        "Status complete menyatakan analisis framing selesai, bukan persetujuan penulis atau validasi ilmiah."
+      ],
+      "updated_at": "2026-11-30T23:32:06.289490+00:00",
+      "run_dir": "runs/20261130T233206-8a9c25d2",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/01-initial-perspective/coordination/plan.md": "47bd32e394cfa7355ff1ce8b3b3dd1a57bdaaf35c4ccb97401ab41d10af94d93"
+      },
+      "outputs": {
+        "phases/01-initial-perspective/workers/theme-03.md": "82413ba1af8a5455477704e8a08239fcace8cffc60be4c4382d397dc0b1bda19"
+      }
+    },
+    "phases/01-initial-perspective/integrate": {
+      "status": "complete",
+      "summary": "Fase 01 terintegrasi menjadi brief hipotesis awal dan handoff Fase 02; seluruh tugas framing telah diperiksa.",
+      "evidence": [
+        "phases/01-initial-perspective/coordination/plan.md",
+        "phases/01-initial-perspective/workers/theme-06.md",
+        "phases/01-initial-perspective/workers/theme-03.md",
+        "phases/01-initial-perspective/brief.md",
+        "phases/01-initial-perspective/coordination/handoff.md",
+        "input/perspective.md",
+        "input/myidea.txt",
+        "phases/01-initial-perspective/evidence/integration-checks.json",
+        "phases/01-initial-perspective/evidence/coordinator-sources.json"
+      ],
+      "checks": [
+        "All five phase deliverables exist and contain no forbidden template markers.",
+        "All seven brief requirements are filled.",
+        "Original perspective.md and myidea.txt match pre-delegation SHA-256 and byte snapshots.",
+        "Original reader population and three narrative principles retained.",
+        "Research question, two framings, alternatives, six empirical claim records, and evidence gaps present.",
+        "Both final worker reports independently read by parent coordinator.",
+        "All local Markdown links in integrated brief and handoff resolve.",
+        "Runner prerequisites for integrate are satisfied."
+      ],
+      "issues": [
+        "Kondisi lokal, relevansi AI, dan efektivitas solusi masih hipotesis yang memerlukan verifikasi.",
+        "Ukuran hasil, bobot, dan rancangan intervensi belum ditetapkan; menjadi kebutuhan fase selanjutnya.",
+        "Penyelesaian fase tidak menyatakan persetujuan penulis terhadap seluruh elaborasi atau validasi ilmiah."
+      ],
+      "updated_at": "2026-11-30T23:33:45.300716+00:00",
+      "run_dir": "runs/20261130T233345-6c990098",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/01-initial-perspective/workers/theme-06.md": "3ea719fb07d08275410e1ff5bddfaf6a315b3892bf91709dac286c2b146fb3e9",
+        "phases/01-initial-perspective/workers/theme-03.md": "82413ba1af8a5455477704e8a08239fcace8cffc60be4c4382d397dc0b1bda19"
+      },
+      "outputs": {
+        "phases/01-initial-perspective/brief.md": "244e26087bc3c09153722080c7d9f35a51a5f58018e2e1705c31f8b6f205b3c1",
+        "phases/01-initial-perspective/coordination/handoff.md": "488eacb6d00e483263ae24964cea3390d4c7e5742a35b3b470598457bcff35b1"
+      }
+    },
+    "phases/02-systematic-review/plan": {
+      "status": "complete",
+      "summary": "Protokol operasional dan pembagian kerja Fase02 disusun sebelum pencarian.",
+      "evidence": [
+        "phases/02-systematic-review/coordination/plan.md",
+        "phases/02-systematic-review/evidence/input-hashes.json",
+        "phases/01-initial-perspective/brief.md"
+      ],
+      "checks": [
+        "Fase01 lengkap dan hash input tersedia.",
+        "Menetapkan dua belas query awal, kriteria, sumber akses dan batas klaim sebelum pencarian.",
+        "Membaca panduan skill dan artefak K-R02/P-R01/P-R02 untuk protokol sumber."
+      ],
+      "issues": [
+        "Akses basis data berlangganan tidak diasumsikan tersedia; cakupan pencarian aktual wajib dilaporkan."
+      ],
+      "updated_at": "2026-11-30T23:52:46.532620+00:00",
+      "run_dir": "runs/20261130T235246-240268c4",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/01-initial-perspective/brief.md": "244e26087bc3c09153722080c7d9f35a51a5f58018e2e1705c31f8b6f205b3c1"
+      },
+      "outputs": {
+        "phases/02-systematic-review/coordination/plan.md": "bf871cb767e53c8bc03e9339d61abd718844bb396c828f28580c21827a26d59c"
+      }
+    },
+    "phases/02-systematic-review/theme-02": {
+      "status": "complete",
+      "summary": "Worker Tema02 menyelesaikan pencarian terencana, ekstraksi sumber primer, dan laporan; koordinator membaca laporan serta registry.",
+      "evidence": [
+        "phases/02-systematic-review/workers/theme-02.md",
+        "phases/02-systematic-review/evidence/theme-02/studies.json",
+        "phases/02-systematic-review/evidence/theme-02/searches.json"
+      ],
+      "checks": [
+        "Koordinator membaca laporan worker final dan seluruh metadata/ekstraksi studi.",
+        "Memeriksa keunikan ID dan jumlah registry aktual.",
+        "Keterbatasan akses, sumber hanya abstrak, dan perbedaan kausal/asosiatif dicatat.",
+        "Tidak ada placeholder terlarang pada laporan."
+      ],
+      "issues": [
+        "Tidak ada screening manusia independen atau bukti lokal STIITB.",
+        "Tugas worker selesai bukan validasi solusi; adjudikasi akses koordinator dapat mengubah pilihan inti."
+      ],
+      "updated_at": "2026-12-01T00:00:16.710943+00:00",
+      "run_dir": "runs/20261201T000016-2581562b",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/01-initial-perspective/brief.md": "244e26087bc3c09153722080c7d9f35a51a5f58018e2e1705c31f8b6f205b3c1",
+        "phases/02-systematic-review/coordination/plan.md": "bf871cb767e53c8bc03e9339d61abd718844bb396c828f28580c21827a26d59c"
+      },
+      "outputs": {
+        "phases/02-systematic-review/workers/theme-02.md": "df7c2da7f233e08e5a0e6af38152bcc4673d361b409107cdc5f4ca5d3d96ea6e"
+      }
+    },
+    "phases/02-systematic-review/theme-06": {
+      "status": "complete",
+      "summary": "Worker Tema06 menyelesaikan pencarian terencana, ekstraksi sumber primer, dan laporan; koordinator membaca laporan serta registry.",
+      "evidence": [
+        "phases/02-systematic-review/workers/theme-06.md",
+        "phases/02-systematic-review/evidence/theme-06/studies.json",
+        "phases/02-systematic-review/evidence/theme-06/searches.json"
+      ],
+      "checks": [
+        "Koordinator membaca laporan worker final dan seluruh metadata/ekstraksi studi.",
+        "Memeriksa keunikan ID dan jumlah registry aktual.",
+        "Keterbatasan akses, sumber hanya abstrak, dan perbedaan kausal/asosiatif dicatat.",
+        "Tidak ada placeholder terlarang pada laporan."
+      ],
+      "issues": [
+        "Tidak ada screening manusia independen atau bukti lokal STIITB.",
+        "Tugas worker selesai bukan validasi solusi; adjudikasi akses koordinator dapat mengubah pilihan inti."
+      ],
+      "updated_at": "2026-12-01T00:00:16.787716+00:00",
+      "run_dir": "runs/20261201T000016-0621dc47",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/01-initial-perspective/brief.md": "244e26087bc3c09153722080c7d9f35a51a5f58018e2e1705c31f8b6f205b3c1",
+        "phases/02-systematic-review/coordination/plan.md": "bf871cb767e53c8bc03e9339d61abd718844bb396c828f28580c21827a26d59c"
+      },
+      "outputs": {
+        "phases/02-systematic-review/workers/theme-06.md": "be0b3b957590648665611a1cb7fe15f69bfd43b94ea1cd1364a342e2ac6e44cb"
+      }
+    },
+    "phases/02-systematic-review/theme-04": {
+      "status": "complete",
+      "summary": "Tema04 menyelesaikan audit ekstraksi, spotcheck primer sembilan paper dan rekonsiliasi CSVfinal.",
+      "evidence": [
+        "phases/02-systematic-review/workers/theme-04.md",
+        "phases/02-systematic-review/code/theme-04/audit_evidence.py",
+        "phases/02-systematic-review/evidence/theme-04/final-reconciliation.json",
+        "phases/02-systematic-review/evidence/theme-04/source-checks.json"
+      ],
+      "checks": [
+        "Koordinator membaca laporan dan rekonsiliasi final.",
+        "Pemeriksaan konsistensi final JSON/CSV lulus;10inti/34kandidat/21outcome/39rekamanquery.",
+        "Sumberchecks membedakan efek aktif/null, endpoint, denominator, dan konteks."
+      ],
+      "issues": [
+        "N02 belum diverifikasi primer secara independen oleh auditor kedua.",
+        "Tidak ada meta-analisis, replikasi data artikel, penilaian risiko bias formal, atau screening manusia independen."
+      ],
+      "updated_at": "2026-12-01T00:02:55.086663+00:00",
+      "run_dir": "runs/20261201T000255-6ebf14ce",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/01-initial-perspective/brief.md": "244e26087bc3c09153722080c7d9f35a51a5f58018e2e1705c31f8b6f205b3c1",
+        "phases/02-systematic-review/coordination/plan.md": "bf871cb767e53c8bc03e9339d61abd718844bb396c828f28580c21827a26d59c"
+      },
+      "outputs": {
+        "phases/02-systematic-review/workers/theme-04.md": "e9c786f343d638d9d57723b832e73964ba3fad438d2dfbbd87071bff0faecc96"
+      }
+    },
+    "phases/02-systematic-review/integrate": {
+      "status": "complete",
+      "summary": "Fase02 selesai pada cakupan pencarian sistematis terbatas:10paperprimer,log39query45eksekusi,registry34kandidat,21outcome,paperHTML/PDF6halaman.",
+      "evidence": [
+        "phases/02-systematic-review/review-protocol.md",
+        "phases/02-systematic-review/search-log.csv",
+        "phases/02-systematic-review/screening.csv",
+        "phases/02-systematic-review/evidence-matrix.csv",
+        "phases/02-systematic-review/review.qmd",
+        "phases/02-systematic-review/coordination/handoff.md",
+        "phases/02-systematic-review/review.pdf",
+        "phases/02-systematic-review/review.html",
+        "phases/02-systematic-review/evidence/integration-checks.json",
+        "phases/02-systematic-review/evidence/theme-04/final-reconciliation.json"
+      ],
+      "checks": [
+        "Six integration outputs pass required file/template/schema checks.",
+        "Input and Phase01 upstream hashes unchanged.",
+        "Final CSV fingerprints match independent audit.",
+        "Selection34=10+7+16+1;21outcome rows;39queryrecords represent45executions.",
+        "Local Markdown links resolve.",
+        "HTML and PDF rendered successfully using local Quarto and workspace-local child-process cache.",
+        "PDF six A4 pages rendered by Poppler; all pages visually reviewed across initial/final pass.",
+        "Main evidence table moved to one page and font adjusted to avoid split rows.",
+        "HTML DOI links and PDF representative text checked."
+      ],
+      "issues": [
+        "16kandidat menunggu teks/metadata;cakupan/bias akses dijelaskan.",
+        "N02 belum spotcheckprimer oleh auditor kedua;N05/N11 ketidakselarasan denominator tetap dicatat.",
+        "Keunggulan hero journey pada prestasiSTI belum terbukti;hasil null aktif dan konteks transfer dipertahankan.",
+        "Tidak ada screening manusia independen,meta-analisis,atau penilaian bias formal."
+      ],
+      "updated_at": "2026-12-01T00:06:00.941620+00:00",
+      "run_dir": "runs/20261201T000600-bf313028",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/01-initial-perspective/brief.md": "244e26087bc3c09153722080c7d9f35a51a5f58018e2e1705c31f8b6f205b3c1",
+        "phases/02-systematic-review/workers/theme-02.md": "df7c2da7f233e08e5a0e6af38152bcc4673d361b409107cdc5f4ca5d3d96ea6e",
+        "phases/02-systematic-review/workers/theme-04.md": "e9c786f343d638d9d57723b832e73964ba3fad438d2dfbbd87071bff0faecc96",
+        "phases/02-systematic-review/workers/theme-06.md": "be0b3b957590648665611a1cb7fe15f69bfd43b94ea1cd1364a342e2ac6e44cb"
+      },
+      "outputs": {
+        "phases/02-systematic-review/review-protocol.md": "bacdada1a91f308f65d4089b974e875850ca8a138616aaf5fe7df53bd5ce874f",
+        "phases/02-systematic-review/search-log.csv": "256904131d636d474756e915f23bf637d56b311a90b826a6edc11ae9d4f788d0",
+        "phases/02-systematic-review/screening.csv": "e61e698b6e79d2010652a7b9615133be14f37f279a6dac5391ff3fd4896155dd",
+        "phases/02-systematic-review/evidence-matrix.csv": "4ef697381c02d107c85759e7352fc6d6b1e41f6ff002781cbe38190edb6b3a60",
+        "phases/02-systematic-review/review.qmd": "854e7261c4b4ad6abd125c46f45c78ca1c0dcf0ade8a2d36856b63625ae03931",
+        "phases/02-systematic-review/coordination/handoff.md": "d28e8df3b05bf728c649db6c59536caf0deea0930c7d9c12262a162070ce9172"
+      }
+    },
+    "phases/03-fundamental-study/plan": {
+      "status": "complete",
+      "summary": "Rencana studi fondasi Fase03 disusun dari handoffreview dan kontrak belajar autentik.",
+      "evidence": [
+        "phases/03-fundamental-study/coordination/plan.md",
+        "phases/03-fundamental-study/evidence/input-hashes.json",
+        "phases/02-systematic-review/coordination/handoff.md"
+      ],
+      "checks": [
+        "Fase02 lengkap5/5; templateFase03 dan status awal diperiksa.",
+        "Membaca skill, handoff, dan batasP-L01/P-L02; menetapkan hasil berupa bahan studi dan latihan, bukan bukti penguasaan.",
+        "Hash sumber awal dicatat sebelum worker."
+      ],
+      "issues": [
+        "Definisi operasional kebenaran dan pilihan hasil tetap terbuka; tidak diisi sebagai keputusan penulis."
+      ],
+      "updated_at": "2026-12-01T00:08:22.298271+00:00",
+      "run_dir": "runs/20261201T000822-5b6c4360",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/02-systematic-review/review-protocol.md": "bacdada1a91f308f65d4089b974e875850ca8a138616aaf5fe7df53bd5ce874f",
+        "phases/02-systematic-review/search-log.csv": "256904131d636d474756e915f23bf637d56b311a90b826a6edc11ae9d4f788d0",
+        "phases/02-systematic-review/screening.csv": "e61e698b6e79d2010652a7b9615133be14f37f279a6dac5391ff3fd4896155dd",
+        "phases/02-systematic-review/evidence-matrix.csv": "4ef697381c02d107c85759e7352fc6d6b1e41f6ff002781cbe38190edb6b3a60",
+        "phases/02-systematic-review/review.qmd": "854e7261c4b4ad6abd125c46f45c78ca1c0dcf0ade8a2d36856b63625ae03931"
+      },
+      "outputs": {
+        "phases/03-fundamental-study/coordination/plan.md": "0c85d7049c2717c3b42dcb37667dc1cca8a78a7f4556bfdb0a47a0f96a27f16c"
+      }
+    },
+    "phases/03-fundamental-study/theme-01": {
+      "status": "complete",
+      "summary": "Worker Tema01 menyelesaikan studi konsep/verifikasi fondasi; koordinator membaca laporan final dan sumber terkait.",
+      "evidence": [
+        "phases/03-fundamental-study/workers/theme-01.md",
+        "phases/03-fundamental-study/evidence/theme-02/foundational-sources.json",
+        "phases/03-fundamental-study/evidence/coordinator/source-checks.json"
+      ],
+      "checks": [
+        "Koordinator membaca laporan final, membandingkan dengan handoff Fase02 serta input penulis.",
+        "Dua teks lengkap dan dua abstrak terverifikasi dibedakan; teori tidak diklaim sebagai trial.",
+        "Sesi/jawaban manusia tidak dibuat; status belajar tetap not_started.",
+        "Berkas UTF8 terbaca dan tidak mengandung placeholder terlarang."
+      ],
+      "issues": [
+        "Akses tubuh artikel Bandura/McAdams belum memadai; definisi coding tidak diklaim terverifikasi.",
+        "Bridge narasi ke regulasi belajar merupakan hipotesis rancangan; efektivitas belum terbukti."
+      ],
+      "updated_at": "2026-12-01T00:14:01.774435+00:00",
+      "run_dir": "runs/20261201T001401-ef914d31",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/02-systematic-review/review-protocol.md": "bacdada1a91f308f65d4089b974e875850ca8a138616aaf5fe7df53bd5ce874f",
+        "phases/02-systematic-review/search-log.csv": "256904131d636d474756e915f23bf637d56b311a90b826a6edc11ae9d4f788d0",
+        "phases/02-systematic-review/screening.csv": "e61e698b6e79d2010652a7b9615133be14f37f279a6dac5391ff3fd4896155dd",
+        "phases/02-systematic-review/evidence-matrix.csv": "4ef697381c02d107c85759e7352fc6d6b1e41f6ff002781cbe38190edb6b3a60",
+        "phases/02-systematic-review/review.qmd": "854e7261c4b4ad6abd125c46f45c78ca1c0dcf0ade8a2d36856b63625ae03931",
+        "phases/03-fundamental-study/coordination/plan.md": "0c85d7049c2717c3b42dcb37667dc1cca8a78a7f4556bfdb0a47a0f96a27f16c"
+      },
+      "outputs": {
+        "phases/03-fundamental-study/workers/theme-01.md": "f611ea7b37cdbf13da33f12a1eea0898d43601fd29c19a484faad24d11735793"
+      }
+    },
+    "phases/03-fundamental-study/theme-02": {
+      "status": "complete",
+      "summary": "Worker Tema02 menyelesaikan studi konsep/verifikasi fondasi; koordinator membaca laporan final dan sumber terkait.",
+      "evidence": [
+        "phases/03-fundamental-study/workers/theme-02.md",
+        "phases/03-fundamental-study/evidence/theme-02/foundational-sources.json",
+        "phases/03-fundamental-study/evidence/coordinator/source-checks.json"
+      ],
+      "checks": [
+        "Koordinator membaca laporan final, membandingkan dengan handoff Fase02 serta input penulis.",
+        "Dua teks lengkap dan dua abstrak terverifikasi dibedakan; teori tidak diklaim sebagai trial.",
+        "Sesi/jawaban manusia tidak dibuat; status belajar tetap not_started.",
+        "Berkas UTF8 terbaca dan tidak mengandung placeholder terlarang."
+      ],
+      "issues": [
+        "Akses tubuh artikel Bandura/McAdams belum memadai; definisi coding tidak diklaim terverifikasi.",
+        "Bridge narasi ke regulasi belajar merupakan hipotesis rancangan; efektivitas belum terbukti."
+      ],
+      "updated_at": "2026-12-01T00:14:01.880172+00:00",
+      "run_dir": "runs/20261201T001401-6e5f4d0a",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/02-systematic-review/review-protocol.md": "bacdada1a91f308f65d4089b974e875850ca8a138616aaf5fe7df53bd5ce874f",
+        "phases/02-systematic-review/search-log.csv": "256904131d636d474756e915f23bf637d56b311a90b826a6edc11ae9d4f788d0",
+        "phases/02-systematic-review/screening.csv": "e61e698b6e79d2010652a7b9615133be14f37f279a6dac5391ff3fd4896155dd",
+        "phases/02-systematic-review/evidence-matrix.csv": "4ef697381c02d107c85759e7352fc6d6b1e41f6ff002781cbe38190edb6b3a60",
+        "phases/02-systematic-review/review.qmd": "854e7261c4b4ad6abd125c46f45c78ca1c0dcf0ade8a2d36856b63625ae03931",
+        "phases/03-fundamental-study/coordination/plan.md": "0c85d7049c2717c3b42dcb37667dc1cca8a78a7f4556bfdb0a47a0f96a27f16c"
+      },
+      "outputs": {
+        "phases/03-fundamental-study/workers/theme-02.md": "61864c4e74e3a53a22722d869a5963d14f4631df58a1206ff2102894c43fa064"
+      }
+    },
+    "phases/03-fundamental-study/integrate": {
+      "status": "complete",
+      "summary": "Prepared foundational study, three unanswered learning questions, and proposal handoff; human learning unassessed.",
+      "evidence": [
+        "phases/03-fundamental-study/foundation-study.md",
+        "phases/03-fundamental-study/learning-check.md",
+        "phases/03-fundamental-study/coordination/handoff.md",
+        "phases/03-fundamental-study/evidence/integration-checks.json",
+        "phases/03-fundamental-study/foundation-study.html",
+        "phases/03-fundamental-study/foundation-study.pdf"
+      ],
+      "checks": [
+        "Five input and earlier-phase hashes unchanged",
+        "All standard integration outputs pass runner artifact validation",
+        "All 20 local Markdown links resolve",
+        "Exactly three unanswered questions; actual human participation remains not_started and unassessed",
+        "Four foundational sources have DOI, claim locations, access limits, and source cards",
+        "HTML and PDF renders succeeded; all five A4 PDF page images visually inspected without clipping, overlap, or broken tables"
+      ],
+      "issues": [
+        "Two sources verified only at original abstract scope",
+        "Combined mechanism is reviewer synthesis and untested design hypothesis",
+        "No human learning responses, assessment, or new experiment"
+      ],
+      "updated_at": "2026-12-01T00:18:04.026685+00:00",
+      "run_dir": "runs/20261201T001803-9f242b3e",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/02-systematic-review/review-protocol.md": "bacdada1a91f308f65d4089b974e875850ca8a138616aaf5fe7df53bd5ce874f",
+        "phases/02-systematic-review/search-log.csv": "256904131d636d474756e915f23bf637d56b311a90b826a6edc11ae9d4f788d0",
+        "phases/02-systematic-review/screening.csv": "e61e698b6e79d2010652a7b9615133be14f37f279a6dac5391ff3fd4896155dd",
+        "phases/02-systematic-review/evidence-matrix.csv": "4ef697381c02d107c85759e7352fc6d6b1e41f6ff002781cbe38190edb6b3a60",
+        "phases/02-systematic-review/review.qmd": "854e7261c4b4ad6abd125c46f45c78ca1c0dcf0ade8a2d36856b63625ae03931",
+        "phases/03-fundamental-study/workers/theme-01.md": "f611ea7b37cdbf13da33f12a1eea0898d43601fd29c19a484faad24d11735793",
+        "phases/03-fundamental-study/workers/theme-02.md": "61864c4e74e3a53a22722d869a5963d14f4631df58a1206ff2102894c43fa064"
+      },
+      "outputs": {
+        "phases/03-fundamental-study/foundation-study.md": "c5eb8266bda7c87f4a852a34120ab32054ac822bba1b017235d87ef8b481198a",
+        "phases/03-fundamental-study/learning-check.md": "99ecf355d252883fda75bff228007568d2e0644471bbbae1ff4ec5ceccf76d64",
+        "phases/03-fundamental-study/coordination/handoff.md": "dce83332a67b89779ee68ae466c589521e80ce06cbfb4245d9a9be5846356804"
+      }
+    },
+    "iterations/iteration-001/04-proposal/plan": {
+      "status": "complete",
+      "summary": "Planned bounded iteration-001 proposal work and pilot design assumptions before execution.",
+      "evidence": [
+        "iterations\\iteration-001\\04-proposal\\coordination\\plan.md"
+      ],
+      "checks": [
+        "Confirmed Phase03 current completion; inspected Phase04 task contracts and prior handoffs; recorded seven input hashes."
+      ],
+      "issues": [
+        "Local needs, access, staff and permissions unknown; proposed pilot parameters are design choices, not approved execution or evidence."
+      ],
+      "updated_at": "2026-12-01T00:23:21.975126+00:00",
+      "run_dir": "runs/20261201T002321-bae111f8",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/03-fundamental-study/foundation-study.md": "c5eb8266bda7c87f4a852a34120ab32054ac822bba1b017235d87ef8b481198a",
+        "phases/03-fundamental-study/learning-check.md": "99ecf355d252883fda75bff228007568d2e0644471bbbae1ff4ec5ceccf76d64"
+      },
+      "outputs": {
+        "iterations/iteration-001/04-proposal/coordination/plan.md": "588c10db76a3fdb26f536f81f5f7cac9312e38b058d34662357abaaf3119cbbf"
+      }
+    },
+    "iterations/iteration-001/04-proposal/theme-06": {
+      "status": "complete",
+      "summary": "Tema06 prepared and coordinator inspected the full proposal worker report.",
+      "evidence": [
+        "iterations/iteration-001/04-proposal/workers/theme-06.md"
+      ],
+      "checks": [
+        "Read complete worker deliverable; checked source traceability, prospective status, bounded design and no fabricated field results.",
+        "Confirmed 24 participants/12 per arm, two cycles/four actions, primary action-versus-mastery distinction."
+      ],
+      "issues": [
+        "Parameters remain proposed; field access and permissions unavailable; differing worker recommendations are reconciled in coordinator handoff."
+      ],
+      "updated_at": "2026-12-01T00:29:40.511414+00:00",
+      "run_dir": "runs/20261201T002940-e474c25b",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/03-fundamental-study/foundation-study.md": "c5eb8266bda7c87f4a852a34120ab32054ac822bba1b017235d87ef8b481198a",
+        "phases/03-fundamental-study/learning-check.md": "99ecf355d252883fda75bff228007568d2e0644471bbbae1ff4ec5ceccf76d64",
+        "iterations/iteration-001/04-proposal/coordination/plan.md": "588c10db76a3fdb26f536f81f5f7cac9312e38b058d34662357abaaf3119cbbf"
+      },
+      "outputs": {
+        "iterations/iteration-001/04-proposal/workers/theme-06.md": "8f5430ed83444d1c7f8b97208958dc5621617b3bae7e81930e9a3406e687438d"
+      }
+    },
+    "iterations/iteration-001/04-proposal/theme-04": {
+      "status": "complete",
+      "summary": "Tema04 prepared and coordinator inspected the full proposal worker report.",
+      "evidence": [
+        "iterations/iteration-001/04-proposal/workers/theme-04.md"
+      ],
+      "checks": [
+        "Read complete worker deliverable; checked source traceability, prospective status, bounded design and no fabricated field results.",
+        "Confirmed 24 participants/12 per arm, two cycles/four actions, primary action-versus-mastery distinction."
+      ],
+      "issues": [
+        "Parameters remain proposed; field access and permissions unavailable; differing worker recommendations are reconciled in coordinator handoff."
+      ],
+      "updated_at": "2026-12-01T00:29:40.655202+00:00",
+      "run_dir": "runs/20261201T002940-2589f186",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/03-fundamental-study/foundation-study.md": "c5eb8266bda7c87f4a852a34120ab32054ac822bba1b017235d87ef8b481198a",
+        "phases/03-fundamental-study/learning-check.md": "99ecf355d252883fda75bff228007568d2e0644471bbbae1ff4ec5ceccf76d64",
+        "iterations/iteration-001/04-proposal/coordination/plan.md": "588c10db76a3fdb26f536f81f5f7cac9312e38b058d34662357abaaf3119cbbf"
+      },
+      "outputs": {
+        "iterations/iteration-001/04-proposal/workers/theme-04.md": "765d7d6dea02329221237712bc93da88bf0ca9c1f03b1ff02353d42a3c64ecdb"
+      }
+    },
+    "iterations/iteration-001/04-proposal/theme-03": {
+      "status": "complete",
+      "summary": "Tema03 completed claim map, outline alternatives and critical audit; coordinator read and resolved findings in final handoff.",
+      "evidence": [
+        "iterations/iteration-001/04-proposal/workers/theme-03.md",
+        "iterations/iteration-001/04-proposal/evidence/theme-03/read-snapshot-hashes.json"
+      ],
+      "checks": [
+        "Read entire audit, compared numeric and conceptual conflicts, resolved metric units, dose, consent denominators and full-rating coverage in proposal/JSON/handoff."
+      ],
+      "issues": [
+        "Audit snapshot precedes final coordinator edits; final integration checks performed separately."
+      ],
+      "updated_at": "2026-12-01T00:31:02.551226+00:00",
+      "run_dir": "runs/20261201T003102-29ab5c76",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/03-fundamental-study/foundation-study.md": "c5eb8266bda7c87f4a852a34120ab32054ac822bba1b017235d87ef8b481198a",
+        "phases/03-fundamental-study/learning-check.md": "99ecf355d252883fda75bff228007568d2e0644471bbbae1ff4ec5ceccf76d64",
+        "iterations/iteration-001/04-proposal/coordination/plan.md": "588c10db76a3fdb26f536f81f5f7cac9312e38b058d34662357abaaf3119cbbf"
+      },
+      "outputs": {
+        "iterations/iteration-001/04-proposal/workers/theme-03.md": "3fb28c4ef34a1281eacbd03941dd02b905d74849b66da84cc673a9790fb9abfc"
+      }
+    },
+    "iterations/iteration-001/04-proposal/integrate": {
+      "status": "complete",
+      "summary": "Iteration001 proposal and prospective evaluation plan prepared, audited, validated and rendered; field execution unready and unexecuted.",
+      "evidence": [
+        "iterations/iteration-001/04-proposal/proposal.qmd",
+        "iterations/iteration-001/04-proposal/evaluation-plan.json",
+        "iterations/iteration-001/04-proposal/coordination/handoff.md",
+        "iterations/iteration-001/04-proposal/evidence/integration-checks.json",
+        "iterations/iteration-001/04-proposal/proposal.html",
+        "iterations/iteration-001/04-proposal/proposal.pdf"
+      ],
+      "checks": [
+        "Plan and all three worker tasks current; integration artifacts pass runner schema/placeholder checks",
+        "All seven source/input hashes unchanged",
+        "Arithmetic and QMD/JSON parameters consistent:24/12,4slots,60min cycles/180total,36staff-hours,IDR500000,80% integers10/12 and39/48,10000 participant-bootstrap resamples",
+        "Reviewed proportion/percentage-point units, separate transfer, missingness and consent no-pass rule, full-rating coverage, and explicit worker-recommendation adjudication",
+        "All 9 local Markdown links resolve",
+        "HTML and PDF rendered successfully; all six PDF page images visually inspected: readable tables, no clipped/overlapping text or missing glyphs",
+        "No field observations, experiments, or synthetic effect analysis created; human learning remains not_started/unassessed"
+      ],
+      "issues": [
+        "Design parameters unvalidated; pilot unpowered",
+        "Field readiness not established; no recruitment or experimental results",
+        "Worker recommendations differ; final decisions recorded in handoff",
+        "Human understanding not assessed"
+      ],
+      "updated_at": "2026-12-01T00:32:36.875746+00:00",
+      "run_dir": "runs/20261201T003236-1e80309e",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "phases/03-fundamental-study/foundation-study.md": "c5eb8266bda7c87f4a852a34120ab32054ac822bba1b017235d87ef8b481198a",
+        "phases/03-fundamental-study/learning-check.md": "99ecf355d252883fda75bff228007568d2e0644471bbbae1ff4ec5ceccf76d64",
+        "iterations/iteration-001/04-proposal/workers/theme-06.md": "8f5430ed83444d1c7f8b97208958dc5621617b3bae7e81930e9a3406e687438d",
+        "iterations/iteration-001/04-proposal/workers/theme-04.md": "765d7d6dea02329221237712bc93da88bf0ca9c1f03b1ff02353d42a3c64ecdb",
+        "iterations/iteration-001/04-proposal/workers/theme-03.md": "3fb28c4ef34a1281eacbd03941dd02b905d74849b66da84cc673a9790fb9abfc"
+      },
+      "outputs": {
+        "iterations/iteration-001/04-proposal/proposal.qmd": "8ac99cb417605cd3ac7e69ad1b14130a4ae857bd8a92fab297ba52a69328e94b",
+        "iterations/iteration-001/04-proposal/evaluation-plan.json": "fb60e7c2482e4cb6b9dcb65fdc06892ff0dfa620c9b944d6788c69e6555ea3c2",
+        "iterations/iteration-001/04-proposal/coordination/handoff.md": "7a18585a31286326be44c3d472b368d1e7184bcdd480fab6f3fd73299ad6dc62"
+      }
+    },
+    "iterations/iteration-001/05-execution/plan": {
+      "status": "complete",
+      "summary": "Planned software-only implementation and actual synthetic checks while preserving the unmet field-execution gate.",
+      "evidence": [
+        "iterations/iteration-001/05-execution/coordination/plan.md",
+        "iterations/iteration-001/05-execution/evidence/input-hashes.json"
+      ],
+      "checks": [
+        "Confirmed Phase04 current completion and not_ready field status; inspected task contracts and recorded four input hashes."
+      ],
+      "issues": [
+        "No new field access, consent, staff or participant data; integration must remain needs_input until actual pilot evidence exists."
+      ],
+      "updated_at": "2026-12-01T03:27:31.348641+00:00",
+      "run_dir": "runs/20261201T032731-c045959a",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "iterations/iteration-001/04-proposal/proposal.qmd": "8ac99cb417605cd3ac7e69ad1b14130a4ae857bd8a92fab297ba52a69328e94b",
+        "iterations/iteration-001/04-proposal/evaluation-plan.json": "fb60e7c2482e4cb6b9dcb65fdc06892ff0dfa620c9b944d6788c69e6555ea3c2"
+      },
+      "outputs": {
+        "iterations/iteration-001/05-execution/coordination/plan.md": "f4d09e512392ec1fcf4fe9df839cf111e6ddaca5b4b39bec440c3aade4a8b484"
+      }
+    },
+    "iterations/iteration-001/05-execution/theme-04": {
+      "status": "complete",
+      "summary": "Tema04 completed software/material preparation only; coordinator inspected report and actual evidence.",
+      "evidence": [
+        "iterations/iteration-001/05-execution/workers/theme-04.md",
+        "iterations/iteration-001/05-execution/evidence/theme-04/run-events.json"
+      ],
+      "checks": [
+        "Read entire worker report and associated contract/kit; verified alignment with immutable Phase04 protocol and software-only scope.",
+        "Coordinator independently reran final25 tests and checked synthetic output/raw integrity; no real participants or mastery claimed."
+      ],
+      "issues": [
+        "Human pilot not_ready; completion applies only to scoped preparation."
+      ],
+      "updated_at": "2026-12-01T03:37:54.282857+00:00",
+      "run_dir": "runs/20261201T033754-bef9dbf0",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "iterations/iteration-001/04-proposal/proposal.qmd": "8ac99cb417605cd3ac7e69ad1b14130a4ae857bd8a92fab297ba52a69328e94b",
+        "iterations/iteration-001/04-proposal/evaluation-plan.json": "fb60e7c2482e4cb6b9dcb65fdc06892ff0dfa620c9b944d6788c69e6555ea3c2",
+        "iterations/iteration-001/05-execution/coordination/plan.md": "f4d09e512392ec1fcf4fe9df839cf111e6ddaca5b4b39bec440c3aade4a8b484"
+      },
+      "outputs": {
+        "iterations/iteration-001/05-execution/workers/theme-04.md": "7022c899c6a3a6d5ab67850e467933d2cfda1bb6ec047d2bd3c17dcdb1f43a86"
+      }
+    },
+    "iterations/iteration-001/05-execution/theme-06": {
+      "status": "complete",
+      "summary": "Tema06 completed software/material preparation only; coordinator inspected report and actual evidence.",
+      "evidence": [
+        "iterations/iteration-001/05-execution/workers/theme-06.md",
+        "iterations/iteration-001/05-execution/evidence/theme-06/fidelity-checks.json"
+      ],
+      "checks": [
+        "Read entire kit and static fidelity report; verified11 CSV files have headers only, dose60/180 and four final transfer dimensions.",
+        "Distinguished static worker review from actual runtime checks and expert/human validation."
+      ],
+      "issues": [
+        "Human pilot not_ready; completion applies only to scoped preparation."
+      ],
+      "updated_at": "2026-12-01T03:37:54.429535+00:00",
+      "run_dir": "runs/20261201T033754-10b80612",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "iterations/iteration-001/04-proposal/proposal.qmd": "8ac99cb417605cd3ac7e69ad1b14130a4ae857bd8a92fab297ba52a69328e94b",
+        "iterations/iteration-001/04-proposal/evaluation-plan.json": "fb60e7c2482e4cb6b9dcb65fdc06892ff0dfa620c9b944d6788c69e6555ea3c2",
+        "iterations/iteration-001/05-execution/coordination/plan.md": "f4d09e512392ec1fcf4fe9df839cf111e6ddaca5b4b39bec440c3aade4a8b484"
+      },
+      "outputs": {
+        "iterations/iteration-001/05-execution/workers/theme-06.md": "ffb55d87bfd62d4ddde5dde69e1f7d9e089801bcf184c6472f6f5997575ed942"
+      }
+    },
+    "iterations/iteration-001/05-execution/integrate": {
+      "status": "needs_input",
+      "summary": "Preparation complete with25 passing tests and19 recorded software commands; actual human pilot awaits field readiness confirmed unavailable by user.",
+      "evidence": [
+        "iterations/iteration-001/05-execution/execution-report.md",
+        "iterations/iteration-001/05-execution/run-records.json",
+        "iterations/iteration-001/05-execution/coordination/handoff.md",
+        "iterations/iteration-001/05-execution/evidence/integration-checks.json"
+      ],
+      "checks": [
+        "All standard artifacts pass schema and placeholder validation; plan and both preparation workers current",
+        "All four input/protocol hashes unchanged",
+        "19 actual recorded commands; all expected outcomes met and every referenced log/artifact exists; negative exits retained",
+        "Final coordinator run25 tests passed on frozen code",
+        "Independent oracle, raw immutability and output/current-code hashes pass; synthetic summary makes no human-effect or feasibility claim",
+        "All 23 final-report/runbook/handoff local links resolve"
+      ],
+      "issues": [
+        "User confirmed field access/consent/staff unavailable and requested preparation only",
+        "No real participant observations or hypothesis evaluation",
+        "No CSV adapter, numerical missing-transfer bounds or field gate automation; see execution report",
+        "Kit/transfer rubric not expert-validated"
+      ],
+      "updated_at": "2026-12-01T03:39:49.460405+00:00",
+      "run_dir": "runs/20261201T033949-11e714a4",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+        "iterations/iteration-001/04-proposal/proposal.qmd": "8ac99cb417605cd3ac7e69ad1b14130a4ae857bd8a92fab297ba52a69328e94b",
+        "iterations/iteration-001/04-proposal/evaluation-plan.json": "fb60e7c2482e4cb6b9dcb65fdc06892ff0dfa620c9b944d6788c69e6555ea3c2",
+        "iterations/iteration-001/05-execution/workers/theme-04.md": "7022c899c6a3a6d5ab67850e467933d2cfda1bb6ec047d2bd3c17dcdb1f43a86",
+        "iterations/iteration-001/05-execution/workers/theme-06.md": "ffb55d87bfd62d4ddde5dde69e1f7d9e089801bcf184c6472f6f5997575ed942"
+      },
+      "outputs": {
+        "iterations/iteration-001/05-execution/execution-report.md": "8512293fab2fe1a59e44027d3e779b735791865724b0d62b1d6665c4301765f5",
+        "iterations/iteration-001/05-execution/run-records.json": "3b407f284a366382718135c92e5a6554aa6632d40e00207f6cae0a44fc14fb2a",
+        "iterations/iteration-001/05-execution/coordination/handoff.md": "7e8d17a72ddf040611c4d99126472021d06813b9ae39373f6d42886cd780cb14"
+      }
+    }
+  }
+}

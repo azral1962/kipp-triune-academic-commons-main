@@ -1,0 +1,52 @@
+{
+  "checked_at": "2026-12-01T03:28:57.959399+00:00",
+  "scope": "Available workspace evidence and user messages, not external verification",
+  "field_execution": "not_ready",
+  "software_only_checks_authorized_by": "iterations/iteration-001/04-proposal/coordination/handoff.md",
+  "conditions": [
+    {
+      "id": "local_need",
+      "status": "unconfirmed",
+      "evidence": "Bukti kesesuaian kebutuhan lokal belum diberikan"
+    },
+    {
+      "id": "permission_consent",
+      "status": "unconfirmed",
+      "evidence": "Izin yang berlaku dan proses persetujuan belum dikonfirmasi"
+    },
+    {
+      "id": "participants",
+      "status": "unconfirmed",
+      "evidence": "Akses dan perekrutan24sukarelawan belum dikonfirmasi"
+    },
+    {
+      "id": "roles",
+      "status": "unconfirmed",
+      "evidence": "Fasilitator, allocator dan dua penilai yang tersedia belum dikonfirmasi"
+    },
+    {
+      "id": "materials_expert_review",
+      "status": "unconfirmed",
+      "evidence": "Draf materi dapat disusun AI; expert review/kalibrasi manusia belum dilakukan"
+    },
+    {
+      "id": "data_governance",
+      "status": "unconfirmed",
+      "evidence": "Petugas akses, masa simpan dan proses penghapusan belum ditetapkan"
+    },
+    {
+      "id": "resource_feasibility",
+      "status": "unconfirmed",
+      "evidence": "Ketersediaan36jamstaf dan capRp500000 belum dikonfirmasi"
+    }
+  ],
+  "real_participants_observed": 0,
+  "data_collected": false,
+  "human_mastery_assessed": false,
+  "action": "Prepare and test instruments/software only; real pilot awaits evidence, no field run inferred from synthetic fixtures.",
+  "user_confirmation": {
+    "date": "2026-12-01",
+    "reply": "Belum tersedia; lanjutkan persiapan perangkat",
+    "interpretation": "Proceed with preparation only; no real participant access or human pilot assumed."
+  }
+}

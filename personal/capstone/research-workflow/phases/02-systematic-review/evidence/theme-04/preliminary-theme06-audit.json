@@ -1,0 +1,64 @@
+{
+  "audited_at_utc": "2026-11-30T23:56:59.101656+00:00",
+  "python": "3.14.3",
+  "inputs_sha256": {
+    "evidence/theme-06/studies.json": "df6761ea8a05a65adecd8ea1615b33bb1c176f8684ee654b542b445652be56a3"
+  },
+  "recorded_candidate_rows": 15,
+  "decisions_before_deduplication": {
+    "awaiting_fulltext": 7,
+    "context": 2,
+    "exclude": 1,
+    "include": 5
+  },
+  "unique_paper_keys_all_candidates": 15,
+  "included_candidate_rows": 5,
+  "unique_included_papers": 5,
+  "included_paper_groups": {
+    "10.1126/science.ade4420": [
+      "A01"
+    ],
+    "10.1038/s41467-022-34508-x": [
+      "A02"
+    ],
+    "10.1177/0146167212445599": [
+      "A03"
+    ],
+    "10.1111/geer.12199": [
+      "A04"
+    ],
+    "10.1016/j.labeco.2022.102220": [
+      "A05"
+    ]
+  },
+  "duplicate_dois": {},
+  "duplicate_titles": {},
+  "duplicate_ids": {},
+  "metric_families_by_included_candidate": {
+    "A01": [
+      "retention_or_completion",
+      "belonging_or_relationships"
+    ],
+    "A02": [
+      "other_or_unreported"
+    ],
+    "A03": [
+      "observed_action_or_learning"
+    ],
+    "A04": [
+      "academic_grades_or_credits",
+      "motivation_or_reported_intention"
+    ],
+    "A05": [
+      "academic_grades_or_credits"
+    ]
+  },
+  "issues": [],
+  "interpretation_limits": [
+    "Counts concern recorded candidates only, not all web search results.",
+    "A multi-experiment paper is counted once; overlapping samples are not added.",
+    "Keyword metric families are triage hints requiring human/analyst inspection.",
+    "No standardized effects, pooled effects, or cross-metric ranking calculated.",
+    "Structural audit is not independent verification of source truth or scientific validity."
+  ]
+}

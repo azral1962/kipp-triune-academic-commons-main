@@ -1,0 +1,15 @@
+# Formulir intake manual — draf kosong
+
+Semua CSV hanya header. Belum ada data, peserta, persetujuan, response, atau penilaian. Jangan memakai kolom kosong sebagai nilai nol. Kit dan jangkar belum expert-reviewed/validated.
+
+Pipeline Tema04 menerima JSON v1, bukan CSV ini; belum ada adapter impor. Konversi manusia/Python kelak perlu memeriksa tipe, kategori, cardinality, izin, dan provenance sesuai skema pipeline aktual. Jangan mengganti data_kind menjadi real untuk melewati kesiapan.
+
+Mapping konseptual: participants.csv -> participants dengan participant_id, assigned_arm, consent_status dan form_order=[form_order_pre,form_order_post]. Roster JSON analisis hanya memuat individu yang datanya masih permitted; hapus seluruh record individu yang wajib dihapus, jangan mengirim consent_status=withdrawn_delete sebagai record peserta. Jumlah alokasi awal dapat dipertahankan terpisah hanya jika aggregate_counts_permitted benar-benar diizinkan, bukan melalui identitas terhapus.
+
+commitment_at/deadline/required_components serta status/ratings slot menjadi objek slots berkunci(participant_id,cycle,slot). required_components dan completed_components perlu array JSON, bukan string yang ditebak. **Kolom CSV action_start_at dipetakan ke artifact.action_started_at**; action_completed_at tetap waktu selesai. Artifact menunjuk file asli beserta SHA256. Pada fixture perangkat, file artefak JSON memuat data_kind, participant_id, cycle, slot, action_started_at, action_completed_at, completed_components; keberadaan/hash/identitas/waktu perlu diverifikasi. Rantai yang diperiksa adalah commitment_at <= action_started_at <= action_completed_at <= deadline, bukan sekadar komitmen sebelum selesai. Artefak JSON yang menyatakan tindakan selesai bukan sendirinya bukti independen tindakan manusia; penilai memerlukan bukti asli yang sah.
+
+transfer-ratings.csv -> transfers berkunci(participant_id,timepoint), form_id serta unaided, dua ratings array dan consensus scores. Urutan empat dimensi persis: concept_accuracy; evidence_based_reasoning; strategy_transfer; error_diagnosis_revision, sesuai empat namaJSONfinal. Skor integer0..2; tidak ada jawaban/missing bukan0. timepoint=pre|post; form_id=form-1|form-2.
+
+Status slot canonical: verified|observed_not_met|self_report_only|missing_evidence|unassessable|not_committed. Withdrawal yang memerlukan penghapusan ditangani pada peserta, bukan status ketujuh bernilai 0. Jangan salin ulang isi terhapus; aggregate_counts_permitted perlu dasar terpisah yang nyata. Analisis real pipeline versi ini menolak bila agregat alokasi awal 12/12 tidak boleh disimpan; ini batas kemampuan perangkat, bukan izin menyimpan data yang tidak diperbolehkan. Missing laporan waktu tetap dibedakan, tidak diganti jadwal 60/90.
+
+Data sensitif/kunci identitas tidak disimpan pada berkas analisis ini. delivery/burden/readiness/deviations adalah intake tata kelola dan fidelity; ketersediaan perhitungannya di pipeline harus diperiksa, bukan diasumsikan. Referensi yang bertuliskan private tetap lokasi yang izinaksesnya dibatasi, bukan perintah membuka data.

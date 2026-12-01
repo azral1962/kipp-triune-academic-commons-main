@@ -1,0 +1,388 @@
+{
+  "studies": [
+    {
+      "id": "C01",
+      "title": "Learning from peer feedback on student-generated multiple choice questions: Views of introductory physics students",
+      "authors": [
+        "Alison E. Kay",
+        "Judy Hardy",
+        "Ross K. Galloway"
+      ],
+      "year": 2018,
+      "doi": "10.1103/PhysRevPhysEducRes.14.010119",
+      "url": "https://www.research.ed.ac.uk/files/64284670/PhysRevPhysEducRes.14.010119.pdf",
+      "status": "core",
+      "access": "Original methods/results dibaca via web; 2026-12-01",
+      "design": "Qualitative course study, bukan RCT",
+      "population": "First-year Edinburgh physics; dua courses, tiga tahun",
+      "n": "Per pertanyaan:129,129,127 minute-paper responses; bukan unique pooled N",
+      "intervention": "PeerWise author-answer-comment-revise",
+      "comparator": "Tidak ada control",
+      "outcomes": [
+        {
+          "name": "Student views",
+          "unit": "coded themes",
+          "time": "2011–2014",
+          "result": "Benefits reported alongside compulsory participation, trivial feedback, competition and workload concerns",
+          "uncertainty": "Bukan effect estimate",
+          "location": "Tables IV–IX, PDFpp7–8; emotional findingsp10"
+        }
+      ],
+      "limitations": [
+        "Selfreport; single researcher coding; overlapping courses/respondents; no causal exam estimate extracted"
+      ],
+      "implication": "CI proses memerlukan kontribusi dan respons; akses bank saja tidak sama.",
+      "source_locations": [
+        "§IV data collection,p6; TableIVp7; TablesV–IXp7–8"
+      ]
+    },
+    {
+      "id": "C02",
+      "title": "The Impact of Open Educational Resources on Various Student Success Metrics",
+      "authors": [
+        "Nicholas B. Colvard",
+        "C. Edward Watson",
+        "Hyojin Park"
+      ],
+      "year": 2018,
+      "doi": "not_available",
+      "url": "https://www.isetl.org/ijtlhe/pdf/IJTLHE3386.pdf",
+      "status": "core",
+      "access": "Original methods/results dibaca via web; 2026-12-01",
+      "design": "Historical pre/post adoption observational comparison, same instructors",
+      "population": "Eight UGA undergraduate courses 2010–2016",
+      "n": "21822 grade observations reported as students: non-OER11681; OER10141; uniqueness across courses unverified",
+      "intervention": "Open textbook adoption",
+      "comparator": "Prior commercial textbook cohorts",
+      "outcomes": [
+        {
+          "name": "DFW",
+          "unit": "percent",
+          "time": "end course",
+          "result": "10.87 non-OER vs8.19 OER; difference−2.68 percentage points",
+          "uncertainty": "No causal interval extracted",
+          "location": "Table2,p5"
+        },
+        {
+          "name": "Course grade",
+          "unit": "0–4 grade points",
+          "time": "end course",
+          "result": "2.806 vs3.048",
+          "uncertainty": "SE.011 each; p<.001; observational",
+          "location": "Results All Students,p6"
+        }
+      ],
+      "limitations": [
+        "Secular cohort/time confounding remains despite same instructors; course grades not independent competence; not a collective contribution intervention"
+      ],
+      "implication": "Akses materi terbuka layak pembanding sederhana; tidak membuktikan CI feedback loop.",
+      "source_locations": [
+        "Courses/Participantspp3–4; Table1p3; Table2p5; Results p6"
+      ]
+    },
+    {
+      "id": "C03",
+      "title": "AI-Mediated Feedback Improves Student Revisions: A Randomized Trial with FeedbackWriter in a Large Undergraduate Course",
+      "authors": [
+        "Xinyi Lu",
+        "Kexin Phyllis Ju",
+        "Mitchell Dudley",
+        "Larissa Sano",
+        "Xu Wang"
+      ],
+      "year": 2026,
+      "doi": "10.1145/3772318.3791121",
+      "url": "https://arxiv.org/html/2602.16820v1",
+      "status": "core_preprint",
+      "access": "Original methods/results dibaca via web; 2026-12-01",
+      "design": "Randomized counterbalanced within-student two-assignment trial",
+      "population": "Michigan introductory economics",
+      "n": "354 students;11TAs;1366 essays total, not1366 people",
+      "intervention": "TA may adopt/edit/reject AI feedback",
+      "comparator": "Matched interface/historical rubrics without AI suggestions",
+      "outcomes": [
+        {
+          "name": "Revision quality",
+          "unit": "LLM rubric proportion",
+          "time": "final draft",
+          "result": "Adjusted b=.05; Cohen d=.50",
+          "uncertainty": "t5.02,p<.001; no CI extracted",
+          "location": "§6.1.1 Table3"
+        },
+        {
+          "name": "Learning post-test",
+          "unit": "proportion",
+          "time": "after revision",
+          "result": "Condition b=−.007",
+          "uncertainty": "t−1.02,p=.31; not equivalence",
+          "location": "§6.1.2 Table4"
+        }
+      ],
+      "limitations": [
+        "Original arXivv1 read; CHI DOI displayed, publisher body not independently read; AI-derived artifact scoring; outcome-specific analyzed N not located; TA expertise differs from novice peers; no unaided restriction verified"
+      ],
+      "implication": "Pisahkan assisted revision dari learning; human control atas AI bukan bukti keunggulan Portal.",
+      "source_locations": [
+        "§5–5.4; §5.6.2; §6.1.1–2"
+      ]
+    },
+    {
+      "id": "C04",
+      "title": "Student Use of LLMs and the Limits of AI-Generated Question Difficulty in Data Science Courses",
+      "authors": [
+        "Yuan An",
+        "Lei Wang"
+      ],
+      "year": 2026,
+      "doi": "not_available",
+      "url": "https://arxiv.org/html/2609.27063v1",
+      "status": "core_preprint",
+      "access": "Original methods/results dibaca via web; 2026-12-01",
+      "design": "Observational surveys and item construct-validity audit",
+      "population": "Drexel three undergraduate/graduate data-science courses",
+      "n": "54 item-response participants;311 deployed/378 authored items;7888 responses;94 survey responses across waves, not94 unique people",
+      "intervention": "LLM generated retrieval questions",
+      "comparator": "Difficulty labels versus actual responses, no learning control",
+      "outcomes": [
+        {
+          "name": "Difficulty calibration",
+          "unit": "Spearman rho",
+          "time": "one10week quarter",
+          "result": ".06 for model difficulty vs empirical item difficulty",
+          "uncertainty": "CI not_available; ceiling effects",
+          "location": "§4.3,§5.2.3; Fig1"
+        }
+      ],
+      "limitations": [
+        "Single institution; survey anonymous/unpaired and varying denominators; high accuracy restricts variance; no causal learning estimate; possible institutional overlap C05 not pooled"
+      ],
+      "implication": "AI metadata/rubric plausibility harus diverifikasi dengan perilaku nyata.",
+      "source_locations": [
+        "§3–4.3; §5.2.3; §6.3"
+      ]
+    },
+    {
+      "id": "C05",
+      "title": "Enhancing Student Learning with LLM-Generated Retrieval Practice Questions: An Empirical Study in Data Science Courses",
+      "authors": [
+        "Yuan An",
+        "John Liu",
+        "Niyam Acharya",
+        "Ruhma Hashmi"
+      ],
+      "year": 2025,
+      "doi": "not_available",
+      "url": "https://arxiv.org/html/2507.05629v1",
+      "status": "core_preprint",
+      "access": "Original methods/results dibaca via web; 2026-12-01",
+      "design": "Quasi experiment; methods inconsistent between section-based design and sequential content cycles",
+      "population": "Drexel two undergraduate data-science courses",
+      "n": "Approx60 enrolled; Quiz1n31 Quiz2n27;58 quiz observations not unique participants",
+      "intervention": "LLM retrieval practice weeks6–7",
+      "comparator": "No retrieval practice weeks8–9 with different content",
+      "outcomes": [
+        {
+          "name": "Quiz score",
+          "unit": "proportion",
+          "time": "end each two-week cycle",
+          "result": ".89 vs.73",
+          "uncertainty": "SD.13/.15; U703,p<.0001; design confounded",
+          "location": "§4 Table1"
+        }
+      ],
+      "limitations": [
+        "No randomization; time/content/order confounding; repeated-person status unclear while MannWhitney used; no isolation AI generation from retrieval practice; overlap C04 unverified"
+      ],
+      "implication": "Mekanisme practice layak, tetapi effect AI/CI tidak terisolasi.",
+      "source_locations": [
+        "§3.1–3.3; §4Table1; §5.1–5.2"
+      ]
+    },
+    {
+      "id": "C06",
+      "title": "Formative feedback across sources: Student perceptions and writing outcomes with instructor, peer, and AI-generated feedback",
+      "authors": [
+        "Albert W. Li",
+        "Penelope Collins"
+      ],
+      "year": 2026,
+      "doi": "10.1007/s11145-026-10761-0",
+      "url": "https://link.springer.com/article/10.1007/s11145-026-10761-0",
+      "status": "core",
+      "access": "Original methods/results dibaca via web; 2026-12-01",
+      "design": "Single group draft revision mixed-method exploratory study",
+      "population": "Western US upper-division asynchronous writing",
+      "n": "38 enrolled,31consented,2withdrew;29 analyzed",
+      "intervention": "Instructor+assigned peer+GenAI feedback with critical reflection; no AI rewriting permitted",
+      "comparator": "Earlier draft same students; no randomized feedback-source arms",
+      "outcomes": [
+        {
+          "name": "Draft rubric improvement",
+          "unit": "repeated MANOVA",
+          "time": "three-week unit",
+          "result": "F(1,28)=34.51; partial eta²=.552",
+          "uncertainty": "p<.001; cannot allocate gains to sources",
+          "location": "Results RQ1,Table2"
+        }
+      ],
+      "limitations": [
+        "Practice/instructor/peer/AI bundled; small selected class; artifact rubric not unaided transfer; source preferences not causal comparisons"
+      ],
+      "implication": "Kontrak feedback-only dan refleksi adalah preseden desain; bukan novelty global atau bukti paket4 unggul.",
+      "source_locations": [
+        "Method Participants/Procedure/Onlinefeedback; ResultsRQ1"
+      ]
+    },
+    {
+      "id": "C07",
+      "title": "Learning by reviewing",
+      "authors": [
+        "Kwangsu Cho",
+        "Charles MacArthur"
+      ],
+      "year": 2011,
+      "doi": "10.1037/a0021950",
+      "url": "https://scholarx.skku.edu/item/b1f1cbe4-d40a-43f2-8cb9-f9298e0ecc31",
+      "status": "awaiting_fulltext",
+      "access": "Institutional abstract/metadata and publisher preview found; sufficient original body not obtained.",
+      "design": "not_available",
+      "population": "not_available",
+      "n": "not_available",
+      "intervention": "not_available",
+      "comparator": "not_available",
+      "outcomes": [],
+      "limitations": [
+        "Institutional abstract/metadata and publisher preview found; sufficient original body not obtained."
+      ],
+      "implication": "Tidak dipakai untuk klaim effect.",
+      "source_locations": [
+        "URL attempt/search metadata only"
+      ]
+    },
+    {
+      "id": "C08",
+      "title": "A multi-institutional study of the impact of open textbook adoption on the learning outcomes of post-secondary students",
+      "authors": [
+        "not_available"
+      ],
+      "year": 2015,
+      "doi": "10.1007/s11423-015-9396-9",
+      "url": "https://link.springer.com/article/10.1007/s11423-015-9396-9",
+      "status": "awaiting_fulltext",
+      "access": "Seed title/DOI candidate; landing and PDF inaccessible; metadata not fully verified.",
+      "design": "not_available",
+      "population": "not_available",
+      "n": "not_available",
+      "intervention": "not_available",
+      "comparator": "not_available",
+      "outcomes": [],
+      "limitations": [
+        "Seed title/DOI candidate; landing and PDF inaccessible; metadata not fully verified."
+      ],
+      "implication": "Tidak dipakai untuk klaim effect.",
+      "source_locations": [
+        "URL attempt/search metadata only"
+      ]
+    },
+    {
+      "id": "C09",
+      "title": "Formative student-authored question bank: perceptions, question quality and association with summative performance",
+      "authors": [
+        "not_available"
+      ],
+      "year": 2018,
+      "doi": "not_available",
+      "url": "https://pmj.bmj.com/content/postgradmedj/94/1108/97.full.pdf",
+      "status": "awaiting_fulltext",
+      "access": "Search candidate; old fulltext URL redirected to journal homepage.",
+      "design": "not_available",
+      "population": "not_available",
+      "n": "not_available",
+      "intervention": "not_available",
+      "comparator": "not_available",
+      "outcomes": [],
+      "limitations": [
+        "Search candidate; old fulltext URL redirected to journal homepage."
+      ],
+      "implication": "Tidak dipakai untuk klaim effect.",
+      "source_locations": [
+        "URL attempt/search metadata only"
+      ]
+    },
+    {
+      "id": "C10",
+      "title": "not_available",
+      "authors": [
+        "not_available"
+      ],
+      "year": 2026,
+      "doi": "10.1080/02602938.2026.2671207",
+      "url": "https://doi.org/10.1080/02602938.2026.2671207",
+      "status": "awaiting_fulltext",
+      "access": "Coordinator-origin candidate; DOI URL403; title/body not independently verified.",
+      "design": "not_available",
+      "population": "not_available",
+      "n": "not_available",
+      "intervention": "not_available",
+      "comparator": "not_available",
+      "outcomes": [],
+      "limitations": [
+        "Coordinator-origin candidate; DOI URL403; title/body not independently verified."
+      ],
+      "implication": "Tidak dipakai untuk klaim effect.",
+      "source_locations": [
+        "URL attempt/search metadata only"
+      ]
+    },
+    {
+      "id": "C11",
+      "title": "not_available",
+      "authors": [
+        "not_available"
+      ],
+      "year": 2026,
+      "doi": "not_available",
+      "url": "https://www.sciencedirect.com/science/article/pii/S095947522600174X",
+      "status": "awaiting_fulltext",
+      "access": "Coordinator-origin candidate;403; no effect extraction.",
+      "design": "not_available",
+      "population": "not_available",
+      "n": "not_available",
+      "intervention": "not_available",
+      "comparator": "not_available",
+      "outcomes": [],
+      "limitations": [
+        "Coordinator-origin candidate;403; no effect extraction."
+      ],
+      "implication": "Tidak dipakai untuk klaim effect.",
+      "source_locations": [
+        "URL attempt/search metadata only"
+      ]
+    },
+    {
+      "id": "C12",
+      "title": "Enhancing Students' Learning Process Through Self-Generated Tests",
+      "authors": [
+        "not_available"
+      ],
+      "year": 2024,
+      "doi": "not_available",
+      "url": "https://arxiv.org/abs/2403.15488",
+      "status": "awaiting_fulltext",
+      "access": "Search-only candidate; original methods/results not assessed in bounded review.",
+      "design": "not_available",
+      "population": "not_available",
+      "n": "not_available",
+      "intervention": "not_available",
+      "comparator": "not_available",
+      "outcomes": [],
+      "limitations": [
+        "Search-only candidate; original methods/results not assessed in bounded review."
+      ],
+      "implication": "Tidak dipakai untuk klaim effect.",
+      "source_locations": [
+        "URL attempt/search metadata only"
+      ]
+    }
+  ]
+}

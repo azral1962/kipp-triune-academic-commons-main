@@ -1,0 +1,24 @@
+{
+  "valid": false,
+  "errors": [
+    "real execution refused: protocol field_execution is not ready",
+    "data_kind must match execution mode",
+    "real analysis requires permitted aggregate planned allocation24/12perarm; unsupported otherwise",
+    "('SYN-01', 1, 1): artifact identity/data_kind mismatch",
+    "('SYN-01', 1, 2): artifact identity/data_kind mismatch",
+    "('SYN-01', 2, 1): artifact identity/data_kind mismatch",
+    "('SYN-01', 2, 2): artifact identity/data_kind mismatch",
+    "('SYN-02', 1, 1): artifact identity/data_kind mismatch",
+    "('SYN-02', 1, 2): artifact identity/data_kind mismatch",
+    "('SYN-03', 1, 1): artifact identity/data_kind mismatch",
+    "('SYN-03', 1, 2): artifact identity/data_kind mismatch",
+    "('SYN-04', 1, 1): artifact identity/data_kind mismatch",
+    "('SYN-04', 1, 2): artifact identity/data_kind mismatch",
+    "('SYN-04', 2, 1): artifact identity/data_kind mismatch"
+  ],
+  "warnings": [],
+  "participant_records": 4,
+  "slot_records": 16,
+  "transfer_records": 8,
+  "scope": "File/provenance contract only; artifact contents and ratings do not independently establish human truth/readiness."
+}

@@ -1,0 +1,146 @@
+{
+  "material_version": "pilot-kit-v0.1",
+  "checked_at_utc": "2026-12-01T03:33:28.785018+00:00",
+  "scope": "Preparation and static code/document fidelity checks only;no participants/no field validation/no new clinical or legal claims.",
+  "protocol": {
+    "version": "proposal-iteration-001-v0.1",
+    "path": "personal/capstone/research-workflow/iterations/iteration-001/04-proposal/evaluation-plan.json",
+    "sha256": "fb60e7c2482e4cb6b9dcb65fdc06892ff0dfa620c9b944d6788c69e6555ea3c2"
+  },
+  "field_execution": "not_ready",
+  "human_participation_observed": false,
+  "human_duration_measured": false,
+  "expert_review_completed": false,
+  "material_checks": [
+    {
+      "id": "two-arm-contrast",
+      "status": "pass_document_check",
+      "actual_check": "Compared kit common instructions and A/B prompts to final intervention: narrative replaces neutral reflection;same offered support/time/tasks/feedback/AI rules."
+    },
+    {
+      "id": "dose",
+      "status": "pass_parameter_check",
+      "minutes_each_week": {
+        "reflection_planning": 10,
+        "action1": 15,
+        "feedback_support": 10,
+        "action2": 15,
+        "revision_upload": 10
+      },
+      "cycle_total_minutes": 60,
+      "total_scheduled_minutes": 180,
+      "note": "Planned minutes,not observed human duration."
+    },
+    {
+      "id": "two-actions",
+      "status": "pass_document_check",
+      "scheduled_slots": 4,
+      "actions_each_cycle": 2,
+      "minutes_each_action": 15
+    },
+    {
+      "id": "parallel-forms",
+      "status": "draft_prepared_not_validated",
+      "forms": [
+        "form-1",
+        "form-2"
+      ],
+      "planned_minutes_each": 20,
+      "evidence": "Two original fictional cases,each four prompts;no supplied human responses;counterbalanced order retained."
+    },
+    {
+      "id": "rubric",
+      "status": "pass_dimension_mapping_not_expert_validation",
+      "dimensions": [
+        "concept accuracy",
+        "evidence-based reasoning",
+        "strategy transfer",
+        "error diagnosis and revision"
+      ],
+      "dimension_range": [
+        0,
+        2
+      ],
+      "total_range": [
+        0,
+        8
+      ],
+      "note": "All four task-specific anchors drafted;missing response distinct from score0."
+    },
+    {
+      "id": "manual-forms",
+      "status": "pass_header_only_check",
+      "files": {
+        "action-evidence.csv": 0,
+        "burden.csv": 0,
+        "commitments.csv": 0,
+        "delivery.csv": 0,
+        "deviations.csv": 0,
+        "needs-intake.csv": 0,
+        "participants.csv": 0,
+        "readiness.csv": 0,
+        "revisions.csv": 0,
+        "slot-ratings.csv": 0,
+        "transfer-ratings.csv": 0
+      },
+      "CSV_import_implemented": false
+    },
+    {
+      "id": "governance",
+      "status": "draft_only_not_ready",
+      "actual_check": "Checklist covers needs,applicable permission process,voluntary participation,private storage/access/retention/deletion and consent-permitted aggregates;no permission claimed."
+    },
+    {
+      "id": "markers",
+      "status": "pass",
+      "actual_check": "Regex scan found no unresolved template markers in kit."
+    }
+  ],
+  "code_static_audit": {
+    "path": "personal/capstone/research-workflow/iterations/iteration-001/05-execution/code/theme-04/pilot_pipeline.py",
+    "sha256_at_review": "1bb62566a1c9c14e0ed01a99c2d03bf7e1da54ad489821d27b912500a86e5873",
+    "review_type": "Read current source,not independent runtime test;author/root will run final tests.",
+    "consistent_features": [
+      "Six distinct slot statuses;verified count/4 per participant",
+      "Artifact path/hash/identity/time checks",
+      "Participant resampling within assigned arm;10000resamples,seed20261201",
+      "Transfer scores0..2 and unaided outcome separate from verification",
+      "Synthetic mode labelled;field_feasibility.assessed remains false",
+      "NoCSV import falsely advertised"
+    ],
+    "limitations": [
+      "Current code real-mode guard depends on protocol readiness flag;does not independently verify staff/consent/expert-review documents",
+      "Delivery/burden/human readiness gates not automatically assessed",
+      "ArtifactJSON assertion alone does not independently establish human behavior or semantic truth",
+      "Missing-transfer numerical score-bound sensitivity declared unsupported",
+      "Real analysis currently refuses if permitted planned allocation aggregates12/12 unavailable;do not retain disallowed aggregates to satisfy code.",
+      "Dose/delivery/burden not independently validated by artifact metadata;synthetic timestamp values are not human duration observations."
+    ],
+    "changes_under_author_review": [],
+    "final_code_revision_runtime_audit": "Coordinator must inspect final hash and actual tests;no claim final code has passed from this static review.",
+    "previous_hash": "1bb62566a1c9c14e0ed01a99c2d03bf7e1da54ad489821d27b912500a86e5873",
+    "rechecked_at_utc": "2026-12-01T03:35:10.218600+00:00",
+    "changes_verified_in_revision": [
+      "Malformed form_order validation guard",
+      "Permitted-only individual roster;aggregate allocation counts separated when permitted",
+      "Explicit expected/missing transfer counts",
+      "commitment<=action_started_at<=completed<=deadline chain"
+    ]
+  },
+  "decision": "Worker preparation complete;overall Phase05 remains needs_input for real field execution.",
+  "material_hashes": {
+    "sources/theme-06/pilot-kit.md": "dab51e1458ad8cb4b23d695f8c7f71823142971ca5478a1a390d206fa9d7081d",
+    "sources/theme-06/forms/action-evidence.csv": "f5e2f8f194dea211a95a29458c6922141064634a49a96db63d529c69ae03077e",
+    "sources/theme-06/forms/burden.csv": "36e5d2b589d5e40995a9d061cc1015a6d0922acf0acdc861fceddb84736e50a4",
+    "sources/theme-06/forms/commitments.csv": "0029d6cc0ce4f6714c6ee0fab316359a2fa1e07a5474fb2418a3a82d305e1bf8",
+    "sources/theme-06/forms/delivery.csv": "ea305bb0364985ad82d4a5fbba3139270f0586b3ed405a8b951d24aa6f5b97c0",
+    "sources/theme-06/forms/deviations.csv": "9837959587305e352e49eb80688da4ca369a207a674ce7fb977a7627841f9b31",
+    "sources/theme-06/forms/FORM-CONTRACT.md": "710b474cf3ffc69625f85f98c7345661fbd84ec78d5ec941ff653f31b76721b9",
+    "sources/theme-06/forms/needs-intake.csv": "bdf79853d2920a30d149dba6c447994bfd58b38ae6b2aac3764209fb81341646",
+    "sources/theme-06/forms/participants.csv": "5add1221bfffdefc73d9e326e86b9f482137295953068ebff39519cd22d06418",
+    "sources/theme-06/forms/readiness.csv": "0bb94e06e4b0173a71d17fdd0c6f47ab44f7c6c1b108f77a98e683f275f1a15c",
+    "sources/theme-06/forms/revisions.csv": "106c4e5266457d30af27c22908c578fad49fd0a3aaa3ad8f3c467082e09ae377",
+    "sources/theme-06/forms/slot-ratings.csv": "4c5ad609ee526ab83384ee4bde35dd9fd41767ac2cb7477f4e138ad3aafaa97a",
+    "sources/theme-06/forms/transfer-ratings.csv": "eef1658124ab26e6987f1f17ff8136a9ae8bd11b1a1625d65b88e8fe8261c3c1"
+  }
+}

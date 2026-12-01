@@ -1,0 +1,290 @@
+    Kisah Hidup, Pengarahan Belajar, dan Dukungan Relasional
+         Tinjauan bukti terstruktur dengan pencarian sistematis terbatas
+
+
+                                                2026-12-01
+
+Abstrak
+Tulisan ini menelaah landasan dan alternatif gagasan membantu mahasiswa menjadi guru serta pemimpin bagi
+dirinya melalui agency, redemption, komunion, dan kerangka hero’s journey. Pencarian web dan pemeriksaan
+sumber asli menghasilkan registry 34 laporan kandidat; sepuluh artikel primer masuk sintesis inti. Temuan
+dibedakan menurut pemaknaan, proses belajar, hasil akademik, serta relasi. Bukti yang ditemukan memberi
+alasan untuk menyelidiki narasi sebagai sarana pemaknaan, tetapi belum membuktikan keunggulannya atas
+pembanding aktif pada tindakan belajar atau prestasi mahasiswa. Hasil intervensi tujuan dan dukungan juga
+bervariasi menurut desain serta konteks. Inferensi review ialah menguji hubungan makna–tujuan–tindakan–
+umpan balik sambil mempertahankan dukungan relasional nyata dan pembanding yang setara. Ini merupakan
+arah adaptasi hipotetis, bukan solusi teruji untuk STI ITB. Cakupan pencarian terbatas, bias akses, serta
+ketiadaan verifikasi manusia independen membatasi kesimpulan.
+
+1. Pendahuluan
+Pembaca yang dituju adalah mahasiswa tingkat dua STI ITB. Perspektif awal penulis mengajak mereka
+menghubungkan cita-cita dengan kegiatan belajar dan pengalaman kerja, sekaligus belajar dari cara dosen dan
+pemimpin usaha menghasilkan nilai. Penulis menambahkan orientasi hidup sebagai kisah yang ditulis melalui
+tanggung jawab pribadi atau agency, pemaknaan kegagalan atau redemption, dan kebersamaan atau komunion.
+Uraian ini merupakan posisi nilai dan gagasan penulis; keadaan mahasiswa serta kritik terhadap keselarasan
+kurikulum dan industri belum dibuktikan.
+Masalah calon yang ditelaah adalah kemungkinan jarak antara aspirasi dan tindakan belajar. Hero’s journey
+ditempatkan sebagai salah satu kandidat pendekatan. Pertanyaan review ialah: pendekatan apa yang
+didukung bukti untuk menghubungkan aspirasi, tindakan belajar, respons terhadap kegagalan,
+dan relasi bermakna; serta apa dasar dan batas penggunaan kerangka kisah hidup dibanding
+alternatifnya?
+Review membedakan empat pertanyaan: apakah praktik meningkatkan makna atau penyesuaian subjektif;
+apakah proses dan tindakan belajar berubah; apakah hasil akademik membaik; dan kondisi relasional serta
+implementasi apa yang relevan. Jawaban pada satu tingkat tidak dianggap otomatis berlaku pada tingkat lain.
+Bukti tentang populasi luar negeri juga tidak dipakai untuk mendiagnosis kebutuhan lokal STI ITB.
+
+2. Metode tinjauan
+2.1. Protokol dan pencarian
+Rencana operasional disimpan sebelum pencarian dan dilengkapi menjadi protokol aktual. Cutoff publikasi
+adalah 1 Desember 2026, dengan eligibilitas tahun 2000–cutoff dan bahasa Inggris/Indonesia. Dua worker
+menelusuri rumpun narasi/identitas serta pengarahan belajar, dan rumpun dukungan relasional/kegagalan/
+hasil tandingan. Auditor ketiga memeriksa struktur data dan angka pada sumber penting. Koordinator
+menyatukan serta mengadjudikasi hasil.
+Pencarian menggunakan tool web, disusul verifikasi pada penerbit, DOI/indeks resmi, dan repositori penulis
+atau institusi. Ada 39 rekaman query yang merepresentasikan 45 eksekusi termasuk pengulangan.
+String persis, jenis pencarian, tanggal, URL yang direkam, dan keterbatasan tersedia di search-log.csv.
+Query awal mencakup hero’s journey, agency/communion/redemption, goal setting, self-regulated learning,
+
+
+
+                                                    1
+mentoring/belonging, respons kegagalan, dan hasil nihil. Query tindak lanjut dipakai untuk akses teks serta
+pemeriksaan metadata/koreksi.
+Angka log adalah rekaman pencarian yang dipertahankan; kolom jumlah URL bukan jumlah seluruh hit dan
+bukan berarti setiap URL dibuka. Tidak dilakukan ekspor seluruh Scopus, PsycINFO, Web of Science, atau
+Google Scholar. Pelaporan mempertimbangkan pembedaan rekaman dan studi dari Page dkk. (2021); pedoman
+tersebut tidak diperlakukan sebagai sertifikasi mutu pelaksanaan review.
+
+2.2. Seleksi dan ekstraksi
+Inti sintesis memerlukan artikel primer peer-reviewed yang relevan dan teks asli yang cukup untuk memeriksa
+metode serta hasil. Mahasiswa diprioritaskan; studi dewasa umum disertakan sebagai bukti mekanisme tidak
+langsung. Sumber konseptual/review, preprint, serta publikasi kohort yang sudah terwakili dipisahkan sebagai
+konteks. Kandidat hanya abstrak atau akses tidak cukup diberi status menunggu teks, bukan dilengkapi dari
+ingatan.
+Registry akhir memuat 34 laporan kandidat unik: 10 inti, 7 konteks, 16 menunggu teks/metadata
+memadai, dan 1 di luar fokus. Tidak ditemukan duplikat DOI/judul pada kandidat yang direkam. Ini bukan
+diagram seleksi seluruh hasil indeks. Sebuah artikel multi-eksperimen dihitung sekali; publikasi awal dan tindak
+lanjut kohort mentoring yang sama tidak dinyatakan sebagai replikasi independen.
+Keputusan dan alasannya tersedia di screening.csv. Satu kandidat, A05, diturunkan dari usulan inklusi worker
+menjadi menunggu teks jurnal memadai karena akses metode/hasil melalui indeks dan perbedaan versi
+manuskrip. Keputusan awal tetap tersimpan sebagai provenance. Langkah ini mengurangi satu paper dari
+sebelas usulan inti menjadi sepuluh inti akhir; temuan terbatasnya tidak digunakan untuk menyimpulkan
+efektivitas.
+Ekstraksi mencatat desain, populasi, denominator, pembanding, hasil, ketidakpastian, lokasi sumber,
+keterbatasan, dan rekomendasi. Matriks bukti memiliki 21 baris outcome untuk sepuluh artikel, bukan 21
+trial. Nilai yang tidak diekstrak tidak ditebak. Rekomendasi penulis studi dan inferensi reviewer dibedakan
+dalam record sumber.
+
+2.3. Appraisal dan sintesis
+Appraisal bersifat deskriptif menurut desain/alokasi, pembanding, pengukuran, attrition/follow-up, pelaporan,
+dan transfer konteks; tidak digunakan skor kualitas atau penilaian formal RoB2/GRADE. Auditor membuka
+sumber asli untuk sembilan dari sepuluh artikel inti; N02 diperiksa melalui ekstraksi worker. Ini audit silang
+antaragen, bukan double-screening atau verifikasi primer manusia independen.
+Sintesis dilakukan menurut mekanisme dan jenis hasil. Tidak dilakukan meta-analisis karena konstruk, skala,
+pembanding, periode, serta populasi berbeda. Tidak ada penjumlahan seluruh sampel atau peringkat dari
+besarnya angka lintas skala. Skrip lokal mengaudit rekaman, DOI, ID, lokasi hasil, dan konsistensi CSV; tidak
+mereplikasi analisis data partisipan artikel.
+
+
+
+
+                                                       2
+3. Hasil
+3.1. Peta studi primer
+ID merujuk registry dan kartu sumber lokal. Baris berikut menyajikan hasil terbatas yang relevan; lokasi dan
+detail angka tersedia di matriks.
+
+ ID dan sumber                       Desain/populasi                             Hasil relevan dan batasnya
+ N01 — Rogers dkk., 2023             Seri studi narasi; dewasa AS                Studi 5: makna hidup d = 0,22. Studi
+                                                                                 6: perbandingan aktif p = 0,094/0,140.
+                                                                                 Bukan bukti prestasi mahasiswa.
+ N02 — Guðmundsdóttir dkk., 2026     Longitudinal observasional;        calon    Asosiasi     narasi/self-esteem    tidak
+                                     lulusan magister Belanda                    merupakan efek pelatihan; hasil
+                                                                                 preregistrasi dan eksplorasi berbeda.
+ N03 — Dekker dkk., 2024             RCT    pembanding        aktif;    1.134    Selisih kredit +2,70 ECTS, CI 95% [0,22;
+                                     mahasiswa                                   5,19]. Tidak semua hasil psikologis
+                                                                                 membaik.
+ N04 — Bellhäuser dkk., 2023         Diary-feedback acak; 194 dianalisis dari    Beberapa proses harian self-report
+                                     256                                         membaik; nilai akademik tidak
+                                                                                 dianalisis sebagai bukti prestasi.
+ N05 — Thian dkk., 2026              Deskriptif   pernyataan           tujuan;   79% pernyataan memenuhi rubrik;
+                                     mahasiswa Malaysia                          tidak menguji perubahan perilaku atau
+                                                                                 prestasi secara kausal.
+ N11 — Dobronyi dkk., 2019           Eksperimen acak        tujuan/reminder;     Tidak    ada     manfaat akademik
+                                     mahasiswa Kanada                            keseluruhan        yang    robust;
+                                                                                 memperingatkan generalisasi dari
+                                                                                 kegiatan menulis sekali.
+ A01 — Walton dkk., 2023             RCT multisitus; 26.911 mahasiswa, 22        +1,1 poin persentase penyelesaian
+                                     institusi AS                                tahun pertama pada subkelompok
+                                                                                 dengan affordance memadai; bukan
+                                                                                 efek keseluruhan universal.
+ A02 — Wu dkk., 2022                 Mentoring acak longitudinal;         150    Hasil confidence dan kelulusan STEM
+                                     mahasiswi engineering                       berbeda dari kelulusan engineering;
+                                                                                 endpoint tidak boleh dipertukarkan.
+ A03 — Breines dan Chen, 2012        Eksperimen respons kegagalan; n = 86        Usaha belajar meningkat dibanding
+                                     pada eksperimen 3                           kontrol, tetapi nilai tes kedua tidak
+                                                                                 berbeda signifikan.
+ A04 — van Lent, 2019                Randomisasi kelompok tutorial; 2.076        Efek gabungan ujian akhir −0,02 SD (SE
+                                     observasi ujian                             0,05), tidak signifikan; ada sinyal negatif
+                                                                                 pada salah satu midterm.
+
+
+3.2. Pemaknaan, tindakan, dan hasil bukan ukuran yang sama
+Pada N01, efek terhadap makna tidak menetapkan keunggulan atas pembanding aktif atau perubahan tindakan
+nyata. Outcome coping yang dikode berasal dari rencana, dengan efek total antarkondisi tidak signifikan
+(p = 0,45). N02 juga tidak membuktikan bahwa melatih agency/komunion mengubah kemampuan belajar:
+temuan utamanya bersifat observasional. Dua sumber tersebut memberi alasan menyelidiki mekanisme, sambil
+membatasi klaim sebab-akibat.
+N03 mendukung kemungkinan manfaat program tujuan yang terstruktur pada konteks tertentu. Akan tetapi,
+N11 dan A04 menunjukkan bahwa hasil positif tidak dapat dianggap berlaku pada semua bentuk goal setting.
+Pada N04, pembanding sama-sama memakai diary sehingga pertanyaan utamanya adalah tambahan feedback;
+hasil proses harian tidak menjadi bukti otomatis penguasaan. Temuan ini menuntut definisi kegiatan dan hasil
+yang spesifik, bukan janji umum bahwa refleksi selalu efektif.
+
+
+
+
+                                                        3
+N05 menambah konteks pendidikan tinggi Asia, tetapi produk pernyataan tujuan tetap berbeda dari tindakan
+yang diamati. A03 juga memisahkan usaha dan hasil tes; perbandingan self-compassion terhadap pembanding
+self-esteem tidak signifikan pada usaha (p = 0,085). A01 dan A02 menambahkan bukti bahwa hubungan sosial
+harus diperiksa bersama kondisi dan populasi penerapannya. Komunion dalam perspektif penulis belum identik
+dengan salah satu intervensi relasional tersebut.
+
+3.3. Audit mutu dan ketidakpastian penting
+• N03: artikel menyatakan tidak ada preregistrasi serta data/kode/material publik. Pengurangan dropout
+  15,17% yang dilaporkan adalah pengurangan relatif, bukan 15,17 poin persentase.
+• N04: analisis melibatkan peserta yang memenuhi ketentuan keterlibatan; 194 dari 256 yang dirandomisasi
+  perlu dibedakan dari seluruh sampel awal.
+• N05: abstrak melaporkan 4.576, sedangkan metode menyebut 1.357 + 3.181 = 4.538. Ketidakselarasan ini
+  dipertahankan sebagai masalah pelaporan.
+• N11: baseline consent 1.492 dan N pendaftaran pada tabel 1.493 belum direkonsiliasi; observasi nilai tersusun
+  bukan jumlah mahasiswa.
+• A01: ada erratum terindeks pada 2024. Koordinator mengakses sumber penulis yang menandai suplemen
+  terkoreksi terkait Table S6; teks penuh notice jurnal terhalang. Interval yang ambigu pada ekstraksi PDF
+  tidak diperbaiki dengan tebakan.
+• A02: publikasi tindak lanjut memakai kohort yang juga dilaporkan pada 2017. Hasil kelulusan STEM tidak
+  boleh disebut hasil signifikan kelulusan engineering.
+Catatan ini mencegah pembacaan hasil yang terlalu kuat. Hasil tidak signifikan berarti bukti tidak memadai
+untuk menyatakan perbedaan pada analisis tersebut; tidak otomatis membuktikan kedua pendekatan setara
+atau suatu praktik tidak berguna dalam semua keadaan.
+
+4. Diskusi dan implikasi bagi gagasan awal
+4.1. Perbandingan pilihan aksi
+Tabel berikut merupakan sintesis penelaah, bukan decision matrix berbobot atau urutan solusi terbaik.
+
+ Keluarga tindakan                    Fungsi yang perlu diperiksa          Implikasi keputusan
+ Refleksi kisah hidup                 Makna      dan           koherensi   Kandidat lapisan pemaknaan;
+                                      pengalaman                           manfaat tambahan pada belajar
+                                                                           perlu diuji.
+ Tujuan–rencana–revisi                Hubungan      aspirasi     dengan    Pembanding aktif yang layak;
+                                      langkah nyata                        hasil   akademik     bervariasi
+                                                                           menurut pelaksanaan.
+ Monitoring dan feedback              Pemeriksaan proses dan koreksi       Dapat dipisahkan dari narasi;
+                                                                           butuh     ukuran      tindakan/
+                                                                           penguasaan yang sesuai.
+ Mentoring     dan      kesempatan    Dukungan serta akses relasional      Periksa ketersediaan relasi nyata
+ belonging                                                                 dan konteks, selain persepsi atau
+                                                                           tulisan.
+ Eksplorasi proyek/karier             Percobaan       tindakan      dan    Tetap alternatif penting dari brief,
+                                      penciptaan nilai                     tetapi belum terwakili cukup
+                                                                           dalam inti review ini untuk
+                                                                           rekomendasi komparatif.
+
+4.2. Apa yang dapat dipertahankan dan diadaptasi?
+Agency, redemption, dan komunion dapat tetap menjadi orientasi nilai penulis. Review empiris tidak
+menetapkan benar-salahnya metafora bahwa hidup adalah kisah. Yang dapat diuji ialah praktik yang
+diturunkan darinya serta hasil dan bebannya.
+
+
+                                                      4
+Inferensi adaptasi sementara: susun hubungan antara pemaknaan, tujuan, tindakan, pemeriksaan bukti/
+umpan balik, dan revisi; tempatkan kisah hidup sebagai kandidat tambahan; serta periksa dukungan nyata
+dalam relasi penting. Bandingkan kegiatan tersebut dengan refleksi/perencanaan aktif yang memiliki waktu,
+perhatian, dan dukungan sebanding. Ini belum proposal final atau paket intervensi terpilih.
+Dengan pembeda tersebut, agency dapat diperiksa melalui pilihan dan tindak lanjut, redemption melalui
+penggunaan umpan balik serta perubahan strategi, dan komunion melalui pengalaman dukungan serta
+kontribusi timbal balik. Kualitas cerita dipisahkan dari kualitas keputusan, penguasaan, atau kemajuan karya.
+“Menuju kebenaran” tetap memerlukan klarifikasi filosofis dan operasional, dan tidak diganti begitu saja
+dengan skor makna hidup atau prestasi.
+Belajar dari dosen serta pemimpin industri tetap bagian gagasan awal, tetapi review ini belum cukup memeriksa
+transfer keteladanan tersebut. Pendirian usaha tidak diperlakukan sebagai hasil wajib bagi semua mahasiswa.
+Klaim bahwa prodi/industri tidak memperhatikan mahasiswa dan klaim urgensi khusus akibat AI juga belum
+terjawab oleh himpunan bukti ini.
+
+4.3. Kandidat inovasi dan kebutuhan studi berikutnya
+Peluang yang muncul dari himpunan terbatas ini adalah menghubungkan kerangka nilai naratif dengan proses
+belajar yang dapat ditinjau dan dukungan relasional yang benar-benar tersedia. Ini hipotesis rancangan,
+bukan klaim kebaruan global. Kebaruan harus diperiksa melalui pencarian lanjutan yang lebih luas dan
+perbandingan terhadap desain terdekat.
+Tiga kebutuhan menjadi prioritas berikutnya: mempelajari hubungan identitas/narasi dengan regulasi belajar;
+menentukan satu hasil utama yang relevan bagi pembaca; dan merancang perbandingan untuk mengisolasi
+manfaat tambahan narasi dari struktur refleksi, feedback, serta dukungan. Kebutuhan lokal STI ITB
+memerlukan pemeriksaan tersendiri sebelum klaim prevalensi atau efektivitas dibuat.
+
+4.4. Keterbatasan review
+Pencarian berakhir pada batch terencana dan follow-up yang direkam, bukan kejenuhan literatur. Ranking
+web, bias akses dan bahasa, serta tidak tersedianya sebagian teks dapat memengaruhi himpunan. Enam belas
+kandidat tetap terbatas; ketiadaan hasil dalam inti tidak sama dengan ketiadaan penelitian di seluruh bidang.
+Sumber teori dan preprint dipisahkan dari bukti primer, dan perubahan versi/tahun dicatat.
+Penelusuran serta audit dilakukan agen AI dengan pemeriksaan silang koordinator. Tidak ada screening
+seluruh rekaman oleh dua manusia, registrasi eksternal, penilaian risiko bias formal, atau replikasi data
+partisipan. Pemeriksaan koreksi/retraksi tidak menyeluruh. Banyak hasil berasal dari konteks Barat; sumber
+Malaysia bersifat deskriptif dan tidak membuktikan transfer ke STI ITB. Keterbatasan ini membatasi kekuatan
+rekomendasi dan alasan menyebut laporan sebagai tinjauan terstruktur dengan pencarian sistematis terbatas.
+
+5. Kesimpulan
+Sepuluh artikel primer yang diperiksa belum membuktikan paket gabungan penulis atau keunggulan hero’s
+journey pada tindakan belajar mahasiswa tingkat dua STI ITB. Review memberi dasar untuk mempertahankan
+gagasan sebagai hipotesis yang lebih terarah: pisahkan pemaknaan, tindakan, penguasaan, serta dukungan;
+pertahankan pembanding aktif; dan izinkan solusi berubah menurut hasil.
+Fase berikutnya yang disarankan adalah studi fondasi tentang bagaimana pemaknaan/identitas terhubung
+dengan regulasi belajar dan perubahan tindakan. Setelah itu, proposal dapat menetapkan mekanisme, ukuran
+hasil, dan pengujian yang sesuai. Belum ada intervensi lokal, eksperimen, atau hasil penguasaan pribadi
+manusia yang diklaim telah dilaksanakan.
+
+Referensi primer dan akses
+Daftar ini mencantumkan sepuluh laporan inti; DOI mengidentifikasi artikel, sementara tautan teks asli yang
+diperiksa tersedia di matriks dan kartu sumber.
+ 1. Rogers, B. A., dkk. (2023). Seeing Your Life Story as a Hero’s Journey Increases Meaning in Life. Journal of
+    Personality and Social Psychology. DOI.
+
+
+                                                       5
+ 2. Guðmundsdóttir, G. R., de Moor, E. L., & Reitz, A. K. (2026; online 2025). Narrative Agency and Communion
+    as Predictors of Trait and State Self-Esteem Dynamics. Journal of Personality. DOI.
+ 3. Dekker, I., Schippers, M., & Van Schooten, E. (2024; online 2023). Reflective Goal-setting Improves Academic
+    Performance in Teacher and Business Education: A Large-scale Field Experiment. Journal of Research on
+    Educational Effectiveness. DOI.
+ 4. Bellhäuser, H., Dignath, C., & Theobald, M. (2023). Daily automated feedback enhances self-regulated
+    learning: a longitudinal randomized field experiment. Frontiers in Psychology. DOI.
+ 5. Thian, L. B., Raman, N., Chong, J., & Chin, C. M. (2026). Crafting life purpose statements using ikigai
+    framework among first-semester students in Malaysia. Journal of University Teaching & Learning Practice.
+    DOI.
+ 6. Dobronyi, C. R., Oreopoulos, P., & Petronijevic, U. (2019). Goal Setting, Academic Reminders, and College
+    Success: A Large-Scale Field Experiment. Journal of Research on Educational Effectiveness. DOI.
+ 7. Walton, G. M., dkk. (2023). Where and with whom does a brief social-belonging intervention promote progress
+    in college? Science. DOI. Metadata erratum 2024; suplemen pada situs penulis.
+ 8. Wu, D. J., Thiem, K. C., & Dasgupta, N. (2022). Female peer mentors early in college have lasting positive
+    impacts on female engineering students that persist beyond graduation. Nature Communications. DOI.
+ 9. Breines, J. G., & Chen, S. (2012). Self-Compassion Increases Self-Improvement Motivation. Personality and
+    Social Psychology Bulletin. DOI.
+10. van Lent, M. (2019). Goal Setting, Information, and Goal Revision: A Field Experiment. German Economic
+    Review. DOI.
+Sumber metode, di luar hitungan primer domain: Page, M. J., dkk. (2021). The PRISMA 2020 statement: an
+updated guideline for reporting systematic reviews. BMJ, 372, n71. Teks asli terbuka.
+
+Transparansi proses dan penggunaan AI
+Gagasan berasal dari penulis pada input privat. Dua worker AI menelusuri dan mengekstrak, worker Tema
+04 mengaudit, dan koordinator AI menyusun laporan serta memeriksa sumber kunci. Ini bukan pernyataan
+bahwa penulis manusia telah membaca atau menyetujui setiap sumber. Seluruh keterbatasan tersebut perlu
+dipertahankan saat laporan dikembangkan menjadi karya akhir.
+Berkas audit dan rekam jejak: ringkasan seleksi, rekonsiliasi final, pemeriksaan sumber, laporan Tema 02,
+Tema 06, dan Tema 04. Kartu sumber berada di sources/theme-02/ dan sources/theme-06/; pemeriksaan
+koordinator terpisah di evidence/coordinator/.
+
+
+
+
+                                                       6
+

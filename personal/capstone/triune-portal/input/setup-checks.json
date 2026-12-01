@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-01",
+  "checks": [
+    "Created separate initialized nine-phase workspace without overwriting any existing workspace",
+    "Preserved original new idea and reusable empty perspective template",
+    "Structured perspective retains four alternatives and marks optimality/minimum quality as untested",
+    "All selected previous-project and guide hashes unchanged",
+    "No phases executed or task receipts marked complete"
+  ],
+  "preserved_previous_file_hashes": {
+    "personal/capstone/research-workflow/workflow.json": "4a833b42d8ccc63befe7f1840564ffe2e39b70b0ecf07e9d42d8077032216533",
+    "personal/capstone/research-workflow/state.json": "51d4722ac359f7a56a44001e2981c8bb52d06a80777b5bcbaa1fbb6fd41e553d",
+    "personal/capstone/research-workflow/input/perspective.md": "7a38468ac449278fd04df302f5db54dd17e87f4404cbfda5bb2e84df521296fb",
+    "personal/capstone/research-workflow/iterations/iteration-001/04-proposal/proposal.qmd": "8ac99cb417605cd3ac7e69ad1b14130a4ae857bd8a92fab297ba52a69328e94b",
+    "personal/capstone/research-workflow/iterations/iteration-001/05-execution/execution-report.md": "8512293fab2fe1a59e44027d3e779b735791865724b0d62b1d6665c4301765f5",
+    "personal/capstone/panduan-pengerjaan-capstone.qmd": "9a8e5879680c37755b0bd7263310ee2a596b720f35a397ac1c37ac80f20b90ba"
+  }
+}

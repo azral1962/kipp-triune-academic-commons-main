@@ -1,0 +1,23 @@
+
+pandoc --output proposal.html
+  to: html
+  standalone: true
+  embed-resources: true
+  section-divs: true
+  html-math-method: mathjax
+  wrap: none
+  default-image-extension: png
+  toc: true
+  
+metadata
+  document-css: false
+  link-citations: true
+  date-format: long
+  lang: id
+  title: Menulis Kisah Hidup melalui Tindakan Belajar Berbukti
+  subtitle: 'Proposal iterasi 001: tambahan narasi pada siklus regulasi belajar'
+  date: '2026-12-01'
+  version: proposal-iteration-001-v0.1
+  
+Output created: proposal.html
+

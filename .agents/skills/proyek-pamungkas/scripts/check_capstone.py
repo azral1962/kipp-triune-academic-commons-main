@@ -100,6 +100,17 @@ def run_stage_checks(base: Path, stage: int) -> tuple[list[str], list[str]]:
             warnings.append("Folder `personal/00-personal-context/` belum dibuat")
 
     elif stage == 1:
+        outline_txt = check_file(
+            base,
+            "stage-1-draft-awal/outline-v0.0.md",
+            errors,
+            warnings,
+            strict_placeholders=True,
+        )
+        if outline_txt and not re.search(r"\[[xX]\]\s*Disetujui", outline_txt):
+            warnings.append(
+                "stage-1-draft-awal/outline-v0.0.md: centang status persetujuan mahasiswa (`[x] Disetujui`) sebelum menyusun draft-v0.1.qmd"
+            )
         check_file(
             base,
             "stage-1-draft-awal/draft-v0.1.qmd",

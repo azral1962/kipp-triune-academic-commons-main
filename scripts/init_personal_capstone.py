@@ -189,16 +189,19 @@ def main() -> int:
             "- **Penulis:** {{NAMA}} ({{NIM}})\n"
             "- **Topik:** {{TOPIK}}\n"
             "- **Dibuat:** {{TANGGAL}}\n\n"
-            "## Alur 3 Tahap\n"
-            "1. Isi `brief-pudal.md` (kondisi awal $A$ → target $B$).\n"
-            "2. **Tahap 1 (`stage-1-draft-awal/`):** Gunakan AI + artefak CI (`topics/`, `learning-paths/`) "
-            "untuk mengisi `draft-v0.1.qmd` dan mencatat audit kelemahan di `stage-1-log.md`.\n"
+            "## Alur Produksi Triune\n"
+            "1. **Tahap 0:** Isi `brief-pudal.md` (kondisi awal $A$ → target $B$).\n"
+            "2. **Tahap 1 (`stage-1-draft-awal/`):**\n"
+            "   - **Fase 1A:** Susun dan setujui `outline-v0.0.md` (target audiens, pertanyaan penelitian, alur 6 langkah TAIDA, rencana grafik).\n"
+            "   - **Fase 1B:** Gunakan AI + artefak CI (`topics/`, `learning-paths/`) untuk mengisi `draft-v0.1.qmd` (struktur 5 bagian ilmiah) dan mencatat audit kelemahan di `stage-1-log.md`.\n"
             "3. **Tahap 2 (`stage-2-draft-khusus/`):** Gunakan prompt & skill khusus per tema CI untuk "
-            "memperdalam 6 bagian (`t06`, `t01`, `t02`, `t04`, `t05`, `t03`), lalu gabungkan ke `draft-v0.2.qmd`.\n"
+            "memperdalam 6 aspek (`t06`, `t01`, `t02`, `t04`, `t05`, `t03`), lalu gabungkan ke `draft-v0.2.qmd`.\n"
             "4. **Tahap 3 (`stage-3-final-result/`):** Sempurnakan secara mandiri dengan Personal Intelligence "
-            "menjadi `karya-final-v1.0.qmd`, catat evolusi di `delta-triune.md`, siapkan `presentasi-taida.qmd`, "
-            "dan lengkapi `evidence/ai-ledger.md`.\n\n"
-            "Lihat panduan lengkap pada `docs/individual-capstone.qmd` di akar repositori.\n",
+            "menjadi `karya-final-v1.0.qmd` dan `presentasi-taida.qmd`, catat evolusi di `delta-triune.md`, "
+            "dan lengkapi `evidence/ai-ledger.md`.\n"
+            "5. **Tahap 4 (Ekspor ke Portal Mingguan):** Jalankan `python scripts/export_uas.py --portal \"<path-portal>\"` "
+            "untuk merender PDF dan menyalin hasil akhir ke `portfolio/UAS/`.\n\n"
+            "Lihat panduan lengkap pada `docs/uas.qmd` dan `docs/individual-capstone.qmd` di akar repositori.\n",
             mapping,
         ),
         args.force,
@@ -211,6 +214,7 @@ def main() -> int:
 
     write_safe(capstone_dir / "brief-pudal.md", load_tpl("brief-pudal.md"), args.force, stats)
 
+    write_safe(stage1_dir / "outline-v0.0.md", load_tpl("outline.md"), args.force, stats)
     karya_tpl = load_tpl("karya-final.qmd")
     write_safe(stage1_dir / "draft-v0.1.qmd", karya_tpl, args.force, stats)
     write_safe(stage1_dir / "stage-1-log.md", load_tpl("stage-1-log.md"), args.force, stats)
