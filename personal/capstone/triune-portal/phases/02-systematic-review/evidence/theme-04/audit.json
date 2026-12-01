@@ -1,0 +1,336 @@
+{
+  "generated_at_utc": "2026-12-01T04:13:42.362942+00:00",
+  "python": "3.14.3",
+  "scope": "Three extraction datasets; file/schema/count/duplicate audit. Primary spotchecks in source-checks.json; no formal RoB, retraction surveillance, numeric pooling or participant totals.",
+  "complete_inputs": true,
+  "valid_structure": true,
+  "input_files": [
+    {
+      "strand": "coordinator",
+      "path": "evidence\\coordinator\\studies.json",
+      "sha256": "b0434d3dc23d24d507207f59fb0bc186acad006ca437408606a58c5456ab0ad9"
+    },
+    {
+      "strand": "theme-02",
+      "path": "evidence\\theme-02\\studies.json",
+      "sha256": "4c17720c7e936e2025558f1095e9329e047143f8817de3fbcce47332db184790"
+    },
+    {
+      "strand": "theme-06",
+      "path": "evidence\\theme-06\\studies.json",
+      "sha256": "5d1455468fa930b04ae25fc9bd267382383e353f4cd48ca5285bf8aee6485201"
+    }
+  ],
+  "counts": {
+    "registry_records": 27,
+    "by_strand": {
+      "coordinator": 4,
+      "theme-02": 11,
+      "theme-06": 12
+    },
+    "by_status": {
+      "core": 9,
+      "core_preprint": 7,
+      "context": 2,
+      "awaiting_fulltext": 7,
+      "exclude": 2
+    },
+    "outcome_rows": 34,
+    "core_outcome_rows": 33
+  },
+  "duplicates": {
+    "id": [],
+    "doi": [],
+    "title": [
+      {
+        "key": "aitutoringenhancesstudentlearningwithoutcrowdingoutreadingeffort",
+        "record_ids": [
+          "R03",
+          "A09"
+        ]
+      }
+    ]
+  },
+  "errors": [],
+  "warnings": [],
+  "final_csv_checks": {
+    "checked": true,
+    "row_counts": {
+      "screening.csv": 27,
+      "evidence-matrix.csv": 33,
+      "search-log.csv": 20
+    },
+    "screening_decisions": {
+      "core": 9,
+      "awaiting_fulltext": 7,
+      "core_preprint": 7,
+      "duplicate": 1,
+      "exclude": 1,
+      "context": 2
+    },
+    "screening_ids_match_raw": true,
+    "matrix_outcome_counts_match_selected_raw": true,
+    "expected_matrix_by_id": {
+      "R01": 3,
+      "R02": 2,
+      "R03": 2,
+      "A01": 4,
+      "A03": 2,
+      "A04": 3,
+      "A05": 2,
+      "A06": 1,
+      "A07": 4,
+      "A08": 2,
+      "C01": 1,
+      "C02": 2,
+      "C03": 2,
+      "C04": 1,
+      "C05": 1,
+      "C06": 1
+    },
+    "actual_matrix_by_id": {
+      "A01": 4,
+      "A03": 2,
+      "A04": 3,
+      "A05": 2,
+      "A06": 1,
+      "A07": 4,
+      "A08": 2,
+      "C01": 1,
+      "C02": 2,
+      "C03": 2,
+      "C04": 1,
+      "C05": 1,
+      "C06": 1,
+      "R01": 3,
+      "R02": 2,
+      "R03": 2
+    },
+    "csv_sha256": {
+      "screening.csv": "93dae7830c5ec4cfe5c423b5024ff853f283c10c6449bf7e5bb03592f5aaf4d2",
+      "evidence-matrix.csv": "1cd13ca8beb20ee60c5bace1b70bc6a8e8e87bb5f8efe3bd49716c305be7a85b",
+      "search-log.csv": "7fea6fbf5ae96742151426acde2b7d3cc5c3980828ea8ade28d554e18fcbb2b1"
+    }
+  },
+  "units": [
+    {
+      "id": "R01",
+      "status": "core",
+      "sample_description": "1248 initial;1176 analytic;1102 per-protocol sensitivity",
+      "outcome_units": [
+        "Common4-dimension rubric gain",
+        "Post-test",
+        "AI-free task"
+      ]
+    },
+    {
+      "id": "R02",
+      "status": "core_preprint",
+      "sample_description": "7200 overall; learning experimental sample44class-terms/4768enrolled; student-level including history9202observations as reported, not unique total",
+      "outcome_units": [
+        "Within-class SD",
+        "Within-class SD heterogeneous measures"
+      ]
+    },
+    {
+      "id": "R03",
+      "status": "core_preprint",
+      "sample_description": "336started;2cheating exclusions;334analyzed(control112/unrestricted102/restricted120)",
+      "outcome_units": [
+        "Standardized test score",
+        "Standardized test score"
+      ]
+    },
+    {
+      "id": "R04",
+      "status": "context",
+      "sample_description": "Institutional page says424, listed condition counts103+97+105+120=425; publisher says approximately420; unreconciled",
+      "outcome_units": [
+        "Revision rubric gain"
+      ]
+    },
+    {
+      "id": "A01",
+      "status": "core",
+      "sample_description": "Nearly1000 students; mainTable1=2848 student-session observations, NOT unique persons",
+      "outcome_units": [
+        "normalized grade0–1",
+        "normalized grade0–1",
+        "normalized grade0–1",
+        "normalized grade0–1"
+      ]
+    },
+    {
+      "id": "A02",
+      "status": "awaiting_fulltext",
+      "sample_description": "not_available",
+      "outcome_units": []
+    },
+    {
+      "id": "A03",
+      "status": "core_preprint",
+      "sample_description": "444 in extracted version; finalScience abstract453 is a different version, not merged",
+      "outcome_units": [
+        "minutes and relative percent",
+        "SD evaluator grade"
+      ]
+    },
+    {
+      "id": "A04",
+      "status": "core",
+      "sample_description": "117; MethodsCN30/AI35/HE25/CL27 versus AppendixA1 CN27/AI35/HE25/CL30; unresolved",
+      "outcome_units": [
+        "rubric points",
+        "knowledge-test score",
+        "transfer-test score"
+      ]
+    },
+    {
+      "id": "A05",
+      "status": "core",
+      "sample_description": "61:TG31/CG30",
+      "outcome_units": [
+        "0–100 points",
+        "0–100 points"
+      ]
+    },
+    {
+      "id": "A06",
+      "status": "core",
+      "sample_description": "120randomized60/60;85follow-up43AI/42traditional",
+      "outcome_units": [
+        "0–10 score,20MCQ rescaled"
+      ]
+    },
+    {
+      "id": "A07",
+      "status": "core_preprint",
+      "sample_description": "211session1;205session2;testN210/205;essayN207/198",
+      "outcome_units": [
+        "fractioncorrect0–1",
+        "fractioncorrect0–1",
+        "0–10 graderaverage",
+        "0–10 graderaverage"
+      ]
+    },
+    {
+      "id": "A08",
+      "status": "core",
+      "sample_description": "371;130missingT2(35%)",
+      "outcome_units": [
+        "condition×time mixedmodel interaction",
+        "mixedmodel coefficient"
+      ]
+    },
+    {
+      "id": "A09",
+      "status": "exclude",
+      "sample_description": "not_available; see R03",
+      "outcome_units": []
+    },
+    {
+      "id": "A10",
+      "status": "exclude",
+      "sample_description": "not_available",
+      "outcome_units": []
+    },
+    {
+      "id": "A11",
+      "status": "context",
+      "sample_description": "not_available",
+      "outcome_units": []
+    },
+    {
+      "id": "C01",
+      "status": "core",
+      "sample_description": "Per pertanyaan:129,129,127 minute-paper responses; bukan unique pooled N",
+      "outcome_units": [
+        "coded themes"
+      ]
+    },
+    {
+      "id": "C02",
+      "status": "core",
+      "sample_description": "21822 grade observations reported as students: non-OER11681; OER10141; uniqueness across courses unverified",
+      "outcome_units": [
+        "percent",
+        "0–4 grade points"
+      ]
+    },
+    {
+      "id": "C03",
+      "status": "core_preprint",
+      "sample_description": "354 students;11TAs;1366 essays total, not1366 people",
+      "outcome_units": [
+        "LLM rubric proportion",
+        "proportion"
+      ]
+    },
+    {
+      "id": "C04",
+      "status": "core_preprint",
+      "sample_description": "54 item-response participants;311 deployed/378 authored items;7888 responses;94 survey responses across waves, not94 unique people",
+      "outcome_units": [
+        "Spearman rho"
+      ]
+    },
+    {
+      "id": "C05",
+      "status": "core_preprint",
+      "sample_description": "Approx60 enrolled; Quiz1n31 Quiz2n27;58 quiz observations not unique participants",
+      "outcome_units": [
+        "proportion"
+      ]
+    },
+    {
+      "id": "C06",
+      "status": "core",
+      "sample_description": "38 enrolled,31consented,2withdrew;29 analyzed",
+      "outcome_units": [
+        "repeated MANOVA"
+      ]
+    },
+    {
+      "id": "C07",
+      "status": "awaiting_fulltext",
+      "sample_description": "not_available",
+      "outcome_units": []
+    },
+    {
+      "id": "C08",
+      "status": "awaiting_fulltext",
+      "sample_description": "not_available",
+      "outcome_units": []
+    },
+    {
+      "id": "C09",
+      "status": "awaiting_fulltext",
+      "sample_description": "not_available",
+      "outcome_units": []
+    },
+    {
+      "id": "C10",
+      "status": "awaiting_fulltext",
+      "sample_description": "not_available",
+      "outcome_units": []
+    },
+    {
+      "id": "C11",
+      "status": "awaiting_fulltext",
+      "sample_description": "not_available",
+      "outcome_units": []
+    },
+    {
+      "id": "C12",
+      "status": "awaiting_fulltext",
+      "sample_description": "not_available",
+      "outcome_units": []
+    }
+  ],
+  "restrictions": [
+    "Do not sum participants across papers, cohorts, sessions or historical observations",
+    "No cross-construct ranking or shared standardized-effect pooling",
+    "Exact DOI/title duplicates flagged, not automatically deleted; cohort overlap needs source judgment",
+    "Core/preprint/access decisions preserved from workers; source spotchecks do not validate every claim"
+  ]
+}
