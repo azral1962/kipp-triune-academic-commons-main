@@ -1,0 +1,12 @@
+{
+  "files": {
+    "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+    "phases/02-systematic-review/review.qmd": "f47a3a6a124f07c11b099cb4c19c76733be84a53e1f3a8a7db89165233065f89",
+    "phases/03-fundamental-study/foundation-study.md": "cad8c5d04f03f9155393bc3928ca458f4cb5a110b24a7fe6cacd6de768d18708",
+    "iterations/iteration-001/04-proposal/evaluation-plan.json": "86021e8bd786b5a6242c52f76053ac4e7945c3b4615e6d8a0941a184747a36db",
+    "iterations/iteration-001/05-execution/run-records.json": "d26f0af34beaf0e24a9a8335b6187b51dc1e4a4dd8a73e99f8a699130e60f888",
+    "iterations/iteration-001/06-performance/metrics.csv": "54f88c4c64b3949ea64600582dc45428a6ab144063db4ea94c8e031384d5e2f7",
+    "iterations/iteration-001/07-decision/decision.json": "6510edd8a2df23ed468f45fc1546045838d2fd5460d3c596eb660d204a7582e2",
+    "phases/03-fundamental-study/evidence/human-learning-status.json": "4da7b0960a9278bbb32c8a798d553f40f8cab77dbd1aac05cb086ff5061c68da"
+  }
+}

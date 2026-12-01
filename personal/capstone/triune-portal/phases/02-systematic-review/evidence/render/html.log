@@ -1,0 +1,22 @@
+
+pandoc --output review.html
+  to: html
+  standalone: true
+  embed-resources: true
+  section-divs: true
+  html-math-method: mathjax
+  wrap: none
+  default-image-extension: png
+  toc: true
+  
+metadata
+  document-css: false
+  link-citations: true
+  date-format: long
+  lang: id
+  title: Dari Akses AI dan Pengetahuan Bersama menuju Kompetensi Mandiri
+  subtitle: Kajian literatur terstruktur dengan pencarian sistematis terbatas untuk Triune Portal
+  date: '2026-12-01'
+  
+Output created: review.html
+

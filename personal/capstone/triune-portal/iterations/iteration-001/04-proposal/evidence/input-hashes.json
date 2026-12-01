@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-01",
+  "files": {
+    "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+    "phases/01-initial-perspective/brief.md": "da5c28778a767d0e8f5c0978e929651e750f701a34aad18397609f22c40ea0a7",
+    "phases/02-systematic-review/review.qmd": "f47a3a6a124f07c11b099cb4c19c76733be84a53e1f3a8a7db89165233065f89",
+    "phases/02-systematic-review/evidence-matrix.csv": "1cd13ca8beb20ee60c5bace1b70bc6a8e8e87bb5f8efe3bd49716c305be7a85b",
+    "phases/03-fundamental-study/foundation-study.md": "cad8c5d04f03f9155393bc3928ca458f4cb5a110b24a7fe6cacd6de768d18708",
+    "phases/03-fundamental-study/coordination/handoff.md": "672c3157d0d23f185a5ae57853ba239f9aad08f223cee9dda14c4c62cac8528d"
+  }
+}

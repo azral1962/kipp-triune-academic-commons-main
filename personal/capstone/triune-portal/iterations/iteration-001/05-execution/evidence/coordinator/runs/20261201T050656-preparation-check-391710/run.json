@@ -1,0 +1,25 @@
+{
+  "command": "python personal/capstone/triune-portal/iterations/iteration-001/05-execution/code/check_preparation.py",
+  "argv": [
+    "python",
+    "personal/capstone/triune-portal/iterations/iteration-001/05-execution/code/check_preparation.py"
+  ],
+  "timestamp": "2026-12-01T05:06:56.886431+00:00",
+  "finished_at": "2026-12-01T05:06:57.210038+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "expected_exit_matched": true,
+  "artifacts": [
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050656-preparation-check-391710/stdout.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050656-preparation-check-391710/stderr.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050656-preparation-check-391710/environment.json"
+  ],
+  "data_kind": "synthetic",
+  "scope": "preparation/software check; no real participant data",
+  "research_hypothesis_tested": false,
+  "sha256": {
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050656-preparation-check-391710/stdout.log": "de1e50695845a0e5d8a2fffed191ad5fd33c95d01d2b6f63abc54ad2e6f1a006",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050656-preparation-check-391710/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050656-preparation-check-391710/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195"
+  }
+}

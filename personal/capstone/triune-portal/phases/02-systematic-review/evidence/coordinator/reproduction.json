@@ -1,0 +1,32 @@
+[
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-X",
+      "utf8",
+      "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\phases\\02-systematic-review\\code\\consolidate_review.py"
+    ],
+    "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+    "timestamp": "2026-12-01T04:17:57.460717+00:00",
+    "completed_at": "2026-12-01T04:17:57.627674+00:00",
+    "exit_code": 0,
+    "stdout": "consolidate.stdout.log",
+    "stderr": "consolidate.stderr.log"
+  },
+  {
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-X",
+      "utf8",
+      "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\phases\\02-systematic-review\\code\\theme-04\\audit_evidence.py",
+      "--output",
+      "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\phases\\02-systematic-review\\evidence\\coordinator\\audit-rerun.json"
+    ],
+    "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+    "timestamp": "2026-12-01T04:17:57.627713+00:00",
+    "completed_at": "2026-12-01T04:17:57.927779+00:00",
+    "exit_code": 0,
+    "stdout": "audit.stdout.log",
+    "stderr": "audit.stderr.log"
+  }
+]

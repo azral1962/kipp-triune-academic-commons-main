@@ -1,0 +1,28 @@
+{
+  "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py validate --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\fixture.json",
+  "argv": [
+    "C:\\Python314\\python.exe",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+    "validate",
+    "--input",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\fixture.json"
+  ],
+  "timestamp": "2026-12-01T05:05:32.578094+00:00",
+  "finished_at": "2026-12-01T05:05:32.804931+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "expected_exit_matched": true,
+  "artifacts": [
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-validate-9a7494/stdout.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-validate-9a7494/stderr.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-validate-9a7494/environment.json"
+  ],
+  "data_kind": "synthetic",
+  "scope": "preparation/software check; no real participant data",
+  "research_hypothesis_tested": false,
+  "sha256": {
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-validate-9a7494/stdout.log": "2da23cd906e4cde5aa8d50a6652b53e2cd73d448797ee7058442900e95ac2c50",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-validate-9a7494/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-validate-9a7494/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195"
+  }
+}

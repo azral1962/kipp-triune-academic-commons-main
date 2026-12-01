@@ -1,0 +1,28 @@
+[
+  {
+    "command": [
+      "C:\\Users\\Armein Z. R. Langi\\AppData\\Local\\Programs\\Quarto\\bin\\quarto.EXE",
+      "render",
+      "proposal.qmd",
+      "--to",
+      "html",
+      "--output",
+      "proposal.html"
+    ],
+    "exit_code": 0,
+    "output": "proposal.html"
+  },
+  {
+    "command": [
+      "C:\\Users\\Armein Z. R. Langi\\AppData\\Local\\Programs\\Quarto\\bin\\quarto.EXE",
+      "render",
+      "proposal.qmd",
+      "--to",
+      "typst",
+      "--output",
+      "proposal.pdf"
+    ],
+    "exit_code": 0,
+    "output": "proposal.pdf"
+  }
+]

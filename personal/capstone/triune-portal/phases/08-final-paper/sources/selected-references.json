@@ -1,0 +1,462 @@
+{
+  "metadata_origin": "previously verified source registries, not new primary verification in Phase08",
+  "sources": [
+    {
+      "id": "A01",
+      "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+      "authors": [
+        "Hamsa Bastani",
+        "Osbert Bastani",
+        "Alp Sungu",
+        "Haosen Ge",
+        "Özge Kabakcı",
+        "Rei Mariman"
+      ],
+      "year": 2025,
+      "doi": "10.1073/pnas.2422633122",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2422633122",
+      "status": "core",
+      "access": "Publisher full methods/results; updated article; affiliation correction notice opened",
+      "design": "Classroom-randomized field experiment; classroom-clustered SE",
+      "population": "Turkey, grades9–11 mathematics",
+      "n": "Nearly1000 students; mainTable1=2848 student-session observations, NOT unique persons",
+      "intervention": "GPT-4 base; tutor with teacher solutions/errors/hints and no direct answers",
+      "comparator": "Books/notes, no devices",
+      "outcomes": [
+        {
+          "name": "Assisted practice, base/control",
+          "unit": "normalized grade0–1",
+          "time": "4 same-session practice periods",
+          "result": "β=0.137; controlmean0.284",
+          "uncertainty": "clusterSE0.031;p<.01",
+          "location": "MainResultsTable1 col1"
+        },
+        {
+          "name": "Assisted practice, tutor/control",
+          "unit": "normalized grade0–1",
+          "time": "same",
+          "result": "β=0.361",
+          "uncertainty": "clusterSE0.032;p<.01",
+          "location": "Table1 col1"
+        },
+        {
+          "name": "Unaided exam, base/control",
+          "unit": "normalized grade0–1",
+          "time": "closed-book/laptop, immediately after practice",
+          "result": "β=-0.054; controlmean0.321",
+          "uncertainty": "clusterSE0.022;p<.05",
+          "location": "Table1 col2"
+        },
+        {
+          "name": "Unaided exam, tutor/control",
+          "unit": "normalized grade0–1",
+          "time": "same",
+          "result": "β=-0.004",
+          "uncertainty": "clusterSE0.013;not significant",
+          "location": "Table1 col2"
+        }
+      ],
+      "limitations": [
+        "Single school/math; immediate near-transfer, not delayed mastery.",
+        "Honors excluded; teacher material preparation labor-intensive."
+      ],
+      "implication": "Reviewer: separate aided performance and unaided learning; guarded tutor null is not equivalence.",
+      "source_locations": [
+        "https://www.pnas.org/doi/10.1073/pnas.2422633122 — ExperimentalDesign; MainResultsTable1; Discussion",
+        "https://www.pnas.org/doi/10.1073/pnas.2518204122 — affiliation correction"
+      ],
+      "paperstatus": "PNAS published, corrected affiliation",
+      "author_recommendation": "Thoughtful safeguards preserving learning; Discussion.",
+      "source_record": "evidence/theme-02/studies.json"
+    },
+    {
+      "id": "A04",
+      "title": "Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance",
+      "authors": [
+        "Yizhou Fan",
+        "Luzhen Tang",
+        "Huixiao Le",
+        "Kejie Shen",
+        "Shufang Tan",
+        "Yueying Zhao",
+        "Yuan Shen",
+        "Xinyu Li",
+        "Dragan Gašević"
+      ],
+      "year": 2025,
+      "doi": "10.1111/bjet.13544",
+      "url": "https://ttim.phbern.ch/wp-content/uploads/2025/02/Brit-J-Educational-Tech-2024-Fan-Beware-of-metacognitive-laziness-Effects-of-generative-artificial-intelligence-on.pdf",
+      "status": "core",
+      "access": "Published original42-page PDF, institutional mirror; DOI publisher metadata",
+      "design": "Randomized four-group laboratory reading/writing/revision",
+      "population": "University students, ChineseL1/EnglishL2",
+      "n": "117; MethodsCN30/AI35/HE25/CL27 versus AppendixA1 CN27/AI35/HE25/CL30; unresolved",
+      "intervention": "GPT-4 during one-hour revision after two-hour reading/writing",
+      "comparator": "No-support CN; humanexpert HE; checklist CL",
+      "outcomes": [
+        {
+          "name": "Essay gain AI minus CN",
+          "unit": "rubric points",
+          "time": "revision end",
+          "result": "difference1.970",
+          "uncertainty": "Tukey-adjustedp=.037;CI not_available",
+          "location": "printedp15/Table3"
+        },
+        {
+          "name": "Knowledge posttest across groups",
+          "unit": "knowledge-test score",
+          "time": "posttask within one day",
+          "result": "F=.913; no significant difference",
+          "uncertainty": "p=.438;η²=.030",
+          "location": "printedp15/RQ3Dimension2"
+        },
+        {
+          "name": "Knowledge transfer across groups",
+          "unit": "transfer-test score",
+          "time": "posttask within one day",
+          "result": "F=.019; no significant difference",
+          "uncertainty": "p=.996;η²=.000",
+          "location": "printedp15/RQ3Dimension3"
+        }
+      ],
+      "limitations": [
+        "Single lab task; test Ns vary (AppendixA2/A3).",
+        "CN/CL arm-count inconsistency; posttest no-tool enforcement not explicitly verified."
+      ],
+      "implication": "Reviewer: separate essay improvement from knowledge/transfer; null not equivalence.",
+      "source_locations": [
+        "https://ttim.phbern.ch/wp-content/uploads/2025/02/Brit-J-Educational-Tech-2024-Fan-Beware-of-metacognitive-laziness-Effects-of-generative-artificial-intelligence-on.pdf — printedpp8–11,15,39–42",
+        "https://bera-journals.onlinelibrary.wiley.com/doi/10.1111/bjet.13544"
+      ],
+      "paperstatus": "Published BJET2025 issue; originalPDF2024online version",
+      "author_recommendation": "PractitionerNotes: active metacognitive engagement; multi-task/context testing.",
+      "source_record": "evidence/theme-02/studies.json"
+    },
+    {
+      "id": "R01",
+      "title": "Human-centered GenAI feedback design in higher education: a multisite experiment on direct, reflective, and hybrid approaches to scientific argumentation",
+      "authors": [
+        "Huseyin Ates"
+      ],
+      "year": 2026,
+      "doi": "10.1186/s41239-026-00614-9",
+      "url": "https://link.springer.com/article/10.1186/s41239-026-00614-9",
+      "status": "core",
+      "access": "Original publisher full method/results/discussion; exact table coefficients not extracted",
+      "design": "Section-cluster randomized multisite longitudinal;48 sections",
+      "population": "First-year university science;4 universities",
+      "n": "1248 initial;1176 analytic;1102 per-protocol sensitivity",
+      "intervention": "Reflective AI feedback or hybrid self-evaluation+peer+AI across3cycles/10weeks",
+      "comparator": "Peer-only and direct-AI feedback; groups not equal-duration",
+      "outcomes": [
+        {
+          "name": "Immediate argument-quality gain",
+          "unit": "Common4-dimension rubric gain",
+          "time": "Across3revision cycles",
+          "result": "Reflective/hybrid exceed direct AI; hybrid-reflective contrast not significant",
+          "uncertainty": "Numerical pairwise estimates not extracted; author-reported adjusted direction",
+          "location": "Results effects on four-dimension argument-quality gain; Table3 discussion"
+        },
+        {
+          "name": "Conceptual learning",
+          "unit": "Post-test",
+          "time": "Post intervention",
+          "result": "Hybrid exceeds direct AI; reflective-direct contrast not significant",
+          "uncertainty": "Detailed coefficients not extracted",
+          "location": "Results effects on conceptual learning; Table4 discussion"
+        },
+        {
+          "name": "Delayed AI-free transfer",
+          "unit": "AI-free task",
+          "time": "Delayed post-test",
+          "result": "Reflective/hybrid exceed direct AI; hybrid-reflective not significant",
+          "uncertainty": "Numerical coefficients not extracted",
+          "location": "Results delayed AI-free transfer; Table4 discussion"
+        }
+      ],
+      "limitations": [
+        "Additional time/training/evaluative workload confounded with package",
+        "Consent/attrition selection; not localSTI",
+        "Peer-comment quality not independently scored",
+        "Preregistration stated by author, OSF record not independently verified"
+      ],
+      "implication": "A reflective simpler alternative must remain; source does not establish Triune Portal or intrinsic hybrid superiority.",
+      "source_locations": [
+        "Method:Design/Participants/Instructional tasks",
+        "Results:Preliminary analyses and outcome sections",
+        "Limitations paragraphs1–4"
+      ],
+      "source_record": "evidence/coordinator/studies.json"
+    },
+    {
+      "id": "C01",
+      "title": "Learning from peer feedback on student-generated multiple choice questions: Views of introductory physics students",
+      "authors": [
+        "Alison E. Kay",
+        "Judy Hardy",
+        "Ross K. Galloway"
+      ],
+      "year": 2018,
+      "doi": "10.1103/PhysRevPhysEducRes.14.010119",
+      "url": "https://www.research.ed.ac.uk/files/64284670/PhysRevPhysEducRes.14.010119.pdf",
+      "status": "core",
+      "access": "Original methods/results dibaca via web; 2026-12-01",
+      "design": "Qualitative course study, bukan RCT",
+      "population": "First-year Edinburgh physics; dua courses, tiga tahun",
+      "n": "Per pertanyaan:129,129,127 minute-paper responses; bukan unique pooled N",
+      "intervention": "PeerWise author-answer-comment-revise",
+      "comparator": "Tidak ada control",
+      "outcomes": [
+        {
+          "name": "Student views",
+          "unit": "coded themes",
+          "time": "2011–2014",
+          "result": "Benefits reported alongside compulsory participation, trivial feedback, competition and workload concerns",
+          "uncertainty": "Bukan effect estimate",
+          "location": "Tables IV–IX, PDFpp7–8; emotional findingsp10"
+        }
+      ],
+      "limitations": [
+        "Selfreport; single researcher coding; overlapping courses/respondents; no causal exam estimate extracted"
+      ],
+      "implication": "CI proses memerlukan kontribusi dan respons; akses bank saja tidak sama.",
+      "source_locations": [
+        "§IV data collection,p6; TableIVp7; TablesV–IXp7–8"
+      ],
+      "source_record": "evidence/theme-06/studies.json"
+    },
+    {
+      "id": "C02",
+      "title": "The Impact of Open Educational Resources on Various Student Success Metrics",
+      "authors": [
+        "Nicholas B. Colvard",
+        "C. Edward Watson",
+        "Hyojin Park"
+      ],
+      "year": 2018,
+      "doi": "not_available",
+      "url": "https://www.isetl.org/ijtlhe/pdf/IJTLHE3386.pdf",
+      "status": "core",
+      "access": "Original methods/results dibaca via web; 2026-12-01",
+      "design": "Historical pre/post adoption observational comparison, same instructors",
+      "population": "Eight UGA undergraduate courses 2010–2016",
+      "n": "21822 grade observations reported as students: non-OER11681; OER10141; uniqueness across courses unverified",
+      "intervention": "Open textbook adoption",
+      "comparator": "Prior commercial textbook cohorts",
+      "outcomes": [
+        {
+          "name": "DFW",
+          "unit": "percent",
+          "time": "end course",
+          "result": "10.87 non-OER vs8.19 OER; difference−2.68 percentage points",
+          "uncertainty": "No causal interval extracted",
+          "location": "Table2,p5"
+        },
+        {
+          "name": "Course grade",
+          "unit": "0–4 grade points",
+          "time": "end course",
+          "result": "2.806 vs3.048",
+          "uncertainty": "SE.011 each; p<.001; observational",
+          "location": "Results All Students,p6"
+        }
+      ],
+      "limitations": [
+        "Secular cohort/time confounding remains despite same instructors; course grades not independent competence; not a collective contribution intervention"
+      ],
+      "implication": "Akses materi terbuka layak pembanding sederhana; tidak membuktikan CI feedback loop.",
+      "source_locations": [
+        "Courses/Participantspp3–4; Table1p3; Table2p5; Results p6"
+      ],
+      "source_record": "evidence/theme-06/studies.json"
+    },
+    {
+      "id": "C06",
+      "title": "Formative feedback across sources: Student perceptions and writing outcomes with instructor, peer, and AI-generated feedback",
+      "authors": [
+        "Albert W. Li",
+        "Penelope Collins"
+      ],
+      "year": 2026,
+      "doi": "10.1007/s11145-026-10761-0",
+      "url": "https://link.springer.com/article/10.1007/s11145-026-10761-0",
+      "status": "core",
+      "access": "Original methods/results dibaca via web; 2026-12-01",
+      "design": "Single group draft revision mixed-method exploratory study",
+      "population": "Western US upper-division asynchronous writing",
+      "n": "38 enrolled,31consented,2withdrew;29 analyzed",
+      "intervention": "Instructor+assigned peer+GenAI feedback with critical reflection; no AI rewriting permitted",
+      "comparator": "Earlier draft same students; no randomized feedback-source arms",
+      "outcomes": [
+        {
+          "name": "Draft rubric improvement",
+          "unit": "repeated MANOVA",
+          "time": "three-week unit",
+          "result": "F(1,28)=34.51; partial eta²=.552",
+          "uncertainty": "p<.001; cannot allocate gains to sources",
+          "location": "Results RQ1,Table2"
+        }
+      ],
+      "limitations": [
+        "Practice/instructor/peer/AI bundled; small selected class; artifact rubric not unaided transfer; source preferences not causal comparisons"
+      ],
+      "implication": "Kontrak feedback-only dan refleksi adalah preseden desain; bukan novelty global atau bukti paket4 unggul.",
+      "source_locations": [
+        "Method Participants/Procedure/Onlinefeedback; ResultsRQ1"
+      ],
+      "source_record": "evidence/theme-06/studies.json"
+    },
+    {
+      "id": "F01",
+      "title": "Becoming a Self-Regulated Learner: An Overview",
+      "authors": [
+        "Barry J. Zimmerman"
+      ],
+      "year": 2002,
+      "doi": "10.1207/s15430421tip4102_2",
+      "url": "https://leiderschapsdomeinen.nl/wp-content/uploads/2016/12/Zimmerman-B.-2002-Becoming-Self-Regulated-Learner.pdf",
+      "source_type": "Conceptual overview; not a new trial",
+      "access": "Original article body, third-party mirror; PDF8pages including cover; selected definition/model sections read.",
+      "located_claims": [
+        {
+          "concept": "SRL versus trait",
+          "paraphrase": "Regulasi belajar adalah proses pengarahan pikiran, perasaan dan perilaku menuju tujuan; bukan kemampuan mental tetap.",
+          "location": "Printed65–66, Defining Self-Regulated Learning in Process Terms; PDFpp2–3 zero-based"
+        },
+        {
+          "concept": "Cyclical regulation",
+          "paraphrase": "Forethought, performance dan self-reflection saling berulang; refleksi memengaruhi perencanaan berikutnya.",
+          "location": "Printed67–68, Structure and Function of Self-Regulatory Processes, Figure1; PDFpp4–5 zero-based"
+        }
+      ],
+      "limitations": [
+        "Overview research terdahulu, bukan causal estimate Portal; sumber mirror bukan publisher-hosted; model tidak menyamakan SRL dengan bekerja sendirian."
+      ]
+    },
+    {
+      "id": "F02",
+      "title": "Formative assessment and self-regulated learning: a model and seven principles of good feedback practice",
+      "authors": [
+        "David J. Nicol",
+        "Debra Macfarlane-Dick"
+      ],
+      "year": 2006,
+      "doi": "10.1080/03075070600572090",
+      "url": "https://strathprints.strath.ac.uk/3235/1/nicol-2006-Formative-assessment.pdf",
+      "source_type": "Conceptual model and research reinterpretation; not a new trial",
+      "access": "Institutional accepted manuscript19pp plus version-of-record body through UBC mirror21pp; publisher403. Metadata2006 issue despite online2007.",
+      "located_claims": [
+        {
+          "concept": "Internal/external feedback",
+          "paraphrase": "Mahasiswa membandingkan kemajuan dengan tujuan, menghasilkan feedback internal dan menafsirkan feedback eksternal secara aktif.",
+          "location": "Manuscriptp2 Introduction; version of record printed200"
+        },
+        {
+          "concept": "Feedback practice",
+          "paraphrase": "Prinsip meliputi pemahaman standar, self-assessment, informasi bermutu, dialog, motivasi, kesempatan revisi dan informasi bagi pengajar.",
+          "location": "Manuscriptp7 Seven principles; version of record printed205"
+        },
+        {
+          "concept": "Feedback uptake",
+          "paraphrase": "Kesempatan bertindak atas feedback perlu dipisahkan dari sekadar tersedianya komentar.",
+          "location": "Manuscriptp13, principle6; version of record principle6"
+        }
+      ],
+      "limitations": [
+        "Prinsip adalah sintesis/desain, bukan tujuh komponen yang efeknya diisolasi; kendali mahasiswa dibatasi tugas dan aturan; penerapan AI merupakan inferensi baru."
+      ]
+    },
+    {
+      "id": "F03",
+      "title": "Developing evaluative judgement: enabling students to make decisions about the quality of work",
+      "authors": [
+        "Joanna Tai",
+        "Rola Ajjawi",
+        "David Boud",
+        "Phillip Dawson",
+        "Ernesto Panadero"
+      ],
+      "year": 2018,
+      "doi": "10.1007/s10734-017-0220-3",
+      "url": "https://opus.lib.uts.edu.au/bitstream/10453/128559/1/Tai2018_Article_DevelopingEvaluativeJudgementE.pdf",
+      "source_type": "Conceptual pedagogical argument; not a new trial",
+      "access": "Institutional version of record15pp; body definition section read. Online2017, volume2018.",
+      "located_claims": [
+        {
+          "concept": "Evaluative judgement",
+          "paraphrase": "Kapasitas memutuskan mutu karya sendiri dan orang lain menggabungkan pemahaman kualitas dengan penerapan pemahaman tersebut saat appraisal.",
+          "location": "Printed470–471, Defining evaluative judgement; PDFpp3–4 zero-based"
+        },
+        {
+          "concept": "Future independence",
+          "paraphrase": "Tujuan pedagogis melampaui nilai tugas sekarang menuju kapasitas membuat penilaian untuk pekerjaan mendatang.",
+          "location": "Printed470–471, preceding definition and definition discussion"
+        }
+      ],
+      "limitations": [
+        "Argumen konseptual mengakui bukti empiris eksplisit masih terbatas saat ditulis; bukan validasi rubrik universal atau keandalan judgement mahasiswa/AI."
+      ]
+    },
+    {
+      "id": "F04",
+      "title": "Learning Versus Performance: An Integrative Review",
+      "authors": [
+        "Nicholas C. Soderstrom",
+        "Robert A. Bjork"
+      ],
+      "year": 2015,
+      "doi": "10.1177/1745691615569000",
+      "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/11/soderstorm_ra_learningvsperformance.pdf",
+      "source_type": "Integrative review of motor/verbal learning and metacognition; not a new trial",
+      "access": "Author-laboratory hosted version of record24pp; introduction body read.",
+      "located_claims": [
+        {
+          "concept": "Performance versus learning",
+          "paraphrase": "Performa teramati selama/segera setelah latihan berbeda dari perubahan pengetahuan/keterampilan yang mendukung retensi dan transfer.",
+          "location": "Printed176 Introduction before abstract; PDFp0"
+        },
+        {
+          "concept": "Proxy limitation",
+          "paraphrase": "Perubahan performa dapat menyimpang dari perubahan belajar; penilaian belajar tidak cukup bertumpu pada kemudahan saat akuisisi.",
+          "location": "Printed176–177 Introduction"
+        }
+      ],
+      "limitations": [
+        "Review bukan uji GenAI; definisi relatif permanen bukan jaminan hasil tes tertentu; no-delay/transfer cutoffs derived for Portal."
+      ]
+    },
+    {
+      "id": "F05",
+      "title": "New Frontiers: Regulating Learning in CSCL",
+      "authors": [
+        "Sanna Järvelä",
+        "Allyson F. Hadwin"
+      ],
+      "year": 2013,
+      "doi": "10.1080/00461520.2012.748006",
+      "url": "https://www.researchgate.net/publication/235671553_New_frontiers_Regulating_learning_in_CSCL",
+      "source_type": "Theoretical synthesis with illustrative research; not a new isolated trial",
+      "access": "Author-upload manuscript body on ResearchGate; metadata corroborated publisher. Manuscript pagination differs from journal25–39.",
+      "located_claims": [
+        {
+          "concept": "Co-regulation",
+          "paraphrase": "Interaksi dengan orang lain membimbing atau membentuk kegiatan regulasi individu.",
+          "location": "Author manuscriptpp10–11, Three types of regulated learning; web lines441–463"
+        },
+        {
+          "concept": "Socially shared regulation",
+          "paraphrase": "Kelompok membangun dan menegosiasikan tujuan, persepsi tugas, monitoring dan strategi bersama sebagai kolektif.",
+          "location": "Author manuscriptp11; web lines478–497"
+        },
+        {
+          "concept": "Sharing versus regulating",
+          "paraphrase": "Berbagi pengetahuan domain tidak identik dengan mengatur proses belajar dan kolaborasi bersama.",
+          "location": "Author manuscriptpp8–9, before Three types; web lines370–389"
+        }
+      ],
+      "limitations": [
+        "Author manuscript, not final publisher body; CSCL group tasks differ from asynchronous source use; static collection or AI grounding cannot establish shared regulation."
+      ]
+    }
+  ]
+}

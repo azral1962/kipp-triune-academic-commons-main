@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "summary": "Tema02 review task completed; coordinator inspected full worker report and supporting records.",
+  "evidence": [
+    "phases/02-systematic-review/workers/theme-02.md",
+    "phases/02-systematic-review/evidence/theme-02/studies.json"
+  ],
+  "checks": [
+    "Read entire worker report and checked original-source/access/version caveats against registry.",
+    "Confirmed quantitative units/denominators and assisted-versus-independent outcomes remain distinct; no local Portal results invented."
+  ],
+  "issues": [
+    "Bounded web search and AI audit; no independent human screening, no pooling, incomplete access and no direct STI Portal test."
+  ]
+}

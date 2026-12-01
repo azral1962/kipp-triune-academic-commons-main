@@ -1,0 +1,34 @@
+{
+  "timestamp_utc": "2026-12-01T05:17:28.051510+00:00",
+  "checks": {
+    "prior_five_inputs_unchanged": true,
+    "human_values_blank_and_unassessed": true,
+    "all_metrics_covered": true,
+    "software_counts_sourced": true,
+    "nine_explicit_gap_groups": true,
+    "local_links_resolve": true,
+    "three_worker_reports": true,
+    "no_report_template_markers": true,
+    "phase05_not_marked_complete": true,
+    "phase06_gate_preserved": true,
+    "standard_artifacts_valid": true,
+    "html_render_success": true,
+    "html_local_links_resolve": true,
+    "html_reading_copy_sections": true
+  },
+  "all_pass": true,
+  "local_markdown_links": 22,
+  "missing_links": [],
+  "render_command": [
+    "C:\\Users\\Armein Z. R. Langi\\AppData\\Local\\Programs\\Quarto\\bin\\quarto.EXE",
+    "render",
+    "performance.qmd",
+    "--to",
+    "html",
+    "--output",
+    "performance.html"
+  ],
+  "render_exit_code": 0,
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "scope": "Preliminary reporting audit, no rerun of unchanged pipeline tests or human evaluation."
+}

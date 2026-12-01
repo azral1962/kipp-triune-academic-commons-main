@@ -1,0 +1,338 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Triune Portal synthetic software-preparation dataset v1",
+  "description": "Structural schema only. Operational validator enforces cross-record, permission, timing, missingness and scoring rules; no external JSON-schema engine is installed or claimed.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project",
+    "data_kind",
+    "research_hypothesis_tested",
+    "provenance",
+    "randomized_aggregate_permitted",
+    "participants",
+    "responses"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "project": {
+      "const": "triune-portal"
+    },
+    "data_kind": {
+      "const": "synthetic"
+    },
+    "research_hypothesis_tested": {
+      "const": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "purpose"
+      ],
+      "properties": {
+        "purpose": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "randomized_aggregate_permitted": {
+      "type": "boolean"
+    },
+    "randomized_n": {
+      "type": "object",
+      "required": [
+        "A4",
+        "B3"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "A4": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "B3": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "participants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "participant_id",
+          "data_kind",
+          "consent_status",
+          "assigned_arm",
+          "form_order",
+          "baseline_at",
+          "total_burden_minutes",
+          "practice_duration_minutes",
+          "support_offer_id"
+        ],
+        "properties": {
+          "participant_id": {
+            "type": "string",
+            "pattern": "^SYN-"
+          },
+          "data_kind": {
+            "const": "synthetic"
+          },
+          "consent_status": {
+            "const": "permitted"
+          },
+          "assigned_arm": {
+            "enum": [
+              "A4",
+              "B3"
+            ]
+          },
+          "form_order": {
+            "enum": [
+              "A-to-B",
+              "B-to-A"
+            ]
+          },
+          "baseline_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "total_burden_minutes": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "practice_duration_minutes": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "support_offer_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "responses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "response_id",
+          "participant_id",
+          "data_kind",
+          "type",
+          "form_id",
+          "status",
+          "missing_reason",
+          "received_at",
+          "unaided",
+          "observed_blank",
+          "ratings",
+          "adjudicated_scores",
+          "adjudication_reason"
+        ],
+        "properties": {
+          "response_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "participant_id": {
+            "type": "string",
+            "pattern": "^SYN-"
+          },
+          "data_kind": {
+            "const": "synthetic"
+          },
+          "type": {
+            "enum": [
+              "baseline",
+              "paper",
+              "delayed"
+            ]
+          },
+          "form_id": {
+            "enum": [
+              "A",
+              "B",
+              "practice"
+            ]
+          },
+          "status": {
+            "enum": [
+              "received",
+              "missing",
+              "unscorable",
+              "aided",
+              "out_of_window"
+            ]
+          },
+          "missing_reason": {
+            "type": "string"
+          },
+          "received_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "unaided": {
+            "type": "boolean"
+          },
+          "observed_blank": {
+            "type": "boolean"
+          },
+          "ratings": {
+            "type": "object",
+            "required": [
+              "rater-1",
+              "rater-2"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "rater-1": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "minItems": 4,
+                    "maxItems": 4,
+                    "items": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 4
+                    }
+                  }
+                ]
+              },
+              "rater-2": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "minItems": 4,
+                    "maxItems": 4,
+                    "items": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 4
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "adjudicated_scores": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 4
+                }
+              }
+            ]
+          },
+          "adjudication_reason": {
+            "type": "string"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "enum": [
+                    "baseline",
+                    "delayed"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "adjudicated_scores": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "array",
+                      "minItems": 4,
+                      "maxItems": 4,
+                      "items": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 3
+                      }
+                    }
+                  ]
+                },
+                "ratings": {
+                  "properties": {
+                    "rater-1": {
+                      "anyOf": [
+                        {
+                          "type": "null"
+                        },
+                        {
+                          "type": "array",
+                          "minItems": 4,
+                          "maxItems": 4,
+                          "items": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 3
+                          }
+                        }
+                      ]
+                    },
+                    "rater-2": {
+                      "anyOf": [
+                        {
+                          "type": "null"
+                        },
+                        {
+                          "type": "array",
+                          "minItems": 4,
+                          "maxItems": 4,
+                          "items": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 3
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

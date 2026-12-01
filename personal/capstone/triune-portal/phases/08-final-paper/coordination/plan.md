@@ -1,0 +1,9 @@
+# Fase8 — draf sintesis kajian, protokol dan artefak perangkat
+
+Pengguna meminta melanjutkan setelah keputusan pendahuluan07 investigate. Scope yang dilaksanakan: draf paper yang mengintegrasikan bahan aktual dan kekurangan data. Bukan paper uji efektivitas manusia yang telah selesai. Judul/abstract/results harus menyatakan review terbatas, protokol prospektif dan pengujian software sintetis. Template v1.0-final diarsipkan sebagai template asli, bukan riwayat karya final autentik.
+
+Gate05/06/07 belumcomplete;07 tetap investigate. Tidakmengubahdecisionmenjadiproceed,manifest,state,iteration atau publikasi. Berkas08 dibuatmanualsebagai draft user-requested; standalone receiptneeds_input menandai manuscriptfinal/empiricalclaimspending. Drafboleh substantif lengkap sebagai manuskrip desain/perangkat dengan keterbatasan.
+
+Tema03koordinator menyusun lima bagian utama,abstrak,referensi/disclosure,claim-evidence.csv. Tema02 audit registry sumber dan qualifier tanpa mengaku primarysearchbaru. Tema04 audit angka terhadapseleksi02,parameter04,bukti05 danmissing06/decision07. Workers hanya menulisreport/evidenceown. Koordinatormengintegrasi,tautan/hash/claimmapcheck,renderHTML/PDF dan visualQA semuaPDFpages. Tidakmenulis humanreflection/mastery/approval/authoridentity.
+
+Sumberinti:27candidate/26unique,9corepublished7preprint,33outcomerows20queries—limitedreviewnotfullcensus/meta. Selected citationsA01,A04,R01,C01,C02,C06,F01-F05; minimalmetadata dari registry danDOI/URLyangada, jangan menambahjurnal/volume/halaman taktersedia. Review danfoundation versi/source/accesslimitsditeruskan. Semua angka pilot usulankoordinatorbelumvalidated/approved, semua effectlocalunassessed.29suitecasesdua passbukan58distinct,13pipelinecommands8zero5expected2,19prepassertionsnotfeasibility. OLS/realintakedeferred. Humanstatusnot_started. No newtests oldsoftware unlessnewreason.

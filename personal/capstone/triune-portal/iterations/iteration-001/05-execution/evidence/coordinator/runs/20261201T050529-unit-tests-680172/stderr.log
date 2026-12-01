@@ -1,0 +1,34 @@
+test_absent_cannot_claim_blank_or_score (test_pilot_pipeline.PipelineTests.test_absent_cannot_claim_blank_or_score) ... ok
+test_adjudicated_does_not_erase_independent_disagreement (test_pilot_pipeline.PipelineTests.test_adjudicated_does_not_erase_independent_disagreement) ... ok
+test_adjudication_pending_visible_even_when_two_ratings_complete (test_pilot_pipeline.PipelineTests.test_adjudication_pending_visible_even_when_two_ratings_complete) ... ok
+test_aided_delayed_ineligible_not_zero (test_pilot_pipeline.PipelineTests.test_aided_delayed_ineligible_not_zero) ... ok
+test_all_responses_ineligible_zero_agreement_denominator (test_pilot_pipeline.PipelineTests.test_all_responses_ineligible_zero_agreement_denominator) ... ok
+test_blank_nonzero_refused (test_pilot_pipeline.PipelineTests.test_blank_nonzero_refused) ... ok
+test_cli_output_guard_real_refusal_and_input_immutable (test_pilot_pipeline.PipelineTests.test_cli_output_guard_real_refusal_and_input_immutable) ... ok
+test_consensus_without_original_ratings_refused (test_pilot_pipeline.PipelineTests.test_consensus_without_original_ratings_refused) ... ok
+test_deletion_permitted_only_no_roster20_requirement (test_pilot_pipeline.PipelineTests.test_deletion_permitted_only_no_roster20_requirement) ... ok
+test_delivery_missing_not_pass_and_support_difference_fails (test_pilot_pipeline.PipelineTests.test_delivery_missing_not_pass_and_support_difference_fails) ... ok
+test_duplicate_and_unknown_records_refused (test_pilot_pipeline.PipelineTests.test_duplicate_and_unknown_records_refused) ... ok
+test_empty_arm_no_estimate_or_interval (test_pilot_pipeline.PipelineTests.test_empty_arm_no_estimate_or_interval) ... ok
+test_impossible_total_burden_refused (test_pilot_pipeline.PipelineTests.test_impossible_total_burden_refused) ... ok
+test_inconsistent_timestamp_refused (test_pilot_pipeline.PipelineTests.test_inconsistent_timestamp_refused) ... ok
+test_known_primary_and_distinct_secondary (test_pilot_pipeline.PipelineTests.test_known_primary_and_distinct_secondary) ... ok
+test_missing_manifest_row_refused (test_pilot_pipeline.PipelineTests.test_missing_manifest_row_refused) ... ok
+test_missing_not_zero_and_bounds (test_pilot_pipeline.PipelineTests.test_missing_not_zero_and_bounds) ... ok
+test_missing_rating_not_inflated_agreement (test_pilot_pipeline.PipelineTests.test_missing_rating_not_inflated_agreement) ... ok
+test_mixed_unlabelled_and_real_refused (test_pilot_pipeline.PipelineTests.test_mixed_unlabelled_and_real_refused) ... ok
+test_n_less_than_retained_refused (test_pilot_pipeline.PipelineTests.test_n_less_than_retained_refused) ... ok
+test_no_original_n_means_no_completion_or_bounds (test_pilot_pipeline.PipelineTests.test_no_original_n_means_no_completion_or_bounds) ... ok
+test_observed_blank_zero_is_observation (test_pilot_pipeline.PipelineTests.test_observed_blank_zero_is_observation) ... ok
+test_original_aggregate_without_permission_refused (test_pilot_pipeline.PipelineTests.test_original_aggregate_without_permission_refused) ... ok
+test_out_of_window_excluded_not_zero (test_pilot_pipeline.PipelineTests.test_out_of_window_excluded_not_zero) ... ok
+test_pooled_burden_missing_fails_individual (test_pilot_pipeline.PipelineTests.test_pooled_burden_missing_fails_individual) ... ok
+test_repeat_seed_bootstrap_10000_exact_known_interval (test_pilot_pipeline.PipelineTests.test_repeat_seed_bootstrap_10000_exact_known_interval) ... ok
+test_score_domain_bool_nan_and_malformed_refused (test_pilot_pipeline.PipelineTests.test_score_domain_bool_nan_and_malformed_refused) ... ok
+test_window_D6_D8_boundaries_valid (test_pilot_pipeline.PipelineTests.test_window_D6_D8_boundaries_valid) ... ok
+test_withdrawn_individual_record_refused (test_pilot_pipeline.PipelineTests.test_withdrawn_individual_record_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 2.787s
+
+OK

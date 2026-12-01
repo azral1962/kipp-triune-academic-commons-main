@@ -1,0 +1,14 @@
+{
+  "software_tests": 29,
+  "pipeline_command_records": 13,
+  "all_expected_exits_match": true,
+  "preparation_assertions": 19,
+  "human_metric_rows": 11,
+  "human_numeric_values_inserted": false,
+  "research_hypothesis_tested": false,
+  "source_hashes": {
+    "iterations\\iteration-001\\05-execution\\run-records.json": "d26f0af34beaf0e24a9a8335b6187b51dc1e4a4dd8a73e99f8a699130e60f888",
+    "iterations\\iteration-001\\05-execution\\evidence\\integration-checks.json": "2b7f2e5b9daa50d07bed0fbeba70a4de18bbd9fdb26368d6d53b7cf3aaf8e0a1",
+    "iterations\\iteration-001\\05-execution\\evidence\\theme-04\\tests.stderr.txt": "fa215c19e6c6555a76acba9b06dc4a90fb50344df98134aa7a7c2078548d378c"
+  }
+}

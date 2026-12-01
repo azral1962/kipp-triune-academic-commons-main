@@ -1,0 +1,43 @@
+{
+  "json_parses": true,
+  "sample_target": 20,
+  "per_arm": 10,
+  "per_order": 10,
+  "per_arm_per_order": 5,
+  "primary_max": 12,
+  "secondary_max": 16,
+  "scheduled_minutes": 130,
+  "staff_hours": 30,
+  "cash_cap_idr": 400000,
+  "local_links_failed": [
+    {
+      "source": "proposal.qmd",
+      "target": "coordination/handoff.md"
+    }
+  ],
+  "human_mastery": "unassessed",
+  "field_authorized": false,
+  "snapshot_hashes": [
+    {
+      "path": "proposal.qmd",
+      "sha256": "B3B4D24C983B315CEB7FBD5B334EF858352D1E3EF916EC93FC5F9EA9EF7F6B00"
+    },
+    {
+      "path": "evaluation-plan.json",
+      "sha256": "86021E8BD786B5A6242C52F76053AC4E7945C3B4615E6D8A0941A184747A36DB"
+    },
+    {
+      "path": "workers/theme-06.md",
+      "sha256": "EFF32B58D47F8FA18C240A3957EC7AF2FE324F4654BC82D35766D98FAD0D5F08"
+    },
+    {
+      "path": "workers/theme-04.md",
+      "sha256": "B5AC8D17BCCE671221A35DCEABF0015324D8635289E440EE46F236FC2D7AE900"
+    },
+    {
+      "path": "workers/theme-03.md",
+      "sha256": "307674B1BA908B4C5798ABE88714B9D450A84227C3AC7A2FF33BFC4715A4C9D1"
+    }
+  ],
+  "note": "Read snapshot during coordinator integration; no statistical analysis, experiment, final signoff or human approval."
+}

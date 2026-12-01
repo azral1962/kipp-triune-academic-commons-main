@@ -1,0 +1,12 @@
+[
+  {
+    "format": "html",
+    "output": "review.html",
+    "exit_code": 0
+  },
+  {
+    "format": "typst",
+    "output": "review.pdf",
+    "exit_code": 0
+  }
+]

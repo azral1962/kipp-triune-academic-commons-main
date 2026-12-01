@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-01",
+  "scope": "Targeted concept verification, not new systematic review",
+  "queries": [
+    "Soderstrom Bjork 2015 learning versus performance integrative review PDF author",
+    "Nicol Macfarlane Dick 2006 formative assessment self regulated learning seven principles PDF",
+    "Tai Ajjawi Boud Dawson Panadero 2018 developing evaluative judgement definition quality work PDF",
+    "Jarvela Hadwin 2013 new frontiers regulating learning CSCL shared regulation PDF"
+  ],
+  "limitations": "Queries batched; result universe and per-query ranking not reconstructed."
+}

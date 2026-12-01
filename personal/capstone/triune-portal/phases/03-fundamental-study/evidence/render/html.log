@@ -1,0 +1,22 @@
+
+pandoc --output foundation-study.html
+  to: html
+  standalone: true
+  embed-resources: true
+  section-divs: true
+  html-math-method: mathjax
+  wrap: none
+  default-image-extension: png
+  toc: true
+  
+metadata
+  document-css: false
+  link-citations: true
+  date-format: long
+  lang: id
+  title: Dari Bantuan CI dan AI menuju Penguasaan Pribadi
+  subtitle: Studi fondasi regulasi belajar dan evaluative judgement untuk Triune Portal
+  date: '2026-12-01'
+  
+Output created: foundation-study.html
+

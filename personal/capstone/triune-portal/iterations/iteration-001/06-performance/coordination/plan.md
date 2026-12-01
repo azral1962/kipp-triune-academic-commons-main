@@ -1,0 +1,11 @@
+# Fase 6 — evaluasi awal dengan catatan kekurangan data
+
+1 Desember 2026. Pengguna meminta melanjutkan fase berikutnya sambil mencatat kekurangan data. Scope: menyiapkan laporan Fase6 awal atas bukti persiapan aktual dan register data yang belum dikumpulkan. Tidak melakukan pilot, mengisi data kosong, menjalankan Fase7 atau mengganti data manusia dengan fixture.
+
+Fase5 penuh masih needs_input. Runner mensyaratkan penyelesaiannya sebelum tugas06; pertahankan gate/state/manifest apa adanya. Berkas06 ini adalah pekerjaan pendahuluan manual yang diminta pengguna, bukan eksekusi fase lengkap atau receipt complete. Simpan hasil pemeriksaan ready dan receipt pendahuluan needs_input di evidence tanpa memaksa execute/record atau mengubah status05. Persiapan substantif tetap dilanjutkan.
+
+Tema04 membaca bukti05/plan04, memetakan metrik software yang teramati dan semua M/G/S manusia yang belum dapat dihitung; tidak mererun tes tanpa perubahan kode. Tema02 meninjau batas perbandingan literatur dari review/fondasi yang sudah terverifikasi, tidak mencari ulang atau mengisi hasil lokal dari studi lain. Koordinator melaksanakan fungsi Tema05: tabel ketersediaan bukti, bukan grafik efek fiktif; tulis alasan/artefak yang benar-benar dibuat pada workers/theme-05.md. Koordinator mengintegrasikan performance.qmd,metrics.csv,coordination/handoff.md dan data-gaps.csv.
+
+Nilai manusia yang belum ada tetap kosong/null dengan status not_collected/not_assessable, bukan0,fail,efeknull atauattrition100%. Target20 dan10/lengan bukan denominatoraktual; tidak menghitungCI/bounds tanpa pesertaacak/Nberizin. Tests29,13actualpipelinecommands,19preparationchecks hanya bukti perangkat sebelumnya; bukan58independenttests atau humanreadiness. Seed/bootstrap fixture bukan learningeffect. Keterbatasan instrumen/source/realrunner/OLS diturunkan tanpa mengubah proposal.
+
+Acceptance: input05/04/hash/statusmanusia unchanged;13runrecords actual expectedexitmatched; tests29 terbukti dari log;metrikCSVunit+datakind+statusjelas;semua metrik/threshold04 dipetakan;takadafullscientificcompletion;tautanlokal danHTMLrender diperiksa. Finalhandoff: kembali prasyarat05 dan pelaksanaan nyata/revisiprospektif sebelum evaluasiefficacy; tidakautomaticallyproceed07/08.

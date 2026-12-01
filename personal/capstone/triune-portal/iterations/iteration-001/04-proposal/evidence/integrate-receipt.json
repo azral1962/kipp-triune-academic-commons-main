@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "summary": "Proposal prospektif Triune Portal dan rencana evaluasi terintegrasi; kesiapan lapangan belum terkonfirmasi.",
+  "evidence": [
+    "iterations/iteration-001/04-proposal/proposal.qmd",
+    "iterations/iteration-001/04-proposal/evaluation-plan.json",
+    "iterations/iteration-001/04-proposal/coordination/handoff.md",
+    "iterations/iteration-001/04-proposal/evidence/integration-checks.json"
+  ],
+  "checks": [
+    "14 structural/link/parameter/hash/status checks passed.",
+    "HTML and PDF Quarto renders exit0; all4 PDF pages visually inspected.",
+    "All three worker reports read and differences adjudicated.",
+    "Six prior input hashes and human-learning not_started status preserved."
+  ],
+  "issues": [
+    "All pilot numbers are coordinator proposals, not validated or human-approved parameters.",
+    "Field access, consent, staff and instrument validation unconfirmed; rater time cap needs timing check.",
+    "No participants recruited, data collected, effectiveness demonstrated, mastery assessed or Phase05 run."
+  ]
+}

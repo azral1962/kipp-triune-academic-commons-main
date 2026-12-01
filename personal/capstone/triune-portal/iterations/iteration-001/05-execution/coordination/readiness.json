@@ -1,0 +1,139 @@
+{
+  "project": "triune-portal",
+  "date": "2026-12-01",
+  "preparation_scope_authorized": true,
+  "user_reply": "Belum tersedia; lanjutkan persiapan perangkat",
+  "field_ready": false,
+  "human_pilot_executed": false,
+  "real_participant_count": 0,
+  "no_data_is_not_zero_performance": true,
+  "items": [
+    {
+      "id": "local_need_and_task_fit",
+      "status": "unconfirmed",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "student_access",
+      "status": "unavailable_user_report",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "appropriate_permission_process",
+      "status": "unavailable_user_report",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "voluntary_consent_and_no_grade_pressure",
+      "status": "unconfirmed",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "facilitator",
+      "status": "unavailable_user_report",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "two_competent_independent_raters",
+      "status": "unavailable_user_report",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "test_proctor_and_schedule",
+      "status": "unconfirmed",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "devices_accounts_ai_model_and_settings",
+      "status": "unconfirmed",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "source_and_ci_expert_review",
+      "status": "unconfirmed",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "case_forms_rubric_review_and_calibration",
+      "status": "unconfirmed",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "instrument_and_rater_capacity_timing",
+      "status": "unconfirmed",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "budget_and_staff_hours_confirmed",
+      "status": "unconfirmed",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "concealed_allocation_schedule_after_baseline",
+      "status": "unconfirmed",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "data_controller_storage_access",
+      "status": "unconfirmed",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "retention_and_deletion_dates",
+      "status": "unconfirmed",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "permission_for_randomized_aggregate_counts",
+      "status": "unconfirmed",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "complaints_incident_and_stop_process",
+      "status": "unconfirmed",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    },
+    {
+      "id": "field_release_version_freeze",
+      "status": "unconfirmed",
+      "evidence": null,
+      "responsible_person": null,
+      "checked_date": null
+    }
+  ],
+  "release_rule": "All prerequisites must have actual evidence; this file grants no field permission. Do not fill approvals, dates, identities or expert checks on behalf of people."
+}

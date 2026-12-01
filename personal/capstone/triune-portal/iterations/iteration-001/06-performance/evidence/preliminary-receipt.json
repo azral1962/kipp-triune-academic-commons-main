@@ -1,0 +1,23 @@
+{
+  "status": "needs_input",
+  "summary": "Laporan pendahuluan Fase6 dan register kekurangan data disiapkan atas instruksi pengguna; evaluasi empiris menunggu pelaksanaan manusia Fase5.",
+  "evidence": [
+    "iterations/iteration-001/06-performance/performance.qmd",
+    "iterations/iteration-001/06-performance/performance.html",
+    "iterations/iteration-001/06-performance/metrics.csv",
+    "iterations/iteration-001/06-performance/data-gaps.csv",
+    "iterations/iteration-001/06-performance/evidence/integration-checks.json"
+  ],
+  "checks": [
+    "14 preliminary-report checks passed, including five unchanged input hashes and all metric/gate coverage.",
+    "22 local Markdown links resolved; HTML render exit0 and HTML local links resolved.",
+    "29 distinct tests,13 pipeline records and19 preparation assertions traced to existing Phase05 evidence; unchanged software tests not rerun.",
+    "Human metric values blank with not_assessable status; nine explicit gap groups documented.",
+    "Runner Phase05 remains needs_input; no forced execute/record, manifest change or scientific completion."
+  ],
+  "issues": [
+    "Participant outcomes, allocation and authorized denominators have not been collected; no human effect, CI, completion or agreement estimated.",
+    "Readiness, expert review, timing and real-data implementation remain pending.",
+    "This standalone preliminary receipt is not ingested into runner because Phase05 dependency remains incomplete."
+  ]
+}

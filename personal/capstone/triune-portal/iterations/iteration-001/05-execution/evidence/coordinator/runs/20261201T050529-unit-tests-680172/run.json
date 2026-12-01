@@ -1,0 +1,32 @@
+{
+  "command": "C:\\Python314\\python.exe -m unittest discover -s C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04 -p test_pilot_pipeline.py -v",
+  "argv": [
+    "C:\\Python314\\python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04",
+    "-p",
+    "test_pilot_pipeline.py",
+    "-v"
+  ],
+  "timestamp": "2026-12-01T05:05:29.043032+00:00",
+  "finished_at": "2026-12-01T05:05:32.319051+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "expected_exit_matched": true,
+  "artifacts": [
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050529-unit-tests-680172/stdout.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050529-unit-tests-680172/stderr.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050529-unit-tests-680172/environment.json"
+  ],
+  "data_kind": "synthetic",
+  "scope": "preparation/software check; no real participant data",
+  "research_hypothesis_tested": false,
+  "sha256": {
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050529-unit-tests-680172/stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050529-unit-tests-680172/stderr.log": "2cd57a7901bfd0f21f675149a30be9491e596e4b76b18ed5c8c89ac229eb7764",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050529-unit-tests-680172/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195"
+  }
+}

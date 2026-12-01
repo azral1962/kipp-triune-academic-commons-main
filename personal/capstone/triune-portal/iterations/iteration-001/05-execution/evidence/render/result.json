@@ -1,0 +1,14 @@
+{
+  "command": [
+    "C:\\Users\\Armein Z. R. Langi\\AppData\\Local\\Programs\\Quarto\\bin\\quarto.EXE",
+    "render",
+    "execution-report.md",
+    "--to",
+    "html",
+    "--output",
+    "execution-report.html"
+  ],
+  "exit_code": 0,
+  "output": "execution-report.html",
+  "scope": "reading copy of preparation report, no experiment or publishing"
+}

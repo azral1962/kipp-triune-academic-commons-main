@@ -1,0 +1,111 @@
+{
+  "checks": {
+    "required_plan_fields": true,
+    "sample_allocation": true,
+    "resource_total": true,
+    "schedule": true,
+    "scores": true,
+    "analysis_seed": true,
+    "readiness_honest": true,
+    "six_inputs_unchanged": true,
+    "human_status_unchanged": true,
+    "four_candidate_hashes": true,
+    "markdown_local_links": true,
+    "html_local_links": true,
+    "no_template_markers": true,
+    "standard_outputs": true
+  },
+  "all_pass": true,
+  "artifact_errors": [],
+  "links": [
+    {
+      "file": "proposal.qmd",
+      "target": "evaluation-plan.json",
+      "exists": true
+    },
+    {
+      "file": "proposal.qmd",
+      "target": "../../../phases/02-systematic-review/review.qmd",
+      "exists": true
+    },
+    {
+      "file": "proposal.qmd",
+      "target": "../../../phases/02-systematic-review/evidence-matrix.csv",
+      "exists": true
+    },
+    {
+      "file": "proposal.qmd",
+      "target": "../../../phases/03-fundamental-study/foundation-study.md",
+      "exists": true
+    },
+    {
+      "file": "proposal.qmd",
+      "target": "coordination/handoff.md",
+      "exists": true
+    },
+    {
+      "file": "proposal.qmd",
+      "target": "../../../input/perspective.md",
+      "exists": true
+    },
+    {
+      "file": "workers\\theme-06.md",
+      "target": "../../../../phases/02-systematic-review/evidence/theme-06/studies.json",
+      "exists": true
+    },
+    {
+      "file": "workers\\theme-06.md",
+      "target": "../../../../phases/02-systematic-review/evidence/coordinator/registry.json",
+      "exists": true
+    },
+    {
+      "file": "workers\\theme-06.md",
+      "target": "../../../../phases/03-fundamental-study/evidence/theme-02/foundations.json",
+      "exists": true
+    }
+  ],
+  "html_links": [
+    {
+      "target": "proposal.html",
+      "exists": true
+    },
+    {
+      "target": "evaluation-plan.json",
+      "exists": true
+    },
+    {
+      "target": "../../../phases/02-systematic-review/review.qmd",
+      "exists": true
+    },
+    {
+      "target": "../../../phases/02-systematic-review/evidence-matrix.csv",
+      "exists": true
+    },
+    {
+      "target": "../../../phases/03-fundamental-study/foundation-study.md",
+      "exists": true
+    },
+    {
+      "target": "coordination/handoff.md",
+      "exists": true
+    },
+    {
+      "target": "../../../input/perspective.md",
+      "exists": true
+    }
+  ],
+  "pdf_visual_review": {
+    "status": "passed",
+    "pages": 4,
+    "method": "pdftoppm at65dpi, coordinator viewed all four final-page images",
+    "result": "Readable pages and tables, repeated table header at page boundary; no clipping, overlap or missing glyphs observed.",
+    "pdf_sha256": "9522662c90920a576a049b5c0d61e92ceab0f902e8c085099517ac07f270c759"
+  },
+  "limitations": [
+    "No field data, human approval, instrument validation or effectiveness established."
+  ],
+  "render_exit_codes": [
+    0,
+    0
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "data_kind": "synthetic",
+  "research_hypothesis_tested": false,
+  "unit_test_run": "see recorded unittest log; expected29tests",
+  "fixture_people": 4,
+  "response_manifest_rows": 12,
+  "known_contrast_check": true,
+  "known_bootstrap_interval_check": true,
+  "burden_missing_not_pass_check": true,
+  "input_sha256_unchanged": "844403ad8e59a45efb02c4b3e4ea10ab25bd924a74ee4b49b8e30b8682c7cf18",
+  "real_output_absent": true,
+  "adverse_cli_refusals": [
+    "mixed-data",
+    "denominator-no-permission",
+    "score-on-missing"
+  ],
+  "warning": "All fixture values invented; not empirical effect estimates or human gate results."
+}

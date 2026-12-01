@@ -1,0 +1,32 @@
+{
+  "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py analyze --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\fixture.json --mode real --output C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\evidence\\coordinator\\forbidden-real.json",
+  "argv": [
+    "C:\\Python314\\python.exe",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+    "analyze",
+    "--input",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\fixture.json",
+    "--mode",
+    "real",
+    "--output",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\evidence\\coordinator\\forbidden-real.json"
+  ],
+  "timestamp": "2026-12-01T05:05:33.352222+00:00",
+  "finished_at": "2026-12-01T05:05:33.612834+00:00",
+  "exit_code": 2,
+  "expected_exit_code": 2,
+  "expected_exit_matched": true,
+  "artifacts": [
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-real-a5f896/stdout.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-real-a5f896/stderr.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-real-a5f896/environment.json"
+  ],
+  "data_kind": "synthetic",
+  "scope": "preparation/software check; no real participant data",
+  "research_hypothesis_tested": false,
+  "sha256": {
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-real-a5f896/stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-real-a5f896/stderr.log": "30d5dc3b025ea941a632d6de8f0cc1c82040d8fe008699c42a0944131d78ad6f",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-real-a5f896/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195"
+  }
+}

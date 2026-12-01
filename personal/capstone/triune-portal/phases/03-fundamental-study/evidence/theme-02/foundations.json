@@ -1,0 +1,156 @@
+{
+  "sources": [
+    {
+      "id": "F01",
+      "title": "Becoming a Self-Regulated Learner: An Overview",
+      "authors": [
+        "Barry J. Zimmerman"
+      ],
+      "year": 2002,
+      "doi": "10.1207/s15430421tip4102_2",
+      "url": "https://leiderschapsdomeinen.nl/wp-content/uploads/2016/12/Zimmerman-B.-2002-Becoming-Self-Regulated-Learner.pdf",
+      "source_type": "Conceptual overview; not a new trial",
+      "access": "Original article body, third-party mirror; PDF8pages including cover; selected definition/model sections read.",
+      "located_claims": [
+        {
+          "concept": "SRL versus trait",
+          "paraphrase": "Regulasi belajar adalah proses pengarahan pikiran, perasaan dan perilaku menuju tujuan; bukan kemampuan mental tetap.",
+          "location": "Printed65–66, Defining Self-Regulated Learning in Process Terms; PDFpp2–3 zero-based"
+        },
+        {
+          "concept": "Cyclical regulation",
+          "paraphrase": "Forethought, performance dan self-reflection saling berulang; refleksi memengaruhi perencanaan berikutnya.",
+          "location": "Printed67–68, Structure and Function of Self-Regulatory Processes, Figure1; PDFpp4–5 zero-based"
+        }
+      ],
+      "limitations": [
+        "Overview research terdahulu, bukan causal estimate Portal; sumber mirror bukan publisher-hosted; model tidak menyamakan SRL dengan bekerja sendirian."
+      ]
+    },
+    {
+      "id": "F02",
+      "title": "Formative assessment and self-regulated learning: a model and seven principles of good feedback practice",
+      "authors": [
+        "David J. Nicol",
+        "Debra Macfarlane-Dick"
+      ],
+      "year": 2006,
+      "doi": "10.1080/03075070600572090",
+      "url": "https://strathprints.strath.ac.uk/3235/1/nicol-2006-Formative-assessment.pdf",
+      "source_type": "Conceptual model and research reinterpretation; not a new trial",
+      "access": "Institutional accepted manuscript19pp plus version-of-record body through UBC mirror21pp; publisher403. Metadata2006 issue despite online2007.",
+      "located_claims": [
+        {
+          "concept": "Internal/external feedback",
+          "paraphrase": "Mahasiswa membandingkan kemajuan dengan tujuan, menghasilkan feedback internal dan menafsirkan feedback eksternal secara aktif.",
+          "location": "Manuscriptp2 Introduction; version of record printed200"
+        },
+        {
+          "concept": "Feedback practice",
+          "paraphrase": "Prinsip meliputi pemahaman standar, self-assessment, informasi bermutu, dialog, motivasi, kesempatan revisi dan informasi bagi pengajar.",
+          "location": "Manuscriptp7 Seven principles; version of record printed205"
+        },
+        {
+          "concept": "Feedback uptake",
+          "paraphrase": "Kesempatan bertindak atas feedback perlu dipisahkan dari sekadar tersedianya komentar.",
+          "location": "Manuscriptp13, principle6; version of record principle6"
+        }
+      ],
+      "limitations": [
+        "Prinsip adalah sintesis/desain, bukan tujuh komponen yang efeknya diisolasi; kendali mahasiswa dibatasi tugas dan aturan; penerapan AI merupakan inferensi baru."
+      ]
+    },
+    {
+      "id": "F03",
+      "title": "Developing evaluative judgement: enabling students to make decisions about the quality of work",
+      "authors": [
+        "Joanna Tai",
+        "Rola Ajjawi",
+        "David Boud",
+        "Phillip Dawson",
+        "Ernesto Panadero"
+      ],
+      "year": 2018,
+      "doi": "10.1007/s10734-017-0220-3",
+      "url": "https://opus.lib.uts.edu.au/bitstream/10453/128559/1/Tai2018_Article_DevelopingEvaluativeJudgementE.pdf",
+      "source_type": "Conceptual pedagogical argument; not a new trial",
+      "access": "Institutional version of record15pp; body definition section read. Online2017, volume2018.",
+      "located_claims": [
+        {
+          "concept": "Evaluative judgement",
+          "paraphrase": "Kapasitas memutuskan mutu karya sendiri dan orang lain menggabungkan pemahaman kualitas dengan penerapan pemahaman tersebut saat appraisal.",
+          "location": "Printed470–471, Defining evaluative judgement; PDFpp3–4 zero-based"
+        },
+        {
+          "concept": "Future independence",
+          "paraphrase": "Tujuan pedagogis melampaui nilai tugas sekarang menuju kapasitas membuat penilaian untuk pekerjaan mendatang.",
+          "location": "Printed470–471, preceding definition and definition discussion"
+        }
+      ],
+      "limitations": [
+        "Argumen konseptual mengakui bukti empiris eksplisit masih terbatas saat ditulis; bukan validasi rubrik universal atau keandalan judgement mahasiswa/AI."
+      ]
+    },
+    {
+      "id": "F04",
+      "title": "Learning Versus Performance: An Integrative Review",
+      "authors": [
+        "Nicholas C. Soderstrom",
+        "Robert A. Bjork"
+      ],
+      "year": 2015,
+      "doi": "10.1177/1745691615569000",
+      "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/11/soderstorm_ra_learningvsperformance.pdf",
+      "source_type": "Integrative review of motor/verbal learning and metacognition; not a new trial",
+      "access": "Author-laboratory hosted version of record24pp; introduction body read.",
+      "located_claims": [
+        {
+          "concept": "Performance versus learning",
+          "paraphrase": "Performa teramati selama/segera setelah latihan berbeda dari perubahan pengetahuan/keterampilan yang mendukung retensi dan transfer.",
+          "location": "Printed176 Introduction before abstract; PDFp0"
+        },
+        {
+          "concept": "Proxy limitation",
+          "paraphrase": "Perubahan performa dapat menyimpang dari perubahan belajar; penilaian belajar tidak cukup bertumpu pada kemudahan saat akuisisi.",
+          "location": "Printed176–177 Introduction"
+        }
+      ],
+      "limitations": [
+        "Review bukan uji GenAI; definisi relatif permanen bukan jaminan hasil tes tertentu; no-delay/transfer cutoffs derived for Portal."
+      ]
+    },
+    {
+      "id": "F05",
+      "title": "New Frontiers: Regulating Learning in CSCL",
+      "authors": [
+        "Sanna Järvelä",
+        "Allyson F. Hadwin"
+      ],
+      "year": 2013,
+      "doi": "10.1080/00461520.2012.748006",
+      "url": "https://www.researchgate.net/publication/235671553_New_frontiers_Regulating_learning_in_CSCL",
+      "source_type": "Theoretical synthesis with illustrative research; not a new isolated trial",
+      "access": "Author-upload manuscript body on ResearchGate; metadata corroborated publisher. Manuscript pagination differs from journal25–39.",
+      "located_claims": [
+        {
+          "concept": "Co-regulation",
+          "paraphrase": "Interaksi dengan orang lain membimbing atau membentuk kegiatan regulasi individu.",
+          "location": "Author manuscriptpp10–11, Three types of regulated learning; web lines441–463"
+        },
+        {
+          "concept": "Socially shared regulation",
+          "paraphrase": "Kelompok membangun dan menegosiasikan tujuan, persepsi tugas, monitoring dan strategi bersama sebagai kolektif.",
+          "location": "Author manuscriptp11; web lines478–497"
+        },
+        {
+          "concept": "Sharing versus regulating",
+          "paraphrase": "Berbagi pengetahuan domain tidak identik dengan mengatur proses belajar dan kolaborasi bersama.",
+          "location": "Author manuscriptpp8–9, before Three types; web lines370–389"
+        }
+      ],
+      "limitations": [
+        "Author manuscript, not final publisher body; CSCL group tasks differ from asynchronous source use; static collection or AI grounding cannot establish shared regulation."
+      ]
+    }
+  ]
+}

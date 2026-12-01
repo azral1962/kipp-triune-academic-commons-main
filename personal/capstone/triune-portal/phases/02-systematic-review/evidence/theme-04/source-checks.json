@@ -1,10 +1,10 @@
 {
-  "actual_audit_logged_at_utc": "2026-12-01T04:11:39.802271+00:00",
+  "actual_audit_logged_at_utc": "2026-12-01T04:14:30.543273+00:00",
   "method": "Known original URLs opened via web; targeted find/open and PDF screenshot calls. No discovery search_query calls.",
   "search_queries": [],
   "audit_search_query_count": 0,
   "discovery_count_contribution": 0,
-  "source_count": 9,
+  "source_count": 10,
   "checks": [
     {
       "id": "R01",
@@ -100,7 +100,8 @@
       "findings": [
         "Methods CN30/CL27 but AppendixA1 CN27/CL30; total117 unchanged. Do not silently swap labels or recompute pooled effect.",
         "AI-minus-CN essay gain1.970 (Table3 prints opposite contrast −1.970), adjustedp.037.",
-        "Postknowledgep.438 and transferp.996 do not prove equivalence; assisted essay benefit is distinct."
+        "Postknowledgep.438 and transferp.996 do not prove equivalence; assisted essay benefit is distinct.",
+        "Table3 CI exists for CN-minus-AI [−3.858,−.083]; raw not_available is an extraction omission, not source absence."
       ],
       "numeric_checked": {
         "total_n": 117,
@@ -119,7 +120,8 @@
       "findings": [
         "444 college-educated professionals in this version. Do not transplant final-publication453 into preprint extraction or double-count versions.",
         "Assisted job-writing productivity, not student unaided mastery.",
-        "Time reduction10min/37% relative to control27min; grade effect .45SD. p=.000 printed by authors is rounded, not mathematically zero."
+        "Time reduction10min/37% relative to control27min; grade effect .45SD. p=.000 printed by authors is rounded, not mathematically zero.",
+        "Fig1 also displays quality CI[.27,.63]; raw CI not_available should be read as not extracted."
       ],
       "numeric_checked": {
         "preprint_n": 444,
@@ -184,12 +186,25 @@
         "learning_b": -0.007,
         "learning_p": 0.31
       }
+    },
+    {
+      "id": "A01-correction",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2518204122",
+      "access": "Original PNAS correction notice opened",
+      "location": "Correction text paragraphs1–2",
+      "verdict": "Affiliation correction, not a new experiment or numerical correction",
+      "findings": [
+        "Published August20,2025: production error in Osbert Bastani affiliation; online version corrected. No changed effect estimate stated in notice."
+      ]
     }
   ],
   "scope_limits": [
     "Spotchecks not full independent re-extraction of all records.",
-    "No formal RoB2/GRADE or exhaustive correction/retraction search. No retraction/correction notice encountered in selected passages; this is not evidence of absence.",
+    "No formal RoB2/GRADE or exhaustive correction/retraction search. Encountered A01 affiliation correction checked separately; no claim that absence of retraction notice in sampled passages is an exhaustive clean-status check.",
     "Machine checks do not prove semantic correctness.",
     "No record from former project inherited; all listed originals opened again for this review."
-  ]
+  ],
+  "original_paper_count": 8,
+  "institutional_report_count": 1,
+  "correction_notice_count": 1
 }

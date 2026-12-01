@@ -1,0 +1,103 @@
+{
+  "checked_at_utc": "2026-12-01T04:52:39.930374+00:00",
+  "scope": "Proposal arithmetic and document coverage only; no participant data, execution, pilot feasibility measurement or bootstrap run",
+  "plan_sha256": "24e239169c5fbbc17e444f3c07fc0dfb109ed95f1dd1a65bd59b32ece68c3d0f",
+  "worker_sha256": "b5ac8d17bcce671221a35dceabf0015324d8635289e440ee46f236fc2d7ae900",
+  "arithmetic_checks": [
+    {
+      "check": "practice_minutes",
+      "actual": 90,
+      "expected": 90,
+      "passed": true
+    },
+    {
+      "check": "scheduled_minutes",
+      "actual": 130,
+      "expected": 130,
+      "passed": true
+    },
+    {
+      "check": "staff_cap_hours",
+      "actual": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "per_arm_completion_minimum",
+      "actual": 8.0,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "check": "ratings_per_rater_full_target",
+      "actual": 60,
+      "expected": 60,
+      "passed": true
+    },
+    {
+      "check": "dimension_ratings_per_rater",
+      "actual": 240,
+      "expected": 240,
+      "passed": true
+    },
+    {
+      "check": "rating_only_minutes_per_response_ceiling",
+      "actual": 7.0,
+      "expected": 7,
+      "passed": true
+    }
+  ],
+  "coverage_checks": [
+    {
+      "term": "20 sukarelawan",
+      "present": true
+    },
+    {
+      "term": "Seed4101",
+      "present": true
+    },
+    {
+      "term": "10000 participant-resamples",
+      "present": true
+    },
+    {
+      "term": "0–12",
+      "present": true
+    },
+    {
+      "term": "0–16",
+      "present": true
+    },
+    {
+      "term": "unassessable",
+      "present": true
+    },
+    {
+      "term": "npermitted",
+      "present": true
+    },
+    {
+      "term": "nobserved",
+      "present": true
+    },
+    {
+      "term": "observed-permitted subset",
+      "present": true
+    },
+    {
+      "term": "150min",
+      "present": true
+    },
+    {
+      "term": "Rp400000",
+      "present": true
+    }
+  ],
+  "human_experiment_executed": false,
+  "readiness": "not_confirmed",
+  "unresolved_prospective_decisions": [
+    "Signal interpreted as1point on0-12 scale; coordinator should remove +1/12 ambiguity",
+    "Burden gate follows pooled all-permitted plan wording; per-arm reporting diagnostic",
+    "Missing randomizedaggregate counts not retained withoutpermission; related gates/bounds unassessable"
+  ]
+}

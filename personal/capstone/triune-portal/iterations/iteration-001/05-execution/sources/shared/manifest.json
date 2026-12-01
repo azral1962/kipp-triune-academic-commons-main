@@ -1,0 +1,50 @@
+{
+  "version": "preparation-0.1",
+  "human_review_complete": false,
+  "field_release_frozen": false,
+  "ci_snapshots": [
+    {
+      "id": "K-W01",
+      "original": "topics/03-academic-writing/01-knowledge/03-01-01-k-w01.qmd",
+      "snapshot": "sources/shared/ci-snapshots/K-W01.qmd.txt",
+      "sha256": "528e53c0994b54dcd567fa6c491c0f7c20fbdf7914e9f821c821fa1e9c84fcbb",
+      "original_status": "draft",
+      "copy_status": "private preparation snapshot, not human-certified or frozen field release",
+      "relative_links_in_copy": "source-context links; may require original repository, not standalone navigation"
+    },
+    {
+      "id": "S-W02",
+      "original": "topics/03-academic-writing/02-skills/03-02-02-s-w02.qmd",
+      "snapshot": "sources/shared/ci-snapshots/S-W02.qmd.txt",
+      "sha256": "75b795b3809d05cc9db8287d1eed284ba56c1f0adca0a496b8af09e013f87ef7",
+      "original_status": "draft",
+      "copy_status": "private preparation snapshot, not human-certified or frozen field release",
+      "relative_links_in_copy": "source-context links; may require original repository, not standalone navigation"
+    },
+    {
+      "id": "P-R01",
+      "original": "topics/02-literature-research/03-ai-prompts/02-03-01-p-r01.qmd",
+      "snapshot": "sources/shared/ci-snapshots/P-R01.qmd.txt",
+      "sha256": "5d4c9501e131661a5bd135359734b3d6406ec7aedbd7deddf7a7829446f5c97f",
+      "original_status": "draft",
+      "copy_status": "private preparation snapshot, not human-certified or frozen field release",
+      "relative_links_in_copy": "source-context links; may require original repository, not standalone navigation"
+    },
+    {
+      "id": "K-L02",
+      "original": "topics/01-ai-learning/01-knowledge/01-01-02-k-l02.qmd",
+      "snapshot": "sources/shared/ci-snapshots/K-L02.qmd.txt",
+      "sha256": "5c03fdedd6c86f088a35a6792194fcaa4ae33d6f069f2927900f79ff307831c5",
+      "original_status": "draft",
+      "copy_status": "private preparation snapshot, not human-certified or frozen field release",
+      "relative_links_in_copy": "source-context links; may require original repository, not standalone navigation"
+    }
+  ],
+  "practice_cards": [
+    "A01",
+    "A04",
+    "R01"
+  ],
+  "test_cases_included": false,
+  "notes": "Skill source snapshots are byte-identical drafts; operational guide/practice cards are coordinator adaptations. No AI endpoint called."
+}

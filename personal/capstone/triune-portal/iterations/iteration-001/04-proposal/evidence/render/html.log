@@ -1,0 +1,22 @@
+
+pandoc --output proposal.html
+  to: html
+  standalone: true
+  embed-resources: true
+  section-divs: true
+  html-math-method: mathjax
+  wrap: none
+  default-image-extension: png
+  toc: true
+  
+metadata
+  document-css: false
+  link-citations: true
+  date-format: long
+  lang: id
+  title: 'Proposal Triune Portal: dari bantuan menuju kemampuan mandiri'
+  subtitle: Fase 4 — iterasi 001, rancangan pilot eksploratori
+  date: '2026-12-01'
+  
+Output created: proposal.html
+

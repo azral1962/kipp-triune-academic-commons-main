@@ -1,0 +1,30 @@
+{
+  "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py validate --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\score-on-missing.json",
+  "argv": [
+    "C:\\Python314\\python.exe",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+    "validate",
+    "--input",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\score-on-missing.json"
+  ],
+  "timestamp": "2026-12-01T05:05:34.529863+00:00",
+  "finished_at": "2026-12-01T05:05:34.850975+00:00",
+  "exit_code": 2,
+  "expected_exit_code": 2,
+  "expected_exit_matched": true,
+  "artifacts": [
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-score-on-missing-a60ac3/stdout.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-score-on-missing-a60ac3/stderr.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-score-on-missing-a60ac3/environment.json",
+    "iterations/iteration-001/05-execution/data/synthetic/coordinator/score-on-missing.json"
+  ],
+  "data_kind": "synthetic",
+  "scope": "preparation/software check; no real participant data",
+  "research_hypothesis_tested": false,
+  "sha256": {
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-score-on-missing-a60ac3/stdout.log": "a567afb1971572d3e3825c97c7afc5b64abef59f7e0635f06682ac8e0aeeddc8",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-score-on-missing-a60ac3/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-score-on-missing-a60ac3/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195",
+    "iterations/iteration-001/05-execution/data/synthetic/coordinator/score-on-missing.json": "b3e358d1439425034930941d01718b0fc14b42ebbebfbad1cc825f539e9286c5"
+  }
+}

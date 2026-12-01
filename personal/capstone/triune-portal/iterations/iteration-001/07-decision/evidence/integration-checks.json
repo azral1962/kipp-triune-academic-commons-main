@@ -1,0 +1,36 @@
+{
+  "timestamp_utc": "2026-12-01T05:23:15.762849+00:00",
+  "checks": {
+    "decision_investigate": true,
+    "next_phase04_explained": true,
+    "recommendation_not_applied": true,
+    "evidence_files_exist": true,
+    "six_inputs_unchanged": true,
+    "five_pending_actions": true,
+    "nine_gaps_mapped": true,
+    "human_hypotheses_untested": true,
+    "local_links_resolve": true,
+    "no_unfilled_report_markers": true,
+    "runner_gate_preserved": true,
+    "standard_artifacts_valid": true,
+    "render_exit0": true,
+    "html_links_resolve": true
+  },
+  "all_pass": true,
+  "local_markdown_links": 12,
+  "missing_links": [],
+  "render_command": [
+    "C:\\Users\\Armein Z. R. Langi\\AppData\\Local\\Programs\\Quarto\\bin\\quarto.EXE",
+    "render",
+    "decision.md",
+    "--to",
+    "html",
+    "--output",
+    "decision.html"
+  ],
+  "render_exit_code": 0,
+  "runner_problems": [
+    "Phase 06 is incomplete or stale"
+  ],
+  "scope": "Preliminary decision support only; no field/research test or human decision fabricated."
+}

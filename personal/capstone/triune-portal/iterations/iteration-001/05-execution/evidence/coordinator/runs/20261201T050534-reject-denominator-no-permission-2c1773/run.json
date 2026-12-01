@@ -1,0 +1,30 @@
+{
+  "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py validate --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\denominator-no-permission.json",
+  "argv": [
+    "C:\\Python314\\python.exe",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+    "validate",
+    "--input",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\denominator-no-permission.json"
+  ],
+  "timestamp": "2026-12-01T05:05:34.091876+00:00",
+  "finished_at": "2026-12-01T05:05:34.490672+00:00",
+  "exit_code": 2,
+  "expected_exit_code": 2,
+  "expected_exit_matched": true,
+  "artifacts": [
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-denominator-no-permission-2c1773/stdout.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-denominator-no-permission-2c1773/stderr.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-denominator-no-permission-2c1773/environment.json",
+    "iterations/iteration-001/05-execution/data/synthetic/coordinator/denominator-no-permission.json"
+  ],
+  "data_kind": "synthetic",
+  "scope": "preparation/software check; no real participant data",
+  "research_hypothesis_tested": false,
+  "sha256": {
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-denominator-no-permission-2c1773/stdout.log": "c9c5e841fcbb7fac980eaf6947c0e407f2fc5db25f26081a4b5791e9bda23e36",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-denominator-no-permission-2c1773/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-denominator-no-permission-2c1773/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195",
+    "iterations/iteration-001/05-execution/data/synthetic/coordinator/denominator-no-permission.json": "b173d4af35cad4e2865efa74d31fdd6a5c657959ac9a7942dcbe606970e52255"
+  }
+}

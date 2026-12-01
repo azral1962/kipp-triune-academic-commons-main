@@ -1,0 +1,213 @@
+{
+  "scope": "selected prior references; draft audit pending substantive paper",
+  "new_search_performed": false,
+  "primary_reverification_performed": false,
+  "sources": [
+    {
+      "id": "A01",
+      "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+      "authors": [
+        "Hamsa Bastani",
+        "Osbert Bastani",
+        "Alp Sungu",
+        "Haosen Ge",
+        "Özge Kabakcı",
+        "Rei Mariman"
+      ],
+      "year": 2025,
+      "doi": "10.1073/pnas.2422633122",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2422633122",
+      "source_type": "Classroom-randomized field experiment; classroom-clustered SE",
+      "required_qualifiers": [
+        "Single school/math; immediate near-transfer, not delayed mastery.",
+        "Honors excluded; teacher material preparation labor-intensive."
+      ],
+      "source_record": "phases/02-systematic-review/evidence/coordinator/registry.json",
+      "check_type": "local prior-registry consistency only; no new primary-source verification"
+    },
+    {
+      "id": "A04",
+      "title": "Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance",
+      "authors": [
+        "Yizhou Fan",
+        "Luzhen Tang",
+        "Huixiao Le",
+        "Kejie Shen",
+        "Shufang Tan",
+        "Yueying Zhao",
+        "Yuan Shen",
+        "Xinyu Li",
+        "Dragan Gašević"
+      ],
+      "year": 2025,
+      "doi": "10.1111/bjet.13544",
+      "url": "https://ttim.phbern.ch/wp-content/uploads/2025/02/Brit-J-Educational-Tech-2024-Fan-Beware-of-metacognitive-laziness-Effects-of-generative-artificial-intelligence-on.pdf",
+      "source_type": "Randomized four-group laboratory reading/writing/revision",
+      "required_qualifiers": [
+        "Single lab task; test Ns vary (AppendixA2/A3).",
+        "CN/CL arm-count inconsistency; posttest no-tool enforcement not explicitly verified."
+      ],
+      "source_record": "phases/02-systematic-review/evidence/coordinator/registry.json",
+      "check_type": "local prior-registry consistency only; no new primary-source verification"
+    },
+    {
+      "id": "C01",
+      "title": "Learning from peer feedback on student-generated multiple choice questions: Views of introductory physics students",
+      "authors": [
+        "Alison E. Kay",
+        "Judy Hardy",
+        "Ross K. Galloway"
+      ],
+      "year": 2018,
+      "doi": "10.1103/PhysRevPhysEducRes.14.010119",
+      "url": "https://www.research.ed.ac.uk/files/64284670/PhysRevPhysEducRes.14.010119.pdf",
+      "source_type": "Qualitative course study, bukan RCT",
+      "required_qualifiers": [
+        "Selfreport; single researcher coding; overlapping courses/respondents; no causal exam estimate extracted"
+      ],
+      "source_record": "phases/02-systematic-review/evidence/coordinator/registry.json",
+      "check_type": "local prior-registry consistency only; no new primary-source verification"
+    },
+    {
+      "id": "C02",
+      "title": "The Impact of Open Educational Resources on Various Student Success Metrics",
+      "authors": [
+        "Nicholas B. Colvard",
+        "C. Edward Watson",
+        "Hyojin Park"
+      ],
+      "year": 2018,
+      "doi": "not_available",
+      "url": "https://www.isetl.org/ijtlhe/pdf/IJTLHE3386.pdf",
+      "source_type": "Historical pre/post adoption observational comparison, same instructors",
+      "required_qualifiers": [
+        "Secular cohort/time confounding remains despite same instructors; course grades not independent competence; not a collective contribution intervention"
+      ],
+      "source_record": "phases/02-systematic-review/evidence/coordinator/registry.json",
+      "check_type": "local prior-registry consistency only; no new primary-source verification"
+    },
+    {
+      "id": "C06",
+      "title": "Formative feedback across sources: Student perceptions and writing outcomes with instructor, peer, and AI-generated feedback",
+      "authors": [
+        "Albert W. Li",
+        "Penelope Collins"
+      ],
+      "year": 2026,
+      "doi": "10.1007/s11145-026-10761-0",
+      "url": "https://link.springer.com/article/10.1007/s11145-026-10761-0",
+      "source_type": "Single group draft revision mixed-method exploratory study",
+      "required_qualifiers": [
+        "Practice/instructor/peer/AI bundled; small selected class; artifact rubric not unaided transfer; source preferences not causal comparisons"
+      ],
+      "source_record": "phases/02-systematic-review/evidence/coordinator/registry.json",
+      "check_type": "local prior-registry consistency only; no new primary-source verification"
+    },
+    {
+      "id": "R01",
+      "title": "Human-centered GenAI feedback design in higher education: a multisite experiment on direct, reflective, and hybrid approaches to scientific argumentation",
+      "authors": [
+        "Huseyin Ates"
+      ],
+      "year": 2026,
+      "doi": "10.1186/s41239-026-00614-9",
+      "url": "https://link.springer.com/article/10.1186/s41239-026-00614-9",
+      "source_type": "Section-cluster randomized multisite longitudinal;48 sections",
+      "required_qualifiers": [
+        "Additional time/training/evaluative workload confounded with package",
+        "Consent/attrition selection; not localSTI",
+        "Peer-comment quality not independently scored",
+        "Preregistration stated by author, OSF record not independently verified"
+      ],
+      "source_record": "phases/02-systematic-review/evidence/coordinator/registry.json",
+      "check_type": "local prior-registry consistency only; no new primary-source verification"
+    },
+    {
+      "id": "F01",
+      "title": "Becoming a Self-Regulated Learner: An Overview",
+      "authors": [
+        "Barry J. Zimmerman"
+      ],
+      "year": 2002,
+      "doi": "10.1207/s15430421tip4102_2",
+      "url": "https://leiderschapsdomeinen.nl/wp-content/uploads/2016/12/Zimmerman-B.-2002-Becoming-Self-Regulated-Learner.pdf",
+      "source_type": "Conceptual overview; not a new trial",
+      "required_qualifiers": [
+        "Overview research terdahulu, bukan causal estimate Portal; sumber mirror bukan publisher-hosted; model tidak menyamakan SRL dengan bekerja sendirian."
+      ],
+      "source_record": "phases/03-fundamental-study/evidence/theme-02/foundations.json",
+      "check_type": "local prior-registry consistency only; no new primary-source verification"
+    },
+    {
+      "id": "F02",
+      "title": "Formative assessment and self-regulated learning: a model and seven principles of good feedback practice",
+      "authors": [
+        "David J. Nicol",
+        "Debra Macfarlane-Dick"
+      ],
+      "year": 2006,
+      "doi": "10.1080/03075070600572090",
+      "url": "https://strathprints.strath.ac.uk/3235/1/nicol-2006-Formative-assessment.pdf",
+      "source_type": "Conceptual model and research reinterpretation; not a new trial",
+      "required_qualifiers": [
+        "Prinsip adalah sintesis/desain, bukan tujuh komponen yang efeknya diisolasi; kendali mahasiswa dibatasi tugas dan aturan; penerapan AI merupakan inferensi baru."
+      ],
+      "source_record": "phases/03-fundamental-study/evidence/theme-02/foundations.json",
+      "check_type": "local prior-registry consistency only; no new primary-source verification"
+    },
+    {
+      "id": "F03",
+      "title": "Developing evaluative judgement: enabling students to make decisions about the quality of work",
+      "authors": [
+        "Joanna Tai",
+        "Rola Ajjawi",
+        "David Boud",
+        "Phillip Dawson",
+        "Ernesto Panadero"
+      ],
+      "year": 2018,
+      "doi": "10.1007/s10734-017-0220-3",
+      "url": "https://opus.lib.uts.edu.au/bitstream/10453/128559/1/Tai2018_Article_DevelopingEvaluativeJudgementE.pdf",
+      "source_type": "Conceptual pedagogical argument; not a new trial",
+      "required_qualifiers": [
+        "Argumen konseptual mengakui bukti empiris eksplisit masih terbatas saat ditulis; bukan validasi rubrik universal atau keandalan judgement mahasiswa/AI."
+      ],
+      "source_record": "phases/03-fundamental-study/evidence/theme-02/foundations.json",
+      "check_type": "local prior-registry consistency only; no new primary-source verification"
+    },
+    {
+      "id": "F04",
+      "title": "Learning Versus Performance: An Integrative Review",
+      "authors": [
+        "Nicholas C. Soderstrom",
+        "Robert A. Bjork"
+      ],
+      "year": 2015,
+      "doi": "10.1177/1745691615569000",
+      "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/11/soderstorm_ra_learningvsperformance.pdf",
+      "source_type": "Integrative review of motor/verbal learning and metacognition; not a new trial",
+      "required_qualifiers": [
+        "Review bukan uji GenAI; definisi relatif permanen bukan jaminan hasil tes tertentu; no-delay/transfer cutoffs derived for Portal."
+      ],
+      "source_record": "phases/03-fundamental-study/evidence/theme-02/foundations.json",
+      "check_type": "local prior-registry consistency only; no new primary-source verification"
+    },
+    {
+      "id": "F05",
+      "title": "New Frontiers: Regulating Learning in CSCL",
+      "authors": [
+        "Sanna Järvelä",
+        "Allyson F. Hadwin"
+      ],
+      "year": 2013,
+      "doi": "10.1080/00461520.2012.748006",
+      "url": "https://www.researchgate.net/publication/235671553_New_frontiers_Regulating_learning_in_CSCL",
+      "source_type": "Theoretical synthesis with illustrative research; not a new isolated trial",
+      "required_qualifiers": [
+        "Author manuscript, not final publisher body; CSCL group tasks differ from asynchronous source use; static collection or AI grounding cannot establish shared regulation."
+      ],
+      "source_record": "phases/03-fundamental-study/evidence/theme-02/foundations.json",
+      "check_type": "local prior-registry consistency only; no new primary-source verification"
+    }
+  ]
+}

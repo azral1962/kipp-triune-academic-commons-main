@@ -1,0 +1,1 @@
+{"output": "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\synthetic-summary.json", "data_kind": "synthetic", "research_hypothesis_tested": false}

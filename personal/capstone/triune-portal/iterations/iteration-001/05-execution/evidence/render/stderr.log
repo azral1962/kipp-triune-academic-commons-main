@@ -1,0 +1,20 @@
+pandoc --output execution-report.html
+  to: html
+  standalone: true
+  embed-resources: true
+  section-divs: true
+  html-math-method: mathjax
+  wrap: none
+  default-image-extension: png
+  toc: true
+  
+metadata
+  document-css: false
+  link-citations: true
+  date-format: long
+  lang: id
+  title: Fase 5 Triune Portal — persiapan perangkat pilot
+  date: '2026-12-01'
+  
+Output created: execution-report.html
+

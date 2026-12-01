@@ -1,0 +1,298 @@
+{
+  "runs": [
+    {
+      "command": "python personal/capstone/triune-portal/iterations/iteration-001/05-execution/code/build_shared_pack.py",
+      "argv": [
+        "python",
+        "personal/capstone/triune-portal/iterations/iteration-001/05-execution/code/build_shared_pack.py"
+      ],
+      "timestamp": "2026-12-01T05:01:58.526319+00:00",
+      "finished_at": "2026-12-01T05:01:58.908387+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expected_exit_matched": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050158-build-shared-62947d/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050158-build-shared-62947d/stderr.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050158-build-shared-62947d/environment.json"
+      ],
+      "data_kind": "synthetic",
+      "scope": "preparation/software check; no real participant data",
+      "research_hypothesis_tested": false,
+      "sha256": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050158-build-shared-62947d/stdout.log": "67819d2986d061d6d237ea7e4465c99aa614d02542b0f3f77efdd06e2a18651a",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050158-build-shared-62947d/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050158-build-shared-62947d/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195"
+      }
+    },
+    {
+      "command": "C:\\Python314\\python.exe -m unittest discover -s C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04 -p test_pilot_pipeline.py -v",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04",
+        "-p",
+        "test_pilot_pipeline.py",
+        "-v"
+      ],
+      "timestamp": "2026-12-01T05:05:29.043032+00:00",
+      "finished_at": "2026-12-01T05:05:32.319051+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expected_exit_matched": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050529-unit-tests-680172/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050529-unit-tests-680172/stderr.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050529-unit-tests-680172/environment.json"
+      ],
+      "data_kind": "synthetic",
+      "scope": "preparation/software check; no real participant data",
+      "research_hypothesis_tested": false,
+      "sha256": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050529-unit-tests-680172/stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050529-unit-tests-680172/stderr.log": "2cd57a7901bfd0f21f675149a30be9491e596e4b76b18ed5c8c89ac229eb7764",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050529-unit-tests-680172/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195"
+      }
+    },
+    {
+      "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py fixture --output C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\fixture.json",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "fixture",
+        "--output",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\fixture.json"
+      ],
+      "timestamp": "2026-12-01T05:05:32.336061+00:00",
+      "finished_at": "2026-12-01T05:05:32.544842+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expected_exit_matched": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-fixture-a8c1ae/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-fixture-a8c1ae/stderr.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-fixture-a8c1ae/environment.json",
+        "iterations/iteration-001/05-execution/data/synthetic/coordinator/fixture.json"
+      ],
+      "data_kind": "synthetic",
+      "scope": "preparation/software check; no real participant data",
+      "research_hypothesis_tested": false,
+      "sha256": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-fixture-a8c1ae/stdout.log": "7288d5222e513be8ef8f5b4fc2d461b437e5eb08c179f66de2b820295794f4fa",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-fixture-a8c1ae/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-fixture-a8c1ae/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195",
+        "iterations/iteration-001/05-execution/data/synthetic/coordinator/fixture.json": "844403ad8e59a45efb02c4b3e4ea10ab25bd924a74ee4b49b8e30b8682c7cf18"
+      }
+    },
+    {
+      "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py validate --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\fixture.json",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "validate",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\fixture.json"
+      ],
+      "timestamp": "2026-12-01T05:05:32.578094+00:00",
+      "finished_at": "2026-12-01T05:05:32.804931+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expected_exit_matched": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-validate-9a7494/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-validate-9a7494/stderr.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-validate-9a7494/environment.json"
+      ],
+      "data_kind": "synthetic",
+      "scope": "preparation/software check; no real participant data",
+      "research_hypothesis_tested": false,
+      "sha256": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-validate-9a7494/stdout.log": "2da23cd906e4cde5aa8d50a6652b53e2cd73d448797ee7058442900e95ac2c50",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-validate-9a7494/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-validate-9a7494/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195"
+      }
+    },
+    {
+      "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py analyze --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\fixture.json --output C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\evidence\\coordinator\\synthetic-summary.json",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "analyze",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\fixture.json",
+        "--output",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\evidence\\coordinator\\synthetic-summary.json"
+      ],
+      "timestamp": "2026-12-01T05:05:32.841140+00:00",
+      "finished_at": "2026-12-01T05:05:33.305854+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expected_exit_matched": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-analyze-6fcc55/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-analyze-6fcc55/stderr.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-analyze-6fcc55/environment.json",
+        "iterations/iteration-001/05-execution/evidence/coordinator/synthetic-summary.json"
+      ],
+      "data_kind": "synthetic",
+      "scope": "preparation/software check; no real participant data",
+      "research_hypothesis_tested": false,
+      "sha256": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-analyze-6fcc55/stdout.log": "dad41913b56f4a8c35303456c5404f88806f7fa3c025abe38fc2927fd2b82cee",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-analyze-6fcc55/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-analyze-6fcc55/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195",
+        "iterations/iteration-001/05-execution/evidence/coordinator/synthetic-summary.json": "a0523ff5f00c4ef7ead36c01f531248b943298f0114d121efb3122e241fdd1aa"
+      }
+    },
+    {
+      "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py analyze --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\fixture.json --mode real --output C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\evidence\\coordinator\\forbidden-real.json",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "analyze",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\fixture.json",
+        "--mode",
+        "real",
+        "--output",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\evidence\\coordinator\\forbidden-real.json"
+      ],
+      "timestamp": "2026-12-01T05:05:33.352222+00:00",
+      "finished_at": "2026-12-01T05:05:33.612834+00:00",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "expected_exit_matched": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-real-a5f896/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-real-a5f896/stderr.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-real-a5f896/environment.json"
+      ],
+      "data_kind": "synthetic",
+      "scope": "preparation/software check; no real participant data",
+      "research_hypothesis_tested": false,
+      "sha256": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-real-a5f896/stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-real-a5f896/stderr.log": "30d5dc3b025ea941a632d6de8f0cc1c82040d8fe008699c42a0944131d78ad6f",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-real-a5f896/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195"
+      }
+    },
+    {
+      "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py validate --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\mixed-data.json",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "validate",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\mixed-data.json"
+      ],
+      "timestamp": "2026-12-01T05:05:33.654326+00:00",
+      "finished_at": "2026-12-01T05:05:34.039429+00:00",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "expected_exit_matched": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-mixed-data-8b581d/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-mixed-data-8b581d/stderr.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-mixed-data-8b581d/environment.json",
+        "iterations/iteration-001/05-execution/data/synthetic/coordinator/mixed-data.json"
+      ],
+      "data_kind": "synthetic",
+      "scope": "preparation/software check; no real participant data",
+      "research_hypothesis_tested": false,
+      "sha256": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-mixed-data-8b581d/stdout.log": "7b1ff856f83be6fcc85793a2204ced3a28ebee4527c8e19ba6056b6980be251e",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-mixed-data-8b581d/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-mixed-data-8b581d/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195",
+        "iterations/iteration-001/05-execution/data/synthetic/coordinator/mixed-data.json": "8c126bbd1c9bc82d04448a73124347fd00028b2c222950984c03d4209ac0a2cd"
+      }
+    },
+    {
+      "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py validate --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\denominator-no-permission.json",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "validate",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\denominator-no-permission.json"
+      ],
+      "timestamp": "2026-12-01T05:05:34.091876+00:00",
+      "finished_at": "2026-12-01T05:05:34.490672+00:00",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "expected_exit_matched": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-denominator-no-permission-2c1773/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-denominator-no-permission-2c1773/stderr.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-denominator-no-permission-2c1773/environment.json",
+        "iterations/iteration-001/05-execution/data/synthetic/coordinator/denominator-no-permission.json"
+      ],
+      "data_kind": "synthetic",
+      "scope": "preparation/software check; no real participant data",
+      "research_hypothesis_tested": false,
+      "sha256": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-denominator-no-permission-2c1773/stdout.log": "c9c5e841fcbb7fac980eaf6947c0e407f2fc5db25f26081a4b5791e9bda23e36",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-denominator-no-permission-2c1773/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-denominator-no-permission-2c1773/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195",
+        "iterations/iteration-001/05-execution/data/synthetic/coordinator/denominator-no-permission.json": "b173d4af35cad4e2865efa74d31fdd6a5c657959ac9a7942dcbe606970e52255"
+      }
+    },
+    {
+      "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py validate --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\score-on-missing.json",
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "validate",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\score-on-missing.json"
+      ],
+      "timestamp": "2026-12-01T05:05:34.529863+00:00",
+      "finished_at": "2026-12-01T05:05:34.850975+00:00",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "expected_exit_matched": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-score-on-missing-a60ac3/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-score-on-missing-a60ac3/stderr.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-score-on-missing-a60ac3/environment.json",
+        "iterations/iteration-001/05-execution/data/synthetic/coordinator/score-on-missing.json"
+      ],
+      "data_kind": "synthetic",
+      "scope": "preparation/software check; no real participant data",
+      "research_hypothesis_tested": false,
+      "sha256": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-score-on-missing-a60ac3/stdout.log": "a567afb1971572d3e3825c97c7afc5b64abef59f7e0635f06682ac8e0aeeddc8",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-score-on-missing-a60ac3/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050534-reject-score-on-missing-a60ac3/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195",
+        "iterations/iteration-001/05-execution/data/synthetic/coordinator/score-on-missing.json": "b3e358d1439425034930941d01718b0fc14b42ebbebfbad1cc825f539e9286c5"
+      }
+    },
+    {
+      "command": "python personal/capstone/triune-portal/iterations/iteration-001/05-execution/code/check_preparation.py",
+      "argv": [
+        "python",
+        "personal/capstone/triune-portal/iterations/iteration-001/05-execution/code/check_preparation.py"
+      ],
+      "timestamp": "2026-12-01T05:06:56.886431+00:00",
+      "finished_at": "2026-12-01T05:06:57.210038+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "expected_exit_matched": true,
+      "artifacts": [
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050656-preparation-check-391710/stdout.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050656-preparation-check-391710/stderr.log",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050656-preparation-check-391710/environment.json"
+      ],
+      "data_kind": "synthetic",
+      "scope": "preparation/software check; no real participant data",
+      "research_hypothesis_tested": false,
+      "sha256": {
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050656-preparation-check-391710/stdout.log": "de1e50695845a0e5d8a2fffed191ad5fd33c95d01d2b6f63abc54ad2e6f1a006",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050656-preparation-check-391710/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050656-preparation-check-391710/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195"
+      }
+    }
+  ]
+}

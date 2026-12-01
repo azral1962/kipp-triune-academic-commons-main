@@ -1,0 +1,10 @@
+{
+  "valid": false,
+  "errors": [
+    "randomized_n retained without aggregate permission"
+  ],
+  "warnings": [],
+  "permitted_records": 4,
+  "response_records": 12,
+  "scope": "Manifest/value consistency only, not human truth, consent authentication or field readiness."
+}

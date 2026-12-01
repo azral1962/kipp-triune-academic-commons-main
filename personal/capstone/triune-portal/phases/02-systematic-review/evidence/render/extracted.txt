@@ -1,0 +1,345 @@
+             Dari Akses AI dan Pengetahuan Bersama menuju
+                           Kompetensi Mandiri
+     Kajian literatur terstruktur dengan pencarian sistematis terbatas untuk
+                                   Triune Portal
+
+
+                                                 2026-12-01
+
+Ringkasan
+Kajian ini memeriksa dasar ajakan kepada mahasiswa tingkat dua STI untuk menggunakan Triune Academic
+Commons melalui Portal, dengan menghubungkan PI, CI dan AI. Penelusuran berbatas menghasilkan 27
+rekaman kandidat, 26 laporan setelah deduplikasi, dengan 9 laporan primer terbit dan 7 versi preprint yang
+dapat diekstrak, serta 33 baris outcome. Dua laporan konteks dan tujuh kandidat yang akses teksnya belum
+memadai dipisahkan; satu rekaman merupakan duplikat dan satu dikeluarkan. Bukti heterogen sehingga tidak
+dilakukan meta-analisis atau penentuan peringkat dari angka lintas konstruk.
+Sintesis membedakan mutu produk terbantu, penguasaan/retensi/transfer berikutnya, dan proses kolektif.
+Desain bantuan, kesempatan revisi, refleksi, konteks dan beban perlu diperiksa. Integrasi multi-sumber sudah
+memiliki preseden; belum ada dasar menyatakan paket Portal paling optimal atau menjamin kualitas minimum.
+Rekomendasi reviewer adalah merancang penggunaan sumber terkurasi yang dapat ditelusuri, pemeriksaan
+serta penjelasan mandiri, pembanding yang layak, dan penilaian produk/penguasaan terpisah. Ini adaptasi yang
+perlu diuji, bukan intervensi lokal yang telah terbukti.
+
+1. Pendahuluan
+Brief Fase 1 mempertahankan empat alternatif penulis: belajar individual, individual dengan AI, CI bersama
+AI, serta integrasi PI+CI+AI. PI tetap terlibat pada semua kondisi. Alternatif ketiga dan keempat memerlukan
+perbedaan praktik yang nyata, misalnya tujuan, verifikasi, demonstrasi mandiri dan kontribusi yang ditetapkan
+eksplisit; tambahan tersebut masih kandidat operasional reviewer.
+Persoalan awal adalah kemungkinan hambatan menemukan dan menerapkan dukungan ketika mahasiswa
+harus menghasilkan artefak sekaligus membangun kompetensi. Besar dan penyebab persoalan lokal belum
+diperiksa. Portal merupakan pintu akses, CI mencakup bahan/proses bersama, AI alat bantuan, dan PI kegiatan
+serta tanggung jawab mahasiswa. Jumlah berkas atau akses aplikasi tidak sendirinya mengukur belajar.
+Pertanyaan kajian: apa yang diketahui tentang kinerja bantuan AI, sumber/proses kolektif, dan praktik
+pengarahan/evaluasi pribadi; hasil apa yang membaik atau tidak; serta bagaimana temuan dapat mengubah
+solusi awal? “Optimal” dan “kualitas minimum” belum mempunyai rubrik, bobot atau ambang yang dipilih.
+Kajian mencari pembenaran dan sanggahan, bukan menganggap alternatif 4 sudah menang.
+
+2. Metode dan keterlacakan
+2.1. Protokol dan penelusuran
+Protokol dan rencana disusun sebelum pencarian. Pencarian web pada 1 Desember 2026 mencakup strand AI/
+learning, CI/peer/OER, dan penajaman koordinator. Terdapat 20 query aktual: masing-masing6 query utama
+dan2 follow-up pada dua strand, serta 4 query koordinator. Open/click/find untuk akses dan spot-check tidak
+dianggap query discovery baru. Teks dan tanggal ada di search-log.csv.
+Rentang kandidat2008–2026; AI generatif diutamakan 2022–2026, sementara literatur kolektif/OER sebelumnya
+diperbolehkan. Konteks utama pendidikan tinggi, dengan sekolah/pekerjaan sebagai bukti tidak langsung
+berlabel. Pencarian memakai istilah konsep, bukan hanya nama Triune. Tidak mengakses atau mengklaim
+ekspor Scopus/WoS, seluruh hasil pencarian, saturation, preregistrasi eksternal atau screening dua manusia.
+
+                                                     1
+Sebagian query dijalankan berkelompok dan outputnya terpotong. Log mempertahankan keterbatasan atribusi
+hasil per query dan tidak menebak ranking/hitcount. Daftar kandidat adalah laporan yang dipilih untuk dinilai
+dari hasil/seed/follow-up, bukan denominator seluruh literatur. Stopping berdasarkan batch terencana, bukan
+lima sumber positif.
+
+2.2. Seleksi dan versi
+Registry mencatat27 rekaman kandidat, termasuk A09 yang menunjuk laporan sama dengan R03. Setelah
+memilih versi dengan teks terverifikasi sebagai representatif, terdapat 26 laporan unik:9 core terbit,7
+core_preprint,2 konteks,7 awaiting_fulltext dan1 exclude. Satu baris duplikat tetap terlihat pada screening.csv.
+Core mencakup studi kualitatif, observasional dan eksperimental;16 core/preprint bukan 16 RCT atau sampel
+independen yang dapat dijumlahkan.
+A02 Kestin tidak menjadi bukti inti karena akses metode/hasil terhalang; abstrak/search snippet tidak
+menggantikan teks primer. A10 adalah simulasi/reanalisis, bukan trial peserta independen. A11 tinjauan
+konseptual hanya konteks. R04 memakai laporan institusi asli dan metadata publikasi; tubuh artikel jurnal
+login-blocked sehingga tidak menjadi core efektivitas. C07–C12 tetap dicatat dengan batas akses/metadata.
+A03 menggunakan preprint Maret 2023, bukan mencampurkan sample/angka versi Science. A07 menggunakan
+PDF Oktober 2026, bukan HTML Agustus yang bermasalah. ArXiv/preprint lain diberi label versi yang benar-
+benar dibaca; status itu tidak disamakan dengan verifikasi publikasi jurnal. Deduplikasi tidak menghapus
+catatan asli worker.
+
+2.3. Ekstraksi dan appraisal
+Evidence matrix memiliki33 baris outcome dari 16 laporan core/preprint. Tiap baris memuat pembanding,
+desain, N/denominator, waktu/unit, hasil/ketidakpastian, lokasi dan batas. “Not_available” berarti belum
+diperoleh/diekstrak dalam kajian, bukan bukti penulis artikel tidak melaporkannya. Rekomendasi reviewer
+diberi label terpisah dari hasil dan rekomendasi penulis studi.
+Klarifikasi pascapencarian memasukkan studi proses kualitatif dan kalibrasi item untuk batas mekanisme/
+keandalan; ini perluasan terhadap penekanan awal outcome objektif, bukan kriteria yang dipreregistrasi. Teks
+protokol awal dipertahankan. Appraisal bersifat deskriptif: alokasi/confounding, pembanding, bantuan saat
+pengukuran, missingness, denominator, versi/preregistrasi dan transfer konteks. Tidak dibuat skor kualitas,
+RoB2 atau GRADE formal. Auditor membuka9 sumber asli termasuk laporan institusi; koordinator membaca
+empat sumber penajaman. Ini audit silang AI, bukan verifikasi primer pribadi oleh mahasiswa atau replikasi
+data peserta. Source checks dan audit menunjukkan cakupan aktual.
+
+
+
+
+                                                       2
+3. Hasil
+3.1. Laporan primer terbit
+ID berikut menunjuk registry dan kartu sumber. Tabel memadatkan hasil relevan, bukan seluruh outcome suatu
+artikel. Detail denominator dan statistik ada di matriks.
+
+ ID dan sumber                      Desain/konteks                           Hasil serta batas penggunaan
+ A01 — Bastani dkk., 2025           Randomisasi kelas; matematika sekolah    Latihan terbantu: β+0,137 base dan
+                                    Turki                                    +0,361 tutor. Ujian tanpa bantuan:
+                                                                             −0,054 dan −0,004; yang kedua tidak
+                                                                             signifikan. Unit skor 0–1, bukan
+                                                                             SD;2848 adalah student-session.
+ A04 — Fan dkk., 2025               Eksperimen         membaca/menulis/      AI−CN        gain    esai      +1,970
+                                    revisi;117 mahasiswa                     poin,p_adj=.037; tes pengetahuan
+                                                                             p=.438 dan transfer p=.996. Larangan
+                                                                             AI pada tes tidak diverifikasi
+                                                                             eksplisit; konflik ukuran kelompok
+                                                                             dipertahankan.
+ A05 — Lee dkk., 2024               Paket guidance vs ChatGPT standar;61     Post-test 79,7 vs 74,7;p=.017; delayed
+                                    mahasiswa kimia                          75,9 vs 69,3;p=.006. Waktu delayed
+                                                                             tidak konsisten; kondisi tanpa-AI pada
+                                                                             asesmen belum dipastikan.
+ A06 — Barcaui, 2025                RCT tugas persiapan presentasi;120       Retensi 45 hari: 5,75 AI vs
+                                    awal,85 follow-up                        6,85   tradisional    dari  10,p=.002.
+                                                                             Complete-case/attrition dan kontrol
+                                                                             penggunaanAI membatasi inferensi;
+                                                                             bukan penilaian mutu presentasi.
+ A08 — Fütterer dkk., 2026          Randomisasi individu;371 siswa sekolah   Tambahan strategi prompting tidak
+                                    Jerman                                   memberi keuntungan knowledge yang
+                                                                             signifikan,p=.257. Semua kondisi sudah
+                                                                             grounded dan dilarang memberi
+                                                                             jawaban; bukan uji guardrails vs bebas.
+                                                                             Missing T2=130.
+ C01 — Kay dkk., 2018               Kualitatif PeerWise; respons minute-     Manfaat dilaporkan bersama komentar
+                                    paper                                    dangkal, kompetisi dan beban. Bukti
+                                                                             persepsi/proses kolektif, bukan estimasi
+                                                                             efek kausal penguasaan.
+ C02 — Colvard dkk., 2018           OER; perbandingan historis,21822         Nilai             rata-rata2,806→3,048;
+                                    observasi nilai dilaporkan sebagai       DFW10,87%→8,19%, turun2,68 poin
+                                    mahasiswa                                persentase. Confounding kohort/waktu
+                                                                             tersisa; tidak menguji AI atau kontribusi
+                                                                             CI.
+ C06 — Li dan Collins, 2026         Satu kelompok integrasi feedback         Preseden integrasi dan revisi tulisan.
+                                    pengajar/peer/AI;29 dianalisis           Tidak memisahkan sebab tiap sumber
+                                                                             atau menunjukkan transfer mandiri;
+                                                                             bukan pembuktian paket Portal.
+ R01 — Ates, 2026                   Cluster-RCT 48 section,1176 analitik;4   Reflective/hybrid lebih baik dari
+                                    universitas                              directAI pada delayedAI-free transfer;
+                                                                             hybrid−reflective tidak signifikan.
+                                                                             Waktu/pelatihan/beban evaluasi tidak
+                                                                             setara, sehingga tidak mengisolasi
+                                                                             keunggulan intrinsik hybrid.
+
+
+
+
+                                                      3
+3.2. Versi preprint yang digunakan
+Status versi ini tetap terlihat dan tidak dipromosikan menjadi artikel terbit. Ia menambah informasi dengan
+ketidakpastian publikasi serta desainnya.
+
+ ID                                                     Hasil relevan dan batas
+ A03 — Noy–Zhang,Maret 2023                             444 profesional berpendidikan tinggi; tulisan
+                                                        terbantu lebih cepat10 menit/37% dan kualitas+0,45
+                                                        SD pada versi ini. Tidak mengukur penguasaan
+                                                        tanpa bantuan; sample 453 versi final tidak
+                                                        dipasangkan dengan angka awal.
+ A07 — Contractor–Reyes,PDF Oktober 2026                Tes mandiri segera+0,072 proporsi benar,p=.021;
+                                                        sekitar satu minggu+0,039,p=.068. Esai terbantu dan
+                                                        esai mandiri berbeda hasil/ketidakpastian. Protokol/
+                                                        versi dan kepatuhan tes harus diperhatikan.
+ C03 — Lu dkk., 2026                                    354 mahasiswa,1366 esai; revisi b=.05,d=.50, tetapi
+                                                        post-test b=−.007,p=.31. Perbaikan revisi tidak
+                                                        otomatis menjadi bukti belajar berikutnya.
+ C04 — An dkk., 2026                                    Audit kesulitan soal AI; korelasi kalibrasi yang
+                                                        dilaporkan rendah,rho=.06. Ini evaluasi sumber/soal
+                                                        dan persepsi, bukan efek Portal pada kompetensi.
+ C05 — An dkk., 2025                                    Praktik soal retrieval; hasil siklus berbeda, tetapi
+                                                        materi/waktu dan uraian desain confounded/tidak
+                                                        konsisten.58 observasi kuis bukan58 peserta unik.
+ R02 — Li dkk.,v1November 2026                          AI        rancangan      pengajar:      learning
+                                                        0,32 SD,CI95%[0,06;0,59]; engagement tidak
+                                                        signifikan.7200 keseluruhan berbeda dari 4768
+                                                        experimental learning serta 9202 student-level
+                                                        termasuk sejarah; bukan efek terisolasi platform
+                                                        berbagi.
+ R03 — Fischer dkk.,Desember 2025                       334 analitik setelah 2 eksklusi: anyAI 0,227
+                                                        SD; unrestricted 0,337 dan restricted 0,132. Uji
+                                                        equality p=.066, sehingga bukan signifikan pada 5%.
+                                                        Penundaan akses tidak otomatis lebih baik; hanya
+                                                        tes langsung.
+
+3.3. Sintesis menurut hasil dan mekanisme
+Produk terbantu berbeda dari belajar. A03 memberi bukti produktivitas tulisan, bukan transfer. A01
+membedakan latihan dan ujian; A04 serta C03 menunjukkan bahwa indikator revisi/produk dan hasil tes dapat
+berbeda. A06/A07 menambahkan horizon retensi dengan arah serta kepastian yang berlainan. Ini mendukung
+pengukuran terpisah, bukan kesimpulan AI selalu merugikan atau selalu membantu.
+Rancangan bantuan lebih spesifik daripada labelnya. A05 mendukung pemeriksaan guidance, tetapi
+A08 bukan perbandingan dengan AI bebas karena semua kondisi memiliki komponen dasar serupa. R03 juga
+menentang asumsi bahwa pembatasan awal pasti menambah manfaat. R01 memperlihatkan hasil reflective
+yang tidak jelas lebih rendah daripada hybrid pada beberapa outcome, dengan biaya koordinasi berbeda. Non-
+signifikansi tidak membuktikan kesetaraan atau noninferioritas.
+CI tidak cukup direpresentasikan oleh jumlah berkas. C02 membahas akses OER; C01 proses menulis/
+menjawab/memberi komentar; C04 kalibrasi sumber yang dihasilkan AI; C06 integrasi feedback. Aktivitas itu
+tidak identik dengan katalog Portal. R02 menyediakan preseden dukungan kontekstual dan berbagi desain
+
+
+
+                                                    4
+pengajar, tetapi efek platform berbagi tidak diisolasi. Belum ada sebab tunggal “CI” yang dapat diturunkan
+dari seluruhnya.
+R04, laporan institusi yang dipisahkan sebagai konteks, tidak menemukan tambahan giver’s gain pada desain
+yang dilaporkannya; rekomendasi urutan peer+AI pada halaman itu belum diuji. Naskah jurnal penuh tidak
+terbaca dan angka total 424 berbeda dari jumlah lengan425, sehingga kesimpulan efektivitas utama tidak
+bersandar padanya. Ini tetap alasan untuk tidak mengasumsikan kontribusi selalu menghasilkan manfaat
+tambahan. Laporan asli institusi.
+
+3.4. Isu pelaporan yang tetap terlihat
+• A01: student-session bukan orang; unit proporsi bukan SD atau persentase relatif.
+• A03: perbedaan versi tidak direkonsiliasi dengan mencampurkan angka.
+• A04: Methods CN 30/CL 27 berbeda dari Appendix CN 27/CL 30. CI beberapa kontras tersedia pada sumber
+  tetapi belum seluruhnya diekstrak.
+• A05: Methods Week 15 berbeda dari Results dua minggu; sebagian hasil self-report dan prosa tidak konsisten.
+  Jangan menamai skala HOTS sebagai transfer objektif.
+• A06: 120 awal menjadi 85 complete-case; tidak mengisi hasil peserta hilang dengan 0 atau menyimpulkan
+  seluruh kurva lupa dari satu pengukuran.
+• A07: PDF dan HTML versi berbeda tidak dicampur.
+• A08: missing T2 tinggi dan sharedguardrails membatasi narasi tentang perlakuan.
+• C04/C05: potensi tumpang tindih konteks/cohort belum direkonsiliasi; tidak menjumlahkan N.
+• R01: seleksi persetujuan/attrition, durasi dan latihan tambahan; preregistrasi dinyatakan artikel tetapi OSF
+  belum diverifikasi independen.
+• R02: filter AI-free, OLS dan class-level specification mempunyai penyimpangan dari preregistrasi yang
+  dilaporkan; angka agregat bukan N unik keseluruhan.
+
+4. Diskusi: adaptasi gagasan awal
+4.1. Empat alternatif dan keputusan yang belum boleh diambil
+ Alternatif                          Apa yang dapat dipelajari dari       Yang belum dibuktikan
+                                     kajian
+ 1.Individual/sumber biasa           Tetap pembanding yang sah;           Bahwa mahasiswa STI belajar
+                                     sumber dan dukungan nyata            tanpa dukungan sosial atau selalu
+                                     harus dijelaskan.                    kalah.
+ 2.Individual+AI                     Produktivitas dan beberapa hasil     Bahwa semua AI atau semua
+                                     belajar dapat membaik dalam          tugas memberi manfaat serupa.
+                                     desain tertentu; risiko/hasil null
+                                     juga ada.
+ 3.CI+AI dengan PI tetap hadir       Sumber terkurasi, peer feedback      Bahwa akses CI atau banyaknya
+                                     dan AI dapat dipadukan; kualitas     komentar    menjamin     mutu
+                                     sumber/proses perlu diperiksa.       minimum.
+ 4.Integrasi dengan PI eksplisit     Tujuan, evaluasi, penjelasan         Keunggulan       paket,     setiap
+                                     mandiri dan revisi dapat menjadi     komponen        PI/CI/AI,     atau
+                                     komponen yang dapat diuji.           optimalitas lokal/global.
+
+Materi ajar bersama dan keputusan manusia sudah hadir pada banyak kondisi studi. Karena itu artikel tidak
+dipetakan seolah ada kelompok yang benar-benar “tanpa PI” atau “tanpa seluruh CI”. Pemetaan di atas adalah
+inferensi reviewer tentang fungsi, bukan empat efek yang telah diestimasi secara langsung.
+
+4.2. Rekomendasi reviewer untuk solusi hipotetis
+Pertahankan ajakan memakai ekosistem, tetapi buat penggunaan terarah dan dapat diperiksa: pilih tugas/
+tujuan; gunakan CI dengan versi/sumber/status jelas; gunakan AI dengan peran terbatas yang dinyatakan;
+
+
+                                                      5
+periksa hasil dan alasan revisi; demonstrasikan pemahaman tanpa bantuan; lalu tawarkan kontribusi yang
+ditinjau. Ini kandidat adaptasi, belum prosedur terbukti atau fitur AI tertanam yang diverifikasi pada Portal.
+Pertahankan alternatif lebih ringan: CI terkurasi+AI tanpa seluruh beban kontribusi, atau refleksi/verifikasi
+terstruktur tanpa koordinasi peer tambahan. R01 dan konteks R04 mencegah pemaksaan kesimpulan bahwa
+lebih banyak sumber selalu optimal. Ukur waktu, akses dan biaya fasilitasi bersama hasil, bukan sesudah
+memilih pemenang.
+Pisahkan mutu paper dan presentasi dari kompetensi mandiri. Rubrik tugas, standar minimum, outcome utama
+dan ambang perlu dipilih sebelum uji. Jumlah sumber, file/folder, klik, kualitas bahasa, atau kepuasan tidak
+menggantikan ketepatan argumen dan transfer. Kontribusi dinilai melalui koreksi valid yang ditelaah/dipakai,
+bukan hanya jumlah unggahan.
+
+4.3. Kandidat inovasi dan studi fondasi
+Preseden integrasi sudah ada, sehingga “menggabungkan PI, CI dan AI” belum cukup sebagai novelty global.
+Kandidat kontribusi lokal adalah alur penggunaan CI yang dapat ditelusuri untuk kebutuhan mahasiswa STI,
+dengan verifikasi, demonstrasi mandiri dan kontribusi yang terkendali. Kebutuhan lokal, kelayakan, nilai
+tambah serta desain terdekat masih perlu diperiksa.
+Subjek fundamental yang disarankan untuk Fase 3 adalah self-regulated learning dalam penggunaan
+bantuan AI dan umpan balik kolektif, khususnya bagaimana tujuan, evaluative judgment, monitoring dan
+revisi menghubungkan produk terbantu dengan kemampuan mandiri. Fokus ini dapat mengubah komponen
+solusi dan pemilihan hasil. Belum dimulai sesi tutor, soal atau penguasaan manusia.
+
+4.4. Keterbatasan kajian
+Pencarian terbatas pada batch web, seed, akses terbuka dan versi yang diperoleh; ranking serta keluaran
+gabungan memengaruhi pemilihan. Tidak ada double-screening manusia, penilaian risiko bias formal, meta-
+analisis atau replikasi peserta. Audit koreksi/retraksi tidak menyeluruh. Tujuh sumber core memakai versi
+preprint; satu core kualitatif dan beberapa observasional/satu kelompok tidak membuktikan efek.
+Banyak konteks merupakan sekolah, pekerja atau tugas bahasa/fisika/kimia, bukan mahasiswa STI dengan
+Portal ini. Kondisi tanpa bantuan tidak selalu terverifikasi pada setiap tes. Tidak ditemukannya studi langsung
+Portal dalam himpunan ini bukan bukti tak ada studi serupa di dunia. Registry lokal42 draft yang diinventarisasi
+Fase 1 belum menjadi jaminan mutu isinya.
+
+5. Kesimpulan
+Kajian memberi dasar memperbaiki hipotesis, bukan menyatakan alternatif 4 paling optimal. Ajakan memakai
+Triune Academic Commons perlu dihubungkan dengan kualitas sumber, proses penggunaan, pemeriksaan
+dan bukti penguasaan yang berbeda dari mutu artefak terbantu. Review merekomendasikan studi fondasi dan
+kemudian proposal yang menetapkan kontras, ukuran serta beban sebelum eksekusi. Kebutuhan lokal, kualitas
+minimum, efektivitas Portal dan hasil belajar manusia belum dibuktikan.
+Handoff ke Fase 3 mencatat rekomendasi dan batas; Fase 3 belum dijalankan. Worker Tema02, Tema06, Tema04,
+serta skrip konsolidasi/audit menyimpan provenance AI. Sumber CI memandu pekerjaan dan tidak dipakai
+sebagai bukti empiris baru. Input penulis tetap dipertahankan.
+
+Referensi primer dan versi yang digunakan
+• A01 — Hamsa Bastani dkk. (2025). Generative AI without guardrails can harm learning: Evidence from high
+  school mathematics. Teks primer yang digunakan. Status: core; versi/akses dan lokasi tercantum pada registry
+  serta kartu sumber.
+• A03 — Shakked Noy dan Whitney Zhang (2023). Experimental Evidence on the Productivity Effects of
+  Generative Artificial Intelligence. Teks primer yang digunakan. Status: core_preprint; versi/akses dan lokasi
+  tercantum pada registry serta kartu sumber.
+• A04 — Yizhou Fan dkk. (2025). Beware of metacognitive laziness: Effects of generative artificial intelligence
+  on learning motivation, processes, and performance. Teks primer yang digunakan. Status: core; versi/akses dan
+  lokasi tercantum pada registry serta kartu sumber.
+
+
+                                                       6
+• A05 — Hsin-Yu Lee dkk. (2024). Empowering ChatGPT with guidance mechanism in blended learning: effect of
+  self-regulated learning, higher-order thinking skills, and knowledge construction. Teks primer yang digunakan.
+  Status: core; versi/akses dan lokasi tercantum pada registry serta kartu sumber.
+• A06 — André Barcaui (2025). ChatGPT as a cognitive crutch: Evidence from a randomized controlled trial on
+  knowledge retention. Teks primer yang digunakan. Status: core; versi/akses dan lokasi tercantum pada registry
+  serta kartu sumber.
+• A07 — Zara Contractor dan Germán Reyes (2026). Experimental Evidence on the Learning Impact of
+  Generative AI. Teks primer yang digunakan. Status: core_preprint; versi/akses dan lokasi tercantum pada
+  registry serta kartu sumber.
+• A08 — Tim Fütterer dkk. (2026). Enhancing School Students’ Self-Regulated Learning through Generative
+  AI Support: A Randomized Controlled Trial. Teks primer yang digunakan. Status: core; versi/akses dan lokasi
+  tercantum pada registry serta kartu sumber.
+• C01 — Alison E. Kay dkk. (2018). Learning from peer feedback on student-generated multiple choice questions:
+  Views of introductory physics students. Teks primer yang digunakan. Status: core; versi/akses dan lokasi
+  tercantum pada registry serta kartu sumber.
+• C02 — Nicholas B. Colvard dkk. (2018). The Impact of Open Educational Resources on Various Student
+  Success Metrics. Teks primer yang digunakan. Status: core; versi/akses dan lokasi tercantum pada registry
+  serta kartu sumber.
+• C03 — Xinyi Lu dkk. (2026). AI-Mediated Feedback Improves Student Revisions: A Randomized Trial with
+  FeedbackWriter in a Large Undergraduate Course. Teks primer yang digunakan. Status: core_preprint; versi/
+  akses dan lokasi tercantum pada registry serta kartu sumber.
+• C04 — Yuan An dan Lei Wang (2026). Student Use of LLMs and the Limits of AI-Generated Question Difficulty
+  in Data Science Courses. Teks primer yang digunakan. Status: core_preprint; versi/akses dan lokasi tercantum
+  pada registry serta kartu sumber.
+• C05 — Yuan An dkk. (2025). Enhancing Student Learning with LLM-Generated Retrieval Practice Questions:
+  An Empirical Study in Data Science Courses. Teks primer yang digunakan. Status: core_preprint; versi/akses
+  dan lokasi tercantum pada registry serta kartu sumber.
+• C06 — Albert W. Li dan Penelope Collins (2026). Formative feedback across sources: Student perceptions
+  and writing outcomes with instructor, peer, and AI-generated feedback. Teks primer yang digunakan. Status:
+  core; versi/akses dan lokasi tercantum pada registry serta kartu sumber.
+• R01 — Huseyin Ates (2026). Human-centered GenAI feedback design in higher education: a multisite
+  experiment on direct, reflective, and hybrid approaches to scientific argumentation. Teks primer yang digunakan.
+  Status: core; versi/akses dan lokasi tercantum pada registry serta kartu sumber.
+• R02 — Jun Li dkk. (2026). Instructor-designed AI improves learning in a randomized trial across 19 universities.
+  Teks primer yang digunakan. Status: core_preprint; versi/akses dan lokasi tercantum pada registry serta
+  kartu sumber.
+• R03 — Mira Fischer dkk. (2025). AI Tutoring Enhances Student Learning Without Crowding Out Reading
+  Effort. Teks primer yang digunakan. Status: core_preprint; versi/akses dan lokasi tercantum pada registry
+  serta kartu sumber.
+
+
+
+
+                                                        7
+

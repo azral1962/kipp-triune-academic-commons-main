@@ -128,6 +128,527 @@
       "outputs": {
         "phases/02-systematic-review/coordination/plan.md": "207bd55b94d7887975e60a95d7cc266c50f833dbc8f49be9a04462e6970e9ab9"
       }
+    },
+    "phases/02-systematic-review/theme-02": {
+      "status": "complete",
+      "summary": "Tema02 review task completed; coordinator inspected full worker report and supporting records.",
+      "evidence": [
+        "phases/02-systematic-review/workers/theme-02.md",
+        "phases/02-systematic-review/evidence/theme-02/studies.json"
+      ],
+      "checks": [
+        "Read entire worker report and checked original-source/access/version caveats against registry.",
+        "Confirmed quantitative units/denominators and assisted-versus-independent outcomes remain distinct; no local Portal results invented."
+      ],
+      "issues": [
+        "Bounded web search and AI audit; no independent human screening, no pooling, incomplete access and no direct STI Portal test."
+      ],
+      "updated_at": "2026-12-01T04:17:57.325507+00:00",
+      "run_dir": "runs/20261201T041757-f9e93883",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/01-initial-perspective/brief.md": "da5c28778a767d0e8f5c0978e929651e750f701a34aad18397609f22c40ea0a7",
+        "phases/02-systematic-review/coordination/plan.md": "207bd55b94d7887975e60a95d7cc266c50f833dbc8f49be9a04462e6970e9ab9"
+      },
+      "outputs": {
+        "phases/02-systematic-review/workers/theme-02.md": "6e868437fb92b5aff68257f8ae129b5de2850d8031c2b022588f66831f4844a7"
+      }
+    },
+    "phases/02-systematic-review/theme-06": {
+      "status": "complete",
+      "summary": "Tema06 review task completed; coordinator inspected full worker report and supporting records.",
+      "evidence": [
+        "phases/02-systematic-review/workers/theme-06.md",
+        "phases/02-systematic-review/evidence/theme-06/studies.json"
+      ],
+      "checks": [
+        "Read entire worker report and checked original-source/access/version caveats against registry.",
+        "Confirmed quantitative units/denominators and assisted-versus-independent outcomes remain distinct; no local Portal results invented."
+      ],
+      "issues": [
+        "Bounded web search and AI audit; no independent human screening, no pooling, incomplete access and no direct STI Portal test."
+      ],
+      "updated_at": "2026-12-01T04:17:57.387262+00:00",
+      "run_dir": "runs/20261201T041757-ae9aa29c",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/01-initial-perspective/brief.md": "da5c28778a767d0e8f5c0978e929651e750f701a34aad18397609f22c40ea0a7",
+        "phases/02-systematic-review/coordination/plan.md": "207bd55b94d7887975e60a95d7cc266c50f833dbc8f49be9a04462e6970e9ab9"
+      },
+      "outputs": {
+        "phases/02-systematic-review/workers/theme-06.md": "68b69164c8cfdaba191475a94204ae6af5c02f4050ae1511d721b60b8bac27e8"
+      }
+    },
+    "phases/02-systematic-review/theme-04": {
+      "status": "complete",
+      "summary": "Tema04 review task completed; coordinator inspected full worker report and supporting records.",
+      "evidence": [
+        "phases/02-systematic-review/workers/theme-04.md",
+        "phases/02-systematic-review/evidence/theme-04/audit.json"
+      ],
+      "checks": [
+        "Read entire worker report and checked original-source/access/version caveats against registry.",
+        "Confirmed quantitative units/denominators and assisted-versus-independent outcomes remain distinct; no local Portal results invented."
+      ],
+      "issues": [
+        "Bounded web search and AI audit; no independent human screening, no pooling, incomplete access and no direct STI Portal test."
+      ],
+      "updated_at": "2026-12-01T04:17:57.452699+00:00",
+      "run_dir": "runs/20261201T041757-f5bb8be1",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/01-initial-perspective/brief.md": "da5c28778a767d0e8f5c0978e929651e750f701a34aad18397609f22c40ea0a7",
+        "phases/02-systematic-review/coordination/plan.md": "207bd55b94d7887975e60a95d7cc266c50f833dbc8f49be9a04462e6970e9ab9"
+      },
+      "outputs": {
+        "phases/02-systematic-review/workers/theme-04.md": "76a66d48e01bd308c0e12781ef5fa11499e3ee48410e475f245880f96648b4a8"
+      }
+    },
+    "phases/02-systematic-review/integrate": {
+      "status": "complete",
+      "summary": "Completed bounded structured literature review for Triune Portal, with source/metric audits, preserved limitations and readable HTML/PDF.",
+      "evidence": [
+        "phases/02-systematic-review/review-protocol.md",
+        "phases/02-systematic-review/search-log.csv",
+        "phases/02-systematic-review/screening.csv",
+        "phases/02-systematic-review/evidence-matrix.csv",
+        "phases/02-systematic-review/review.qmd",
+        "phases/02-systematic-review/coordination/handoff.md",
+        "phases/02-systematic-review/evidence/integration-checks.json",
+        "phases/02-systematic-review/review.html",
+        "phases/02-systematic-review/review.pdf"
+      ],
+      "checks": [
+        "Plan and three workers current; all standard phase outputs pass artifact/schema/placeholder checks",
+        "Perspective, Phase01 brief and handoff hashes unchanged",
+        "27 assessed records/26 unique;9 published core+7 preprint;33 outcomes/20queries; retained R03 over duplicate A09;27 source cards and all raw extraction hashes verified",
+        "Actual consolidation and independent audit commands exit0; full worker/source appraisals read; no pooling or participant totals",
+        "All 14 local source Markdown links and rendered HTML local links/anchors resolve",
+        "HTML/PDF final render succeeded; all7 final A4 page images visually inspected: legible text/tables, no clipping, overlap or missing glyphs",
+        "Protocol original archived; post-search process/calibration clarification explicit; version/N/time/CI-extraction caveats preserved; no human mastery or Portal effect fabricated"
+      ],
+      "issues": [
+        "Limited web search; aggregate/truncated search attribution and selected candidate universe",
+        "Seven preprint versions, seven access-limited candidates and heterogeneous evidence",
+        "Post-search corpus clarification preserved rather than presented as preregistered",
+        "No direct Triune Portal/STI effectiveness, minimum quality, optimality or global novelty established",
+        "No independent human screening/mastery; no formal RoB/GRADE or comprehensive correction check"
+      ],
+      "updated_at": "2026-12-01T04:20:56.442448+00:00",
+      "run_dir": "runs/20261201T042056-78cbb28c",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/01-initial-perspective/brief.md": "da5c28778a767d0e8f5c0978e929651e750f701a34aad18397609f22c40ea0a7",
+        "phases/02-systematic-review/workers/theme-02.md": "6e868437fb92b5aff68257f8ae129b5de2850d8031c2b022588f66831f4844a7",
+        "phases/02-systematic-review/workers/theme-04.md": "76a66d48e01bd308c0e12781ef5fa11499e3ee48410e475f245880f96648b4a8",
+        "phases/02-systematic-review/workers/theme-06.md": "68b69164c8cfdaba191475a94204ae6af5c02f4050ae1511d721b60b8bac27e8"
+      },
+      "outputs": {
+        "phases/02-systematic-review/review-protocol.md": "be1dce6e74a5f699ea7d7740456631271d9c6c5879411d518736347fcb50ab17",
+        "phases/02-systematic-review/search-log.csv": "7fea6fbf5ae96742151426acde2b7d3cc5c3980828ea8ade28d554e18fcbb2b1",
+        "phases/02-systematic-review/screening.csv": "93dae7830c5ec4cfe5c423b5024ff853f283c10c6449bf7e5bb03592f5aaf4d2",
+        "phases/02-systematic-review/evidence-matrix.csv": "1cd13ca8beb20ee60c5bace1b70bc6a8e8e87bb5f8efe3bd49716c305be7a85b",
+        "phases/02-systematic-review/review.qmd": "f47a3a6a124f07c11b099cb4c19c76733be84a53e1f3a8a7db89165233065f89",
+        "phases/02-systematic-review/coordination/handoff.md": "197079770be852883fe5195d8518b1c00ba4be936e940cbde1a00ab157d18827"
+      }
+    },
+    "phases/03-fundamental-study/plan": {
+      "status": "complete",
+      "summary": "Planned foundational concept study and authentic learning-check preparation for Triune Portal.",
+      "evidence": [
+        "phases/03-fundamental-study/coordination/plan.md",
+        "phases/03-fundamental-study/evidence/input-hashes.json"
+      ],
+      "checks": [
+        "Verified Phase02 current completion; read handoff, task contracts and selected consequential subject; recorded six input hashes."
+      ],
+      "issues": [
+        "Foundational source access to be verified; no human responses or mastery yet."
+      ],
+      "updated_at": "2026-12-01T04:39:17.365964+00:00",
+      "run_dir": "runs/20261201T043917-0dbf3fcb",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/02-systematic-review/review-protocol.md": "be1dce6e74a5f699ea7d7740456631271d9c6c5879411d518736347fcb50ab17",
+        "phases/02-systematic-review/search-log.csv": "7fea6fbf5ae96742151426acde2b7d3cc5c3980828ea8ade28d554e18fcbb2b1",
+        "phases/02-systematic-review/screening.csv": "93dae7830c5ec4cfe5c423b5024ff853f283c10c6449bf7e5bb03592f5aaf4d2",
+        "phases/02-systematic-review/evidence-matrix.csv": "1cd13ca8beb20ee60c5bace1b70bc6a8e8e87bb5f8efe3bd49716c305be7a85b",
+        "phases/02-systematic-review/review.qmd": "f47a3a6a124f07c11b099cb4c19c76733be84a53e1f3a8a7db89165233065f89"
+      },
+      "outputs": {
+        "phases/03-fundamental-study/coordination/plan.md": "232ed62e16a6abb8a9226954a03201ea93d3bc741122fe4e1b18cad069d39503"
+      }
+    },
+    "phases/03-fundamental-study/theme-01": {
+      "status": "complete",
+      "summary": "Tema01 prepared and verified foundational materials; coordinator read full worker report.",
+      "evidence": [
+        "phases/03-fundamental-study/workers/theme-01.md",
+        "phases/03-fundamental-study/evidence/theme-01/checks.json"
+      ],
+      "checks": [
+        "Read complete worker report; checked source/access locations, conceptual-versus-empirical distinction, and no fabricated human understanding.",
+        "Verified provisional3/4 contrast and separation of assisted product, independent task, retention/transfer and co/shared regulation."
+      ],
+      "issues": [
+        "Foundations and draft questions do not establish Portal effectiveness, local needs or human mastery."
+      ],
+      "updated_at": "2026-12-01T04:44:23.337384+00:00",
+      "run_dir": "runs/20261201T044423-a019e7de",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/02-systematic-review/review-protocol.md": "be1dce6e74a5f699ea7d7740456631271d9c6c5879411d518736347fcb50ab17",
+        "phases/02-systematic-review/search-log.csv": "7fea6fbf5ae96742151426acde2b7d3cc5c3980828ea8ade28d554e18fcbb2b1",
+        "phases/02-systematic-review/screening.csv": "93dae7830c5ec4cfe5c423b5024ff853f283c10c6449bf7e5bb03592f5aaf4d2",
+        "phases/02-systematic-review/evidence-matrix.csv": "1cd13ca8beb20ee60c5bace1b70bc6a8e8e87bb5f8efe3bd49716c305be7a85b",
+        "phases/02-systematic-review/review.qmd": "f47a3a6a124f07c11b099cb4c19c76733be84a53e1f3a8a7db89165233065f89",
+        "phases/03-fundamental-study/coordination/plan.md": "232ed62e16a6abb8a9226954a03201ea93d3bc741122fe4e1b18cad069d39503"
+      },
+      "outputs": {
+        "phases/03-fundamental-study/workers/theme-01.md": "b0d89b0e565139d1a85442264246fc1626100f4c7115a042b7a266a97cf52abb"
+      }
+    },
+    "phases/03-fundamental-study/theme-02": {
+      "status": "complete",
+      "summary": "Tema02 prepared and verified foundational materials; coordinator read full worker report.",
+      "evidence": [
+        "phases/03-fundamental-study/workers/theme-02.md",
+        "phases/03-fundamental-study/evidence/theme-02/foundations.json"
+      ],
+      "checks": [
+        "Read complete worker report; checked source/access locations, conceptual-versus-empirical distinction, and no fabricated human understanding.",
+        "Verified provisional3/4 contrast and separation of assisted product, independent task, retention/transfer and co/shared regulation."
+      ],
+      "issues": [
+        "Foundations and draft questions do not establish Portal effectiveness, local needs or human mastery."
+      ],
+      "updated_at": "2026-12-01T04:44:23.518839+00:00",
+      "run_dir": "runs/20261201T044423-119d5a15",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/02-systematic-review/review-protocol.md": "be1dce6e74a5f699ea7d7740456631271d9c6c5879411d518736347fcb50ab17",
+        "phases/02-systematic-review/search-log.csv": "7fea6fbf5ae96742151426acde2b7d3cc5c3980828ea8ade28d554e18fcbb2b1",
+        "phases/02-systematic-review/screening.csv": "93dae7830c5ec4cfe5c423b5024ff853f283c10c6449bf7e5bb03592f5aaf4d2",
+        "phases/02-systematic-review/evidence-matrix.csv": "1cd13ca8beb20ee60c5bace1b70bc6a8e8e87bb5f8efe3bd49716c305be7a85b",
+        "phases/02-systematic-review/review.qmd": "f47a3a6a124f07c11b099cb4c19c76733be84a53e1f3a8a7db89165233065f89",
+        "phases/03-fundamental-study/coordination/plan.md": "232ed62e16a6abb8a9226954a03201ea93d3bc741122fe4e1b18cad069d39503"
+      },
+      "outputs": {
+        "phases/03-fundamental-study/workers/theme-02.md": "b262c7ceaed49d527de890f6e5de5fe4cf52e8336b0b8ce80b9b5ab4de71ade2"
+      }
+    },
+    "phases/03-fundamental-study/integrate": {
+      "status": "complete",
+      "summary": "Triune Portal foundation study and three unanswered learning questions prepared, source-verified and rendered; human learning unassessed.",
+      "evidence": [
+        "phases/03-fundamental-study/foundation-study.md",
+        "phases/03-fundamental-study/learning-check.md",
+        "phases/03-fundamental-study/coordination/handoff.md",
+        "phases/03-fundamental-study/evidence/integration-checks.json",
+        "phases/03-fundamental-study/foundation-study.html",
+        "phases/03-fundamental-study/foundation-study.pdf"
+      ],
+      "checks": [
+        "Plan and two workers current; all standard study/learning-check/handoff outputs pass artifact checks",
+        "Six input/prior-phase hashes unchanged; selected previous-project state/perspective hashes also unchanged",
+        "Five foundation records have DOI, source type, actual version/access, located claims and source cards; full-text availability distinguished from selected-section reading",
+        "Exactly three unanswered boundary/diagnosis/transfer questions; no responses/confidence/assessment/mastery fabricated",
+        "All 13 local Markdown links and rendered HTML local links/anchors resolve",
+        "HTML/PDF renders succeeded; coordinator inspected all five final PDF page images: legible repeated table headers and no clipping, overlap or missing glyphs",
+        "Integrated study labels package as reviewer hypothesis, separates CI access/co/shared regulation and product/learning evidence, and does not execute Phase04"
+      ],
+      "issues": [
+        "Selected sections of original/author manuscripts reviewed, not every referenced empirical study",
+        "Conceptual foundations do not verify Portal effectiveness or optimality",
+        "No actual human explanations, answers, confidence or mastery assessment",
+        "Operational contrast3/4 and proposal parameters remain open"
+      ],
+      "updated_at": "2026-12-01T04:46:14.429134+00:00",
+      "run_dir": "runs/20261201T044614-9c8136ee",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/02-systematic-review/review-protocol.md": "be1dce6e74a5f699ea7d7740456631271d9c6c5879411d518736347fcb50ab17",
+        "phases/02-systematic-review/search-log.csv": "7fea6fbf5ae96742151426acde2b7d3cc5c3980828ea8ade28d554e18fcbb2b1",
+        "phases/02-systematic-review/screening.csv": "93dae7830c5ec4cfe5c423b5024ff853f283c10c6449bf7e5bb03592f5aaf4d2",
+        "phases/02-systematic-review/evidence-matrix.csv": "1cd13ca8beb20ee60c5bace1b70bc6a8e8e87bb5f8efe3bd49716c305be7a85b",
+        "phases/02-systematic-review/review.qmd": "f47a3a6a124f07c11b099cb4c19c76733be84a53e1f3a8a7db89165233065f89",
+        "phases/03-fundamental-study/workers/theme-01.md": "b0d89b0e565139d1a85442264246fc1626100f4c7115a042b7a266a97cf52abb",
+        "phases/03-fundamental-study/workers/theme-02.md": "b262c7ceaed49d527de890f6e5de5fe4cf52e8336b0b8ce80b9b5ab4de71ade2"
+      },
+      "outputs": {
+        "phases/03-fundamental-study/foundation-study.md": "cad8c5d04f03f9155393bc3928ca458f4cb5a110b24a7fe6cacd6de768d18708",
+        "phases/03-fundamental-study/learning-check.md": "36165e67ded97c18f8ab90bd3b4b28828a2525ba49d55027d2e5bbbc6a719386",
+        "phases/03-fundamental-study/coordination/handoff.md": "672c3157d0d23f185a5ae57853ba239f9aad08f223cee9dda14c4c62cac8528d"
+      }
+    },
+    "iterations/iteration-001/04-proposal/plan": {
+      "status": "complete",
+      "summary": "Planned prospective Triune Portal proposal focused on explicit regulation scaffold versus ordinary CI+AI use.",
+      "evidence": [
+        "iterations/iteration-001/04-proposal/coordination/plan.md",
+        "iterations/iteration-001/04-proposal/evidence/input-hashes.json"
+      ],
+      "checks": [
+        "Verified Phase03 current materials completion and truthful human pending status; reviewed handoff and set distinct new-project design assumptions before execution."
+      ],
+      "issues": [
+        "Numerical design choices unvalidated; local access/permissions/roles and instruments not ready; no field study authorized by completed proposal alone."
+      ],
+      "updated_at": "2026-12-01T04:48:37.452635+00:00",
+      "run_dir": "runs/20261201T044837-d0969211",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/03-fundamental-study/foundation-study.md": "cad8c5d04f03f9155393bc3928ca458f4cb5a110b24a7fe6cacd6de768d18708",
+        "phases/03-fundamental-study/learning-check.md": "36165e67ded97c18f8ab90bd3b4b28828a2525ba49d55027d2e5bbbc6a719386"
+      },
+      "outputs": {
+        "iterations/iteration-001/04-proposal/coordination/plan.md": "24e239169c5fbbc17e444f3c07fc0dfb109ed95f1dd1a65bd59b32ece68c3d0f"
+      }
+    },
+    "iterations/iteration-001/04-proposal/theme-06": {
+      "status": "complete",
+      "summary": "Adaptasi solusi dan alternatif dengan tradeoff dan hipotesis; kontras A4/B3 dibatasi.",
+      "evidence": [
+        "iterations/iteration-001/04-proposal/workers/theme-06.md"
+      ],
+      "checks": [
+        "Coordinator read worker report in full.",
+        "Standard artifact validation passed; recommendations adjudicated in coordination/handoff.md."
+      ],
+      "issues": [
+        "Field prerequisites and instrument validation unconfirmed; no experiment or human mastery established."
+      ],
+      "updated_at": "2026-12-01T04:56:41.926502+00:00",
+      "run_dir": "runs/20261201T045641-4d35e7fe",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/03-fundamental-study/foundation-study.md": "cad8c5d04f03f9155393bc3928ca458f4cb5a110b24a7fe6cacd6de768d18708",
+        "phases/03-fundamental-study/learning-check.md": "36165e67ded97c18f8ab90bd3b4b28828a2525ba49d55027d2e5bbbc6a719386",
+        "iterations/iteration-001/04-proposal/coordination/plan.md": "24e239169c5fbbc17e444f3c07fc0dfb109ed95f1dd1a65bd59b32ece68c3d0f"
+      },
+      "outputs": {
+        "iterations/iteration-001/04-proposal/workers/theme-06.md": "eff32b58d47f8fa18c240a3957ec7af2fe324f4654bc82d35766d98fad0d5f08"
+      }
+    },
+    "iterations/iteration-001/04-proposal/theme-04": {
+      "status": "complete",
+      "summary": "Rancangan estimand, denominator, missingness, skor, analisis dan feasibility prospektif.",
+      "evidence": [
+        "iterations/iteration-001/04-proposal/workers/theme-04.md"
+      ],
+      "checks": [
+        "Coordinator read worker report in full.",
+        "Standard artifact validation passed; recommendations adjudicated in coordination/handoff.md."
+      ],
+      "issues": [
+        "Field prerequisites and instrument validation unconfirmed; no experiment or human mastery established."
+      ],
+      "updated_at": "2026-12-01T04:56:42.063657+00:00",
+      "run_dir": "runs/20261201T045642-94146214",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/03-fundamental-study/foundation-study.md": "cad8c5d04f03f9155393bc3928ca458f4cb5a110b24a7fe6cacd6de768d18708",
+        "phases/03-fundamental-study/learning-check.md": "36165e67ded97c18f8ab90bd3b4b28828a2525ba49d55027d2e5bbbc6a719386",
+        "iterations/iteration-001/04-proposal/coordination/plan.md": "24e239169c5fbbc17e444f3c07fc0dfb109ed95f1dd1a65bd59b32ece68c3d0f"
+      },
+      "outputs": {
+        "iterations/iteration-001/04-proposal/workers/theme-04.md": "b5ac8d17bcce671221a35dceabf0015324d8635289e440ee46f236fc2d7ae900"
+      }
+    },
+    "iterations/iteration-001/04-proposal/theme-03": {
+      "status": "complete",
+      "summary": "Outline, claim map dan audit konsistensi argumen serta parameter proposal.",
+      "evidence": [
+        "iterations/iteration-001/04-proposal/workers/theme-03.md"
+      ],
+      "checks": [
+        "Coordinator read worker report in full.",
+        "Standard artifact validation passed; recommendations adjudicated in coordination/handoff.md."
+      ],
+      "issues": [
+        "Field prerequisites and instrument validation unconfirmed; no experiment or human mastery established."
+      ],
+      "updated_at": "2026-12-01T04:56:42.199902+00:00",
+      "run_dir": "runs/20261201T045642-5204f931",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/03-fundamental-study/foundation-study.md": "cad8c5d04f03f9155393bc3928ca458f4cb5a110b24a7fe6cacd6de768d18708",
+        "phases/03-fundamental-study/learning-check.md": "36165e67ded97c18f8ab90bd3b4b28828a2525ba49d55027d2e5bbbc6a719386",
+        "iterations/iteration-001/04-proposal/coordination/plan.md": "24e239169c5fbbc17e444f3c07fc0dfb109ed95f1dd1a65bd59b32ece68c3d0f"
+      },
+      "outputs": {
+        "iterations/iteration-001/04-proposal/workers/theme-03.md": "307674b1ba908b4c5798abe88714b9d450a84227c3ac7a2ff33bfc4715a4c9d1"
+      }
+    },
+    "iterations/iteration-001/04-proposal/integrate": {
+      "status": "complete",
+      "summary": "Proposal prospektif Triune Portal dan rencana evaluasi terintegrasi; kesiapan lapangan belum terkonfirmasi.",
+      "evidence": [
+        "iterations/iteration-001/04-proposal/proposal.qmd",
+        "iterations/iteration-001/04-proposal/evaluation-plan.json",
+        "iterations/iteration-001/04-proposal/coordination/handoff.md",
+        "iterations/iteration-001/04-proposal/evidence/integration-checks.json"
+      ],
+      "checks": [
+        "14 structural/link/parameter/hash/status checks passed.",
+        "HTML and PDF Quarto renders exit0; all4 PDF pages visually inspected.",
+        "All three worker reports read and differences adjudicated.",
+        "Six prior input hashes and human-learning not_started status preserved."
+      ],
+      "issues": [
+        "All pilot numbers are coordinator proposals, not validated or human-approved parameters.",
+        "Field access, consent, staff and instrument validation unconfirmed; rater time cap needs timing check.",
+        "No participants recruited, data collected, effectiveness demonstrated, mastery assessed or Phase05 run."
+      ],
+      "updated_at": "2026-12-01T04:56:58.568032+00:00",
+      "run_dir": "runs/20261201T045658-9820f5e5",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "phases/03-fundamental-study/foundation-study.md": "cad8c5d04f03f9155393bc3928ca458f4cb5a110b24a7fe6cacd6de768d18708",
+        "phases/03-fundamental-study/learning-check.md": "36165e67ded97c18f8ab90bd3b4b28828a2525ba49d55027d2e5bbbc6a719386",
+        "iterations/iteration-001/04-proposal/workers/theme-06.md": "eff32b58d47f8fa18c240a3957ec7af2fe324f4654bc82d35766d98fad0d5f08",
+        "iterations/iteration-001/04-proposal/workers/theme-04.md": "b5ac8d17bcce671221a35dceabf0015324d8635289e440ee46f236fc2d7ae900",
+        "iterations/iteration-001/04-proposal/workers/theme-03.md": "307674b1ba908b4c5798abe88714b9d450a84227c3ac7a2ff33bfc4715a4c9d1"
+      },
+      "outputs": {
+        "iterations/iteration-001/04-proposal/proposal.qmd": "85cf4a5f8edab4b299a6b49249bd8f655813b5517df9ef2d801b588314650022",
+        "iterations/iteration-001/04-proposal/evaluation-plan.json": "86021e8bd786b5a6242c52f76053ac4e7945c3b4615e6d8a0941a184747a36db",
+        "iterations/iteration-001/04-proposal/coordination/handoff.md": "6a67f987f38b310f74ad2cf1ee244c087ffc319a4d77d439c4ab9bfadee143c8"
+      }
+    },
+    "iterations/iteration-001/05-execution/plan": {
+      "status": "complete",
+      "summary": "Scope dibatasi persiapan perangkat dan synthetic checks sesuai jawaban pengguna; pilot tidak dijalankan.",
+      "evidence": [
+        "iterations/iteration-001/05-execution/coordination/plan.md"
+      ],
+      "checks": [
+        "Phase04 current complete verified.",
+        "User confirmed prerequisites unavailable; plan excludes field execution."
+      ],
+      "issues": [
+        "Full pilot execution unavailable; final integration receipt must not claim completed experiment."
+      ],
+      "updated_at": "2026-12-01T04:59:21.609187+00:00",
+      "run_dir": "runs/20261201T045921-9126b517",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "iterations/iteration-001/04-proposal/proposal.qmd": "85cf4a5f8edab4b299a6b49249bd8f655813b5517df9ef2d801b588314650022",
+        "iterations/iteration-001/04-proposal/evaluation-plan.json": "86021e8bd786b5a6242c52f76053ac4e7945c3b4615e6d8a0941a184747a36db"
+      },
+      "outputs": {
+        "iterations/iteration-001/05-execution/coordination/plan.md": "8c093dd7cd39f6adbfe95b515c3b26f4588e533c836571adfce02e8402a6221e"
+      }
+    },
+    "iterations/iteration-001/05-execution/theme-04": {
+      "status": "complete",
+      "summary": "Perangkat validasi/analisis synthetic-only selesai;29tests dan CLI aktual lulus, tanpa pilot manusia.",
+      "evidence": [
+        "iterations/iteration-001/05-execution/workers/theme-04.md",
+        "iterations/iteration-001/05-execution/evidence/theme-04/run-events.json",
+        "iterations/iteration-001/05-execution/evidence/coordinator/rerun-checks.json"
+      ],
+      "checks": [
+        "Coordinator read complete worker report and all operational/code artifacts.",
+        "Worker actual evidence reviewed; recommendations reconciled in handoff.",
+        "Previous proposal/inputs and human status unchanged."
+      ],
+      "issues": [
+        "Participant access, permissions and staff unavailable; completion covers preparation only.",
+        "Field validity, consent, timing and human hypotheses not assessed."
+      ],
+      "updated_at": "2026-12-01T05:07:47.006727+00:00",
+      "run_dir": "runs/20261201T050746-8a372420",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "iterations/iteration-001/04-proposal/proposal.qmd": "85cf4a5f8edab4b299a6b49249bd8f655813b5517df9ef2d801b588314650022",
+        "iterations/iteration-001/04-proposal/evaluation-plan.json": "86021e8bd786b5a6242c52f76053ac4e7945c3b4615e6d8a0941a184747a36db",
+        "iterations/iteration-001/05-execution/coordination/plan.md": "8c093dd7cd39f6adbfe95b515c3b26f4588e533c836571adfce02e8402a6221e"
+      },
+      "outputs": {
+        "iterations/iteration-001/05-execution/workers/theme-04.md": "63b036cbc0e5830acac8b44345927565fe082443907ce32e074413d008cdc72d"
+      }
+    },
+    "iterations/iteration-001/05-execution/theme-06": {
+      "status": "complete",
+      "summary": "Sepuluh berkas SOP/instrumen draf dan audit fidelity selesai; tanpa validasi/eksekusi manusia.",
+      "evidence": [
+        "iterations/iteration-001/05-execution/workers/theme-06.md",
+        "iterations/iteration-001/05-execution/evidence/theme-06/fidelity-checks.json"
+      ],
+      "checks": [
+        "Coordinator read complete worker report and all operational/code artifacts.",
+        "Worker actual evidence reviewed; recommendations reconciled in handoff.",
+        "Previous proposal/inputs and human status unchanged."
+      ],
+      "issues": [
+        "Participant access, permissions and staff unavailable; completion covers preparation only.",
+        "Field validity, consent, timing and human hypotheses not assessed."
+      ],
+      "updated_at": "2026-12-01T05:07:47.188656+00:00",
+      "run_dir": "runs/20261201T050747-4762a08f",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "iterations/iteration-001/04-proposal/proposal.qmd": "85cf4a5f8edab4b299a6b49249bd8f655813b5517df9ef2d801b588314650022",
+        "iterations/iteration-001/04-proposal/evaluation-plan.json": "86021e8bd786b5a6242c52f76053ac4e7945c3b4615e6d8a0941a184747a36db",
+        "iterations/iteration-001/05-execution/coordination/plan.md": "8c093dd7cd39f6adbfe95b515c3b26f4588e533c836571adfce02e8402a6221e"
+      },
+      "outputs": {
+        "iterations/iteration-001/05-execution/workers/theme-06.md": "d5d3184289ecaddf16e92b9b61b12ede6b160cdbef2b14d82e99f6ba9e13e518"
+      }
+    },
+    "iterations/iteration-001/05-execution/integrate": {
+      "status": "needs_input",
+      "summary": "Persiapan perangkat Fase5 diselesaikan dan diuji; eksekusi pilot manusia belum dilakukan sesuai ketersediaan yang disampaikan pengguna.",
+      "evidence": [
+        "iterations/iteration-001/05-execution/execution-report.md",
+        "iterations/iteration-001/05-execution/run-records.json",
+        "iterations/iteration-001/05-execution/coordination/handoff.md",
+        "iterations/iteration-001/05-execution/evidence/integration-checks.json",
+        "iterations/iteration-001/05-execution/execution-report.html"
+      ],
+      "checks": [
+        "29 meaningful software tests passed and independent coordinator rerun passed.",
+        "13 actual pipeline command records retained; expected negative refusals verified.",
+        "19 preparation checks passed; HTML render exit0 and20local links resolved.",
+        "Five input hashes unchanged, four CI snapshots match originals, three CSV templates empty; no human data/mastery invented."
+      ],
+      "issues": [
+        "Full Phase05 pilot needs real participant access, appropriate consent/permission, facilitator, two raters and other readiness evidence; user reports unavailable.",
+        "Expert review/equating, actual timing, field release, real-data intake and optional OLS remain pending.",
+        "Synthetic output cannot establish learning effects or unlock scientific performance/decision phases."
+      ],
+      "updated_at": "2026-12-01T05:07:47.443043+00:00",
+      "run_dir": "runs/20261201T050747-9a33acfe",
+      "inputs": {
+        "@spec": "3f32bd4f33d46c93b9c8439e963caddd57f872d7a43efd118074f49a003804b4",
+        "input/perspective.md": "af571d41ffb9d27529aafeaba56c15ee7022b9671c5ed74d3d6c541f8f14c0e8",
+        "iterations/iteration-001/04-proposal/proposal.qmd": "85cf4a5f8edab4b299a6b49249bd8f655813b5517df9ef2d801b588314650022",
+        "iterations/iteration-001/04-proposal/evaluation-plan.json": "86021e8bd786b5a6242c52f76053ac4e7945c3b4615e6d8a0941a184747a36db",
+        "iterations/iteration-001/05-execution/workers/theme-04.md": "63b036cbc0e5830acac8b44345927565fe082443907ce32e074413d008cdc72d",
+        "iterations/iteration-001/05-execution/workers/theme-06.md": "d5d3184289ecaddf16e92b9b61b12ede6b160cdbef2b14d82e99f6ba9e13e518"
+      },
+      "outputs": {
+        "iterations/iteration-001/05-execution/execution-report.md": "89753220433dc7bb998b15d9007d46ea022e03138b05d7960f116bf653036085",
+        "iterations/iteration-001/05-execution/run-records.json": "d26f0af34beaf0e24a9a8335b6187b51dc1e4a4dd8a73e99f8a699130e60f888",
+        "iterations/iteration-001/05-execution/coordination/handoff.md": "0e8d7a2d33d79fc4a20ce135c6ebb43ed4d9732308f32921fbcfd2d051e8a98f"
+      }
     }
   }
 }

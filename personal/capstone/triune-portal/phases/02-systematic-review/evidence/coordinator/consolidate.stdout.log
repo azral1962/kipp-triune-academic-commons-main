@@ -1,0 +1,27 @@
+{
+  "candidate_records": 27,
+  "unique_reports_after_dedup": 26,
+  "status_counts": {
+    "core": 9,
+    "awaiting_fulltext": 7,
+    "core_preprint": 7,
+    "duplicate": 1,
+    "exclude": 1,
+    "context": 2
+  },
+  "outcome_rows": 33,
+  "query_records": 20,
+  "limits": [
+    "Counts concern assessed candidates, not all search hits",
+    "Core includes heterogeneous empirical designs, not equivalent independent randomized trials",
+    "No sum of participants or pooled effect"
+  ],
+  "source_hashes": {
+    "evidence/theme-02/studies.json": "4c17720c7e936e2025558f1095e9329e047143f8817de3fbcce47332db184790",
+    "evidence/theme-06/studies.json": "5d1455468fa930b04ae25fc9bd267382383e353f4cd48ca5285bf8aee6485201",
+    "evidence/coordinator/studies.json": "b0434d3dc23d24d507207f59fb0bc186acad006ca437408606a58c5456ab0ad9",
+    "evidence/theme-02/searches.json": "d9518c31e2b005d87857b1bd47db7787cab28b02f75f7c5064d277ccb70733d4",
+    "evidence/theme-06/searches.json": "2c436ca6d0eca08e6eff59d7d60c4a5b2a08ce12ecbc8b926dbb43e9d7dfb8e9",
+    "evidence/coordinator/searches.json": "5300e05e8ccc7962762b013b5d33f4f71c332c92277e757c1abf75a94bd9e4b0"
+  }
+}

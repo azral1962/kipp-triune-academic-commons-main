@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "project": "triune-portal",
+  "data_kind": "synthetic",
+  "research_hypothesis_tested": false,
+  "field_feasibility_assessed": false,
+  "human_mastery_assessed": false,
+  "scope": "Synthetic calculation diagnostics only; no field gate pass or empirical benefit inferred.",
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "permitted_records": 4,
+    "response_records": 12,
+    "scope": "Manifest/value consistency only, not human truth, consent authentication or field readiness."
+  },
+  "descriptive": {
+    "baseline": {
+      "A4": {
+        "n_observed_scored": 2,
+        "mean": 4,
+        "median": 4.0,
+        "range": [
+          4,
+          4
+        ]
+      },
+      "B3": {
+        "n_observed_scored": 2,
+        "mean": 4,
+        "median": 4.0,
+        "range": [
+          4,
+          4
+        ]
+      }
+    },
+    "paper": {
+      "A4": {
+        "n_observed_scored": 2,
+        "mean": 8,
+        "median": 8.0,
+        "range": [
+          8,
+          8
+        ]
+      },
+      "B3": {
+        "n_observed_scored": 1,
+        "mean": 8,
+        "median": 8,
+        "range": [
+          8,
+          8
+        ]
+      }
+    },
+    "delayed": {
+      "A4": {
+        "n_observed_scored": 2,
+        "mean": 8,
+        "median": 8.0,
+        "range": [
+          7,
+          9
+        ]
+      },
+      "B3": {
+        "n_observed_scored": 2,
+        "mean": 5,
+        "median": 5.0,
+        "range": [
+          4,
+          6
+        ]
+      }
+    }
+  },
+  "primary_observed_assigned_arm_contrast": 3,
+  "primary_unit": "points on0-12 scale",
+  "bootstrap": {
+    "computed": true,
+    "resamples": 10000,
+    "seed": 4101,
+    "confidence": 0.95,
+    "method": "participant within-arm percentile; linear quantile interpolation",
+    "interval": [
+      1.0,
+      5.0
+    ],
+    "warning": "Small observed subset bootstrap does not recover missing outcomes, power or generalizability."
+  },
+  "missing_outcome_bounds": {
+    "computed": true,
+    "arm_mean_bounds": {
+      "A4": [
+        8.0,
+        8.0
+      ],
+      "B3": [
+        5.0,
+        5.0
+      ]
+    },
+    "contrast_bounds": [
+      3.0,
+      3.0
+    ],
+    "meaning": "Missing-outcome range sensitivity, not imputation or confidence interval; no deleted values reused."
+  },
+  "completion_diagnostic": {
+    "A4": {
+      "eligible_responses": 2,
+      "n_observed_scored": 2,
+      "n_permitted": 2,
+      "n_randomized": 2,
+      "fraction": 1.0,
+      "gate": "pass"
+    },
+    "B3": {
+      "eligible_responses": 2,
+      "n_observed_scored": 2,
+      "n_permitted": 2,
+      "n_randomized": 2,
+      "fraction": 1.0,
+      "gate": "pass"
+    }
+  },
+  "rating_diagnostic": {
+    "A4": {
+      "baseline": {
+        "eligible_responses": 2,
+        "eligible_unscored_responses": 0,
+        "expected_dimension_pairs": 8,
+        "jointly_rated_dimension_pairs": 8,
+        "matched_dimension_pairs": 8,
+        "score_differences": [
+          {
+            "response_id": "SYN-01-baseline",
+            "rater1_minus_rater2": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "response_id": "SYN-02-baseline",
+            "rater1_minus_rater2": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "coverage_complete": true,
+        "exact_agreement_expected_denominator": 1.0,
+        "gate": "pass"
+      },
+      "paper": {
+        "eligible_responses": 2,
+        "eligible_unscored_responses": 0,
+        "expected_dimension_pairs": 8,
+        "jointly_rated_dimension_pairs": 8,
+        "matched_dimension_pairs": 8,
+        "score_differences": [
+          {
+            "response_id": "SYN-01-paper",
+            "rater1_minus_rater2": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "response_id": "SYN-02-paper",
+            "rater1_minus_rater2": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "coverage_complete": true,
+        "exact_agreement_expected_denominator": 1.0,
+        "gate": "pass"
+      },
+      "delayed": {
+        "eligible_responses": 2,
+        "eligible_unscored_responses": 0,
+        "expected_dimension_pairs": 8,
+        "jointly_rated_dimension_pairs": 8,
+        "matched_dimension_pairs": 8,
+        "score_differences": [
+          {
+            "response_id": "SYN-01-delayed",
+            "rater1_minus_rater2": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "response_id": "SYN-02-delayed",
+            "rater1_minus_rater2": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "coverage_complete": true,
+        "exact_agreement_expected_denominator": 1.0,
+        "gate": "pass"
+      }
+    },
+    "B3": {
+      "baseline": {
+        "eligible_responses": 2,
+        "eligible_unscored_responses": 0,
+        "expected_dimension_pairs": 8,
+        "jointly_rated_dimension_pairs": 8,
+        "matched_dimension_pairs": 8,
+        "score_differences": [
+          {
+            "response_id": "SYN-03-baseline",
+            "rater1_minus_rater2": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "response_id": "SYN-04-baseline",
+            "rater1_minus_rater2": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "coverage_complete": true,
+        "exact_agreement_expected_denominator": 1.0,
+        "gate": "pass"
+      },
+      "paper": {
+        "eligible_responses": 1,
+        "eligible_unscored_responses": 0,
+        "expected_dimension_pairs": 4,
+        "jointly_rated_dimension_pairs": 4,
+        "matched_dimension_pairs": 4,
+        "score_differences": [
+          {
+            "response_id": "SYN-03-paper",
+            "rater1_minus_rater2": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "coverage_complete": true,
+        "exact_agreement_expected_denominator": 1.0,
+        "gate": "pass"
+      },
+      "delayed": {
+        "eligible_responses": 2,
+        "eligible_unscored_responses": 0,
+        "expected_dimension_pairs": 8,
+        "jointly_rated_dimension_pairs": 8,
+        "matched_dimension_pairs": 8,
+        "score_differences": [
+          {
+            "response_id": "SYN-03-delayed",
+            "rater1_minus_rater2": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "response_id": "SYN-04-delayed",
+            "rater1_minus_rater2": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "coverage_complete": true,
+        "exact_agreement_expected_denominator": 1.0,
+        "gate": "pass"
+      }
+    }
+  },
+  "burden_diagnostic": {
+    "n_permitted": 4,
+    "within_150": 3,
+    "fraction": 0.75,
+    "gate": "fail",
+    "by_arm_diagnostic": {
+      "A4": {
+        "n_permitted": 2,
+        "within_150": 2,
+        "missing": 0
+      },
+      "B3": {
+        "n_permitted": 2,
+        "within_150": 1,
+        "missing": 1
+      }
+    }
+  },
+  "delivery_diagnostic": {
+    "complete_duration_records": true,
+    "absolute_median_practice_difference_minutes": 0.0,
+    "same_documented_support_offer": true,
+    "gate": "pass",
+    "limitation": "Recorded offer identifier and duration, not independent delivery verification."
+  },
+  "form_order_counts": {
+    "A4": {
+      "A-to-B": 1,
+      "B-to-A": 1
+    },
+    "B3": {
+      "A-to-B": 1,
+      "B-to-A": 1
+    }
+  },
+  "missing_reasons": {
+    "A4": {},
+    "B3": {
+      "paper:missing:fictional missing paper for software test": 1
+    }
+  },
+  "deferred": [
+    "G1 recruitment-window/target and all human readiness/resource gates",
+    "Expert validation/equating, semantic task authenticity, proctoring, source correctness and actual consent authorization",
+    "Optional OLS delayed~arm+baseline+form order sensitivity: not implemented, no substitute estimator",
+    "CSV intake adapter, allocation generation, causal mediation and efficacy/decision automation"
+  ],
+  "interpretation": "Available permitted scored subset, not recovered full randomized effect after missing/deletion. Missing is not zero. Null is not equivalence. No real readiness claim.",
+  "provenance": {
+    "input_sha256": "844403ad8e59a45efb02c4b3e4ea10ab25bd924a74ee4b49b8e30b8682c7cf18",
+    "protocol_sha256": "86021e8bd786b5a6242c52f76053ac4e7945c3b4615e6d8a0941a184747a36db",
+    "code_sha256": "2341cf65a3dce1147f0bbaedabac0c64ba1b7959d9cadc5fc660c663e8e2d381",
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "run_at_utc": "2026-12-01T05:05:33.279680+00:00"
+  }
+}

@@ -1,0 +1,21 @@
+pandoc --output performance.html
+  to: html
+  standalone: true
+  embed-resources: true
+  section-divs: true
+  html-math-method: mathjax
+  wrap: none
+  default-image-extension: png
+  toc: true
+  
+metadata
+  document-css: false
+  link-citations: true
+  date-format: long
+  lang: id
+  title: Fase 6 Triune Portal — evaluasi awal dan kekurangan data
+  subtitle: Laporan pendahuluan; efektivitas pilot belum dapat dinilai
+  date: '2026-12-01'
+  
+Output created: performance.html
+

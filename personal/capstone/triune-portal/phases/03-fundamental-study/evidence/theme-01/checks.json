@@ -1,0 +1,27 @@
+{
+  "words": 1156,
+  "questions": 3,
+  "local_link_errors": [],
+  "human_status": "not_started",
+  "source_access": "Independent original body reads: Zimmerman institutional PDF, Tai UTS PDF, Soderstrom UCLA PDF, Jarvela-Hadwin author-upload manuscript on ResearchGate; conceptual claims only",
+  "hashes": [
+    {
+      "path": "personal/capstone/triune-portal/input/perspective.md",
+      "sha256": "AF571D41FFB9D27529AAFEABA56C15EE7022B9671C5ED74D3D6C541F8F14C0E8"
+    },
+    {
+      "path": "personal/capstone/triune-portal/phases/02-systematic-review/review.qmd",
+      "sha256": "F47A3A6A124F07C11B099CB4C19C76733BE84A53E1F3A8A7DB89165233065F89"
+    },
+    {
+      "path": "personal/capstone/triune-portal/phases/02-systematic-review/coordination/handoff.md",
+      "sha256": "197079770BE852883FE5195D8518B1C00BA4BE936E940CBDE1A00AB157D18827"
+    },
+    {
+      "path": "personal\\capstone\\triune-portal\\phases\\03-fundamental-study\\workers\\theme-01.md",
+      "sha256": "B0D89B0E565139D1A85442264246FC1626100F4C7115A042B7A266A97CF52ABB"
+    }
+  ],
+  "hash_note": "Read-completion snapshot; no initial per-worker before hash recorded, so do not infer before-after validation from these hashes alone",
+  "only_worker_and_own_evidence_written": true
+}

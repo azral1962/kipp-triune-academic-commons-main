@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-01",
+  "scope": "Coordinator spotchecks of original accessible full-PDF relevant sections",
+  "checks": [
+    {
+      "doi": "10.1177/1745691615569000",
+      "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/11/soderstorm_ra_learningvsperformance.pdf",
+      "access": "Author-lab original fullPDF accessible; relevant sections examined, not a claim every referenced study was independently read",
+      "locations": [
+        "Printed176 introduction/definitions",
+        "Printed188–191 metacognition discussion",
+        "Printed193 concluding comments"
+      ],
+      "claim_scope": "Distinguish observed acquisition performance from relatively durable learning inferred through retention/transfer. No claim all difficulty helps or one task proves permanent/general competence.",
+      "source_type": "Integrative review, not a new Portal intervention trial"
+    },
+    {
+      "doi": "10.1007/s10734-017-0220-3",
+      "url": "https://opus.lib.uts.edu.au/bitstream/10453/128559/1/Tai2018_Article_DevelopingEvaluativeJudgementE.pdf",
+      "access": "Institutional copy of original full article accessible; definition and pedagogical scope sections examined",
+      "locations": [
+        "Printed470–471 Defining evaluative judgement",
+        "PDFpage5 definition and two complementary components"
+      ],
+      "claim_scope": "Judge quality of self/others work through understanding quality and appraising work; not confidence, rubric possession or proof a Portal package works.",
+      "source_type": "Conceptual argument, not new efficacy trial"
+    }
+  ],
+  "failed_accesses": [
+    {
+      "url": "https://www.psy.gla.ac.uk/~steve/rap/docs/nicol.feedback.pdf",
+      "outcome": "Timeout; no fulltext access claimed from this attempt"
+    }
+  ]
+}

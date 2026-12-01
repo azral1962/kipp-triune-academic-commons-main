@@ -1,0 +1,12 @@
+[
+  {
+    "format": "html",
+    "output": "foundation-study.html",
+    "exit_code": 0
+  },
+  {
+    "format": "typst",
+    "output": "foundation-study.pdf",
+    "exit_code": 0
+  }
+]

@@ -1,0 +1,6 @@
+action_id,gap_ids,action,required_role_not_assigned_person,completion_evidence,status
+A01,D06;D09,"Check local need, participant access and actual staff/permission evidence",Project owner and institutional contact,Completed readiness with actual evidence; no invented approvals,pending
+A02,D04;D07,"Review rubric/forms/source CI, leakage and timing capacity",Competent reviewer and two prospective raters,"Review notes, calibration and measured instrument/rating time before recruitment",pending
+A03,D06;D08,"Define storage/access, retention/deletion, aggregate-N permission and field intake/optional OLS decision",Data custodian and analyst,Actual governance details and prospectively reviewed implementation,pending
+A04,D05;D06;D07,"Check models/accounts/support, distribution and resource caps",Facilitator and project owner,"Documented access, separate test/key distribution and feasible budget/staff schedule",pending
+A05,D01;D02;D03;D04;D05,"Only after readiness, run real pilot and update evaluation",Authorized facilitator/proctor/raters/analyst,Permitted responses/papers/ratings/timestamps/missingness and real run provenance,pending

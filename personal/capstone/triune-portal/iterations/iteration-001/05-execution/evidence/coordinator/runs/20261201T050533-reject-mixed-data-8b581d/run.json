@@ -1,0 +1,30 @@
+{
+  "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py validate --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\mixed-data.json",
+  "argv": [
+    "C:\\Python314\\python.exe",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+    "validate",
+    "--input",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\mixed-data.json"
+  ],
+  "timestamp": "2026-12-01T05:05:33.654326+00:00",
+  "finished_at": "2026-12-01T05:05:34.039429+00:00",
+  "exit_code": 2,
+  "expected_exit_code": 2,
+  "expected_exit_matched": true,
+  "artifacts": [
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-mixed-data-8b581d/stdout.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-mixed-data-8b581d/stderr.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-mixed-data-8b581d/environment.json",
+    "iterations/iteration-001/05-execution/data/synthetic/coordinator/mixed-data.json"
+  ],
+  "data_kind": "synthetic",
+  "scope": "preparation/software check; no real participant data",
+  "research_hypothesis_tested": false,
+  "sha256": {
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-mixed-data-8b581d/stdout.log": "7b1ff856f83be6fcc85793a2204ced3a28ebee4527c8e19ba6056b6980be251e",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-mixed-data-8b581d/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050533-reject-mixed-data-8b581d/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195",
+    "iterations/iteration-001/05-execution/data/synthetic/coordinator/mixed-data.json": "8c126bbd1c9bc82d04448a73124347fd00028b2c222950984c03d4209ac0a2cd"
+  }
+}

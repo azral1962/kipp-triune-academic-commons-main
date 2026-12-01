@@ -1,0 +1,26 @@
+category,metric,value,unit,status,source,qualification
+review,candidate_records,27,registry rows,observed_registry,phases/02-systematic-review/screening.csv,Contains duplicate record; not independent experiments
+review,unique_candidate_reports,26,after known duplicate merge,observed_registry,phases/02-systematic-review/screening.csv,Some awaiting reports have unverified metadata; not26verified fulltexts
+review,core,9,registry rows,observed_registry,phases/02-systematic-review/screening.csv,"Status categories, not participant counts"
+review,awaiting_fulltext,7,registry rows,observed_registry,phases/02-systematic-review/screening.csv,"Status categories, not participant counts"
+review,core_preprint,7,registry rows,observed_registry,phases/02-systematic-review/screening.csv,"Status categories, not participant counts"
+review,duplicate,1,registry rows,observed_registry,phases/02-systematic-review/screening.csv,"Status categories, not participant counts"
+review,exclude,1,registry rows,observed_registry,phases/02-systematic-review/screening.csv,"Status categories, not participant counts"
+review,context,2,registry rows,observed_registry,phases/02-systematic-review/screening.csv,"Status categories, not participant counts"
+review,queries,20,rows,observed_registry,phases/02-systematic-review/search-log.csv,Bounded discovery queries / outcomes are not studies or people
+review,outcome_rows,33,rows,observed_registry,phases/02-systematic-review/evidence-matrix.csv,Bounded discovery queries / outcomes are not studies or people
+proposal,sample_target,20,people,prospective_not_observed,iterations/iteration-001/04-proposal/evaluation-plan.json,"Unapproved/unvalidated design or cap, not field observation"
+proposal,per_arm_target,10,people,prospective_not_observed,iterations/iteration-001/04-proposal/evaluation-plan.json,"Unapproved/unvalidated design or cap, not field observation"
+proposal,scheduled_minutes,130,minutes per participant,prospective_not_observed,iterations/iteration-001/04-proposal/evaluation-plan.json,"Unapproved/unvalidated design or cap, not field observation"
+proposal,burden_limit,150,minutes,prospective_not_observed,iterations/iteration-001/04-proposal/evaluation-plan.json,"Unapproved/unvalidated design or cap, not field observation"
+proposal,staff_cap,30,staff hours,prospective_not_observed,iterations/iteration-001/04-proposal/evaluation-plan.json,"Unapproved/unvalidated design or cap, not field observation"
+proposal,cash_cap,400000,IDR,prospective_not_observed,iterations/iteration-001/04-proposal/evaluation-plan.json,"Unapproved/unvalidated design or cap, not field observation"
+proposal,bootstrap_resamples,10000,resamples,prospective_not_observed,iterations/iteration-001/04-proposal/evaluation-plan.json,"Unapproved/unvalidated design or cap, not field observation"
+proposal,analysis_seed,4101,seed,prospective_not_observed,iterations/iteration-001/04-proposal/evaluation-plan.json,"Unapproved/unvalidated design or cap, not field observation"
+software,pipeline_commands,13,command records,observed_software,iterations/iteration-001/05-execution/run-records.json,Includes worker and coordinator commands; preparation-check separate
+software,exit_0,8,command records,expected_exit_matched,iterations/iteration-001/05-execution/run-records.json,Expected exit2 is successful refusal; not failure
+software,exit_2,5,command records,expected_exit_matched,iterations/iteration-001/05-execution/run-records.json,Expected exit2 is successful refusal; not failure
+software,distinct_tests,29,test cases,observed_software,iterations/iteration-001/05-execution/evidence/theme-04/tests.stderr.txt,Same29case suite passed worker and coordinator rerun; not58distinct
+software,preparation_assertions,19,assertions,all_true,iterations/iteration-001/05-execution/evidence/integration-checks.json,Not19participant outcomes or19pipelinecommands
+performance,human_metrics_without_values,11,metric rows,not_collected,iterations/iteration-001/06-performance/metrics.csv,"Blank is missing/not collected, not0 or null effect"
+decision,recommendation,investigate,recommendation,preliminary_coordinator,iterations/iteration-001/07-decision/decision.json,Not applied to runner; no human owner decision or new iteration

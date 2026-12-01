@@ -1,0 +1,158 @@
+---
+title: "Metakognisi, belajar aktif, dan uji pemahaman"
+id: "K-L02"
+index_code: "01.01.02"
+type: "knowledge"
+theme: "learning"
+owner: "Tim 02"
+priority: P0
+status: draft
+ai_usage: "Draf awal disusun dengan bantuan AI berdasarkan kerangka KIPP Triune Academic Commons, buku PUDAL, dan referensi terverifikasi (Chi & Wylie 2014; Dunlosky dkk. 2013; Freeman dkk. 2014; Hattie & Timperley 2007; Roediger & Karpicke 2006); seluruh klaim, rujukan primer, dan soal latihan wajib diverifikasi serta diuji oleh mahasiswa Tim 02 dan reviewer lintas tim sebelum diubah menjadi reviewed."
+---
+
+## Sasaran pembelajaran
+
+- **Target pengguna:** Mahasiswa yang ingin mengukur pemahaman dirinya secara objektif saat belajar berbantuan AI agar terhindar dari rasa "merasa paham" tanpa bukti.
+- **Prasyarat:** Telah membaca [K-L01 — Prinsip belajar efektif menggunakan AI](01-01-01-k-l01.qmd).
+- **Capaian terukur ($A \to B$):** Setelah mempelajari modul ini, pembaca mampu:
+  1. Menjelaskan tiga tahap siklus **metakognisi** (*planning, monitoring, evaluating*) dan kaitannya dengan siklus PUDAL.
+  2. Membedakan strategi **belajar pasif** vs. **belajar aktif/konstruktif** serta menjelaskan alasan empiris keunggulannya.
+  3. Merancang **uji pemahaman (*retrieval practice*)** dan **kalibrasi keyakinan** untuk mendeteksi miskonsepsi tersembunyi sebelum ujian.
+  4. Menggunakan umpan balik formatif secara efektif (menjawab *where am I going, how am I going, where to next*).
+
+## Masalah dan relevansi
+
+Kesalahan terbesar mahasiswa saat belajar mandiri adalah **kalibrasi metakognitif yang buruk**: mahasiswa sering mengira dirinya sudah menguasai materi hanya karena sudah membaca ulang catatan berkali-kali atau merasa penjelasan AI "masuk akal".
+
+Penelitian kognitif menunjukkan dua fakta penting:
+1. **Efek pengujian (*testing effect*):** Roediger & Karpicke (2006) membuktikan bahwa siswa yang berulang kali menguji ingatannya (*retrieval practice*) memang merasa kurang percaya diri di awal, tetapi **mengingat materi jauh lebih kuat dalam jangka panjang** dibanding siswa yang menghabiskan waktu untuk membaca ulang (*restudying*).
+2. **Keunggulan belajar aktif:** Meta-analisis 225 studi di pendidikan STEM oleh Freeman dkk. (2014) menunjukkan bahwa pembelajaran aktif meningkatkan skor ujian rata-rata **0,47 standar deviasi** dan menurunkan risiko kegagalan kuliah secara signifikan dibanding ceramah pasif tradisional.
+
+Saat menggunakan AI, risiko ilusi pemahaman menjadi lebih tinggi karena AI menyajikan teks yang sangat lancar. Tanpa metakognisi dan uji pemahaman nyata, mahasiswa mudah terjebak pada kepastian semu.
+
+## Konsep inti
+
+### 1. Metakognisi sebagai Sistem Kendali Belajar
+
+Metakognisi secara sederhana adalah **"berpikir tentang cara kita berpikir dan belajar"**. Dalam praktik belajar akademik berbantuan AI, metakognisi bekerja dalam tiga fase yang selaras dengan siklus **PUDAL**:
+
+| Fase Metakognisi | Padanan PUDAL | Pertanyaan Kunci Mahasiswa | Kesalahan Umum Tanpa Metakognisi |
+|---|---|---|---|
+| **1. Perencanaan (*Planning*)** | *Perceive & Decide* | Apa yang sudah saya tahu ($A$)? Apa target kemampuan saya ($B$)? Strategi apa yang cocok? | Langsung membuka chatbot dan menempel soal tanpa tujuan belajar jelas. |
+| **2. Pemantauan (*Monitoring*)** | *Understand & Act* | Apakah saya benar-benar paham langkah ini, atau hanya mengangguk karena kalimat AI rapi? Di bagian mana saya buntu? | Terus menggulir jawaban panjang AI tanpa berhenti menguji satu pun langkah. |
+| **3. Evaluasi (*Evaluating*)** | *Learn* | Soal baru apa yang berhasil/gagal saya kerjakan **tanpa AI**? Miskonsepsi apa yang perlu diperbaiki pada sesi berikutnya? | Berhenti belajar begitu tugas selesai ($O_T$) tanpa mengecek pemahaman mandiri ($O_L$). |
+
+### 2. Spektrum Belajar Aktif (Kerangka ICAP)
+
+Chi & Wylie (2014) memetakan empat tingkat keterlibatan kognitif dari yang terlemah hingga terkuat:
+
+1. **Passive (*Menerima*):** Membaca jawaban AI atau menonton video tanpa tindakan.
+2. **Active (*Memanipulasi*):** Menyalin teks, menyorot (*highlighting*), atau mengulang definisi persis seperti sumber.
+3. **Constructive (*Membangun*):** Menjelaskan ulang dengan bahasa sendiri (*self-explanation*), menggambar peta konsep, membuat analogi baru, atau menurunkan rumus sendiri.
+4. **Interactive (*Berdialog Kritis*):** Berdiskusi dua arah (dengan teman/dosen atau tutor AI berpagar) di mana mahasiswa mempertahankan argumen, merespons sanggahan, dan merevisi pemikirannya.
+
+### 3. Uji Pemahaman & Kalibrasi Keyakinan
+
+Uji pemahaman efektif bukan sekadar menanyakan *"Apakah saya sudah paham?"*, melainkan memaksa otak **menarik kembali (*retrieve*)** pengetahuan dan menerapkannya pada situasi baru:
+
+- **Uji Pengingat Bebas (*Free Recall*):** Tutup semua catatan dan layar AI, lalu tuliskan dari nol konsep inti, syarat berlaku, dan satu contoh.
+- **Uji Transfer (*Near & Far Transfer*):** Kerjakan soal dengan konteks permukaan yang berbeda (misalnya dari probabilitas tes medis ke deteksi spam atau kendali mutu pabrik).
+- **Kalibrasi Keyakinan (*Confidence Calibration*):** Sebelum melihat kunci jawaban, beri skor keyakinan 1–5 pada jawaban sendiri. **Zona bahaya terbesar** adalah *high confidence + wrong answer* (yakin sekali, ternyata salah)—di situlah miskonsepsi paling kuat bersembunyi.
+- **Umpan Balik Formatif Bermutu:** Menurut Hattie & Timperley (2007), umpan balik yang mendorong belajar harus menjawab tiga pertanyaan: *Feed Up* (ke mana tujuan saya?), *Feed Back* (seberapa dekat posisi saya sekarang?), dan *Feed Forward* (langkah perbaikan spesifik apa berikutnya?).
+
+### 4. Miskonsepsi Umum tentang Metakognisi dan Uji Pemahaman
+
+| Miskonsepsi | Fakta Berbasis Bukti |
+|---|---|
+| *"Membaca ulang ringkasan AI 4 kali lebih efektif daripada mengerjakan kuis yang banyak salahnya."* | *Rereading* memiliki utilitas rendah; *practice testing* jauh lebih efektif untuk retensi jangka panjang meski terasa lebih berat (Dunlosky dkk., 2013; Roediger & Karpicke, 2006). |
+| *"Kalau saya salah saat latihan, berarti sesi belajarnya gagal."* | Kesalahan pada uji formatif yang diikuti umpan balik tepat justru mempercepat koreksi skema mental (*productive failure*). |
+| *"Skor kuis pilihan ganda AI yang langsung 100% sudah membuktikan penguasaan."* | Soal AI sering terlalu mudah atau terlalu mirip teks sumber; penguasaan baru terbukti jika lulus **penjelasan lisan/tertulis mandiri** dan **soal transfer baru tanpa AI**. |
+
+## Peta konsep atau visual
+
+```mermaid
+flowchart LR
+    P["1. Planning<br/>Tetapkan A -> B & kriteria uji"] --> M["2. Monitoring<br/>Belajar Konstruktif/Interaktif (ICAP)"]
+    M --> T["3. Uji Pemahaman<br/>Retrieval Practice + Skor Keyakinan (1-5)"]
+    T --> C{"Kalibrasi:<br/>Benar & Yakin?"}
+    C -- "Salah tapi Yakin<br/>(Miskonsepsi Kuat)" --> F["Umpan Balik Formatif<br/>(Feed Up / Back / Forward)"]
+    C -- "Salah & Ragu<br/>(Celah Konsep)" --> F
+    F --> M
+    C -- "Benar & Teruji<br/>pada Soal Transfer Tanpa AI" --> E["4. Evaluating (Learn)<br/>Catat bukti O_L & jadwalkan ulang (Spaced)"]
+```
+
+*Keterangan gambar:* Siklus metakognisi terintegrasi dengan uji pemahaman dan kalibrasi keyakinan. Modul ini menjadi dasar konseptual bagi tutorial pembuatan kuis ([S-L02](../02-skills/01-02-02-s-l02.qmd)) dan prompt diagnosis miskonsepsi ([P-L02](../03-ai-prompts/01-03-02-p-l02.qmd)).
+
+## Contoh penerapan
+
+**Skenario:** Seorang mahasiswa sedang mempelajari **perbedaan korelasi dan kausalitas** (atau **probabilitas bersyarat / Teorema Bayes**) untuk persiapan kuis.
+
+1. **Planning:** Mahasiswa menetapkan target: *"Saya bisa menjelaskan 3 syarat inferensi kausal dan menyelesaikan 2 kasus jebakan korelasi palsu tanpa catatan."*
+2. **Monitoring (Constructive):** Alih-alih membaca ringkasan AI, mahasiswa menulis 5 kalimat penjelasannya sendiri di kertas, lalu membandingkannya dengan buku teks.
+3. **Uji Pemahaman + Kalibrasi:** Mahasiswa memakai prompt [P-L02](../03-ai-prompts/01-03-02-p-l02.qmd) agar AI memberi 3 skenario diagnosis (termasuk 1 kasus jebakan variabel pengganggu / *confounding variable*). Untuk tiap jawaban, mahasiswa menuliskan alasan dan skor keyakinan (1–5).
+4. **Umpan Balik Formatif:** Pada soal ke-2, mahasiswa memberi keyakinan `5/5`, tetapi jawabannya salah karena mengabaikan variabel pengganggu. AI memberi *Feed Back* (menunjukkan asumsi yang lompat) dan *Feed Forward* (meminta mahasiswa mengidentifikasi satu variabel ketiga yang mungkin memengaruhi kedua gejala).
+5. **Evaluating & Spaced Retrieval:** Mahasiswa mencatat miskonsepsinya di catatan pribadi, lalu mengulang 1 soal transfer baru dua hari kemudian **tanpa AI** untuk memastikan pemahaman benar-benar bertahan.
+
+## Latihan dan uji pemahaman
+
+### Latihan 1 — Analisis Matriks Kalibrasi Keyakinan
+Seorang mahasiswa mengerjakan 4 soal uji pemahaman mandiri tanpa AI dengan hasil berikut:
+- **Soal A:** Benar, keyakinan `2/5`
+- **Soal B:** Salah, keyakinan `5/5`
+- **Soal C:** Benar, keyakinan `5/5`
+- **Soal D:** Salah, keyakinan `1/5`
+
+**Pertanyaan:** Soal mana yang menjadi **prioritas perbaikan paling mendesak** secara metakognitif, mengapa demikian, dan tindakan belajar apa yang tepat untuk soal tersebut serta untuk **Soal A**?
+
+- **Kunci / Indikator jawaban benar:**
+  - **Prioritas paling mendesak adalah Soal B** (*Salah + Keyakinan 5/5*), karena menunjukkan **miskonsepsi kuat / *overconfidence***—mahasiswa tidak sadar bahwa model mentalnya keliru sehingga tidak akan memperbaikinya jika tidak diuji. Tindakan: cari asumsi spesifik yang salah, gunakan contoh penyangkal (*counterexample*), lalu uji ulang pada konteks baru.
+  - **Soal A** (*Benar + Keyakinan 2/5*) menunjukkan pemahaman belum stabil atau tebakan beruntung; tindakan: minta mahasiswa menuliskan alasan langkah demi langkah (*self-explanation*) dan kerjakan 1 variasi soal serupa.
+
+### Latihan 2 — Menilai Mutu Umpan Balik AI
+Bandingkan dua umpan balik AI atas jawaban salah mahasiswa:
+- **Umpan balik X:** *"Jawaban Anda kurang tepat. Jawaban yang benar adalah 16,67% karena menggunakan rumus Teorema Bayes."*
+- **Umpan balik Y:** *"Target kita adalah menghitung peluang sakit setelah tes positif. Langkah Anda sudah tepat saat menghitung jumlah positif benar (99 orang), tetapi Anda belum memasukkan jumlah positif palsu dari kelompok sehat. Coba hitung berapa orang sehat yang ikut mendapat hasil tes positif dari 9.900 orang, lalu bandingkan dengan total hasil positif."*
+
+**Pertanyaan:** Mengapa **Umpan balik Y** lebih kuat menurut kerangka Hattie & Timperley (2007)? Identifikasi unsur *Feed Up*, *Feed Back*, dan *Feed Forward* di dalamnya.
+
+- **Kunci / Indikator jawaban benar:**
+  - **Umpan balik X** hanya memberi koreksi jawaban akhir tanpa menjelaskan letak kesalahan proses atau langkah perbaikan, sehingga tidak membangun kemampuan mandiri.
+  - **Umpan balik Y** memuat:
+    - *Feed Up* (tujuan): "Target kita adalah menghitung peluang sakit setelah tes positif."
+    - *Feed Back* (posisi saat ini): mengapresiasi bagian benar (99 positif benar) dan menunjuk celah spesifik (positif palsu belum dihitung).
+    - *Feed Forward* (langkah berikutnya): instruksi konkret menghitung positif palsu dari 9.900 orang sehat sebelum membandingkan total positif.
+
+## Referensi terverifikasi
+
+1. **Chi, M. T. H., & Wylie, R. (2014).** *The ICAP Framework: Linking Cognitive Engagement to Active Learning Outcomes.* *Educational Psychologist*, 49(4), 219–243. DOI: [https://doi.org/10.1080/00461520.2014.965823](https://doi.org/10.1080/00461520.2014.965823)  
+   *Bagian yang mendukung:* Klasifikasi keterlibatan kognitif (*Passive, Active, Constructive, Interactive*) sebagai acuan merancang aktivitas belajar aktif.
+2. **Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013).** *Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology.* *Psychological Science in the Public Interest*, 14(1), 4–58. DOI: [https://doi.org/10.1177/1529100612453266](https://doi.org/10.1177/1529100612453266)  
+   *Bagian yang mendukung:* Evaluasi utilitas tinggi *practice testing* dan *distributed practice* dibanding *rereading* dan *highlighting*.
+3. **Freeman, S., Eddy, S. L., McDonough, M., Smith, M. K., Okoroafor, N., Jordt, H., & Wenderoth, M. P. (2014).** *Active learning increases student performance in science, engineering, and mathematics.* *Proceedings of the National Academy of Sciences (PNAS)*, 111(23), 8410–8415. DOI: [https://doi.org/10.1073/pnas.1319030111](https://doi.org/10.1073/pnas.1319030111)  
+   *Bagian yang mendukung:* Meta-analisis 225 studi mengenai dampak pembelajaran aktif terhadap peningkatan skor ujian (0,47 SD) dan penurunan angka kegagalan.
+4. **Hattie, J., & Timperley, H. (2007).** *The Power of Feedback.* *Review of Educational Research*, 77(1), 81–112. DOI: [https://doi.org/10.3102/003465430298487](https://doi.org/10.3102/003465430298487)  
+   *Bagian yang mendukung:* Model umpan balik formatif efektif (*Feed Up, Feed Back, Feed Forward*) untuk mengarahkan perbaikan belajar.
+5. **Roediger, H. L., III, & Karpicke, J. D. (2006).** *Test-enhanced learning: Taking memory tests improves long-term retention.* *Psychological Science*, 17(3), 249–255. DOI: [https://doi.org/10.1111/j.1467-9280.2006.01693.x](https://doi.org/10.1111/j.1467-9280.2006.01693.x)  
+   *Bagian yang mendukung:* Bukti empiris *testing effect* bahwa pengujian ingatan meningkatkan retensi jangka panjang lebih kuat daripada membaca ulang.
+
+> **Catatan verifikasi tim:** Tim 02 dan reviewer lintas tim wajib membuka teks asli rujukan di atas sebelum mengubah status dari `draft` ke `reviewed`.
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI membantu menyusun struktur modul, tabel fase metakognisi, diagram Mermaid, contoh skenario, dan dua latihan uji pemahaman berdasarkan lima referensi terverifikasi di atas.
+- **Pemeriksaan manusia yang diperlukan:** Tim 02 wajib menyelaraskan contoh dengan hasil wawancara kebutuhan pengguna (Hari 1–3), memeriksa langsung sumber primer, dan menguji latihan kepada penguji di luar tim.
+- **Privasi dan etika:** Tidak ada data pribadi mahasiswa atau skor individu nyata yang dicantumkan; seluruh contoh bersifat ilustratif dan aman.
+
+## Peer review, uji pengguna, dan refleksi
+
+- **Reviewer dari tim lain:** Belum dilaksanakan *(menunggu Pull Request dan review lintas tim sesuai `governance/team-roster.csv`)*.
+- **Bukti uji pengguna:** Belum dilaksanakan *(rencana uji: minta ≥2 mahasiswa luar Tim 02 mengerjakan Latihan 1–2 dan mencatat bagian penjelasan yang kurang jelas)*.
+- **Temuan dan revisi:** Belum ada.
+- **Tautan PR/Issue:** Belum dibuat.
+
+**Keterkaitan antarartefak Tema 01:**
+- Prasyarat konsep: [K-L01 — Prinsip belajar efektif menggunakan AI](01-01-01-k-l01.qmd).
+- Terapkan pada tutorial pembuatan kuis: [S-L02 — Membuat latihan, kuis, dan umpan balik formatif](../02-skills/01-02-02-s-l02.qmd).
+- Terapkan pada prompt diagnosis: [P-L02 — Penguji pemahaman dan miskonsepsi](../03-ai-prompts/01-03-02-p-l02.qmd).
+
+> **Status DRAFT:** Konten awal telah diisi sesuai struktur template, namun **belum melalui verifikasi penuh manusia, peer review lintas tim, dan uji pengguna**.

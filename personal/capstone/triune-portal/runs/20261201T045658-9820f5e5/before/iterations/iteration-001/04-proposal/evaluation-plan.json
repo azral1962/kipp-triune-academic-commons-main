@@ -1,0 +1,206 @@
+{
+  "version": "0.1-prospective",
+  "date": "2026-12-01",
+  "project": "triune-portal",
+  "status": "proposal_prepared_field_not_ready",
+  "parameter_origin": "new coordinator design choices, not approved or validated thresholds",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "claim": "Offering explicit goal, quality-judgement and reasoned-revision scaffolds may improve delayed unaided performance relative to ordinary CI+AI access.",
+      "refutation": "No positive difference, possible harm, unreliable measurement or excessive burden warrants investigation/revision."
+    },
+    {
+      "id": "H2",
+      "claim": "The package may be feasible within the proposed time and resource caps.",
+      "refutation": "Recruitment, completion, measurement, delivery or burden gates fail."
+    }
+  ],
+  "baselines": [
+    {
+      "id": "B3",
+      "description": "Ordinary CI+AI use; same rubric, sources, AI, feedback opportunities, schedule and facilitator contact; spontaneous SRL allowed."
+    },
+    {
+      "id": "pretest",
+      "description": "15-minute unaided parallel case, 0–12; descriptive and baseline-adjusted sensitivity only."
+    }
+  ],
+  "arms": {
+    "B3": "CI+AI with ordinary instructions and neutral activity record",
+    "A4": "same access plus explicit goals, own quality judgement before feedback, evidence-based feedback decision and revision"
+  },
+  "sample": {
+    "target": 20,
+    "per_arm": 10,
+    "population": "year-two STI volunteers",
+    "recruitment_days": 14,
+    "confirmatory_power_claim": false
+  },
+  "allocation": {
+    "unit": "participant",
+    "form_orders": [
+      "A-to-B",
+      "B-to-A"
+    ],
+    "per_order": 10,
+    "per_arm_per_order": 5,
+    "timing": "after baseline",
+    "allocation_seed": "private; set and sealed before allocation; not analysis seed"
+  },
+  "metrics": [
+    {
+      "id": "M1",
+      "role": "primary",
+      "name": "delayed unaided case total",
+      "range": [
+        0,
+        12
+      ],
+      "dimensions": [
+        "concept accuracy",
+        "evidence reasoning",
+        "transfer/application",
+        "error diagnosis/revision"
+      ],
+      "dimension_range": [
+        0,
+        3
+      ],
+      "time": "D7 +/-1 day",
+      "duration_minutes": 25,
+      "analysis": "A4 minus B3 arm mean"
+    },
+    {
+      "id": "M2",
+      "role": "secondary",
+      "name": "assisted mini-paper quality",
+      "range": [
+        0,
+        16
+      ],
+      "dimensions": [
+        "claims and source traceability",
+        "argument",
+        "organization",
+        "appropriate use of evidence"
+      ],
+      "dimension_range": [
+        0,
+        4
+      ],
+      "time": "D0 after practice"
+    },
+    {
+      "id": "M3",
+      "role": "process",
+      "name": "observed scaffold use, contamination, delivery and reported burden",
+      "analysis": "descriptive; no causal mediation or self-report mastery claim"
+    }
+  ],
+  "acceptance_criteria": [
+    {
+      "id": "G1",
+      "rule": "20 volunteers recruited within 14 days; otherwise prospective redesign before allocation"
+    },
+    {
+      "id": "G2",
+      "rule": "eligible delayed response >=80% of randomized N in each arm",
+      "required_at_target_per_arm": 8
+    },
+    {
+      "id": "G3",
+      "rule": "two independent ratings for every eligible baseline, delayed and paper response; retain originals before adjudication"
+    },
+    {
+      "id": "G4",
+      "rule": "pre-adjudication exact dimension agreement >=80% separately by arm and response type; show counts and score differences; not validation"
+    },
+    {
+      "id": "G5",
+      "rule": ">=80% of all permitted randomized participants report total burden <=150 minutes; missing time fails the individual gate"
+    },
+    {
+      "id": "G6",
+      "rule": "absolute between-arm median practice delivery duration difference <=10 minutes and same offered facilitator support"
+    },
+    {
+      "id": "S1",
+      "rule": "exploratory M1 mean difference >=+1 point; not MCID or proof; if interval or missingness bounds include zero/harm then investigate/revise"
+    }
+  ],
+  "analysis": {
+    "target_estimand": "mean delayed score difference for all randomized participants under offering A4 vs B3; missing/withdrawn outcomes prevent point identification without assumptions",
+    "observed_estimate": "available permitted delayed responses by assigned arm, with denominators; not relabelled full randomized effect",
+    "uncertainty": {
+      "method": "participant bootstrap independently within arm, percentile 95%",
+      "resamples": 10000,
+      "seed": 4101,
+      "small_sample_warning": true,
+      "insufficient_arm": "no bootstrap interval if either arm has fewer than two valid observed responses; empty arm also prevents mean contrast"
+    },
+    "sensitivity": "report form order and baseline descriptively; optional predeclared OLS delayed~arm+baseline+form order as sensitivity, not primary or powered inference",
+    "missing": "never score as zero; list timing, withdrawal and unusable conditions separately; no imputation as primary",
+    "bounds": "if authorized randomized aggregate denominators retained: lower=A4 observed sum/N_A4 - (B3 observed sum+12*missing_B3)/N_B3; upper=(A4 observed sum+12*missing_A4)/N_A4 - B3 observed sum/N_B3",
+    "withdrawal": "honor consent/deletion. If original randomized denominators cannot lawfully be retained, completion and full-randomized bounds are not assessable; report permitted subset transparently; no feasibility pass by shrinking denominator.",
+    "restrictions": "no pooling, confirmatory superiority, equivalence, subgroup efficacy or permanent-mastery claims"
+  },
+  "data_sources": [
+    "consented pseudonymous enrolment/allocation register",
+    "baseline and delayed case responses",
+    "initial/final 600–800-word mini-paper",
+    "minimal redacted AI/CI usage record and revision decisions",
+    "independent dimension ratings and adjudication record",
+    "actual duration, extra exposure, protocol deviations, burden and complaints"
+  ],
+  "procedure": [
+    "Before recruitment: confirm permissions, staff, voluntary consent, accounts/access and privacy/retention plan; curate and freeze source pack, AI specification, instructions, forms, rubric anchors and analysis version.",
+    "Recruit target in 14 days; screen year-two STI and record relevant prior experience without grade coercion; do not allocate until target feasible.",
+    "Assign balanced form orders before baseline, 10 each; D0 unaided baseline 15 minutes; randomize 5 A4/5 B3 within each order after baseline, using concealed schedule.",
+    "Both arms 90 minutes: orientation10, source browsing10, draft25, feedback/evaluation15, revision20, final check10. A4 scaffold versus ordinary B3 instructions; same AI feedback and contact offer.",
+    "D7 +/-1 day: 25-minute new self-contained case without CI/AI; record extra exposure; optional CI contribution only after this measure.",
+    "Deidentify and mask condition/time where possible for two independent raters; record possible unmasking; calculate agreement before adjudication. Third adjudicator needed only if two raters cannot resolve; otherwise mark unresolved/investigate.",
+    "Phase06 analyze actual permitted data using frozen plan and sensitivity; Phase07 choose investigate/revise/proceed/stop; no result anticipated here."
+  ],
+  "resource_limit": {
+    "participants": 20,
+    "scheduled_minutes_each": 130,
+    "burden_gate_minutes": 150,
+    "facilitator_hours": 10,
+    "rater_count": 2,
+    "hours_per_rater": 7,
+    "analyst_hours": 6,
+    "staff_hours_total": 30,
+    "cash_cap_idr": 400000,
+    "funds_or_staff_confirmed": false,
+    "scope": "planning caps include preparation, expert check, admin, scoring, analysis and archiving; capacity must be verified; no paid service assumed"
+  },
+  "failure_conditions": [
+    "missing field prerequisites: prepare devices/instruments only, no participant execution",
+    "source or answer leakage; privacy breach or coercion: halt affected work and investigate",
+    "recruitment/retention/rating/burden/delivery gate failure: revise before efficacy interpretation",
+    "uncertainty or bounds include zero/harm, negative paper trend or complaints: investigate, do not declare optimal",
+    "resource cap exceeded or instruments not ready: redesign prospectively"
+  ],
+  "readiness": {
+    "field_execution_authorized_by_this_document": false,
+    "participants_available": "unconfirmed",
+    "permissions": "unconfirmed",
+    "facilitator_and_raters": "unconfirmed",
+    "instruments_validated": false,
+    "human_mastery": "unassessed",
+    "next_phase_scope_if_unready": "instrument preparation and labelled synthetic software checks only"
+  },
+  "privacy": "No names, private conversations, credentials or unredacted AI logs in shared CI. Consent must specify access roles, retention/deletion date and permitted aggregates before collection; no public export.",
+  "novelty": "local operational integration hypothesis; no globally novel PI-CI-AI combination claimed",
+  "measurement_rules": {
+    "target_construct": "evaluate educational-technology claims: conceptual accuracy, evidence inference, application and diagnosis/revision of arguments; not all STI competence",
+    "case_pack": "shared fixed source excerpts and empirical case materials for practice, separate from the four skills CI; curate and freeze in Phase05; test cases unavailable during practice",
+    "eligibility": "permitted response, D6–8 for delayed, unaided, legible and fully scorable; never exclude for low score",
+    "observed_blank": "received blank or explicit do-not-know may receive zero by rubric; absence, unreadable/technical loss, aided/out-of-window or withdrawn outcome is missing, never zero",
+    "final_score": "adjudicated dimension sum; retain original two ratings for agreement",
+    "burden_denominator": "pooled all permitted randomized participants, including those missing delayed; report by-arm diagnosis as well; zero denominator unassessable",
+    "agreement": "matched pre-adjudication dimension pairs / expected dimension pairs, separately by arm and type; first require full two-rater coverage; zero denominator unassessable"
+  },
+  "ai_scope": "Same model/settings/prompt/procedure/opportunity, not identical generated feedback text. Before scheduled feedback: concept explanation, source navigation and outline suggestions only; no draft quality critique or full-paper rewriting. A4 own judgement precedes scheduled feedback round. Record early feedback exposure as deviation, never silently exclude by outcome."
+}

@@ -1,7 +1,30 @@
 {
-  "decision": "pending",
-  "rationale": "",
-  "evidence": [],
+  "decision": "investigate",
+  "rationale": "Human outcomes and feasibility evidence have not been collected. Existing software checks do not justify proceed or a conclusion of hypothesis failure. Investigate readiness, measurement validity and operational feasibility before prospective protocol review/pilot.",
+  "evidence": [
+    "iterations/iteration-001/06-performance/performance.qmd",
+    "iterations/iteration-001/06-performance/metrics.csv",
+    "iterations/iteration-001/06-performance/data-gaps.csv",
+    "iterations/iteration-001/05-execution/coordination/readiness.json"
+  ],
   "next_phase": "04",
-  "changes": []
+  "changes": [
+    "Review feasibility and protocol readiness before data; no sample, endpoint or threshold changed by this decision.",
+    "Complete operational readiness, expert review, timing and actual data governance.",
+    "Resolve real-data intake and optional OLS plan prospectively, then run05 and update06 if ready."
+  ],
+  "status": "preliminary_coordinator_recommendation",
+  "human_owner_decision_recorded": false,
+  "applied_to_runner": false,
+  "new_iteration_created": false,
+  "research_hypothesis_tested": false,
+  "formal_phase_complete": false,
+  "operational_followup": [
+    "04-feasibility-review",
+    "05-readiness-and-real-pilot",
+    "06-actual-performance"
+  ],
+  "runner_ready_problems": [
+    "Phase 06 is incomplete or stale"
+  ]
 }

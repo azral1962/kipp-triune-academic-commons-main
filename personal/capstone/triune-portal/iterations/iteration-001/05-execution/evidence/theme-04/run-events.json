@@ -1,0 +1,140 @@
+{
+  "scope": "Actual software runs; all dataset scores/times are fictional synthetic and no human hypothesis tested",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "commands": [
+    {
+      "name": "tests",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04",
+        "-p",
+        "test_pilot_pipeline.py",
+        "-v"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "started_at_utc": "2026-12-01T05:04:29.628178+00:00",
+      "finished_at_utc": "2026-12-01T05:04:32.795736+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "stdout": "evidence\\theme-04\\tests.stdout.txt",
+      "stderr": "evidence\\theme-04\\tests.stderr.txt"
+    },
+    {
+      "name": "fixture",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "fixture",
+        "--output",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\theme-04\\fixture.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "started_at_utc": "2026-12-01T05:04:32.797363+00:00",
+      "finished_at_utc": "2026-12-01T05:04:33.021599+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "stdout": "evidence\\theme-04\\fixture.stdout.txt",
+      "stderr": "evidence\\theme-04\\fixture.stderr.txt"
+    },
+    {
+      "name": "validate",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "validate",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\theme-04\\fixture.json",
+        "--protocol",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "started_at_utc": "2026-12-01T05:04:33.035574+00:00",
+      "finished_at_utc": "2026-12-01T05:04:33.242890+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "stdout": "evidence\\theme-04\\validate.stdout.txt",
+      "stderr": "evidence\\theme-04\\validate.stderr.txt"
+    },
+    {
+      "name": "analyze",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "analyze",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\theme-04\\fixture.json",
+        "--protocol",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json",
+        "--output",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\synthetic-summary.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "started_at_utc": "2026-12-01T05:04:33.244861+00:00",
+      "finished_at_utc": "2026-12-01T05:04:33.686510+00:00",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "stdout": "evidence\\theme-04\\analyze.stdout.txt",
+      "stderr": "evidence\\theme-04\\analyze.stderr.txt"
+    },
+    {
+      "name": "negative-real",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+        "analyze",
+        "--input",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\theme-04\\fixture.json",
+        "--protocol",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json",
+        "--mode",
+        "real",
+        "--output",
+        "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\evidence\\theme-04\\forbidden-real.json"
+      ],
+      "cwd": "C:\\github\\kipp-triune-academic-commons-main",
+      "started_at_utc": "2026-12-01T05:04:33.688609+00:00",
+      "finished_at_utc": "2026-12-01T05:04:33.943415+00:00",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "passed": true,
+      "stdout": "evidence\\theme-04\\negative-real.stdout.txt",
+      "stderr": "evidence\\theme-04\\negative-real.stderr.txt"
+    }
+  ],
+  "sha256": {
+    "code\\theme-04\\pilot_pipeline.py": "2341cf65a3dce1147f0bbaedabac0c64ba1b7959d9cadc5fc660c663e8e2d381",
+    "code\\theme-04\\test_pilot_pipeline.py": "711be0f018352589224bebae4ff534d55083771214da1652de25655f0c151687",
+    "code\\theme-04\\CONTRACT.md": "4b7c59d4bdaeabfde21520e049025d7841540fbe3b0d66c46de0337e13a4fd71",
+    "data\\synthetic\\theme-04\\fixture.json": "7857c16f6fe14266136214c5cb6b6892d6cf03877248361b523afaaff2330ab2",
+    "evidence\\theme-04\\synthetic-summary.json": "dc48c5e2449ff1e86f98f3f5e6c62d3df6c17360613690b115d49e6def6877a8",
+    "data\\templates\\aggregate-permissions.csv": "543318eadd9678786a4f290baa6be234e457b9cc6b8d46fcdcd6c33caebd4f9e",
+    "data\\templates\\data-dictionary.json": "40d50da56a66103f52337041410c095ed819b2918334232aac9928056819e52b",
+    "data\\templates\\participants.csv": "11401b6a4ae48d7f565924dd4a200723a518841cf66c7594b37382c27ff6f63e",
+    "data\\templates\\responses.csv": "f1d0af9ea8d64d6af84ba4c462d85050070767524bc7fda661b7fd47e8a8f18d",
+    "data\\templates\\schema.json": "c68515490312270d291c77776a48574bafad0c2572a2a14638b95b81adcbb90a"
+  },
+  "immutable_before": {
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json": "86021e8bd786b5a6242c52f76053ac4e7945c3b4615e6d8a0941a184747a36db",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\04-proposal\\proposal.qmd": "85cf4a5f8edab4b299a6b49249bd8f655813b5517df9ef2d801b588314650022"
+  },
+  "immutable_after": {
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\04-proposal\\evaluation-plan.json": "86021e8bd786b5a6242c52f76053ac4e7945c3b4615e6d8a0941a184747a36db",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\04-proposal\\proposal.qmd": "85cf4a5f8edab4b299a6b49249bd8f655813b5517df9ef2d801b588314650022"
+  },
+  "raw_fixture_before_analysis": "7857c16f6fe14266136214c5cb6b6892d6cf03877248361b523afaaff2330ab2",
+  "raw_fixture_after_analysis": "7857c16f6fe14266136214c5cb6b6892d6cf03877248361b523afaaff2330ab2",
+  "template_data_rows": {
+    "aggregate-permissions.csv": 0,
+    "participants.csv": 0,
+    "responses.csv": 0
+  },
+  "forbidden_real_output_exists": false
+}

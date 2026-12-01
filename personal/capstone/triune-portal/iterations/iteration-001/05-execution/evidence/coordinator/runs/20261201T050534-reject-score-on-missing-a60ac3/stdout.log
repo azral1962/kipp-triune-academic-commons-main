@@ -1,0 +1,12 @@
+{
+  "valid": false,
+  "errors": [
+    "('SYN-04', 'paper'): ineligible/missing response cannot retain analysis scores",
+    "('SYN-04', 'paper'): consensus requires both independent ratings",
+    "('SYN-04', 'paper'): adjudication reason required"
+  ],
+  "warnings": [],
+  "permitted_records": 4,
+  "response_records": 12,
+  "scope": "Manifest/value consistency only, not human truth, consent authentication or field readiness."
+}

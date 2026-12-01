@@ -1,0 +1,10 @@
+{
+  "files": {
+    "iterations/iteration-001/04-proposal/evaluation-plan.json": "86021e8bd786b5a6242c52f76053ac4e7945c3b4615e6d8a0941a184747a36db",
+    "iterations/iteration-001/05-execution/coordination/readiness.json": "2df156daa65ee8ca5187cfbb07108ed774b704d11069457dc235f42e7feb8628",
+    "iterations/iteration-001/06-performance/performance.qmd": "4766749b1458ae45ff5c07d6cf5fa4bce97b5f792d2044f603ef903bc7d9e44b",
+    "iterations/iteration-001/06-performance/metrics.csv": "54f88c4c64b3949ea64600582dc45428a6ab144063db4ea94c8e031384d5e2f7",
+    "iterations/iteration-001/06-performance/data-gaps.csv": "f2b4b2498626e4a48d1ab552e015ff09c3ba5d7f72e291302f0a51ac166fbba8",
+    "phases/03-fundamental-study/evidence/human-learning-status.json": "4da7b0960a9278bbb32c8a798d553f40f8cab77dbd1aac05cb086ff5061c68da"
+  }
+}

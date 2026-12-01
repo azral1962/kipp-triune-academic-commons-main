@@ -1,0 +1,84 @@
+{
+  "status": "preparation_checked_field_not_ready",
+  "research_hypothesis_tested": false,
+  "human_validation_performed": false,
+  "checks": [
+    {
+      "check": "local_markdown_links",
+      "result": "pass",
+      "count": 17
+    },
+    {
+      "check": "participant_practice_no_test_or_key_links",
+      "result": "pass",
+      "limitation": "Text/link separation only; no ACL implementation."
+    },
+    {
+      "check": "two_fictional_four_part_cases_and15_25timing",
+      "result": "pass",
+      "limitation": "No human timing/equating/validity check."
+    },
+    {
+      "check": "prospective_schedule_case_denominator_capacity_arithmetic",
+      "result": "pass",
+      "practice_minutes": 90,
+      "scheduled_minutes": 130,
+      "responses_per_rater": 60,
+      "dimensions_per_rater": 240
+    },
+    {
+      "check": "proposal_metric_ranges_and_schedule",
+      "result": "pass"
+    }
+  ],
+  "files": [
+    {
+      "path": "personal/capstone/triune-portal/iterations/iteration-001/05-execution/sources/theme-06/admin-only-scoring.md",
+      "sha256": "7da67eb414dd68f36ffa63844a5a56929983e64c1ceff86f0f7ac959b28b79a0"
+    },
+    {
+      "path": "personal/capstone/triune-portal/iterations/iteration-001/05-execution/sources/theme-06/arm-A4.md",
+      "sha256": "ad29bf54e6183568f476d33626ec97a741791cd602aa3413c2ed79965d5f4564"
+    },
+    {
+      "path": "personal/capstone/triune-portal/iterations/iteration-001/05-execution/sources/theme-06/arm-B3.md",
+      "sha256": "95af8507a7020c198adcf1f0bbf12b0c43b477c692079e7f59d558d8c0130853"
+    },
+    {
+      "path": "personal/capstone/triune-portal/iterations/iteration-001/05-execution/sources/theme-06/case-A.md",
+      "sha256": "0b5b5644eca2681727040fa6b44773ae975f2dd49f34dc38a9c1712f83fd39a2"
+    },
+    {
+      "path": "personal/capstone/triune-portal/iterations/iteration-001/05-execution/sources/theme-06/case-B.md",
+      "sha256": "378a0e3fee29dc4364b98be01c017e48760798aea2d03ac3588204c57ed79c3f"
+    },
+    {
+      "path": "personal/capstone/triune-portal/iterations/iteration-001/05-execution/sources/theme-06/minimal-logs.md",
+      "sha256": "6f5e7f55d3bd3f5e31d94ad5902d20a7711da850c21cdf1e3e1e0d33c143b322"
+    },
+    {
+      "path": "personal/capstone/triune-portal/iterations/iteration-001/05-execution/sources/theme-06/readiness-and-capacity.md",
+      "sha256": "742f4c5a50e3a1a30607ea827513ad1d322e3d418cd608765ad492dc738fb062"
+    },
+    {
+      "path": "personal/capstone/triune-portal/iterations/iteration-001/05-execution/sources/theme-06/rubric-M2.md",
+      "sha256": "1dfb7f2f126d327e721a1feb48ecdb75ae87935f9bff0ba4fe645b6bc3daae09"
+    },
+    {
+      "path": "personal/capstone/triune-portal/iterations/iteration-001/05-execution/sources/theme-06/runbook.md",
+      "sha256": "b0127baadde18a341d93f9d798deb2c0abc9e2a0634f2c489358e71aa5e41810"
+    },
+    {
+      "path": "personal/capstone/triune-portal/iterations/iteration-001/05-execution/sources/theme-06/shared-ai-rules.md",
+      "sha256": "2d8809d7735fc7f46cfb09ac01b613f6facce9583596589bd2caeb8283bfe4e8"
+    }
+  ],
+  "issues": [
+    "Field prerequisites unavailable",
+    "No expert validation/equating/human timing/mastery evidence",
+    "Consent/governance slots pending",
+    "Fictional cases require separate access control",
+    "Manual materials have no automatic CSV/JSON importer"
+  ],
+  "check_correction": "First pass detected delayed25 spacing; normalized and reran successfully."
+}

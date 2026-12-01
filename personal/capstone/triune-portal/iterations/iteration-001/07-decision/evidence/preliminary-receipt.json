@@ -1,0 +1,22 @@
+{
+  "status": "needs_input",
+  "summary": "Dukungan keputusan Fase7 selesai sebagai rekomendasi pendahuluan investigate; penerapan keputusan dan evaluasi empiris menunggu prasyarat/data.",
+  "evidence": [
+    "iterations/iteration-001/07-decision/decision.md",
+    "iterations/iteration-001/07-decision/decision.json",
+    "iterations/iteration-001/07-decision/action-plan.csv",
+    "iterations/iteration-001/07-decision/evidence/integration-checks.json"
+  ],
+  "checks": [
+    "14 artifact/provenance/render checks passed.",
+    "Twelve Markdown local links and HTML local links resolve; render exit0.",
+    "Six prior input hashes unchanged; no human learning/decision or hypothesis evidence invented.",
+    "All nine data-gap groups mapped to five pending action packages.",
+    "Gate05/06/07 preserved; no iteration created and decision not applied automatically."
+  ],
+  "issues": [
+    "No human outcome/feasibility evidence or fulfilled field prerequisites.",
+    "Recommendation investigate is coordinator decision support, not human owner final approval.",
+    "Standalone preliminary receipt not submitted to runner while dependencies incomplete."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py analyze --input C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\fixture.json --output C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\evidence\\coordinator\\synthetic-summary.json",
+  "argv": [
+    "C:\\Python314\\python.exe",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+    "analyze",
+    "--input",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\fixture.json",
+    "--output",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\evidence\\coordinator\\synthetic-summary.json"
+  ],
+  "timestamp": "2026-12-01T05:05:32.841140+00:00",
+  "finished_at": "2026-12-01T05:05:33.305854+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "expected_exit_matched": true,
+  "artifacts": [
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-analyze-6fcc55/stdout.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-analyze-6fcc55/stderr.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-analyze-6fcc55/environment.json",
+    "iterations/iteration-001/05-execution/evidence/coordinator/synthetic-summary.json"
+  ],
+  "data_kind": "synthetic",
+  "scope": "preparation/software check; no real participant data",
+  "research_hypothesis_tested": false,
+  "sha256": {
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-analyze-6fcc55/stdout.log": "dad41913b56f4a8c35303456c5404f88806f7fa3c025abe38fc2927fd2b82cee",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-analyze-6fcc55/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-analyze-6fcc55/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195",
+    "iterations/iteration-001/05-execution/evidence/coordinator/synthetic-summary.json": "a0523ff5f00c4ef7ead36c01f531248b943298f0114d121efb3122e241fdd1aa"
+  }
+}

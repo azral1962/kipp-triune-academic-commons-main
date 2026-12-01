@@ -1,0 +1,19 @@
+{
+  "selected_count": 11,
+  "metadata_fields_equal_prior": [
+    "title",
+    "authors",
+    "year",
+    "doi",
+    "url"
+  ],
+  "differences": [],
+  "claim_rows": 18,
+  "paper_sha256": "61e480a2b942a4521fe91a9a3ad555feb12773e30e60a70c73f300381550df94",
+  "not_available_doi_link_present": true,
+  "C16_text": [
+    "60responses240dimensions7minutes/rating beforeprep"
+  ],
+  "new_search": false,
+  "primary_reverification": false
+}

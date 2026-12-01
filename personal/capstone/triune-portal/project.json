@@ -4,10 +4,11 @@
   "created_date": "2026-12-01",
   "target_readers": "Mahasiswa tingkat dua Prodi STI",
   "workspace": "personal/capstone/triune-portal",
-  "status": "phase01_complete",
+  "status": "phase07_investigate_recommended_data_pending",
   "source": "input/myidea.txt",
   "previous_project": "../research-workflow",
   "previous_project_unchanged": true,
-  "note": "Initial framing complete; literature review has not run; no previous-project results inherited.",
-  "current_next_phase": "02"
+  "note": "Coordinator recommends investigate; prospective feasibility/protocol review04, then readiness/real execution05 and evaluation06. No human-owner decision, automatic iteration, final-paper authorization or scientific phase completion recorded.",
+  "current_next_phase": "04",
+  "current_work_phase": "07-preliminary"
 }

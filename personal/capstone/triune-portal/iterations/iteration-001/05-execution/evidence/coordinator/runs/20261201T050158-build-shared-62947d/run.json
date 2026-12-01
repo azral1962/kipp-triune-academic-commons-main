@@ -1,0 +1,25 @@
+{
+  "command": "python personal/capstone/triune-portal/iterations/iteration-001/05-execution/code/build_shared_pack.py",
+  "argv": [
+    "python",
+    "personal/capstone/triune-portal/iterations/iteration-001/05-execution/code/build_shared_pack.py"
+  ],
+  "timestamp": "2026-12-01T05:01:58.526319+00:00",
+  "finished_at": "2026-12-01T05:01:58.908387+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "expected_exit_matched": true,
+  "artifacts": [
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050158-build-shared-62947d/stdout.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050158-build-shared-62947d/stderr.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050158-build-shared-62947d/environment.json"
+  ],
+  "data_kind": "synthetic",
+  "scope": "preparation/software check; no real participant data",
+  "research_hypothesis_tested": false,
+  "sha256": {
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050158-build-shared-62947d/stdout.log": "67819d2986d061d6d237ea7e4465c99aa614d02542b0f3f77efdd06e2a18651a",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050158-build-shared-62947d/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050158-build-shared-62947d/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195"
+  }
+}

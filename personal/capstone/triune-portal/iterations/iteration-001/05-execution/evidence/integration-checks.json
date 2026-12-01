@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "all_five_inputs_unchanged": true,
+    "human_status_not_started": true,
+    "user_preparation_scope": true,
+    "prerequisites_not_invented": true,
+    "raw_empty": true,
+    "four_ci_snapshots_match_original": true,
+    "no_field_release_or_review_claim": true,
+    "no_test_case_payload_in_practice": true,
+    "three_header_only_templates": true,
+    "fixture_explicitly_synthetic": true,
+    "negative_real_output_absent": true,
+    "case-A.md_fiction_label": true,
+    "case-B.md_fiction_label": true,
+    "separate_participant_rubric": true,
+    "local_document_links": true,
+    "actual_run_provenance": true,
+    "no_hypothesis_claim_in_runs": true,
+    "worker_outputs_exist": true,
+    "no_unfilled_report_markers": true
+  },
+  "all_pass": true,
+  "local_links_checked": 65,
+  "missing_links": [],
+  "scope": "preparation only; no clinical/legal approval, field validity, timing, benefit or human mastery inferred",
+  "render": "HTML reading copy to be recorded separately",
+  "html_reading_copy": {
+    "render_exit_code": 0,
+    "local_links_checked": 20,
+    "missing_links": [],
+    "headings_present": true
+  },
+  "development_correction": "Initial integration link check ran before its own output existed; evidence/integration-initial-selflink-check.json preserved; rerun passed after output creation."
+}

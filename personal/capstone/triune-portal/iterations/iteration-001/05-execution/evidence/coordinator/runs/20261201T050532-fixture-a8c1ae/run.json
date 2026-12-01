@@ -1,0 +1,30 @@
+{
+  "command": "C:\\Python314\\python.exe C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py fixture --output C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\fixture.json",
+  "argv": [
+    "C:\\Python314\\python.exe",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\code\\theme-04\\pilot_pipeline.py",
+    "fixture",
+    "--output",
+    "C:\\github\\kipp-triune-academic-commons-main\\personal\\capstone\\triune-portal\\iterations\\iteration-001\\05-execution\\data\\synthetic\\coordinator\\fixture.json"
+  ],
+  "timestamp": "2026-12-01T05:05:32.336061+00:00",
+  "finished_at": "2026-12-01T05:05:32.544842+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "expected_exit_matched": true,
+  "artifacts": [
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-fixture-a8c1ae/stdout.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-fixture-a8c1ae/stderr.log",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-fixture-a8c1ae/environment.json",
+    "iterations/iteration-001/05-execution/data/synthetic/coordinator/fixture.json"
+  ],
+  "data_kind": "synthetic",
+  "scope": "preparation/software check; no real participant data",
+  "research_hypothesis_tested": false,
+  "sha256": {
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-fixture-a8c1ae/stdout.log": "7288d5222e513be8ef8f5b4fc2d461b437e5eb08c179f66de2b820295794f4fa",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-fixture-a8c1ae/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iterations/iteration-001/05-execution/evidence/coordinator/runs/20261201T050532-fixture-a8c1ae/environment.json": "d7f2bd80c360a81d10152c306aec6ff42553265357ea14edde340efaf386a195",
+    "iterations/iteration-001/05-execution/data/synthetic/coordinator/fixture.json": "844403ad8e59a45efb02c4b3e4ea10ab25bd924a74ee4b49b8e30b8682c7cf18"
+  }
+}

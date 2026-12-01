@@ -1,0 +1,18 @@
+{
+  "scope": "Empty human intake drafts, not consent forms or automatic CSV importer. No participant records. Contract and operational Python validation are authoritative for cross-record conditions.",
+  "data_kind": "Only SYN-labelled synthetic data can execute this current software-preparation pipeline; real execution remains refused.",
+  "missing": "Use null in JSON; blank CSV means not yet supplied, not numeric0. CSV requires manual reviewed conversion, not implemented.",
+  "primary": "Adjudicated delayed four dimensions0-3; eligible valid unaided D6-8; missing total never0",
+  "secondary": "Paper four dimensions0-4; separate from primary",
+  "denominators": "randomized_n optional permitted aggregate; roster permitted-only; observed scored subset; expected rating pairs all eligible",
+  "window": "Calendar D6-8 in baseline timezone; baseline and paperD0",
+  "gate_scope": "Diagnostics only, never actual field feasibility or hypothesis testing",
+  "deferred": [
+    "OLS sensitivity",
+    "CSV adapter",
+    "human consent authentication",
+    "proctoring/artifact semantic truth",
+    "allocation/recruitment",
+    "expert validity/equating"
+  ]
+}

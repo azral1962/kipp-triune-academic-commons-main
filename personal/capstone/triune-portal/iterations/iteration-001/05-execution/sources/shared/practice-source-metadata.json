@@ -1,0 +1,80 @@
+{
+  "data_kind": "published_source_metadata_not_participant_data",
+  "source_registry": "phases/02-systematic-review/evidence/coordinator/registry.json",
+  "registry_sha256": "c04308c00ea2564ff6cb60d1b3e2c75990930560633e4e585afe70a04c162ca0",
+  "cards": [
+    {
+      "id": "A01",
+      "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+      "authors": [
+        "Hamsa Bastani",
+        "Osbert Bastani",
+        "Alp Sungu",
+        "Haosen Ge",
+        "Özge Kabakcı",
+        "Rei Mariman"
+      ],
+      "year": 2025,
+      "doi": "10.1073/pnas.2422633122",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2422633122",
+      "design": "Classroom-randomized field experiment; classroom-clustered SE",
+      "limitations": [
+        "Single school/math; immediate near-transfer, not delayed mastery.",
+        "Honors excluded; teacher material preparation labor-intensive."
+      ],
+      "source_locations": [
+        "https://www.pnas.org/doi/10.1073/pnas.2422633122 — ExperimentalDesign; MainResultsTable1; Discussion",
+        "https://www.pnas.org/doi/10.1073/pnas.2518204122 — affiliation correction"
+      ]
+    },
+    {
+      "id": "A04",
+      "title": "Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance",
+      "authors": [
+        "Yizhou Fan",
+        "Luzhen Tang",
+        "Huixiao Le",
+        "Kejie Shen",
+        "Shufang Tan",
+        "Yueying Zhao",
+        "Yuan Shen",
+        "Xinyu Li",
+        "Dragan Gašević"
+      ],
+      "year": 2025,
+      "doi": "10.1111/bjet.13544",
+      "url": "https://ttim.phbern.ch/wp-content/uploads/2025/02/Brit-J-Educational-Tech-2024-Fan-Beware-of-metacognitive-laziness-Effects-of-generative-artificial-intelligence-on.pdf",
+      "design": "Randomized four-group laboratory reading/writing/revision",
+      "limitations": [
+        "Single lab task; test Ns vary (AppendixA2/A3).",
+        "CN/CL arm-count inconsistency; posttest no-tool enforcement not explicitly verified."
+      ],
+      "source_locations": [
+        "https://ttim.phbern.ch/wp-content/uploads/2025/02/Brit-J-Educational-Tech-2024-Fan-Beware-of-metacognitive-laziness-Effects-of-generative-artificial-intelligence-on.pdf — printedpp8–11,15,39–42",
+        "https://bera-journals.onlinelibrary.wiley.com/doi/10.1111/bjet.13544"
+      ]
+    },
+    {
+      "id": "R01",
+      "title": "Human-centered GenAI feedback design in higher education: a multisite experiment on direct, reflective, and hybrid approaches to scientific argumentation",
+      "authors": [
+        "Huseyin Ates"
+      ],
+      "year": 2026,
+      "doi": "10.1186/s41239-026-00614-9",
+      "url": "https://link.springer.com/article/10.1186/s41239-026-00614-9",
+      "design": "Section-cluster randomized multisite longitudinal;48 sections",
+      "limitations": [
+        "Additional time/training/evaluative workload confounded with package",
+        "Consent/attrition selection; not localSTI",
+        "Peer-comment quality not independently scored",
+        "Preregistration stated by author, OSF record not independently verified"
+      ],
+      "source_locations": [
+        "Method:Design/Participants/Instructional tasks",
+        "Results:Preliminary analyses and outcome sections",
+        "Limitations paragraphs1–4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "files": {
+    "iterations/iteration-001/04-proposal/evaluation-plan.json": "86021e8bd786b5a6242c52f76053ac4e7945c3b4615e6d8a0941a184747a36db",
+    "iterations/iteration-001/05-execution/execution-report.md": "89753220433dc7bb998b15d9007d46ea022e03138b05d7960f116bf653036085",
+    "iterations/iteration-001/05-execution/run-records.json": "d26f0af34beaf0e24a9a8335b6187b51dc1e4a4dd8a73e99f8a699130e60f888",
+    "iterations/iteration-001/05-execution/coordination/readiness.json": "2df156daa65ee8ca5187cfbb07108ed774b704d11069457dc235f42e7feb8628",
+    "phases/03-fundamental-study/evidence/human-learning-status.json": "4da7b0960a9278bbb32c8a798d553f40f8cab77dbd1aac05cb086ff5061c68da"
+  }
+}

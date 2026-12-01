@@ -1,0 +1,21 @@
+pandoc --output decision.html
+  to: html
+  standalone: true
+  embed-resources: true
+  section-divs: true
+  html-math-method: mathjax
+  wrap: none
+  default-image-extension: png
+  toc: true
+  
+metadata
+  document-css: false
+  link-citations: true
+  date-format: long
+  lang: id
+  title: Fase 7 Triune Portal — keputusan pendahuluan
+  subtitle: 'Rekomendasi: investigate, dengan rencana pemenuhan bukti'
+  date: '2026-12-01'
+  
+Output created: decision.html
+
